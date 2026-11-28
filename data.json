@@ -1,5 +1,41 @@
 [
   {
+    "id": "7113b9cc263271ff",
+    "title": "Israel’s Eisenkot offers immediate talks with Netanyahu to test seriousness",
+    "summary": "Saturday night's offer comes after Netanyahu proposed rotating rotating the prime minister's office with Eisenkot.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
+    "publishedAt": "2026-11-28T18:48:52.000Z"
+  },
+  {
+    "id": "88b79c13b284f65e",
+    "title": "Magnitude 5 earthquake hits Los Angeles area",
+    "summary": "Fire department goes into earthquake mode and deploys teams from 106 stations to examine buildings for damage.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
+    "publishedAt": "2026-11-28T18:29:42.000Z"
+  },
+  {
+    "id": "6b0cc64c569254e6",
+    "title": "US civil rights group challenges ICE subpoenas as attack on speech",
+    "summary": "The ACLU lawsuit claims subpoenas violate First Amendment rights by targeting anonymous dissenters of ICE policies.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss",
+    "publishedAt": "2026-11-28T18:27:22.000Z"
+  },
+  {
+    "id": "4332f341f942e2c2",
+    "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+    "summary": "Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+    "publishedAt": "2026-11-28T18:06:10.000Z"
+  },
+  {
     "id": "144651e0bb56d2f3",
     "title": "More than 1,200 migrants reach the Greek islands of Crete and Gavdos in 2 days, with 2 reported dead",
     "summary": "More than 1,200 migrants traveling from North Africa have reached the Greek islands of Crete and Gavdos in the past two days.",
@@ -1312,41 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/11/27/mexico-files-complaint-with-us-over-tip-line-on-alleged-drug-traffickers?traffic_source=rss",
     "publishedAt": "2026-11-27T17:58:36.000Z"
-  },
-  {
-    "id": "53354c5781eebf96",
-    "title": "The Com: the global cybercrime network posing a ‘chilling threat’ to children",
-    "summary": "FBI estimates thousands of people identify as members, or recent members, of group linked to indecent images of girls and blackmail.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/nov/27/the-com-global-cybercrime-network-posing-chilling-threat-to-children",
-    "publishedAt": "2026-11-27T17:53:30.000Z"
-  },
-  {
-    "id": "dcf7b64d29fc65f9",
-    "title": "Kyiv offers Black Sea ceasefire, as Putin expands Russia’s navy",
-    "summary": "Ukraine awaits Moscow’s response to Black Sea ceasefire proposal as Zelenskyy criticises Trump’s Putin ‘friendship’",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/27/kyiv-offers-black-sea-ceasefire-as-putin-expands-russias-navy?traffic_source=rss",
-    "publishedAt": "2026-11-27T17:44:33.000Z"
-  },
-  {
-    "id": "7c2d9ec0f388e8e8",
-    "title": "Astronomers ‘disheartened’ by decision allowing SpaceX to deploy satellites for space datacenters",
-    "summary": "American Astronomical Society warned that satellites could disrupt research, while others raised concerns about orbital debris and environmental risks.",
-    "category": "Science",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/science/2026/nov/27/astronomer-decision-spacex-datacenters",
-    "publishedAt": "2026-11-27T17:43:40.000Z"
-  },
-  {
-    "id": "1ec37a1640c8c583",
-    "title": "Mecca pact allies condemn ‘heinous’ Houthi attacks on Saudi Arabia",
-    "summary": "Officials from Pakistan, Saudi Arabia and Turkiye pledge to protect the kingdom's security during talks in Islamabad.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/27/mecca-pact-allies-condemn-heinous-houthi-attacks-on-saudi-arabia?traffic_source=rss",
-    "publishedAt": "2026-11-27T17:41:24.000Z"
   }
 ]
