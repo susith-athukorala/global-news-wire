@@ -1,5 +1,23 @@
 [
   {
+    "id": "fdb237da9f29f1bf",
+    "title": "Investigation under way into E.coli outbreak linked to nursery",
+    "summary": "The Public Health Agency is managing the outbreak, but did not confirm how many children have been affected.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c3j4ryq2nv4zo",
+    "publishedAt": "2026-11-28T22:58:23.000Z"
+  },
+  {
+    "id": "9b9727fe99e2da54",
+    "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
+    "summary": "Floods have killed at least 34 people in Ecuador since August, and forecasters warn heavy rain will continue.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
+    "publishedAt": "2026-11-28T22:52:21.000Z"
+  },
+  {
     "id": "68ea90b513397aa8",
     "title": "Why Spain's upcoming election matters to the world",
     "summary": "Spaniards go to the polls on Sunday in one of most contested – and polarized – elections in recent memory.",
@@ -1314,6 +1332,15 @@
     "publishedAt": "2026-11-27T21:31:40.000Z"
   },
   {
+    "id": "0310bd7d5f12df77",
+    "title": "‘Abusive and insulting to Canadians’: campaign to oust US ambassador presented to parliament",
+    "summary": "Hundreds of thousands of Canadians call for Pete Hoekstra to be declared ‘persona non grata’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/nov/27/pete-hoekstra-canada-us-ambassador-petition",
+    "publishedAt": "2026-11-27T21:24:10.000Z"
+  },
+  {
     "id": "d2c8e8a9de3d1370",
     "title": "Why are families going hungry in northern Yemen even where food is on sale?",
     "summary": "Flour and oil still reach markets in Hodeidah and Sanaa. But high costs and lack of work and aid put it out of reach.",
@@ -1321,32 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/economy/2026/11/27/why-are-families-going-hungry-in-northern-yemen-even-where-food-is-on-sale?traffic_source=rss",
     "publishedAt": "2026-11-27T21:11:27.000Z"
-  },
-  {
-    "id": "c1ddbe7f46b5fe65",
-    "title": "Venezuela to repeal law that bans opposition figures from office",
-    "summary": "It comes a month after opposition leader Maria Corina Machado returned to Venezuela.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/27/venezuela-to-repeal-law-that-bans-opposition-figures-from-office?traffic_source=rss",
-    "publishedAt": "2026-11-27T20:44:03.000Z"
-  },
-  {
-    "id": "98fbe3ca3c13a20a",
-    "title": "OpenAI countersues Apple over trade secrets as AI race heats up",
-    "summary": "Tensions between the two tech companies have escalated as intensifying race to develop AI products fuels competition.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/11/27/openai-countersues-apple-over-trade-secrets-as-ai-race-heats-up?traffic_source=rss",
-    "publishedAt": "2026-11-27T20:40:51.000Z"
-  },
-  {
-    "id": "6748f6e760532432",
-    "title": "Putin unveils new Russian nuclear-powered submarine with hypersonic weapons",
-    "summary": "The Kremlin plans to expand its naval fleet with five new nuclear submarines by 2030.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/27/putin-unveils-new-russian-nuclear-powered-submarine-with-hypersonic-weapons?traffic_source=rss",
-    "publishedAt": "2026-11-27T20:39:57.000Z"
   }
 ]
