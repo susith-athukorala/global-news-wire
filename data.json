@@ -1,5 +1,23 @@
 [
   {
+    "id": "dc33b80aa151c159",
+    "title": "Department for Work and Pensions confirms cyber-attack on its systems",
+    "summary": "Spokesperson says DWP working to understand cause of attack after benefits and pension services taken offline.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
+    "publishedAt": "2026-11-28T16:46:36.000Z"
+  },
+  {
+    "id": "bcfd6d9e23505a96",
+    "title": "EPA finds no elevated lead levels in drinking water following Iowa explosion",
+    "summary": "US army detonated lead azide earlier this week to prevent uncontrolled explosion of toxic bomb-making material.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/nov/28/iowa-explosion-lead-levels-water-epa",
+    "publishedAt": "2026-11-28T16:42:51.000Z"
+  },
+  {
     "id": "285f558d4d085f5d",
     "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
     "summary": "As drought worsens, more climate migrants are trekking north – but as US deportations ramp up, rural Guatemalans are running out of options.",
@@ -7,6 +25,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
     "publishedAt": "2026-11-28T16:00:44.000Z"
+  },
+  {
+    "id": "4368ae26f97153ee",
+    "title": "How Burnham’s 10-year plan can turn more happiness into higher growth",
+    "summary": "Solely targeting GDP is the road to ruin. A wider focus is needed, from better youth and mental health services to more apprenticeships.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
+    "publishedAt": "2026-11-28T16:00:43.000Z"
   },
   {
     "id": "f9ff117a03755b9a",
@@ -1251,6 +1278,15 @@
     "publishedAt": "2026-11-27T17:27:03.000Z"
   },
   {
+    "id": "1f64c712b7c0db63",
+    "title": "Kenyan doomsday cult leader convicted over further 123 deaths",
+    "summary": "Paul Mackenzie is found guilty of killing his followers, weeks after being jailed for the mass murder of children.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo",
+    "publishedAt": "2026-11-27T17:19:31.000Z"
+  },
+  {
     "id": "d247045e2e0b3b8a",
     "title": "Spain’s Pedro Sanchez bets on left-wing voting surge to defy election polls",
     "summary": "Prime Minister Pedro Sanchez makes last bid to beat right-wing parties before Spanish vote on Sunday.",
@@ -1312,41 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/11/27/israels-eisenkot-accuses-netanyahus-party-of-stalling-coalition-talks?traffic_source=rss",
     "publishedAt": "2026-11-27T16:33:21.000Z"
-  },
-  {
-    "id": "6f3e25d5818e90ad",
-    "title": "Norse Atlantic files for bankruptcy, halts flights and ticket sales",
-    "summary": "Passengers advised to seek refunds via bankruptcy process, though guarantees are not assured, warns Norse Atlantic.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/11/27/norse-atlantic-files-for-bankruptcy-halts-flights-and-ticket-sales?traffic_source=rss",
-    "publishedAt": "2026-11-27T16:31:20.000Z"
-  },
-  {
-    "id": "cc69c7b3fec16153",
-    "title": "Lula’s choice of Bradesco banker as Brazil’s finance minister lifts markets",
-    "summary": "Brazilian markets have rallied after President Luiz In&aacute;cio Lula da Silva confirmed that veteran banker Luiz Carlos Trabuco would lead his finance ministry in 2027, a move seen as a commitment to fiscal discipline.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/lulas-choice-bradesco-banker-brazils-finance-minister-lifts-138482032",
-    "publishedAt": "2026-11-27T16:18:32.000Z"
-  },
-  {
-    "id": "2ead764ea8814a94",
-    "title": "Canada’s Supreme Court largely upholds Quebec ban on religious symbols for public servants",
-    "summary": "Canada’s Supreme Court upheld most of a Quebec law banning public school teachers, police officers and other public employees in positions of authority from wearing religious symbols at work, affirming the province’s use of a constitutional power to ov.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/canadas-supreme-court-largely-upholds-quebec-ban-religious-138482310",
-    "publishedAt": "2026-11-27T16:18:25.000Z"
-  },
-  {
-    "id": "257fc92f92fb1a23",
-    "title": "Canada’s top court upholds Quebec law barring public sector workers from wearing religious symbols",
-    "summary": "Closely watched decision exposes tensions between minority rights and the power of government to override those rights.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols",
-    "publishedAt": "2026-11-27T16:13:07.000Z"
   }
 ]
