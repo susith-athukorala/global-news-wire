@@ -1,5 +1,50 @@
 [
   {
+    "id": "4e43ece25dd2dfe6",
+    "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+    "summary": "Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecaster warn of more rain.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+    "publishedAt": "2026-11-28T21:47:53.000Z"
+  },
+  {
+    "id": "dc92293789458d83",
+    "title": "Cair-Minnesota mourns death of Somali American Uber driver after brutal attack",
+    "summary": "Mohamed Yusuf passes away from injuries sustained during attack that family says ‘appears to be a hate crime’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/nov/28/minnesota-somali-uber-driver-death-cair",
+    "publishedAt": "2026-11-28T21:47:15.000Z"
+  },
+  {
+    "id": "c4fa02f571f3e165",
+    "title": "Myanmar military airstrikes on wedding and market kill at least 30",
+    "summary": "Bombings of Moe Bye wedding venue in north-east and Mrauk-U market in west add to huge toll of five-year civil war.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
+    "publishedAt": "2026-11-28T21:40:35.000Z"
+  },
+  {
+    "id": "05458544ecca8dcd",
+    "title": "Two people die as hundreds of migrants reach Greek islands in 48 hours",
+    "summary": "Hundreds rescued at sea off islands of Crete and Gavdos in less than 24 hours, according to Greek coastguard figures.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss",
+    "publishedAt": "2026-11-28T21:34:07.000Z"
+  },
+  {
+    "id": "8b85051b3e84cece",
+    "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+    "summary": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o",
+    "publishedAt": "2026-11-28T21:24:22.000Z"
+  },
+  {
     "id": "f469fa4617ef8ebe",
     "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
     "summary": "Most victims children after blast outside Asadabad that local official blames on negligence at nearby mining depot.",
@@ -945,6 +990,15 @@
     "publishedAt": "2026-11-28T04:13:45.000Z"
   },
   {
+    "id": "0e82811f3e35ec8f",
+    "title": "Workers losing their jobs to AI say they're also addicted to using it",
+    "summary": "AI has transformed China's entertainment industry, and even those who have lost their jobs to it still find themselves captured by its allure.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-11-28/ai-microdramas-disrupt-china-entertainment-industry/107421952",
+    "publishedAt": "2026-11-28T03:50:39.000Z"
+  },
+  {
     "id": "d5c7b4da815605e6",
     "title": "Israeli strike on Doctors Without Borders clinic in Gaza kills two staff",
     "summary": "MSF says Israeli attack on Gaza clinic a 'direct hit' and calls for those responsible to be held accountable.",
@@ -997,6 +1051,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo",
     "publishedAt": "2026-11-28T01:55:33.000Z"
+  },
+  {
+    "id": "7710f697e0d2ba9d",
+    "title": "UN rapporteur Francesca Albanese denied entry at Costa Rica Airport",
+    "summary": "The high-profile independent investigator, who was invited to Costa Rica to receive an honorary degree, is spending her second night stranded at the airport while a petition to enter the country is pending.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-11-28/francesca-albanese-detained-at-costa-rica-airport/107437818",
+    "publishedAt": "2026-11-28T01:39:22.000Z"
   },
   {
     "id": "825c68b620534f4f",
@@ -1285,68 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/nov/27/biden-promise-me-america-memoir-sales-fall-short",
     "publishedAt": "2026-11-27T20:13:58.000Z"
-  },
-  {
-    "id": "1bf661469423d4fe",
-    "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-    "summary": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\".",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo",
-    "publishedAt": "2026-11-27T20:09:09.000Z"
-  },
-  {
-    "id": "50882da222060c05",
-    "title": "'We couldn't give up that easily': Marching bands scramble to cover costs after Thanksgiving parade rearranged",
-    "summary": "Stormy weather in New York City prompted organisers to push back the Macy's parade by two days - leaving some musicians stuck.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo",
-    "publishedAt": "2026-11-27T20:06:31.000Z"
-  },
-  {
-    "id": "6ba8cf48dfe14e12",
-    "title": "Zelenskyy urges the US to pressure Putin, calling Trump’s 'my friend' remark strange",
-    "summary": "Ukrainian President Volodymyr Zelenskyy has expressed frustration with the U.S. approach to Russian leader Vladimir Putin.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/zelenskyy-urges-us-pressure-putin-calling-trumps-friend-138478386",
-    "publishedAt": "2026-11-27T19:54:13.000Z"
-  },
-  {
-    "id": "f15707cb84bf4438",
-    "title": "Israel kills four in Gaza as Hamas chief al-Hayya’s son survives strike",
-    "summary": "Four of Khalil al-Hayya's other sons were previously killed by Israeli forces, according to the Palestinian group.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/27/israel-kills-four-in-gaza-as-hamas-chief-al-hayyas-son-survives-strike?traffic_source=rss",
-    "publishedAt": "2026-11-27T19:53:25.000Z"
-  },
-  {
-    "id": "746e9365346309be",
-    "title": "Graham Thorpe’s widow takes legal action against NHS trust after inquest",
-    "summary": "Former England Test cricketer was diagnosed with anxiety and depression before he took his own life in 2024.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/nov/27/graham-thorpe-widow-legal-action-against-nhs-trust-after-inquest",
-    "publishedAt": "2026-11-27T19:52:30.000Z"
-  },
-  {
-    "id": "827e09c0f850db6b",
-    "title": "DWP ‘cyber incident’ knocks almost all pensions and benefits systems offline",
-    "summary": "Department for Work and Pensions urges people to be alert to scams related to outage and contact helpline with urgent difficulties.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/nov/27/dwp-cyber-incident-pensions-benefits-systems-offline",
-    "publishedAt": "2026-11-27T19:45:51.000Z"
-  },
-  {
-    "id": "27249768c23975fa",
-    "title": "UN rapporteur Albanese in limbo at airport after being denied entry to Costa Rica",
-    "summary": "Francesca Albanese, the U.N. special rapporteur on human rights in the occupied Palestinian territories, is stranded at Costa Rica’s main airport awaiting for a court to decide whether she could enter the country after immigration authorities blocked h.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/rapporteur-albanese-limbo-airport-after-denied-entry-costa-138484778",
-    "publishedAt": "2026-11-27T19:14:29.000Z"
   }
 ]
