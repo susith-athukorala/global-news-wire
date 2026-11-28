@@ -1,5 +1,50 @@
 [
   {
+    "id": "2162f02bfc7ad104",
+    "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
+    "summary": "Likud leader, who is fighting for political survival, offered to rotate Israeli premiership with main rival.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+    "publishedAt": "2026-11-28T20:04:23.000Z"
+  },
+  {
+    "id": "6fa1373d7ba6cf00",
+    "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+    "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po",
+    "publishedAt": "2026-11-28T19:54:16.000Z"
+  },
+  {
+    "id": "1714ba7229d4f235",
+    "title": "UN expert Albanese leaves Costa Rica after being denied entry, stuck at airport for 2 days",
+    "summary": "A U.N. expert on the Palestinian territories has left Costa Rica after being barred from entering the country.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/expert-albanese-leaves-costa-rica-after-denied-entry-138502310",
+    "publishedAt": "2026-11-28T19:36:20.000Z"
+  },
+  {
+    "id": "1ad1f2a840fe5b33",
+    "title": "Rivers overflow in Peru and Ecuador as a powerful El Niño drenches the region",
+    "summary": "Rivers are overflowing across northern Peru and coastal Ecuador.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/rivers-overflow-peru-ecuador-powerful-el-nio-drenches-138502483",
+    "publishedAt": "2026-11-28T19:36:00.000Z"
+  },
+  {
+    "id": "24ee9884166220ff",
+    "title": "Former minister arrested in Paraguay’s latest Ueno Bank failure fallout",
+    "summary": "A former economy minister has been detained, accused of financial crimes linked to Paraguay's collapsed Ueno Bank.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss",
+    "publishedAt": "2026-11-28T19:17:10.000Z"
+  },
+  {
     "id": "7113b9cc263271ff",
     "title": "Israel’s Eisenkot offers immediate talks with Netanyahu to test seriousness",
     "summary": "Saturday night's offer comes after Netanyahu proposed rotating rotating the prime minister's office with Eisenkot.",
@@ -1251,6 +1296,15 @@
     "publishedAt": "2026-11-27T20:06:31.000Z"
   },
   {
+    "id": "6ba8cf48dfe14e12",
+    "title": "Zelenskyy urges the US to pressure Putin, calling Trump’s 'my friend' remark strange",
+    "summary": "Ukrainian President Volodymyr Zelenskyy has expressed frustration with the U.S. approach to Russian leader Vladimir Putin.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/zelenskyy-urges-us-pressure-putin-calling-trumps-friend-138478386",
+    "publishedAt": "2026-11-27T19:54:13.000Z"
+  },
+  {
     "id": "f15707cb84bf4438",
     "title": "Israel kills four in Gaza as Hamas chief al-Hayya’s son survives strike",
     "summary": "Four of Khalil al-Hayya's other sons were previously killed by Israeli forces, according to the Palestinian group.",
@@ -1294,59 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/mexico-files-formal-complaint-us-dea-tip-line-138484649",
     "publishedAt": "2026-11-27T19:00:27.000Z"
-  },
-  {
-    "id": "27249768c23975fa",
-    "title": "UN rapporteur Albanese in limbo at airport after being denied entry to Costa Rica",
-    "summary": "Francesca Albanese, the U.N. special rapporteur on human rights in the occupied Palestinian territories, is stranded at Costa Rica’s main airport awaiting for a court to decide whether she could enter the country after immigration authorities blocked h.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/rapporteur-albanese-limbo-airport-after-denied-entry-costa-138484778",
-    "publishedAt": "2026-11-27T18:58:51.000Z"
-  },
-  {
-    "id": "140e6ef0d1f9c2f7",
-    "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-    "summary": "Ukraine settles in for another devastating winter as the questions persists: how will it all end?",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o",
-    "publishedAt": "2026-11-27T18:42:50.000Z"
-  },
-  {
-    "id": "094da32d37a9624b",
-    "title": "Police suspect criminals robbed fans at Manchester gig disrupted by ‘unknown substance’",
-    "summary": "Police are working with agencies across Europe after similar incidents occurred at two other Don Toliver concerts.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/nov/27/police-believe-criminals-carried-out-robberies-during-don-toliver-manchester-gig-unknown-substance",
-    "publishedAt": "2026-11-27T18:35:45.000Z"
-  },
-  {
-    "id": "bda168cf233b296b",
-    "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-    "summary": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo",
-    "publishedAt": "2026-11-27T18:00:40.000Z"
-  },
-  {
-    "id": "ee82fe5e7c454aea",
-    "title": "Why should we care about Taiwan's nine-in-one elections?",
-    "summary": "Analysts say the elections will be watched closely by Beijing, while Taiwan has warned against possible Chinese interference.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-11-28/what-are-taiwan-nine-in-one-elections/107433590",
-    "publishedAt": "2026-11-27T18:00:00.000Z"
-  },
-  {
-    "id": "145e9c36a46af2ef",
-    "title": "Mexico files complaint with US over tip line on alleged drug traffickers",
-    "summary": "Tensions rise over DEA tip line, with Mexico emphasizing respect for its sovereignty amidst growing bilateral discord.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/27/mexico-files-complaint-with-us-over-tip-line-on-alleged-drug-traffickers?traffic_source=rss",
-    "publishedAt": "2026-11-27T17:58:36.000Z"
   }
 ]
