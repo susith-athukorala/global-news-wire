@@ -1,5 +1,95 @@
 [
   {
+    "id": "a19d9e4e923b9206",
+    "title": "How to cut the cost of Christmas, from dinners to days out",
+    "summary": "Three content creators from the West Midlands who post about budgeting online share their top tips.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqn70d8n50jxo",
+    "publishedAt": "2026-11-29T07:08:06.000Z"
+  },
+  {
+    "id": "45548bbe38b7f607",
+    "title": "Myanmar opposition groups report more than 70 killed in military airstrikes",
+    "summary": "Myanmar's military has conducted airstrikes over two days, killing more than 70 people, including children, according to opposition groups and media reports.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/myanmar-opposition-groups-report-70-killed-military-airstrikes-138510354",
+    "publishedAt": "2026-11-29T07:02:47.000Z"
+  },
+  {
+    "id": "62999298ed0daff6",
+    "title": "‘Historic moment’ as Europe to decide on continent’s first human space programme",
+    "summary": "Ministers will vote on €10bn space project in hopes of ending reliance on US to get astronauts into space.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa",
+    "publishedAt": "2026-11-29T07:00:03.000Z"
+  },
+  {
+    "id": "1617c0df1e0375ef",
+    "title": "Teachers’ pensions stopped as transfer to new administrator unleashes chaos",
+    "summary": "£233m contract awarded to Tata IT firm was supposed to fix years of failures under previous administrator Capita.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/money/2026/nov/29/teachers-pensions-stopped-new-administrator-england-wales-scheme-chaos-tata",
+    "publishedAt": "2026-11-29T07:00:02.000Z"
+  },
+  {
+    "id": "78160432e211c7c1",
+    "title": "‘Something for you’ … how criminals are faking Royal Mail’s missed delivery card",
+    "summary": "Cybersecurity experts say ‘Royal Mail cards’ with QR codes seem more trustworthy than texts or emails because they are in physical format.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/money/2026/nov/29/something-for-you-how-criminals-are-faking-royal-mails-missed-delivery-card",
+    "publishedAt": "2026-11-29T07:00:02.000Z"
+  },
+  {
+    "id": "f4e7c5231815ce08",
+    "title": "‘Spent nothing and got nothing’: One Nation candidates question Victorian election campaign strategy",
+    "summary": "Candidates and campaigners ask whether party did all it could to secure expected number of lower house seats given surge in statewide primary vote.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/nov/29/one-nation-candidates-question-victorian-election-campaign-strategy-pauline-hanson-barnaby-joyce-ntwnfb",
+    "publishedAt": "2026-11-29T06:15:54.000Z"
+  },
+  {
+    "id": "19d5c27e97508e89",
+    "title": "Ex-Philippine President Duterte faces ICC trial over drug war killings as families seek justice",
+    "summary": "Former Philippine President Rodrigo Duterte goes on trial Monday, facing charges of overseeing extrajudicial killings in his “war on drugs.”",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/philippine-president-duterte-faces-icc-trial-drug-war-138508673",
+    "publishedAt": "2026-11-29T06:13:42.000Z"
+  },
+  {
+    "id": "b8da31f28495f859",
+    "title": "Taiwan votes to end 'nuclear-free homeland' policy and reopen door to nuclear power use",
+    "summary": "Taiwan voters have decided to scrap a policy that phased out nuclear power plants.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/taiwan-votes-end-nuclear-free-homeland-policy-reopen-138508857",
+    "publishedAt": "2026-11-29T06:13:39.000Z"
+  },
+  {
+    "id": "a0524062e60dd4f2",
+    "title": "Spaniards vote in an election dominated by housing issues and potential far-right gains",
+    "summary": "Millions of Spaniards are voting in a national election dominated by concerns around affordable housing and the possibility of the far-right entering Spain's national government.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/spaniards-vote-election-dominated-housing-issues-potential-gains-138509484",
+    "publishedAt": "2026-11-29T06:13:29.000Z"
+  },
+  {
+    "id": "1b60bc86a0bdd41a",
+    "title": "South Africa makes a last-ditch effort to save centuries-old baobab trees dug up for export",
+    "summary": "Baobab trees are one of Africa’s iconic species.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/south-africa-makes-ditch-effort-save-centuries-baobab-138510163",
+    "publishedAt": "2026-11-29T06:13:18.000Z"
+  },
+  {
     "id": "9cfdbee97803484b",
     "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
     "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
@@ -34,6 +124,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/society/2026/nov/29/help-neets-into-work-or-education-to-limit-impact-of-shrinking-population-experts-say",
     "publishedAt": "2026-11-29T06:00:00.000Z"
+  },
+  {
+    "id": "f4822fd3208ae899",
+    "title": "Swiss vote on easing arms export rules amid debate over neutrality",
+    "summary": "Opponents say amendments to existing law could increase risk of Swiss-made weapons being used in conflicts.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality?traffic_source=rss",
+    "publishedAt": "2026-11-29T05:44:12.000Z"
   },
   {
     "id": "105fb4fbe2e729bd",
@@ -493,6 +592,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/nov/28/iowa-explosion-lead-levels-water-epa",
     "publishedAt": "2026-11-28T16:42:51.000Z"
+  },
+  {
+    "id": "bb4364b129b88c29",
+    "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
+    "summary": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno",
+    "publishedAt": "2026-11-28T16:18:58.000Z"
   },
   {
     "id": "285f558d4d085f5d",
@@ -1134,6 +1242,15 @@
     "publishedAt": "2026-11-28T06:44:14.000Z"
   },
   {
+    "id": "2dc74bfae7b11ab5",
+    "title": "Israeli air strike on Doctors Without Borders Gaza office kills two",
+    "summary": "The World Health Organization condemns attacks on health facilities after an Israeli air strike on an MSF building in Gaza killed two people.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-11-28/two-killed-israeli-air-strike-gaza-msf/107438266",
+    "publishedAt": "2026-11-28T06:20:19.000Z"
+  },
+  {
     "id": "bf0cb3cb090208bd",
     "title": "Palestinian tells of ‘devastating’ struggle after being made redundant by EU in Gaza",
     "summary": "Mohammad Baraka unable to access redundancy pay for almost 20 years’ service as family’s situation becomes ‘increasingly desperate’",
@@ -1231,122 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o",
     "publishedAt": "2026-11-28T04:19:16.000Z"
-  },
-  {
-    "id": "0f7d735aab4044cf",
-    "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-    "summary": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo",
-    "publishedAt": "2026-11-28T04:13:45.000Z"
-  },
-  {
-    "id": "0e82811f3e35ec8f",
-    "title": "Workers losing their jobs to AI say they're also addicted to using it",
-    "summary": "AI has transformed China's entertainment industry, and even those who have lost their jobs to it still find themselves captured by its allure.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-11-28/ai-microdramas-disrupt-china-entertainment-industry/107421952",
-    "publishedAt": "2026-11-28T03:50:39.000Z"
-  },
-  {
-    "id": "d5c7b4da815605e6",
-    "title": "Israeli strike on Doctors Without Borders clinic in Gaza kills two staff",
-    "summary": "MSF says Israeli attack on Gaza clinic a 'direct hit' and calls for those responsible to be held accountable.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff?traffic_source=rss",
-    "publishedAt": "2026-11-28T03:45:58.000Z"
-  },
-  {
-    "id": "1de2748fdb3c308c",
-    "title": "Parts of US clean up after Thanksgiving storm lashes East Coast",
-    "summary": "Power is being slowly restored to hundreds of thousands of customers following a round of heavy wind, rain and snow.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/28/parts-of-us-clean-up-after-thanksgiving-storm-lashes-east-coast?traffic_source=rss",
-    "publishedAt": "2026-11-28T03:00:00.000Z"
-  },
-  {
-    "id": "130c2e6e9b57e314",
-    "title": "Australia’s east coast deluged by storms as roads flood and damaging winds forecast for NSW and Victoria",
-    "summary": "Severe weather and flood watch warnings are in place as a storm band moves from central Queensland through NSW to Victoria and Tasmania.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/nov/28/australias-east-coast-deluged-by-storms-as-roads-flood-and-damaging-winds-forecast-for-nsw-and-victoria",
-    "publishedAt": "2026-11-28T02:39:28.000Z"
-  },
-  {
-    "id": "9d4f78e6e2200f13",
-    "title": "Hunted beyond borders: Allegations of Tanzanian repression in Kenya",
-    "summary": "The case of a missing activist raises fears for the safety of Tanzanian dissidents.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/28/hunted-beyond-borders-allegations-of-tanzanian-repression-in-kenya?traffic_source=rss",
-    "publishedAt": "2026-11-28T02:08:11.000Z"
-  },
-  {
-    "id": "8feb438bba16a140",
-    "title": "Taiwan votes in local elections to choose mayors, other leaders",
-    "summary": "Key mayoral race in Taipei, a stronghold of the opposition Kuomintang, tests the governing Democratic Progressive Party.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/28/taiwan-votes-in-local-elections-to-choose-mayors-other-leaders?traffic_source=rss",
-    "publishedAt": "2026-11-28T02:05:27.000Z"
-  },
-  {
-    "id": "522fd4fc26554e58",
-    "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
-    "summary": "Pennsylvania and neighbouring states remained badly affected on Friday after both coasts were lashed with wind and rain.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo",
-    "publishedAt": "2026-11-28T01:55:33.000Z"
-  },
-  {
-    "id": "7710f697e0d2ba9d",
-    "title": "UN rapporteur Francesca Albanese denied entry at Costa Rica Airport",
-    "summary": "The high-profile independent investigator, who was invited to Costa Rica to receive an honorary degree, is spending her second night stranded at the airport while a petition to enter the country is pending.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-11-28/francesca-albanese-detained-at-costa-rica-airport/107437818",
-    "publishedAt": "2026-11-28T01:39:22.000Z"
-  },
-  {
-    "id": "825c68b620534f4f",
-    "title": "Two American Airlines planes clip wings before takeoff at Reagan airport",
-    "summary": "No injuries were reported, and the FAA plans to investigate the incident, which occurred during taxiing.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo",
-    "publishedAt": "2026-11-28T01:31:28.000Z"
-  },
-  {
-    "id": "50f0be167f44a967",
-    "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
-    "summary": "With an official PC version potentially still months away, fans are getting impatient.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
-    "publishedAt": "2026-11-28T01:30:50.000Z"
-  },
-  {
-    "id": "7516c79466209833",
-    "title": "Nigeria's 'ultimate hard man' who become an online meme",
-    "summary": "Before becoming a household name in the Nigerian film industry, Edochie built a career in broadcasting.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o",
-    "publishedAt": "2026-11-28T01:20:35.000Z"
-  },
-  {
-    "id": "6747f78ba6f96028",
-    "title": "Should I get a flu vaccine now?",
-    "summary": "Amid a surge in influenza, health officials are urging people to get a vaccine - but what if you're young and healthy?",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cq8e018jyjngo",
-    "publishedAt": "2026-11-28T01:03:11.000Z"
   }
 ]
