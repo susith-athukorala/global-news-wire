@@ -1,5 +1,77 @@
 [
   {
+    "id": "1f792f6b7ecb9e21",
+    "title": "Top Maga figures lead new rightwing group seeking recruits for ‘cold civil war’",
+    "summary": "American Ascent led by ex-Heritage Foundation staffer who resigned amid antisemitism claims and funded by megadonor linked to 2020 election plot.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/nov/29/american-ascent-maga-heritage-foundation",
+    "publishedAt": "2026-11-29T12:00:09.000Z"
+  },
+  {
+    "id": "fda32a31c8bfec29",
+    "title": "Are Britain’s railways becoming less safe?",
+    "summary": "After derailments, a rise in assaults and worrying summer heat, a regulator admits there are ‘lots of things that keep me awake’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/nov/29/are-britains-railways-becoming-less-safe-rail-derailments",
+    "publishedAt": "2026-11-29T12:00:08.000Z"
+  },
+  {
+    "id": "7fee3671992eef79",
+    "title": "Heal with the Princess of Wales",
+    "summary": "Acquired for the BBC, the princess’s deeply personal film explores life beyond diagnosis.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/iplayer/episode/m0035ltp",
+    "publishedAt": "2026-11-29T12:00:00.000Z"
+  },
+  {
+    "id": "c9684ed293793efb",
+    "title": "Gov. Gavin Newsom took on homelessness. As he exits, California's crisis remains",
+    "summary": "The Democratic governor of California — and likely White House hopeful — tried to tackle homelessness. His ambitious agenda moved thousands of people indoors, yet the crisis has gotten worse.",
+    "category": "Health",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/11/29/nx-s1-6053126/gov-gavin-newsom-homelessness-californias-crisis",
+    "publishedAt": "2026-11-29T12:00:00.000Z"
+  },
+  {
+    "id": "2ecc9aa2f5710fec",
+    "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
+    "summary": "Netanyahu said Saturday night that he was willing to have Eisenkot become prime minister first in a rotation arrangement under a possible unity deal.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+    "publishedAt": "2026-11-29T11:46:08.000Z"
+  },
+  {
+    "id": "5f79686894ac164c",
+    "title": "Iranian tennis player Yazdani withdraws from match against Israeli opponent",
+    "summary": "Ali Yazdani and his doubles partner withdrew from their ITF quarterfinal in Antalya against an Israeli-Austrian pair.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/11/29/iranian-tennis-player-yazdani-withdraws-from-match-against-israeli-opponent?traffic_source=rss",
+    "publishedAt": "2026-11-29T11:37:11.000Z"
+  },
+  {
+    "id": "eb86b3f665045f20",
+    "title": "The stone that helped Darwin study earthworms",
+    "summary": "A stone is hidden at Leith Hill that helped Charles Darwin prove a theory about earthworms.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c60mdlv0zevro",
+    "publishedAt": "2026-11-29T11:31:19.000Z"
+  },
+  {
+    "id": "bd3156f7eae525b5",
+    "title": "As anxious workers battle insecurity, UK labour market risks entering the deep freeze | Heather Stewart",
+    "summary": "Impact of rising energy prices and mortgage rates could eventually be felt in wider economy as people become less productive and more fearful of change.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze",
+    "publishedAt": "2026-11-29T11:26:44.000Z"
+  },
+  {
     "id": "f8922e43a26e3c2b",
     "title": "Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1,000 drones",
     "summary": "Russia and Ukraine have escalated their aerial strikes in recent months.",
@@ -7,6 +79,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/russian-attacks-kill-3-ukraine-moscow-downed-1000-138511552",
     "publishedAt": "2026-11-29T11:15:34.000Z"
+  },
+  {
+    "id": "4ff9975caf216e5d",
+    "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
+    "summary": "Lucy Powell refuses to speculate on whether Russia may be behind attack as millions remain unable to access services.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
+    "publishedAt": "2026-11-29T11:15:05.000Z"
   },
   {
     "id": "97cd367448179168",
@@ -486,6 +567,15 @@
     "publishedAt": "2026-11-29T01:53:50.000Z"
   },
   {
+    "id": "c7ccc3047527af41",
+    "title": "Explosion at a school in eastern Afghanistan kills 10, wounds 110",
+    "summary": "An investigation into the incident was underway.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/explosion-middle-school-eastern-afghanistan-kills-wounds-students-138493977",
+    "publishedAt": "2026-11-29T01:34:34.000Z"
+  },
+  {
     "id": "c06fc52607a2d00d",
     "title": "Men in Vienna rally against violence towards women",
     "summary": "Organisers say 2,500 people joined the rally, Austria's second male-led protest against gender-based violence this year.",
@@ -891,6 +981,15 @@
     "publishedAt": "2026-11-28T16:18:58.000Z"
   },
   {
+    "id": "1018590a0f0ad557",
+    "title": "Pensions and benefits services still down after 'cyber incident'",
+    "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o",
+    "publishedAt": "2026-11-28T16:01:09.000Z"
+  },
+  {
     "id": "285f558d4d085f5d",
     "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
     "summary": "As drought worsens, more climate migrants are trekking north – but as US deportations ramp up, rural Guatemalans are running out of options.",
@@ -1249,104 +1348,5 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
     "publishedAt": "2026-11-28T11:32:37.000Z"
-  },
-  {
-    "id": "64d8244de2711cf5",
-    "title": "Israel unity government talks stall: What happens now?",
-    "summary": "Eisenkot struggles to form a government as talks with Netanyahu stall over rotation deal and coalition compromises.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now?traffic_source=rss",
-    "publishedAt": "2026-11-28T11:29:21.000Z"
-  },
-  {
-    "id": "7e8b929f66a224f4",
-    "title": "The perfect storm behind Congo’s deadliest Ebola outbreak",
-    "summary": "Patients and health workers pay a staggering cost as war and a failing health system collide with a deadly virus.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/features/longform/2026/11/28/the-perfect-storm-behind-congos-deadliest-ebola-outbreak?traffic_source=rss",
-    "publishedAt": "2026-11-28T11:27:34.000Z"
-  },
-  {
-    "id": "1cd49b99b243d440",
-    "title": "Spain to vote in election that could put far right in power for first time since Franco",
-    "summary": "Socialist PM Pedro Sánchez’s high-stakes gamble could end in defeat to a coalition including the far-right Vox.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
-    "publishedAt": "2026-11-28T11:00:39.000Z"
-  },
-  {
-    "id": "6338b92da07a4002",
-    "title": "Under the influence: how creator marketing upended advertising",
-    "summary": "Brands are piggybacking off the potential sales that targeting millions of ardent followers can bring – but there are risks.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/media/2026/nov/28/influencer-marketing-advertising-brands-millions-followers-social-media",
-    "publishedAt": "2026-11-28T11:00:37.000Z"
-  },
-  {
-    "id": "2fa7919f9904adc6",
-    "title": "DWP cyber incident ‘probably an attack’, says former UK chief technology officer",
-    "summary": "Government took down pensions and benefits portal on Thursday but said regular payments will not be affected.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/nov/28/dwp-cyber-incident-probably-attack-former-uk-chief-technology-officer-david-knott",
-    "publishedAt": "2026-11-28T10:52:00.000Z"
-  },
-  {
-    "id": "75e59e8b6cc5c543",
-    "title": "Two visions of Spain collide as voters weigh PM Sanchez’s record",
-    "summary": "Socialist PM Sanchez seeks re-election but polls suggest conservative PP and far-right Vox could reach majority.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record?traffic_source=rss",
-    "publishedAt": "2026-11-28T10:36:41.000Z"
-  },
-  {
-    "id": "5f10fc1549e2cb53",
-    "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-    "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o",
-    "publishedAt": "2026-11-28T10:34:58.000Z"
-  },
-  {
-    "id": "38c5caeac83afaa0",
-    "title": "Why is Trump backing Iraq’s anti-smuggling campaign?",
-    "summary": "Baghdad's push to seize control of smuggling routes, border crossings and oilfields has Washington's support.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/28/why-is-trump-backing-iraqs-anti-smuggling-campaign?traffic_source=rss",
-    "publishedAt": "2026-11-28T10:32:42.000Z"
-  },
-  {
-    "id": "0221fd10982b9bcc",
-    "title": "Seven students killed and nearly 100 injured in explosion in Afghanistan, official says",
-    "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o",
-    "publishedAt": "2026-11-28T10:14:37.000Z"
-  },
-  {
-    "id": "0dc233c94fe7fab1",
-    "title": "Woman ‘traumatised’ by Sainsbury’s shoplifting ban after staff facial recognition error",
-    "summary": "Monia Indge, 58, who has terminal cancer, escorted from supermarket after staff using FaceWatch technology misidentified her.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/nov/28/woman-traumatised-sainsburys-shoplifting-ban-after-staff-facial-recognition-error",
-    "publishedAt": "2026-11-28T10:00:36.000Z"
-  },
-  {
-    "id": "00f4554e58896962",
-    "title": "New project to provide free mental health courses",
-    "summary": "There will be free courses on mental health, wellbeing, recovery, personal growth and creativity.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c8vg2ndz0d1zo",
-    "publishedAt": "2026-11-28T09:45:27.000Z"
   }
 ]
