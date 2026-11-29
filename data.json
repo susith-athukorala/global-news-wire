@@ -1,5 +1,14 @@
 [
   {
+    "id": "0006df8d1b04d014",
+    "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+    "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o",
+    "publishedAt": "2026-11-29T21:25:49.000Z"
+  },
+  {
     "id": "4af9ea16f483e252",
     "title": "Harry Styles fan injured after falling from balcony at concert",
     "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
@@ -61,6 +70,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority?traffic_source=rss",
     "publishedAt": "2026-11-29T19:20:37.000Z"
+  },
+  {
+    "id": "e377122c1f1fe9c6",
+    "title": "Israeli 'unity government' doubtful after Netanyahu and Eisenkot meet",
+    "summary": "Gadi Eisenkot appears to reject the idea of sharing the prime ministership with Benjamin Netanyahu after a two-hour meeting, as negotiations to form a new government in Israel continue.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-11-30/netanyahu-eisenkot-meeting-israel/107440948",
+    "publishedAt": "2026-11-29T19:14:58.000Z"
   },
   {
     "id": "2d6d7ae1c649517c",
@@ -313,6 +331,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds",
     "publishedAt": "2026-11-29T15:00:12.000Z"
+  },
+  {
+    "id": "2162f02bfc7ad104",
+    "title": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
+    "summary": "Likud leader Netanyahu, who is fighting for political survival, had offered to rotate top job with main rival.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+    "publishedAt": "2026-11-29T14:58:55.000Z"
   },
   {
     "id": "1ab161c83c60d0de",
@@ -1321,32 +1348,5 @@
     "source": "ABC Australia",
     "link": "https://www.abc.net.au/news/2026-11-29/spain-election-pedro-sanchez-nunez-feijoo-abascal/107438538",
     "publishedAt": "2026-11-28T21:34:54.000Z"
-  },
-  {
-    "id": "05458544ecca8dcd",
-    "title": "Two people die as hundreds of migrants reach Greek islands in 48 hours",
-    "summary": "Hundreds rescued at sea off islands of Crete and Gavdos in less than 24 hours, according to Greek coastguard figures.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss",
-    "publishedAt": "2026-11-28T21:34:07.000Z"
-  },
-  {
-    "id": "8b85051b3e84cece",
-    "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
-    "summary": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o",
-    "publishedAt": "2026-11-28T21:24:22.000Z"
-  },
-  {
-    "id": "4507238cac64be57",
-    "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
-    "summary": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no",
-    "publishedAt": "2026-11-28T20:57:51.000Z"
   }
 ]
