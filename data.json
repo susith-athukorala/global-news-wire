@@ -1,5 +1,14 @@
 [
   {
+    "id": "27ffd17b2b517051",
+    "title": "Greens could become Victoria’s official opposition, leader says, as party doubles its numbers",
+    "summary": "Combined statewide vote of Greens and Victorian Socialists currently slightly higher than Labor and just below One Nation.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing",
+    "publishedAt": "2026-11-29T02:22:50.000Z"
+  },
+  {
     "id": "44e178e2495bf86b",
     "title": "Australia’s Labor suffers landslide defeat in Victoria state election",
     "summary": "The opposition Liberal-National coalition wins at least 49 seats in the 88-member lower house in a Labor stronghold.",
@@ -223,6 +232,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
     "publishedAt": "2026-11-28T18:06:10.000Z"
+  },
+  {
+    "id": "946b9c77e4bfbf69",
+    "title": "A possible Xi successor is gone as 'death watch' grips Chinese politics",
+    "summary": "Chen Jining is an environmental scientist who was touted by some as China's next president. Now he's facing a corruption probe as questions swirl about what Xi Jinping's anti-corruption crackdown means for the country's political future.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-11-29/chen-jining-corruption-probe-ends-possible-xi-jinping-succession/107429840",
+    "publishedAt": "2026-11-28T18:00:00.000Z"
   },
   {
     "id": "144651e0bb56d2f3",
@@ -1206,6 +1224,15 @@
     "publishedAt": "2026-11-28T01:00:00.000Z"
   },
   {
+    "id": "38f6415aa1a89bab",
+    "title": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
+    "summary": "The Canadian man, who pleaded guilty to 14 counts of aiding and abetting suicide earlier this year, said he was remorseful for his actions.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo",
+    "publishedAt": "2026-11-28T00:56:55.000Z"
+  },
+  {
     "id": "0ae057760f19acec",
     "title": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
     "summary": "A new Bollywood flim spotlights the remarkable life of dancer and singer Vithabhai Narayangaonkar.",
@@ -1321,32 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/11/27/kenyan-cult-leader-guilty-of-manslaughter-more-than-123-starvation-deaths?traffic_source=rss",
     "publishedAt": "2026-11-27T22:33:17.000Z"
-  },
-  {
-    "id": "3499cb289cfd16c7",
-    "title": "Prosecutors ask for 25 years for man who sold products used by 93 to kill themselves",
-    "summary": "Prosecutors sought a 25-year prison sentence for a Canadian man who sold products online knowing buyers were likely to use them to kill themselves.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/prosecutors-25-years-canadian-man-sold-products-93-138487262",
-    "publishedAt": "2026-11-27T22:26:26.000Z"
-  },
-  {
-    "id": "3aeba5acc6f23091",
-    "title": "US military says it disabled merchant ship trying to breach Iran blockade",
-    "summary": "The US military says it disabled the Palau-flagged ship’s propulsion but its crew was unharmed.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/27/us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade?traffic_source=rss",
-    "publishedAt": "2026-11-27T22:22:02.000Z"
-  },
-  {
-    "id": "050b0f2a22997b54",
-    "title": "Thousands still without power after storms that snarled Thanksgiving travel",
-    "summary": "Heavy rains and high winds downed trees and power lines and led to water rescues from New York to Virginia.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/nov/27/heavy-rain-wind-flooding-us-thanksgiving",
-    "publishedAt": "2026-11-27T22:14:56.000Z"
   }
 ]
