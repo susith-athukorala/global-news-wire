@@ -1,5 +1,86 @@
 [
   {
+    "id": "c2f4f7aa3a82cf3b",
+    "title": "Wildlife conservancy head arrested over elephant tusks and lion skin",
+    "summary": "The conservancy is known for its rhino conservation work.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/kenya-conservancy-chief-executive-arrested-elephant-tusks-lion-138514519",
+    "publishedAt": "2026-11-29T16:02:18.000Z"
+  },
+  {
+    "id": "76086d3541424315",
+    "title": "Israeli settlers assault Spanish journalist as troops stand by",
+    "summary": "Video published by Telecinco shows a reporter pushed into a wall by a settler in Jericho as Israeli soldiers look on.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/11/29/israeli-settlers-assault-spanish-journalist-as-troops-stand-by?traffic_source=rss",
+    "publishedAt": "2026-11-29T15:58:52.000Z"
+  },
+  {
+    "id": "76724fbb2f0bfb75",
+    "title": "Flood risk and travel warning as heavy rain to hit Scotland",
+    "summary": "The Met Office has issued a warning stretching from the southern coast to the Highlands which comes into force overnight.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o",
+    "publishedAt": "2026-11-29T15:53:06.000Z"
+  },
+  {
+    "id": "4d032dc0f5b6b15d",
+    "title": "US travelers face busy airports and foul weather as Thanksgiving weekend ends",
+    "summary": "Officials estimate more than 17 million passengers will have been screened over holiday period affected by the weather.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/nov/29/thanksgiving-travel-weekend",
+    "publishedAt": "2026-11-29T15:52:44.000Z"
+  },
+  {
+    "id": "269b2a54dbba774a",
+    "title": "Why is India’s main opposition party protesting against Meta?",
+    "summary": "Congress party accuses social media giant of censoring content, Meta says it is following India's IT laws.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/11/29/why-is-indias-main-opposition-party-protesting-against-meta?traffic_source=rss",
+    "publishedAt": "2026-11-29T15:45:59.000Z"
+  },
+  {
+    "id": "2a0e81f36f8d11dc",
+    "title": "MotoGP champion Marc Marquez bows out with second-place finish at Valencia",
+    "summary": "Trackhouse's Raul Fernandez won the season-ending Valencia GP on an all-Spanish podium ahead of Ducati's champ Marquez.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/11/29/motogp-champion-marc-marquez-bows-out-with-second-place-finish-at-valencia?traffic_source=rss",
+    "publishedAt": "2026-11-29T15:33:50.000Z"
+  },
+  {
+    "id": "6d05e05f0f25f858",
+    "title": "Police called to Manchester United’s training ground after fan protest",
+    "summary": "Police were called to attend a protest outside Manchester United’s training ground on Sunday, but no arrests were made.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/football/2026/nov/29/police-called-manchester-united-training-ground-fan-protest",
+    "publishedAt": "2026-11-29T15:20:07.000Z"
+  },
+  {
+    "id": "f881975f3f20b194",
+    "title": "Labour must go further in tackling child poverty, UK voters say",
+    "summary": "Widespread support across main parties, including 87% of Green voters and 74% of Reform voters, poll finds.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/nov/29/labour-go-further-child-poverty-uk-voters-say",
+    "publishedAt": "2026-11-29T15:16:13.000Z"
+  },
+  {
+    "id": "9e8af9e526acba5b",
+    "title": "Ebola deaths surpass 6,000 in DR Congo’s worst outbreak",
+    "summary": "Armed conflict and gaps in healthcare hamper containment efforts as researchers race to develop vaccines.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak?traffic_source=rss",
+    "publishedAt": "2026-11-29T15:13:09.000Z"
+  },
+  {
     "id": "fb01c1126ee1e50d",
     "title": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
     "summary": "Huge structure on Pelee Island – a vital stopover for migratory birds – would transmit stock market data fractions of a second faster.",
@@ -837,6 +918,15 @@
     "publishedAt": "2026-11-29T01:53:50.000Z"
   },
   {
+    "id": "b6ec5dd91363cbd7",
+    "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
+    "summary": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+    "publishedAt": "2026-11-29T01:41:18.000Z"
+  },
+  {
     "id": "c7ccc3047527af41",
     "title": "Explosion at a school in eastern Afghanistan kills 10, wounds 110",
     "summary": "An investigation into the incident was underway.",
@@ -1258,95 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
     "publishedAt": "2026-11-28T16:46:36.000Z"
-  },
-  {
-    "id": "bcfd6d9e23505a96",
-    "title": "EPA finds no elevated lead levels in drinking water following Iowa explosion",
-    "summary": "US army detonated lead azide earlier this week to prevent uncontrolled explosion of toxic bomb-making material.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/nov/28/iowa-explosion-lead-levels-water-epa",
-    "publishedAt": "2026-11-28T16:42:51.000Z"
-  },
-  {
-    "id": "bb4364b129b88c29",
-    "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
-    "summary": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno",
-    "publishedAt": "2026-11-28T16:18:58.000Z"
-  },
-  {
-    "id": "1018590a0f0ad557",
-    "title": "Pensions and benefits services still down after 'cyber incident'",
-    "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o",
-    "publishedAt": "2026-11-28T16:01:09.000Z"
-  },
-  {
-    "id": "285f558d4d085f5d",
-    "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
-    "summary": "As drought worsens, more climate migrants are trekking north – but as US deportations ramp up, rural Guatemalans are running out of options.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
-    "publishedAt": "2026-11-28T16:00:44.000Z"
-  },
-  {
-    "id": "4368ae26f97153ee",
-    "title": "How Burnham’s 10-year plan can turn more happiness into higher growth",
-    "summary": "Solely targeting GDP is the road to ruin. A wider focus is needed, from better youth and mental health services to more apprenticeships.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
-    "publishedAt": "2026-11-28T16:00:43.000Z"
-  },
-  {
-    "id": "f9ff117a03755b9a",
-    "title": "Judges ‘should always’ tell jurors to disregard rape myths, new guidance for England and Wales says",
-    "summary": "Update to Crown Court Compendium comes after criticism of defence in Russell Brand’s trial.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/law/2026/nov/28/judges-updated-guidance-rape-myths-jurors-trials",
-    "publishedAt": "2026-11-28T16:00:43.000Z"
-  },
-  {
-    "id": "ecdca2f3ef7ac5c6",
-    "title": "Argentina loses bid to halt oil drilling off nearby UK-held Falkland Islands",
-    "summary": "An international tribunal has rejected Argentina's bid to block oil drilling off the U.K.-held Falkland Islands.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/argentina-loses-bid-halt-oil-drilling-off-nearby-138495184",
-    "publishedAt": "2026-11-28T15:47:45.000Z"
-  },
-  {
-    "id": "e06bfc9b01913ab2",
-    "title": "Clashes erupt in Albania's capital as protesters call for Prime Minister Edi Rama to resign",
-    "summary": "Police in Albania have clashed with protesters during a demonstration by thousands who are demanding Prime Minister Edi Rama's resignation.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/clashes-erupt-albanias-capital-protesters-call-prime-minister-138495276",
-    "publishedAt": "2026-11-28T15:47:01.000Z"
-  },
-  {
-    "id": "e96a7f6d1bab70a9",
-    "title": "At least 9 reported killed across Ukraine, while Russia downs near-record number of drones",
-    "summary": "At least nine civilians across Ukraine were reported killed on Saturday, while Russia said it downed a near-record number of Ukrainian drones during the night.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/9-reported-killed-ukraine-russia-downs-record-number-138495462",
-    "publishedAt": "2026-11-28T15:46:40.000Z"
-  },
-  {
-    "id": "4562cfdd3f4f296e",
-    "title": "Arsenal vs Manchester City: Premier League – teams, prediction, lineups",
-    "summary": "Al Jazeera takes a closer look at the early season title showdown as EPL holders and leaders Arsenal host Man City.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/11/28/arsenal-vs-manchester-city-premier-league-teams-prediction-lineups?traffic_source=rss",
-    "publishedAt": "2026-11-28T15:37:38.000Z"
   }
 ]
