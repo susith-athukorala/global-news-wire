@@ -1,5 +1,113 @@
 [
   {
+    "id": "f8922e43a26e3c2b",
+    "title": "Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1,000 drones",
+    "summary": "Russia and Ukraine have escalated their aerial strikes in recent months.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/russian-attacks-kill-3-ukraine-moscow-downed-1000-138511552",
+    "publishedAt": "2026-11-29T11:15:34.000Z"
+  },
+  {
+    "id": "97cd367448179168",
+    "title": "Death toll from building collapse in southern Pakistan rises to 16",
+    "summary": "Rescuers were still searching for some people believed trapped beneath rubble.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/death-toll-building-collapse-southern-pakistan-rises-16-138511900",
+    "publishedAt": "2026-11-29T11:14:50.000Z"
+  },
+  {
+    "id": "f63dc81235e13a61",
+    "title": "France's election rules bar big spenders like Musk and can derail maverick runs for the presidency",
+    "summary": "France's campaign-financing rules are much stricter than those in the United States.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/frances-election-rules-bar-big-spenders-musk-derail-138510727",
+    "publishedAt": "2026-11-29T11:02:45.000Z"
+  },
+  {
+    "id": "c26d30da97aec8f9",
+    "title": "Voters in Switzerland consider easing weapons export rules in a test of country's neutrality",
+    "summary": "Voters in Switzerland are considering whether to ease the country's strict rules on exporting weaponry.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/voters-switzerland-easing-weapons-export-rules-test-countrys-138510913",
+    "publishedAt": "2026-11-29T11:02:42.000Z"
+  },
+  {
+    "id": "2acd547e038bb843",
+    "title": "Who will reap the riches of the AI Gilded Age?",
+    "summary": "It could portend a future in which owners of capital take all, or enable small businesses to reap huge productivity gains.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+    "publishedAt": "2026-11-29T11:00:07.000Z"
+  },
+  {
+    "id": "ad0189542aa9d0cf",
+    "title": "Trump’s Nvidia intervention shows disdain for voters’ corruption concerns",
+    "summary": "The president’s pressure to reinstate Jensen Huang as CEO is calculated to have increased his personal wealth by $15m.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/nov/29/trump-nvidia-corruption-concerns-jensen-huang",
+    "publishedAt": "2026-11-29T11:00:06.000Z"
+  },
+  {
+    "id": "9948c357738ee9c6",
+    "title": "Channel 4’s decision to platform Huw Edwards ‘disappointing’, Lucy Powell says",
+    "summary": "Education secretary speaks as child sexual abuse survivors call for channel to pull documentary.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/media/2026/nov/29/channel-4-huw-edwards-documentary-lucy-powell",
+    "publishedAt": "2026-11-29T10:59:44.000Z"
+  },
+  {
+    "id": "ec1e584e669e1320",
+    "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+    "summary": "A woman was killed when Russian aerial bombs hit Zaporizhzhia's city centre, says local governor.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
+    "publishedAt": "2026-11-29T10:50:38.000Z"
+  },
+  {
+    "id": "da4ea8399cffaa0e",
+    "title": "Bondi Beach attack hero receives Australia’s highest bravery award",
+    "summary": "Governor-General Sam Mostyn says Ahmed al-Ahmed awarded Cross of Valour for displaying 'the most conspicuous courage'.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss",
+    "publishedAt": "2026-11-29T10:38:29.000Z"
+  },
+  {
+    "id": "3719d8e29c3f885a",
+    "title": "Israeli West Bank settler industries are strangling the Palestinian economy",
+    "summary": "Settler industrial zones in the occupied West Bank are crippling Palestinian business and farming.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/features/2026/11/29/israeli-west-bank-settler-industries-are-strangling-the-palestinian-economy?traffic_source=rss",
+    "publishedAt": "2026-11-29T10:29:24.000Z"
+  },
+  {
+    "id": "7da30ccdda05c800",
+    "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+    "summary": "A send-off ceremony was held for the departing troops, with Pakistan defence minister and Saudi ambassador attending.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
+    "publishedAt": "2026-11-29T10:19:27.000Z"
+  },
+  {
+    "id": "7288d00cb277560a",
+    "title": "Philippine families seek justice as Duterte’s ICC trial set to open",
+    "summary": "Ex-president due in court for first day of trial for crimes against humanity in relation to deadly crackdown on drugs.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/11/29/philippine-families-seek-justice-as-dutertes-icc-trial-set-to-open?traffic_source=rss",
+    "publishedAt": "2026-11-29T10:15:23.000Z"
+  },
+  {
     "id": "a38991a4a6d2e97d",
     "title": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes",
     "summary": "Russia has made a creeping return to international sport while continuing to bombard Ukraine and launching hybrid attacks across Europe.",
@@ -387,6 +495,15 @@
     "publishedAt": "2026-11-29T01:08:17.000Z"
   },
   {
+    "id": "d06a9d7aa2cf7ec3",
+    "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
+    "summary": "The 44-year-old politician has gained a youthful following for his fierce criticism of President William Ruto.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno",
+    "publishedAt": "2026-11-29T00:58:01.000Z"
+  },
+  {
     "id": "e598cdefd90490b4",
     "title": "Can the US regain influence in the Sahel?",
     "summary": "Washington seeks to rebuild ties with military-led governments amid growing Russian and Chinese influence.",
@@ -403,6 +520,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cm98x7ky84g7o",
     "publishedAt": "2026-11-29T00:06:11.000Z"
+  },
+  {
+    "id": "764dee8f3b68e156",
+    "title": "Reform or tearing up a promise? The row over the Irish 'triple lock' explained",
+    "summary": "Plans to change the triple lock have become some of the most controversial government proposals in recent times.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cw8dvel21em8o",
+    "publishedAt": "2026-11-29T00:01:11.000Z"
   },
   {
     "id": "bf248ceefbb68c9a",
@@ -1222,131 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c8vg2ndz0d1zo",
     "publishedAt": "2026-11-28T09:45:27.000Z"
-  },
-  {
-    "id": "6f5ec31049758a56",
-    "title": "Gaza’s chess players survive a genocide and rebuild a community",
-    "summary": "Gaza's chess players are returning to the sport after three years of genocide.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/features/2026/11/28/gazas-chess-players-survive-a-genocide-and-rebuild-a-community?traffic_source=rss",
-    "publishedAt": "2026-11-28T09:41:45.000Z"
-  },
-  {
-    "id": "3eb764b8cd39b5f0",
-    "title": "Yemen government forces hit Houthi positions as UN warns of hunger crisis",
-    "summary": "About 1.8 million people face emergency levels of hunger in government-held areas, according to the UN.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis?traffic_source=rss",
-    "publishedAt": "2026-11-28T09:35:15.000Z"
-  },
-  {
-    "id": "c7ccc3047527af41",
-    "title": "An explosion at a middle school in eastern Afghanistan kills or wounds several students",
-    "summary": "An explosion at a middle school in Afghanistan's Kunar province has killed or wounded several students.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/explosion-middle-school-eastern-afghanistan-kills-wounds-students-138493977",
-    "publishedAt": "2026-11-28T08:55:08.000Z"
-  },
-  {
-    "id": "64d9f1a151020272",
-    "title": "Victorian election 2026: Coalition projected to win state poll, ending 12 years of Labor government",
-    "summary": "Opposition leader Jess Wilson set to become premier as ABC calls election for Liberal and National parties.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results",
-    "publishedAt": "2026-11-28T08:49:53.000Z"
-  },
-  {
-    "id": "8a2148340b6b6cb2",
-    "title": "Sudanese launch clean-up drive as rubbish overwhelms Khartoum’s streets",
-    "summary": "In litter-strewn Khartoum, disease and rubble threaten health.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/28/sudanese-launch-clean-up-drive-as-garbage-overwhelms-khartoum-streets?traffic_source=rss",
-    "publishedAt": "2026-11-28T08:24:03.000Z"
-  },
-  {
-    "id": "0703d16df0746201",
-    "title": "UN’s Albanese leaves Costa Rica airport after constitutional court verdict",
-    "summary": "Albanese leaves the Costa Rican airport where she has been held after the court orders her to be released from the premises.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/28/uns-albanese-leaves-costa-rica-airport-after-constitutional-court-verdict?traffic_source=rss",
-    "publishedAt": "2026-11-28T08:05:18.000Z"
-  },
-  {
-    "id": "a627895ea92810e4",
-    "title": "Unpaid TV licence or cycling on pavement could bar people from settling in UK",
-    "summary": "Exclusive: New immigration rules will introduce strict threshold where any adult conviction triggers mandatory refusal.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/nov/28/new-immigration-rules-uk-unpaid-tv-licence-cycling-pavement-adult-convictions",
-    "publishedAt": "2026-11-28T08:00:34.000Z"
-  },
-  {
-    "id": "6c82d0907cc3a1c4",
-    "title": "‘I told it to never call me again’: AI bots wreak havoc with UK restaurant bookings",
-    "summary": "Meta claims its Muse assistant will make users’ lives easier, but business owners say AI is driving them to go analogue.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
-    "publishedAt": "2026-11-28T08:00:34.000Z"
-  },
-  {
-    "id": "1018590a0f0ad557",
-    "title": "Pensions and benefits services still down after 'cyber incident'",
-    "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o",
-    "publishedAt": "2026-11-28T07:55:18.000Z"
-  },
-  {
-    "id": "06795113dc54f335",
-    "title": "Tribute to farmer who 'saved rare cattle breed'",
-    "summary": "Eric Freeman was a pioneering advocate for local rare breeds on his farm in Gloucestershire.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cv0l36eeky32o",
-    "publishedAt": "2026-11-28T07:44:51.000Z"
-  },
-  {
-    "id": "086d0c6a6d6de56a",
-    "title": "Students killed or injured in school explosion in Afghanistan’s Kunar",
-    "summary": "There was no immediate information on what caused the explosion.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/28/students-killed-injured-in-school-explosion-in-afghanistans-kunar-region?traffic_source=rss",
-    "publishedAt": "2026-11-28T07:42:09.000Z"
-  },
-  {
-    "id": "07282915168ccd8a",
-    "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-    "summary": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko",
-    "publishedAt": "2026-11-28T07:31:14.000Z"
-  },
-  {
-    "id": "861b760342f7ea1b",
-    "title": "Viaduct gardens vision on show as group gets access",
-    "summary": "Plans to create five community garden spaces on a disused viaduct in Leamington have been published.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw4gnd2gkmzko",
-    "publishedAt": "2026-11-28T07:22:22.000Z"
-  },
-  {
-    "id": "a1309e69db04dcb3",
-    "title": "Uganda starts mRNA Ebola vaccine trial in first for Africa",
-    "summary": "The trial targets the less common Bundibugyo strain behind the Ebola outbreak in neighbouring DRC.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa?traffic_source=rss",
-    "publishedAt": "2026-11-28T07:22:17.000Z"
   }
 ]
