@@ -1,5 +1,14 @@
 [
   {
+    "id": "622fe57ceb634fe8",
+    "title": "Far-right Vox set to be part of new Spanish government after election defeat for Pedro Sánchez",
+    "summary": "Conservative bloc takes majority of votes and is likely to form most rightwing administration since Franco died in 1975.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory",
+    "publishedAt": "2026-11-29T21:49:11.000Z"
+  },
+  {
     "id": "0006df8d1b04d014",
     "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
     "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
@@ -7,6 +16,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o",
     "publishedAt": "2026-11-29T21:25:49.000Z"
+  },
+  {
+    "id": "901b9101d9dcd3b7",
+    "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+    "summary": "The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
+    "publishedAt": "2026-11-29T21:14:23.000Z"
   },
   {
     "id": "4af9ea16f483e252",
@@ -1330,23 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/nov/28/minnesota-somali-uber-driver-death-cair",
     "publishedAt": "2026-11-28T21:47:15.000Z"
-  },
-  {
-    "id": "c4fa02f571f3e165",
-    "title": "Myanmar military airstrikes on wedding and market kill at least 30",
-    "summary": "Bombings of Moe Bye wedding venue in north-east and Mrauk-U market in west add to huge toll of five-year civil war.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
-    "publishedAt": "2026-11-28T21:40:35.000Z"
-  },
-  {
-    "id": "ed28810211c5dd08",
-    "title": "Woman's eviction and death prompts snap election in Spain",
-    "summary": "Prime Minister Pedro Sanchez has called a snap election after failing to get housing relief through parliament, meaning Spaniards are heading to the polls eight months early.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-11-29/spain-election-pedro-sanchez-nunez-feijoo-abascal/107438538",
-    "publishedAt": "2026-11-28T21:34:54.000Z"
   }
 ]
