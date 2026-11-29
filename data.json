@@ -1,5 +1,41 @@
 [
   {
+    "id": "4af9ea16f483e252",
+    "title": "Harry Styles fan injured after falling from balcony at concert",
+    "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko",
+    "publishedAt": "2026-11-29T21:00:57.000Z"
+  },
+  {
+    "id": "bca5568a81fa1b9d",
+    "title": "Regulators seize United Fidelity Bank in biggest US bank failure since 2024",
+    "summary": "US treasury division that regulates banks says it was in ‘unsafe or unsound condition to transact business’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized",
+    "publishedAt": "2026-11-29T20:53:16.000Z"
+  },
+  {
+    "id": "a7095252d69070f6",
+    "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
+    "summary": "The killings in Balochistan province come amid a wave of violence against workers in the resource-rich region.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
+    "publishedAt": "2026-11-29T20:17:47.000Z"
+  },
+  {
+    "id": "ebf46c511c345f29",
+    "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+    "summary": "Two hold a 'businesslike' meeting after Netanyahu offers to temporarily relinquish power in a unity Israeli government.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
+    "publishedAt": "2026-11-29T20:16:24.000Z"
+  },
+  {
     "id": "282846c731ab2d10",
     "title": "Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement",
     "summary": "Israel’s Prime Minister Benjamin Netanyahu faces a setback as unity government talks with opposition leader Gadi Eisenkot ended without progress.",
@@ -1312,41 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no",
     "publishedAt": "2026-11-28T20:57:51.000Z"
-  },
-  {
-    "id": "f469fa4617ef8ebe",
-    "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
-    "summary": "Most victims children after blast outside Asadabad that local official blames on negligence at nearby mining depot.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
-    "publishedAt": "2026-11-28T20:40:49.000Z"
-  },
-  {
-    "id": "2162f02bfc7ad104",
-    "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
-    "summary": "Likud leader, who is fighting for political survival, offered to rotate Israeli premiership with main rival.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
-    "publishedAt": "2026-11-28T20:04:23.000Z"
-  },
-  {
-    "id": "6fa1373d7ba6cf00",
-    "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
-    "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po",
-    "publishedAt": "2026-11-28T19:54:16.000Z"
-  },
-  {
-    "id": "1714ba7229d4f235",
-    "title": "UN expert Albanese leaves Costa Rica after being denied entry, stuck at airport for 2 days",
-    "summary": "A U.N. expert on the Palestinian territories has left Costa Rica after being barred from entering the country.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/expert-albanese-leaves-costa-rica-after-denied-entry-138502310",
-    "publishedAt": "2026-11-28T19:36:20.000Z"
   }
 ]
