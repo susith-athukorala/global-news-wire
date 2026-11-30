@@ -1,5 +1,14 @@
 [
   {
+    "id": "922d411ca2c435d2",
+    "title": "Pedro Pascal speaks of grief about his mother's death",
+    "summary": "The star describes how he has struggled with his mother's loss - and has had therapy - almost all his life.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ck5y193llx7ro",
+    "publishedAt": "2026-11-30T15:24:17.000Z"
+  },
+  {
     "id": "872b403baac6a864",
     "title": "Former French president Sarkozy loses appeal over Libya campaign conspiracy",
     "summary": "An appeals court upholds a prior conviction for trying to secure campaign money from Libyan dictator Muammar Gaddafi's government.",
@@ -1188,6 +1197,15 @@
     "publishedAt": "2026-11-30T01:47:56.000Z"
   },
   {
+    "id": "44e152cf5171a078",
+    "title": "Flights delayed across US on one of busiest travel days of the year",
+    "summary": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po",
+    "publishedAt": "2026-11-30T01:28:40.000Z"
+  },
+  {
     "id": "eb764128f6ef2700",
     "title": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
     "summary": "Demonstrators led by Buddhist monks accuse the ICJ's ruling on Rohingya genocide of being anti-Buddhist.",
@@ -1330,23 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/world/2026/nov/30/triumph-right-in-spain-shockwaves-europe",
     "publishedAt": "2026-11-30T00:00:22.000Z"
-  },
-  {
-    "id": "82c1632104ab96d1",
-    "title": "Pauline Hanson names Liberal party defector Colleen Harkin as new One Nation Victoria leader",
-    "summary": "Former Liberal party executive becomes One Nation’s state leader after Warren Pickering failed to win seat of Pakenham at Saturday’s election.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/nov/30/pauline-hanson-names-liberal-party-defector-colleen-harkin-leader-one-nation-victoria-state-election-politics-ntwnfb",
-    "publishedAt": "2026-11-29T23:57:08.000Z"
-  },
-  {
-    "id": "a58ef1d721f20905",
-    "title": "Musetti leads Italy to fourth straight Davis Cup",
-    "summary": "Italy extend their extraordinary recent Davis Cup dominance by beating Carlos Alcaraz's Spain in a deciding doubles match to win a fourth successive title.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o",
-    "publishedAt": "2026-11-29T23:53:23.000Z"
   }
 ]
