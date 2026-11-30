@@ -1,5 +1,23 @@
 [
   {
+    "id": "d3cc6699f3e4f912",
+    "title": "Chancellor to advise households to fix energy prices ahead of January increase",
+    "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o",
+    "publishedAt": "2026-11-30T04:09:56.000Z"
+  },
+  {
+    "id": "c6cadb6d5776b4ef",
+    "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
+    "summary": "Iran's navy also says three oil tankers hit mines in the Strait of Hormuz, blaming 'misleading assurances' from the US.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
+    "publishedAt": "2026-11-30T03:57:40.000Z"
+  },
+  {
     "id": "ad1cd59ce6892684",
     "title": "Right-wing figures hail Spain election as Le Pen celebrates ‘patriotic wave’ sweeping Europe",
     "summary": "French presidential frontrunner among the loudest voices proclaiming the triumph of the People’s party and Vox as sign of the right’s rise across the EU.",
@@ -412,6 +430,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/sports/2026/11/29/arsenal-survive-var-controversy-to-rescue-stormy-2-2-draw-with-man-city?traffic_source=rss",
     "publishedAt": "2026-11-29T18:57:53.000Z"
+  },
+  {
+    "id": "51c630b004c180ae",
+    "title": "Smelter owner seeks billions in one of biggest taxpayer handouts ever",
+    "summary": "SA Treasurer Tom Koutsantonis says there has been a request for taxpayers to fork out billions of dollars to expand and subsidise Nyrstar's ongoing operations in Australia.",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-11-30/smelter-owner-nyrstar-asks-for-billions-in-funding/107436926",
+    "publishedAt": "2026-11-29T18:57:03.000Z"
   },
   {
     "id": "7acf9d442f42e31d",
@@ -1321,32 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/spaniards-vote-election-dominated-housing-issues-potential-gains-138509484",
     "publishedAt": "2026-11-29T06:13:29.000Z"
-  },
-  {
-    "id": "1b60bc86a0bdd41a",
-    "title": "South Africa makes a last-ditch effort to save centuries-old baobab trees dug up for export",
-    "summary": "Baobab trees are one of Africa’s iconic species.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/south-africa-makes-ditch-effort-save-centuries-baobab-138510163",
-    "publishedAt": "2026-11-29T06:13:18.000Z"
-  },
-  {
-    "id": "9cfdbee97803484b",
-    "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-    "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo",
-    "publishedAt": "2026-11-29T06:00:15.000Z"
-  },
-  {
-    "id": "0dac3373ab37217b",
-    "title": "‘You’re constantly on alert’: keeping Ukraine’s trains running under threat of drone attacks",
-    "summary": "As crucial infrastructure becomes Russia’s main target, railway staff and passengers get used to constant evacuations.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/nov/29/keeping-ukraine-trains-running-threat-drone-attacks",
-    "publishedAt": "2026-11-29T06:00:04.000Z"
   }
 ]
