@@ -1,5 +1,68 @@
 [
   {
+    "id": "109a9cf344b3df88",
+    "title": "US energy projects are getting dirtier as House considers fast-track approvals",
+    "summary": "Bulk of projects awaiting grid connection are battery and solar – but planet-heating gas shows biggest recent growth.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/nov/30/affordable-energy-projects-environment-gas-datacenters",
+    "publishedAt": "2026-11-30T17:00:01.000Z"
+  },
+  {
+    "id": "e05cd2b4710864c3",
+    "title": "Vietnam jails author and publishers of a book about Ho Chi Minh",
+    "summary": "A court in Vietnam has sentenced the author and publishers of a book about Ho Chi Minh to prison on anti-state charges.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/vietnam-jails-author-publishers-book-ho-chi-minh-138536092",
+    "publishedAt": "2026-11-30T16:50:23.000Z"
+  },
+  {
+    "id": "981f3267e84d9f4d",
+    "title": "Trump family’s crypto venture under pressure after main token loses over half its value",
+    "summary": "World Liberty Financial’s crypto token (WLFI) declined to a record low of $0.015 per token over the weekend.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/nov/30/trump-family-crypto-venture-token-value",
+    "publishedAt": "2026-11-30T16:49:18.000Z"
+  },
+  {
+    "id": "d9d9d8720042e0de",
+    "title": "Jamaica reinforces its coastal borders as fears grow over gangs fleeing Haiti",
+    "summary": "Jamaica is on high alert as fears grow that Haitian gang members are seeking refuge on the island.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/jamaica-reinforces-coastal-borders-fears-grow-gangs-fleeing-138535498",
+    "publishedAt": "2026-11-30T16:30:04.000Z"
+  },
+  {
+    "id": "dee0d1bce5823375",
+    "title": "Burnham calls for global action on AI to avoid ‘significant harm’",
+    "summary": "PM says UK’s G20 presidency should be ‘a line in the sand’, as Anthropic delays its next model for security checks.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm",
+    "publishedAt": "2026-11-30T16:26:09.000Z"
+  },
+  {
+    "id": "75820ccdb320b435",
+    "title": "Will Pakistan’s troops be drawn into Saudi Arabia’s conflict in Yemen?",
+    "summary": "Pakistan says its troops will defend Saudi territory, but questions remain over their role and mandate.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news-analysis/2026/11/30/will-pakistans-troops-be-drawn-into-saudi-arabias-conflict-in-yemen?traffic_source=rss",
+    "publishedAt": "2026-11-30T16:23:48.000Z"
+  },
+  {
+    "id": "193726bcfd60e849",
+    "title": "Modi government advances bid to expand parliament, set quota for women",
+    "summary": "The government of India's Prime Minister Narendra Modi pushes for a 50 percent increase and reserved seats for women.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/11/30/modi-government-advances-bid-to-expand-parliament-set-quota-for-women?traffic_source=rss",
+    "publishedAt": "2026-11-30T16:11:39.000Z"
+  },
+  {
     "id": "8863031d4d4b749a",
     "title": "DWP cyber attack likely carried out using AI, says Burnham",
     "summary": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
@@ -52,6 +115,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/margaret-thatchers-belongings-including-fragment-berlin-wall-sold-138534349",
     "publishedAt": "2026-11-30T15:51:16.000Z"
+  },
+  {
+    "id": "9716db62f0b9564c",
+    "title": "Paolo Bulgari obituary",
+    "summary": "Jeweller and chairman of the family firm patronised by Hollywood stars such as Elizabeth Taylor.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/fashion/2026/nov/30/paolo-bulgari-obituary",
+    "publishedAt": "2026-11-30T15:47:58.000Z"
   },
   {
     "id": "92f4c18d267362bd",
@@ -747,6 +819,15 @@
     "publishedAt": "2026-11-30T09:34:31.000Z"
   },
   {
+    "id": "a765bbc3844e57a3",
+    "title": "Are you paying too much tax? Here's how to check",
+    "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko",
+    "publishedAt": "2026-11-30T09:33:20.000Z"
+  },
+  {
     "id": "bb2c61adefcb7652",
     "title": "DWP deploys 600 extra staff with services still offline after cyber attack",
     "summary": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
@@ -945,6 +1026,15 @@
     "publishedAt": "2026-11-30T07:19:10.000Z"
   },
   {
+    "id": "d4b0837e4d32d452",
+    "title": "Ex-Philippines president Rodrigo Duterte on trial for alleged crimes against humanity",
+    "summary": "Former Philippines president Rodrigo Duterte is standing trial at the International Criminal Court accused of crimes against humanity related to his war on drugs.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-11-30/former-philippine-leader-rodrigo-duterte-on-trial/107435994",
+    "publishedAt": "2026-11-30T07:03:47.000Z"
+  },
+  {
     "id": "0e39002625e49a44",
     "title": "Patients in England could get blood test to identify their ‘mystery’ cancers",
     "summary": "NHS says England is first country to offer routine genomic liquid biopsy testing for about 4,000 patients a year.",
@@ -1134,6 +1224,15 @@
     "publishedAt": "2026-11-30T05:57:57.000Z"
   },
   {
+    "id": "533b47b79502d053",
+    "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
+    "summary": "Young West African migrants are taking a deadly gamble on the Atlantic crossing which can take up to two weeks.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm792ldwj01do",
+    "publishedAt": "2026-11-30T05:46:03.000Z"
+  },
+  {
     "id": "051a2950a725cfa6",
     "title": "Running out of road: The rise and fall of Spain’s Pedro Sanchez",
     "summary": "Socialist PM turned repeated setbacks into comebacks throughout his political career - but not this time around.",
@@ -1249,104 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
     "publishedAt": "2026-11-30T03:57:40.000Z"
-  },
-  {
-    "id": "a0524062e60dd4f2",
-    "title": "Conservative and far-right parties win Spain’s national election, defeating Sánchez",
-    "summary": "The election was dominated by concerns around affordable housing.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/spaniards-vote-election-dominated-housing-issues-potential-gains-138509484",
-    "publishedAt": "2026-11-30T03:38:20.000Z"
-  },
-  {
-    "id": "ad1cd59ce6892684",
-    "title": "Right-wing figures hail Spain election as Le Pen celebrates ‘patriotic wave’ sweeping Europe",
-    "summary": "French presidential frontrunner among the loudest voices proclaiming the triumph of the People’s party and Vox as sign of the right’s rise across the EU.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/nov/30/right-wing-figures-hail-spain-election-results-pp-vox-win-europe",
-    "publishedAt": "2026-11-30T03:17:40.000Z"
-  },
-  {
-    "id": "41a008f0fcd98023",
-    "title": "Blaze at Hong Kong warehouse triggers probe and inspections",
-    "summary": "The blaze occured just days after the first anniversary of the Wang Fuk Court fire which killed 168 people.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cwe9kdn0g3mro",
-    "publishedAt": "2026-11-30T03:06:39.000Z"
-  },
-  {
-    "id": "3a415a6bb3a91131",
-    "title": "Kim Jong Un to visit China, says state media",
-    "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
-    "publishedAt": "2026-11-30T02:41:45.000Z"
-  },
-  {
-    "id": "b54c0d40e79f4037",
-    "title": "Snowy Hydro warned government of ‘significant pressure’ on cost six months before blowout disclosed, inquiry told",
-    "summary": "Submission to Snowy Hydro 2.0 inquiry says finance department officials knew of renewables project’s cost issues in March 2025.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/nov/30/snowy-hydro-inquiry-expansion-blow-out-cost",
-    "publishedAt": "2026-11-30T02:26:21.000Z"
-  },
-  {
-    "id": "5e9aea3a7ed37d1c",
-    "title": "Israel to seek death penalty for Palestinian in first case under new law",
-    "summary": "Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
-    "publishedAt": "2026-11-30T02:04:11.000Z"
-  },
-  {
-    "id": "35b152408141c408",
-    "title": "‘At least give us some evidence’: family heartbroken as Macau jails one of its few major pro-democracy figures",
-    "summary": "EU has condemned jailing of Au Kam San, the first person to be tried under national security laws in the Chinese special administrative region.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china",
-    "publishedAt": "2026-11-30T01:47:56.000Z"
-  },
-  {
-    "id": "44e152cf5171a078",
-    "title": "Flights delayed across US on one of busiest travel days of the year",
-    "summary": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po",
-    "publishedAt": "2026-11-30T01:28:40.000Z"
-  },
-  {
-    "id": "eb764128f6ef2700",
-    "title": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
-    "summary": "Demonstrators led by Buddhist monks accuse the ICJ's ruling on Rohingya genocide of being anti-Buddhist.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss",
-    "publishedAt": "2026-11-30T00:47:55.000Z"
-  },
-  {
-    "id": "62b4ad1d933cd9a5",
-    "title": "Pakistani and 2 Chinese astronauts return to Earth after China’s first space mission with foreigner",
-    "summary": "The launch was the first joint flight involving Chinese and foreign astronauts.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/pakistani-2-chinese-astronauts-return-earth-after-chinas-138520842",
-    "publishedAt": "2026-11-30T00:33:45.000Z"
-  },
-  {
-    "id": "654e6628b8144c6a",
-    "title": "Why Argentina’s Congress passed gambling restrictions after years of delay",
-    "summary": "Political insiders say a recent visit from Pope Leo XIV helped propel a long-stagnant bill to unanimous Senate approval.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/30/why-argentinas-congress-passed-gambling-restrictions-after-years-of-delay?traffic_source=rss",
-    "publishedAt": "2026-11-30T00:29:00.000Z"
   }
 ]
