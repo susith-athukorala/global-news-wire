@@ -1,5 +1,104 @@
 [
   {
+    "id": "872b403baac6a864",
+    "title": "Former French president Sarkozy loses appeal over Libya campaign conspiracy",
+    "summary": "An appeals court upholds a prior conviction for trying to secure campaign money from Libyan dictator Muammar Gaddafi's government.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-01/sarkozy-appeal-criminal-appeal-france/107444974",
+    "publishedAt": "2026-11-30T15:12:25.000Z"
+  },
+  {
+    "id": "a78c251aae0337fa",
+    "title": "Two admit breaking into William and Catherine’s Norfolk home and stealing cufflinks",
+    "summary": "Mirgen Doku and Arilen Ndoci, who scaled drainpipe at Anmer Hall, said in court they were ‘so sorry’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/nov/30/two-admit-breaking-into-william-and-catherine-norfolk-home-anmer-hall",
+    "publishedAt": "2026-11-30T15:05:08.000Z"
+  },
+  {
+    "id": "004888d6c37991dd",
+    "title": "New California commissioner has bold plan for state-run wildfire insurance",
+    "summary": "Jane Kim’s election could transform how California insures homes against increasingly devastating wildfires.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/nov/30/california-insurance-commissioner-wildfire-insurance",
+    "publishedAt": "2026-11-30T15:00:56.000Z"
+  },
+  {
+    "id": "10afd5ea8b9ac6de",
+    "title": "Bulgaria opens attempted murder probe over football violence in Marseille",
+    "summary": "A dozen Levski Sofia fans were injured after they were attacked in the stands by supporters of the French club.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/11/30/bulgaria-opens-attempted-murder-probe-over-football-violence-in-marseille?traffic_source=rss",
+    "publishedAt": "2026-11-30T14:50:50.000Z"
+  },
+  {
+    "id": "7f45030b4d0606ad",
+    "title": "Powerful 6.8 earthquake rocks southern Mexico",
+    "summary": "A powerful 6.8 magnitude earthquake has rocked southern Mexico, according to the United States Geological Survey.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/powerful-68-earthquake-rocks-southern-mexico-immediate-damage-138531360",
+    "publishedAt": "2026-11-30T14:49:37.000Z"
+  },
+  {
+    "id": "0954670e5b26ad8d",
+    "title": "Scottish Mortgage manager warns over ‘fraudulent’ claims it is in liquidation",
+    "summary": "Baillie Gifford, manager of FTSE 100 investment trust, says it will take legal action over statements made online.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/nov/30/baillie-gifford-scottish-mortgage-investment-trust-false-claims-baillie-gifford",
+    "publishedAt": "2026-11-30T14:47:56.000Z"
+  },
+  {
+    "id": "fa737c9a1113c4e5",
+    "title": "Vox party vows to be ‘decisive force’ in Spain’s future as Sánchez stands down",
+    "summary": "Far-right party’s leader cites national priority and remigration policies as it prepares for key role in formation of next government.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/nov/30/vox-party-spain-future-sanchez-stands-down",
+    "publishedAt": "2026-11-30T14:44:46.000Z"
+  },
+  {
+    "id": "1a765a4aa7f1c737",
+    "title": "Pregnant New Mexico prisoner escaped custody and spent four days on the run before capture",
+    "summary": "Authorities say Rebecca Taylor, 26, was incarcerated and stole prison transport vehicle after a prenatal appointment.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/nov/30/new-mexico-prison-escape",
+    "publishedAt": "2026-11-30T14:39:36.000Z"
+  },
+  {
+    "id": "a40c7b740ff7947c",
+    "title": "Benefits recipients warned about fraud risk amid DWP hack",
+    "summary": "Department tells welfare claimants to remain vigilant, with online benefits systems offline for a fourth day.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/nov/30/benefits-recipients-warned-about-risk-amid-dwp-hack",
+    "publishedAt": "2026-11-30T14:38:01.000Z"
+  },
+  {
+    "id": "3bdf6f6b1a9e939a",
+    "title": "Ukraine curbing news reports on Russian strikes criticised by press freedom group",
+    "summary": "Banning reports about the impact of attacks on critical infrastructure was unlikely to be effective, critics say.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro",
+    "publishedAt": "2026-11-30T14:28:39.000Z"
+  },
+  {
+    "id": "dd0c93a6879ece06",
+    "title": "Magnitude 7.4 earthquake in Bering Sea prompts tsunami warning in Alaska",
+    "summary": "Alaska quake was unrelated to earthquake in California on Saturday despite relative proximity in time and location.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/nov/30/alaska-tsunami-warning-earthquake-bering-sea",
+    "publishedAt": "2026-11-30T14:13:21.000Z"
+  },
+  {
     "id": "f6aa148bd9e55257",
     "title": "Czech Jews report 425 antisemitic incidents in 2025 with a new tracking method changing the count",
     "summary": "Antisemitic incidents in the Czech Republic rose last year amid the ongoing conflict in Gaza, according to the country's Jewish community.",
@@ -45,6 +144,15 @@
     "publishedAt": "2026-11-30T14:00:54.000Z"
   },
   {
+    "id": "fb66827ceb07099c",
+    "title": "Spain's right wing heads for power as Sánchez resigns as Socialist Party leader",
+    "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo",
+    "publishedAt": "2026-11-30T14:00:16.000Z"
+  },
+  {
     "id": "73324749a04b458d",
     "title": "UK ministers rule out ban on bosses having sex with staff aged 16 and 17",
     "summary": "Exclusive: Ministry of Justice rejects call to extend ‘positions of trust’ rules to employers and managers.",
@@ -52,6 +160,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/uk-news/2026/nov/30/uk-ministers-reject-ban-bosses-sex-with-young-staff",
     "publishedAt": "2026-11-30T13:59:16.000Z"
+  },
+  {
+    "id": "d666f7e653fc4803",
+    "title": "Who is Santiago Abascal, Vox leader who holds the key to Spain’s government",
+    "summary": "Abascal espouses an 'ethnic, exclusionary vision' of Spain directed at both internal and external enemies.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/11/30/who-is-santiago-abascal-vox-leader-who-holds-the-key-to-spains-government?traffic_source=rss",
+    "publishedAt": "2026-11-30T13:57:58.000Z"
   },
   {
     "id": "b61becfe3878f45d",
@@ -106,6 +223,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/picasso-mir-artworks-recovered-malaysias-1mdb-scandal-display-138526019",
     "publishedAt": "2026-11-30T13:28:25.000Z"
+  },
+  {
+    "id": "941a60e1577d4433",
+    "title": "Flights grounded at Edinburgh Airport after EasyJet plane incident",
+    "summary": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o",
+    "publishedAt": "2026-11-30T13:27:48.000Z"
   },
   {
     "id": "b7f811a136e38487",
@@ -205,6 +331,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo",
     "publishedAt": "2026-11-30T12:15:33.000Z"
+  },
+  {
+    "id": "f7d8e6c07cc58c8c",
+    "title": "Russian tourist killed in South Africa hippo attack",
+    "summary": "The woman's husband witnessed the attack but he was unharmed, an official tells the BBC.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo",
+    "publishedAt": "2026-11-30T12:09:09.000Z"
   },
   {
     "id": "0fb5ac0696c7ebfb",
@@ -1213,140 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o",
     "publishedAt": "2026-11-29T23:53:23.000Z"
-  },
-  {
-    "id": "b289630b85cf578a",
-    "title": "Victorian Labor to pay back millions to electoral commission after election disaster: ‘A financial existential crisis’",
-    "summary": "State branch will also lose revenue from MPs with number of seats tumbling from 56 to single digits with 70% of the ballots counted.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/nov/30/victoria-state-election-2026-labor-alp-pay-back-millions-vec-victorian-electoral-commission",
-    "publishedAt": "2026-11-29T23:52:27.000Z"
-  },
-  {
-    "id": "44e152cf5171a078",
-    "title": "Flights delayed across US on one of busiest travel days of the year",
-    "summary": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po",
-    "publishedAt": "2026-11-29T23:33:59.000Z"
-  },
-  {
-    "id": "46581e60f5d103c9",
-    "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
-    "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o",
-    "publishedAt": "2026-11-29T23:19:35.000Z"
-  },
-  {
-    "id": "b02b0abd11a9d235",
-    "title": "Spain's conservative party wins, but will need far-right to govern",
-    "summary": "A far-right party is poised to play a key role in deciding who controls Spain's government following what many see as the most contentious election in recent memory.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives",
-    "publishedAt": "2026-11-29T22:23:49.000Z"
-  },
-  {
-    "id": "7de1e13a8b79c3ee",
-    "title": "Voters in Spain cast ballots in hotly contested elections",
-    "summary": "A far-right party is poised to play a key role in deciding who controls Spain's government following what many see as the most contentious election in recent memory.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-elections",
-    "publishedAt": "2026-11-29T22:23:49.000Z"
-  },
-  {
-    "id": "07582556e13f1d75",
-    "title": "Spain swings to the right, pushing out Sanchez - who stood up to Trump",
-    "summary": "A far-right party is poised to play a key role in deciding who controls Spain's government following what many see as the most contentious election in recent memory.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-swings-to-the-right-pushing-out-sanchez-who-stood-up-to-trump",
-    "publishedAt": "2026-11-29T22:23:49.000Z"
-  },
-  {
-    "id": "4dee69aac8d7f38a",
-    "title": "Communities say race for Congo's cobalt is poisoning their lives",
-    "summary": "As global powers race for Congo's cobalt, communities living in the shadow of its mines are fighting for justice against toxic pollution they say is destroying their health and claiming lives.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/11/29/nx-s1-6042912-e1/communities-say-race-for-congos-cobalt-is-poisoning-their-lives",
-    "publishedAt": "2026-11-29T22:20:49.000Z"
-  },
-  {
-    "id": "9a50d079dab5ee17",
-    "title": "Why women in tech are reluctant to talk about Nvidia boss's conduct",
-    "summary": "NPR's Andrea Hsu talks about finding a reluctance among women in tech to discuss what they think about Nvidia CEO Jensen Huang's reinstatement after he violated the company's code of conduct, including by having an affair with a direct report.",
-    "category": "Technology",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/11/29/nx-s1-6052388/why-women-in-tech-are-reluctant-to-talk-about-nvidia-bosss-conduct",
-    "publishedAt": "2026-11-29T22:20:48.000Z"
-  },
-  {
-    "id": "8bf023356670929d",
-    "title": "He nearly died fighting for ISIS. Now he's starting a new life back home in America",
-    "summary": "A man is back in Minneapolis after fighting for ISIS and is now helping the US, and trying to start a new life.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/11/29/nx-s1-6022397/he-nearly-died-fighting-for-isis-now-hes-starting-a-new-life-back-home-in-america",
-    "publishedAt": "2026-11-29T22:20:43.000Z"
-  },
-  {
-    "id": "c3d945b9a67d5427",
-    "title": "Bukele threatens Haitian gang members if they do not surrender",
-    "summary": "The Salvadoran president warns gangs to disarm and return missing technicians, or 'what comes next won't be pretty'.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender?traffic_source=rss",
-    "publishedAt": "2026-11-29T22:18:21.000Z"
-  },
-  {
-    "id": "622fe57ceb634fe8",
-    "title": "Far-right Vox set to be part of new Spanish government after election defeat for Pedro Sánchez",
-    "summary": "Conservative bloc takes majority of votes and is likely to form most rightwing administration since Franco died in 1975.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory",
-    "publishedAt": "2026-11-29T21:49:11.000Z"
-  },
-  {
-    "id": "b5f8d74682dc79fe",
-    "title": "Myanmar military bombs wedding, kills displaced civilians, opposition says",
-    "summary": "Myanmar's military kills more than 70 people, including children, and wounds dozens of others, in air strikes.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-11-30/air-strikes-myanmar-kill-more-70-bombs-wedding/107441346",
-    "publishedAt": "2026-11-29T21:45:29.000Z"
-  },
-  {
-    "id": "0006df8d1b04d014",
-    "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-    "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o",
-    "publishedAt": "2026-11-29T21:25:49.000Z"
-  },
-  {
-    "id": "09e788dbcd37c8ca",
-    "title": "Socialists ousted from power by conservatives in Spain",
-    "summary": "Spain's conservative and far-right parties have ousted Prime Minister Pedro Sánchez's socialists.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-11-30/right-wing-parties-lead-incumbent-pedro-s%C3%A1nchez/107441054",
-    "publishedAt": "2026-11-29T21:21:39.000Z"
-  },
-  {
-    "id": "901b9101d9dcd3b7",
-    "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
-    "summary": "The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
-    "publishedAt": "2026-11-29T21:14:23.000Z"
   }
 ]
