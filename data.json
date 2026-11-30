@@ -1,5 +1,122 @@
 [
   {
+    "id": "6ee0a647046083b6",
+    "title": "Should I fix my energy bill? Four things to consider as prices soar",
+    "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o",
+    "publishedAt": "2026-11-30T10:13:20.000Z"
+  },
+  {
+    "id": "404b551d9b948c9a",
+    "title": "Some Scots in higher council tax bands to get £100 energy payment",
+    "summary": "The support is to be passed on to lower-income households in council tax bands E to H, John Swinney says.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o",
+    "publishedAt": "2026-11-30T10:10:09.000Z"
+  },
+  {
+    "id": "52b0a99c42f746b2",
+    "title": "Can Duterte's 'drug war' trial restore faith in international justice?",
+    "summary": "Former Philippine President Rodrigo Duterte's trial at the International Criminal Court begins Monday. He is accused of crimes against humanity in connection with his years-long war on drugs.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
+    "publishedAt": "2026-11-30T10:00:00.000Z"
+  },
+  {
+    "id": "ffaf6f4ec492dfb3",
+    "title": "Could today's AI data centers become tomorrow's abandoned eyesores?",
+    "summary": "Experts and local communities are raising concerns about who pays to decommission and tear down data center campuses if the technology moves on or developers go bankrupt.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt",
+    "publishedAt": "2026-11-30T10:00:00.000Z"
+  },
+  {
+    "id": "3d33f478d7d4f913",
+    "title": "Democrats won big in Texas. Could they loosen the state's strict bans on abortion?",
+    "summary": "Democrats in Texas won races for Governor, Attorney General and U.S. Senator. Without control of the state senate, making abortion legal entirely again is unlikely, but they can change some things.",
+    "category": "Health",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/11/30/nx-s1-6039272/democrats-texas-midterm-abortion-ban-gina-hinojosa-nathan-johnson",
+    "publishedAt": "2026-11-30T10:00:00.000Z"
+  },
+  {
+    "id": "7274a96a1384a4f9",
+    "title": "A simple sleep hack could improve your health",
+    "summary": "A growing body of evidence makes a strong case that maintaining a regular sleep schedule is a powerful factor in better health.",
+    "category": "Health",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/11/30/nx-s1-6048723/sleep-bedtime-health",
+    "publishedAt": "2026-11-30T10:00:00.000Z"
+  },
+  {
+    "id": "4e89339b2f345c94",
+    "title": "Ex-Philippine leader Duterte pleads not guilty at ICC trial",
+    "summary": "The former president is accused of orchestrating years-long 'war on drugs' that rights groups say killed 30,000 people.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial?traffic_source=rss",
+    "publishedAt": "2026-11-30T09:54:06.000Z"
+  },
+  {
+    "id": "62077f48a3253abd",
+    "title": "Powerful Alaska earthquake prompts brief tsunami warning",
+    "summary": "The Bering Sea quake triggered a warning for the Aleutian Islands chain, where several thousand people live.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o",
+    "publishedAt": "2026-11-30T09:52:09.000Z"
+  },
+  {
+    "id": "b8a2e3602fe0f235",
+    "title": "A truck slams into a bus in India, killing 26 and injuring 12",
+    "summary": "A truck has collided with a passenger bus in Madhya Pradesh, India, killing at least 26 people and injuring a dozen others.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/truck-slams-bus-india-killing-26-injuring-12-138526036",
+    "publishedAt": "2026-11-30T09:44:32.000Z"
+  },
+  {
+    "id": "2c5b8147cd9dba11",
+    "title": "How likely are Manchester United to be relegated from the Premier League?",
+    "summary": "The Red Devils currently sit at 19th place with eight points from 12 matches after a 4-0 thrashing from Brentford.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/11/30/how-likely-are-manchester-united-to-be-relegated-premier-league?traffic_source=rss",
+    "publishedAt": "2026-11-30T09:34:31.000Z"
+  },
+  {
+    "id": "bb2c61adefcb7652",
+    "title": "DWP deploys 600 extra staff with services still offline after cyber attack",
+    "summary": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o",
+    "publishedAt": "2026-11-30T09:30:36.000Z"
+  },
+  {
+    "id": "3bd1ccbde15b4202",
+    "title": "What was the Arsenal vs Man City handball controversy in the Premier League?",
+    "summary": "Man City demand an apology and answers after VAR rejected their handball appeal during their draw against Arsenal.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/11/30/what-was-the-arsenal-vs-man-city-handball-controversy-in-the-premier-league?traffic_source=rss",
+    "publishedAt": "2026-11-30T09:23:59.000Z"
+  },
+  {
+    "id": "2fbbaed7aaa5b1cf",
+    "title": "Record-breaking dos Santos, Russell named World Athletes of the Year",
+    "summary": "American Cooper Lutkenhaus and China’s Yan Ziyi received the men's and women's Rising Star awards.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/11/30/record-breaking-dos-santos-russell-named-world-athletes-of-the-year?traffic_source=rss",
+    "publishedAt": "2026-11-30T09:20:14.000Z"
+  },
+  {
     "id": "874dfbffe6d12b36",
     "title": "Rodrigo Duterte trial begins over killings during Philippine ‘war on drugs’",
     "summary": "Former leader, 81, faces charges of crimes against humanity at international criminal court.",
@@ -1231,122 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/11/29/india-to-increase-lok-sabha-seats-by-50-percent-what-are-the-implications?traffic_source=rss",
     "publishedAt": "2026-11-29T14:48:38.000Z"
-  },
-  {
-    "id": "4650087d834b726e",
-    "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-    "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo",
-    "publishedAt": "2026-11-29T14:47:03.000Z"
-  },
-  {
-    "id": "83cf762f793f8515",
-    "title": "France slips into recession: What next for ailing economy as elections loom",
-    "summary": "France's national statistics office, INSEE, found that the economy had contracted by 0.2 percent.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/29/france-slips-into-recession-what-next-for-ailing-economy-as-elections-loom?traffic_source=rss",
-    "publishedAt": "2026-11-29T14:40:04.000Z"
-  },
-  {
-    "id": "36a20150712c1008",
-    "title": "Why solo dining is a rising self-care trend",
-    "summary": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo",
-    "publishedAt": "2026-11-29T14:37:52.000Z"
-  },
-  {
-    "id": "c26d30da97aec8f9",
-    "title": "Swiss voters on track to approve looser arms export rules, early results show",
-    "summary": "Swiss voters appear on track to ease strict rules on weapons exports, early results show.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/voters-switzerland-easing-weapons-export-rules-test-countrys-138510913",
-    "publishedAt": "2026-11-29T14:34:20.000Z"
-  },
-  {
-    "id": "6b4a84c38aea9b52",
-    "title": "Switzerland votes to ease strict arms export rules, exit polls suggest",
-    "summary": "The move would allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo",
-    "publishedAt": "2026-11-29T14:09:46.000Z"
-  },
-  {
-    "id": "015b3467718a6791",
-    "title": "Almost 25% of Tory voters will back Labour to block Reform, survey finds",
-    "summary": "Compass report argues Burnham can unite a highly volatile electorate with ‘shared progressive vision’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/nov/29/tory-voters-will-back-labour-to-block-reform-survey-finds",
-    "publishedAt": "2026-11-29T14:03:55.000Z"
-  },
-  {
-    "id": "bf3e574edf998cb9",
-    "title": "With Victoria entering ‘uncharted territory’, are the Greens ready to be opposition – while Labor becomes a party of activism?",
-    "summary": "Although Labor may overtake them as counting progresses, Greens currently have secured more seats in the state’s lower house.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/nov/30/with-victoria-entering-uncharted-territory-are-the-greens-ready-to-be-opposition-while-labor-becomes-a-party-of-activism",
-    "publishedAt": "2026-11-29T14:00:14.000Z"
-  },
-  {
-    "id": "b948b59b0178ebf8",
-    "title": "Angus Taylor urged to copy Victorian Liberals playbook to defeat federal Labor",
-    "summary": "Liberal figures point to disciplined focus on unity and economic fears amid Labor concern that inflation a sore point for Albanese government.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/nov/30/angus-taylor-urged-to-copy-victorian-liberals-playbook-to-defeat-federal-labor",
-    "publishedAt": "2026-11-29T14:00:14.000Z"
-  },
-  {
-    "id": "b91bc4d782805c35",
-    "title": "Farmers and traditional owners form unlikely alliance to prevent NT becoming datacentre ‘dumping ground’",
-    "summary": "Regional communities fear they will pay price of urban datacentre backlash, with proposals including a hyperscale campus 370km south of Katherine.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/nov/30/farmers-traditional-owners-alliance-nt-datacentres-ntwnfb",
-    "publishedAt": "2026-11-29T14:00:13.000Z"
-  },
-  {
-    "id": "665d0468a3e30a6c",
-    "title": "Christmas comes earlier as more Britons order trees and party food in November",
-    "summary": "RHS Christmas tree purchases up 70% compared with 2024 in first week of sales, while mince pies also popular.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/nov/29/christmas-earlier-order-trees-party-food-november",
-    "publishedAt": "2026-11-29T14:00:12.000Z"
-  },
-  {
-    "id": "2b7c222313372ccb",
-    "title": "‘Big bang’ reform of UK electricity prices needed to revive industry, firms say",
-    "summary": "Lobby group Made UK says bringing down cost will be one of first tests of Burnham’s reindustrialisation drive in 10-year plan.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/nov/29/big-bang-reform-electricity-pricing-reindustrialisation-drive-uk-manufacturers",
-    "publishedAt": "2026-11-29T14:00:12.000Z"
-  },
-  {
-    "id": "d45069a6c9c14d2c",
-    "title": "‘I watch YouTube for six hours then go home’: the ‘quiet quitters’ skiving off work – but still getting paid",
-    "summary": "Some do it to punish their bosses, others because their jobs are no longer rewarding. A few just want more time for household chores.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/lifeandstyle/2026/nov/29/i-watch-youtube-for-six-hours-then-go-home-the-quiet-quitters-skiving-off-work-but-still-getting-paid",
-    "publishedAt": "2026-11-29T14:00:10.000Z"
-  },
-  {
-    "id": "1e2e4e5a3103ea90",
-    "title": "Iran’s currency hits grim new milestone of 3 million rials to the dollar",
-    "summary": "The Iranian government has printed money to plug budget holes, amid economic crisis.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar?traffic_source=rss",
-    "publishedAt": "2026-11-29T13:45:06.000Z"
   }
 ]
