@@ -1,5 +1,32 @@
 [
   {
+    "id": "3a415a6bb3a91131",
+    "title": "Kim Jong Un to visit China, says state media",
+    "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
+    "publishedAt": "2026-11-30T02:41:45.000Z"
+  },
+  {
+    "id": "b54c0d40e79f4037",
+    "title": "Snowy Hydro warned government of ‘significant pressure’ on cost six months before blowout disclosed, inquiry told",
+    "summary": "Submission to Snowy Hydro 2.0 inquiry says finance department officials knew of renewables project’s cost issues in March 2025.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/nov/30/snowy-hydro-inquiry-expansion-blow-out-cost",
+    "publishedAt": "2026-11-30T02:26:21.000Z"
+  },
+  {
+    "id": "5e9aea3a7ed37d1c",
+    "title": "Israel to seek death penalty for Palestinian in first case under new law",
+    "summary": "Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
+    "publishedAt": "2026-11-30T02:04:11.000Z"
+  },
+  {
     "id": "35b152408141c408",
     "title": "‘At least give us some evidence’: family heartbroken as Macau jails one of its few major pro-democracy figures",
     "summary": "EU has condemned jailing of Au Kam San, the first person to be tried under national security laws in the Chinese special administrative region.",
@@ -106,6 +133,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo",
     "publishedAt": "2026-11-30T00:02:13.000Z"
+  },
+  {
+    "id": "533b47b79502d053",
+    "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
+    "summary": "Young West African migrants are taking a deadly gamble on the Atlantic crossing which can take up to two weeks.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm792ldwj01do",
+    "publishedAt": "2026-11-30T00:01:40.000Z"
   },
   {
     "id": "a765bbc3844e57a3",
@@ -252,6 +288,15 @@
     "publishedAt": "2026-11-29T21:49:11.000Z"
   },
   {
+    "id": "b5f8d74682dc79fe",
+    "title": "Myanmar military bombs wedding, kills displaced civilians, opposition says",
+    "summary": "Myanmar's military kills more than 70 people, including children, and wounds dozens of others, in air strikes.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-11-30/air-strikes-myanmar-kill-more-70-bombs-wedding/107441346",
+    "publishedAt": "2026-11-29T21:45:29.000Z"
+  },
+  {
     "id": "0006df8d1b04d014",
     "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
     "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
@@ -322,6 +367,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war?traffic_source=rss",
     "publishedAt": "2026-11-29T19:34:45.000Z"
+  },
+  {
+    "id": "e8445e8e9e5f7f64",
+    "title": "Businesses reap benefits of new Powerhouse as visitors turn out in droves",
+    "summary": "Visitor numbers at Sydney's new museum have \"exceeded expectations\", and nearby businesses report a noticeable economic boost.",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-11-30/powerhouse-parramatta-financial-boost-for-local-businesses/107438278",
+    "publishedAt": "2026-11-29T19:32:48.000Z"
   },
   {
     "id": "115c0bfb1dc09da3",
@@ -1294,59 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions",
     "publishedAt": "2026-11-29T06:00:03.000Z"
-  },
-  {
-    "id": "e727af76719fafbf",
-    "title": "Bargain hunting at 4.30am and hiding post from my family: am I addicted to Vinted?",
-    "summary": "The experts who treat gambling and substance misuse are increasingly seeing online shopping addicts, too. But fixing the problem isn’t as simple as just deleting the apps.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/money/2026/nov/29/vinted-shopping-am-i-addicted",
-    "publishedAt": "2026-11-29T06:00:03.000Z"
-  },
-  {
-    "id": "38825b3ab8084e14",
-    "title": "How did Cop31 go so wrong? Fossil fuels and global north ‘hypocrisy’ are just the start of it",
-    "summary": "The longest-running UN climate talks featured plenty of high-stakes drama before they came crashing to a halt without a deal.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/news/2026/nov/29/how-did-cop31-go-wrong-fossil-fuels-global-north-hypocrisy",
-    "publishedAt": "2026-11-29T06:00:02.000Z"
-  },
-  {
-    "id": "0dcef41fe7a9a264",
-    "title": "Help Neets into work or education to limit impact of shrinking population, experts say",
-    "summary": "Message follows Alan Milburn’s ambitious report designed to help young people enter the workforce.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/society/2026/nov/29/help-neets-into-work-or-education-to-limit-impact-of-shrinking-population-experts-say",
-    "publishedAt": "2026-11-29T06:00:00.000Z"
-  },
-  {
-    "id": "b3eb346f8f25014d",
-    "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
-    "summary": "Ahmed al Ahmed tackled and disarmed one of the gunmen during the Bondi Beach shooting in Sydney last December.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmge320wven1o",
-    "publishedAt": "2026-11-29T05:44:25.000Z"
-  },
-  {
-    "id": "f4822fd3208ae899",
-    "title": "Swiss vote on easing arms export rules amid debate over neutrality",
-    "summary": "Opponents say amendments to existing law could increase risk of Swiss-made weapons being used in conflicts.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality?traffic_source=rss",
-    "publishedAt": "2026-11-29T05:44:12.000Z"
-  },
-  {
-    "id": "105fb4fbe2e729bd",
-    "title": "Spain votes as far right eyes first government role in half a century",
-    "summary": "Socialist PM seeks new term, but polls suggest victory for conservative party, which needs far-right party to govern.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss",
-    "publishedAt": "2026-11-29T04:50:30.000Z"
   }
 ]
