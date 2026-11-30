@@ -1,5 +1,50 @@
 [
   {
+    "id": "0e39002625e49a44",
+    "title": "Patients in England could get blood test to identify their ‘mystery’ cancers",
+    "summary": "NHS says England is first country to offer routine genomic liquid biopsy testing for about 4,000 patients a year.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/nov/30/gene-test-mystery-cancers",
+    "publishedAt": "2026-11-30T07:00:32.000Z"
+  },
+  {
+    "id": "ca5997015f80cf7f",
+    "title": "Aviation body launches investigation after ex-boss had relationship with employee and bought Scottish island with her",
+    "summary": "Exclusive: Iata confirms it asked law firm to conduct investigation into concerns relating to workplace conduct and potential conflicts of interest.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/nov/30/global-aviation-body-iata-investigation-willie-walsh",
+    "publishedAt": "2026-11-30T07:00:31.000Z"
+  },
+  {
+    "id": "48871c2dbc25f72f",
+    "title": "British Gas told me I must pay £920 a month bill",
+    "summary": "My husband died and I’m trying to cope, but the account shows I use seven times more than the average.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/money/2026/nov/30/british-gas-told-me-i-must-pay-920-a-month-bill",
+    "publishedAt": "2026-11-30T07:00:31.000Z"
+  },
+  {
+    "id": "284db460590e33c6",
+    "title": "'Artificial light threatens bat populations'",
+    "summary": "A new study finds 251 genes are more active in bats exposed to lighting, including stress triggers.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmn0lrpgd5k9o",
+    "publishedAt": "2026-11-30T06:28:01.000Z"
+  },
+  {
+    "id": "2beb843ef705bc92",
+    "title": "Kim Jong-un heading to China for state visit hosted by Xi Jinping",
+    "summary": "North Korean leader may head to China by train as soon as Monday, amid speculation about whether a Kim-Trump meeting is back on the cards.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+    "publishedAt": "2026-11-30T06:14:53.000Z"
+  },
+  {
     "id": "b3689ac886bdab0a",
     "title": "Hong Kong court hears government's bid to seize millions in assets from Jimmy Lai",
     "summary": "A Hong Kong court on Monday has begun hearing arguments over the government’s bid to seize millions of dollars in funds and corporate shares it says are linked to crimes committed by jailed former media tycoon Jimmy Lai.",
@@ -142,6 +187,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/australia-news/2026/nov/30/what-victorian-election-results-mean-for-upper-house-legislative-council-one-nation-ntwnfb",
     "publishedAt": "2026-11-30T05:41:31.000Z"
+  },
+  {
+    "id": "e9bc226f81c63b6b",
+    "title": "Spain's conservatives celebrate win, but can they reach deal to govern with Vox?",
+    "summary": "The PP already works with the far right party in four regions, but governing nationally would be very different.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo",
+    "publishedAt": "2026-11-30T05:19:34.000Z"
   },
   {
     "id": "8f29d9639a483c3b",
@@ -639,6 +693,15 @@
     "publishedAt": "2026-11-29T19:30:17.000Z"
   },
   {
+    "id": "b281459ca835b7f0",
+    "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+    "summary": "Saudi Arabia has been facing mounting pressure after the Iran war erupted.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/pakistan-send-troops-saudi-arabia-bolster-defenses-houthi-138510541",
+    "publishedAt": "2026-11-29T19:22:20.000Z"
+  },
+  {
     "id": "115c0bfb1dc09da3",
     "title": "Exit poll puts Spain’s conservatives and far right within reach of majority",
     "summary": "Socialist Prime Minister Pedro Sanchez's party projected to finish second.",
@@ -936,6 +999,15 @@
     "publishedAt": "2026-11-29T14:48:38.000Z"
   },
   {
+    "id": "4650087d834b726e",
+    "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+    "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo",
+    "publishedAt": "2026-11-29T14:47:03.000Z"
+  },
+  {
     "id": "83cf762f793f8515",
     "title": "France slips into recession: What next for ailing economy as elections loom",
     "summary": "France's national statistics office, INSEE, found that the economy had contracted by 0.2 percent.",
@@ -943,6 +1015,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/11/29/france-slips-into-recession-what-next-for-ailing-economy-as-elections-loom?traffic_source=rss",
     "publishedAt": "2026-11-29T14:40:04.000Z"
+  },
+  {
+    "id": "36a20150712c1008",
+    "title": "Why solo dining is a rising self-care trend",
+    "summary": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo",
+    "publishedAt": "2026-11-29T14:37:52.000Z"
   },
   {
     "id": "6b4a84c38aea9b52",
@@ -1206,6 +1287,15 @@
     "publishedAt": "2026-11-29T12:00:00.000Z"
   },
   {
+    "id": "9cd35cf062d59acb",
+    "title": "Israel's Netanyahu and Eisenkot end unity government talks without agreement",
+    "summary": "Israeli Prime Minister Benjamin Netanyahu had said he was willing to share power with opposition leader Gadi Eisenkot. But a two-hour meeting on Sunday ended without an agreement.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government",
+    "publishedAt": "2026-11-29T11:46:08.000Z"
+  },
+  {
     "id": "2ecc9aa2f5710fec",
     "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
     "summary": "Netanyahu said Saturday night that he was willing to have Eisenkot become prime minister first in a rotation arrangement under a possible unity deal.",
@@ -1258,95 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
     "publishedAt": "2026-11-29T11:15:05.000Z"
-  },
-  {
-    "id": "97cd367448179168",
-    "title": "Death toll from building collapse in southern Pakistan rises to 16",
-    "summary": "Rescuers were still searching for some people believed trapped beneath rubble.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/death-toll-building-collapse-southern-pakistan-rises-16-138511900",
-    "publishedAt": "2026-11-29T11:14:50.000Z"
-  },
-  {
-    "id": "f63dc81235e13a61",
-    "title": "France's election rules bar big spenders like Musk and can derail maverick runs for the presidency",
-    "summary": "France's campaign-financing rules are much stricter than those in the United States.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/frances-election-rules-bar-big-spenders-musk-derail-138510727",
-    "publishedAt": "2026-11-29T11:02:45.000Z"
-  },
-  {
-    "id": "c26d30da97aec8f9",
-    "title": "Voters in Switzerland consider easing weapons export rules in a test of country's neutrality",
-    "summary": "Voters in Switzerland are considering whether to ease the country's strict rules on exporting weaponry.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/voters-switzerland-easing-weapons-export-rules-test-countrys-138510913",
-    "publishedAt": "2026-11-29T11:02:42.000Z"
-  },
-  {
-    "id": "2acd547e038bb843",
-    "title": "Who will reap the riches of the AI Gilded Age?",
-    "summary": "It could portend a future in which owners of capital take all, or enable small businesses to reap huge productivity gains.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
-    "publishedAt": "2026-11-29T11:00:07.000Z"
-  },
-  {
-    "id": "ad0189542aa9d0cf",
-    "title": "Trump’s Nvidia intervention shows disdain for voters’ corruption concerns",
-    "summary": "The president’s pressure to reinstate Jensen Huang as CEO is calculated to have increased his personal wealth by $15m.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/nov/29/trump-nvidia-corruption-concerns-jensen-huang",
-    "publishedAt": "2026-11-29T11:00:06.000Z"
-  },
-  {
-    "id": "9948c357738ee9c6",
-    "title": "Channel 4’s decision to platform Huw Edwards ‘disappointing’, Lucy Powell says",
-    "summary": "Education secretary speaks as child sexual abuse survivors call for channel to pull documentary.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/media/2026/nov/29/channel-4-huw-edwards-documentary-lucy-powell",
-    "publishedAt": "2026-11-29T10:59:44.000Z"
-  },
-  {
-    "id": "ec1e584e669e1320",
-    "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
-    "summary": "A woman was killed when Russian aerial bombs hit Zaporizhzhia's city centre, says local governor.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
-    "publishedAt": "2026-11-29T10:50:38.000Z"
-  },
-  {
-    "id": "f1a0801a3e92d512",
-    "title": "The Beach Boys co-founder Mike Love dies aged 85",
-    "summary": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo",
-    "publishedAt": "2026-11-29T10:50:34.000Z"
-  },
-  {
-    "id": "da4ea8399cffaa0e",
-    "title": "Bondi Beach attack hero receives Australia’s highest bravery award",
-    "summary": "Governor-General Sam Mostyn says Ahmed al-Ahmed awarded Cross of Valour for displaying 'the most conspicuous courage'.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss",
-    "publishedAt": "2026-11-29T10:38:29.000Z"
-  },
-  {
-    "id": "1cd49b99b243d440",
-    "title": "Spain voting in election that could put far right in power for first time since Franco",
-    "summary": "Socialist PM Pedro Sánchez’s high-stakes gamble could end in defeat to a coalition including the far-right Vox.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
-    "publishedAt": "2026-11-29T10:34:59.000Z"
   }
 ]
