@@ -1,5 +1,104 @@
 [
   {
+    "id": "8863031d4d4b749a",
+    "title": "DWP cyber attack likely carried out using AI, says Burnham",
+    "summary": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o",
+    "publishedAt": "2026-11-30T16:09:37.000Z"
+  },
+  {
+    "id": "8cd8a13a9c62824f",
+    "title": "GCSE exam time to be cut by three hours in England under curriculum overhaul",
+    "summary": "Education secretary wants greater emphasis on practical skills and less reliance on written, theory-based tests.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/education/2026/nov/30/gcse-exam-time-cut-england-curriculum-education",
+    "publishedAt": "2026-11-30T16:04:38.000Z"
+  },
+  {
+    "id": "f94439f37e11003b",
+    "title": "Ulf Kristersson reelected as Sweden’s PM after Centre party switches support",
+    "summary": "Right-leaning minority government formed as coalition talks among left bloc that won narrow majority collapse.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/nov/30/ulf-kristersson-reelected-sweden-pm-centre-party-switches-support",
+    "publishedAt": "2026-11-30T16:04:22.000Z"
+  },
+  {
+    "id": "a199d260ecf2f9e1",
+    "title": "US judge delivers blow to Tate brothers’ push for release from jail",
+    "summary": "Judge supports earlier finding that brothers were flight risks as they are held pending extradition to UK on rape charges.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/news/2026/nov/30/us-judge-andrew-tristan-tate",
+    "publishedAt": "2026-11-30T16:00:02.000Z"
+  },
+  {
+    "id": "3cf61a46e44722d2",
+    "title": "ICE agent dragged man from California grocery store like ‘a dog’, witness says",
+    "summary": "Witnesses say ICE agent sprayed them with a chemical substance as they tried to stop arrest of a grocery store worker.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/nov/30/ice-dragged-man-california",
+    "publishedAt": "2026-11-30T15:54:36.000Z"
+  },
+  {
+    "id": "8a6247c348b036e3",
+    "title": "Margaret Thatcher's belongings, including Berlin Wall fragment, to be sold at auction",
+    "summary": "Personal items belonging to Margaret Thatcher, including a fragment of the Berlin Wall, will be sold at auction next month.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/margaret-thatchers-belongings-including-fragment-berlin-wall-sold-138534349",
+    "publishedAt": "2026-11-30T15:51:16.000Z"
+  },
+  {
+    "id": "92f4c18d267362bd",
+    "title": "DWP hack was enabled by AI, Andy Burnham tells MPs",
+    "summary": "PM’s disclosure to liaison committee comes as benefits claimants are warned to remain vigilant to risk of fraud.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham",
+    "publishedAt": "2026-11-30T15:45:27.000Z"
+  },
+  {
+    "id": "f3c1dc4617c5d8c5",
+    "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+    "summary": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o",
+    "publishedAt": "2026-11-30T15:42:06.000Z"
+  },
+  {
+    "id": "cdb9fc0bb9421c9c",
+    "title": "Rihanna opens up about ‘terrifying’ shooting at LA home",
+    "summary": "The singer said she and her children were ‘lucky to still be here’ after March shooting at their Beverly Hills mansion.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/music/2026/nov/30/rihanna-shooting-los-angeles-home",
+    "publishedAt": "2026-11-30T15:39:07.000Z"
+  },
+  {
+    "id": "d4e43b74111682b7",
+    "title": "Spain's likely new leader looks to his right as coalition looms",
+    "summary": "Ties between the two forces must now intensify in order to form a new government - but their past relationship has been bumpy.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo",
+    "publishedAt": "2026-11-30T15:36:37.000Z"
+  },
+  {
+    "id": "d0a02336c2f02777",
+    "title": "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
+    "summary": "Bassam al-Hassan faces a French arrest warrant for war crimes charges over his alleged role in 2013 attacks.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks?traffic_source=rss",
+    "publishedAt": "2026-11-30T15:35:47.000Z"
+  },
+  {
     "id": "922d411ca2c435d2",
     "title": "Pedro Pascal speaks of grief about his mother's death",
     "summary": "The star describes how he has struggled with his mother's loss - and has had therapy - almost all his life.",
@@ -7,6 +106,24 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/ck5y193llx7ro",
     "publishedAt": "2026-11-30T15:24:17.000Z"
+  },
+  {
+    "id": "5f958c5ae8a8f37e",
+    "title": "Security shake-up in Iran hints at consolidation of power by supreme leader",
+    "summary": "New positions are created within the security council, while the Ministry of Intelligence is heading for an overhaul.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/11/30/security-shake-up-in-iran-hint-at-consolidation-of-power-by-supreme-leader?traffic_source=rss",
+    "publishedAt": "2026-11-30T15:22:27.000Z"
+  },
+  {
+    "id": "0c55166de525a623",
+    "title": "Are Yemen’s warring parties any closer to peace as they trade attacks?",
+    "summary": "Despite a Houthi proposal for a ceasefire with Saudi Arabia, analysts don't see peace on the horizon.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes?traffic_source=rss",
+    "publishedAt": "2026-11-30T15:20:40.000Z"
   },
   {
     "id": "872b403baac6a864",
@@ -1231,122 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/11/30/why-argentinas-congress-passed-gambling-restrictions-after-years-of-delay?traffic_source=rss",
     "publishedAt": "2026-11-30T00:29:00.000Z"
-  },
-  {
-    "id": "86257f911cbab409",
-    "title": "Beau Lamarre-Condon’s mother visited son in jail more than 80 times and spoke with him in code, court hears",
-    "summary": "Coleen Lamarre appears in Sydney court accused of perverting the course of justice days after son convicted of murdering Jesse Baird and Luke Davies.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/nov/30/beau-lamarre-condon-mother-coleen-lamarre-spoke-code-court-hears-ntwnfb",
-    "publishedAt": "2026-11-30T00:27:21.000Z"
-  },
-  {
-    "id": "0aa6813f0ab230d7",
-    "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
-    "summary": "India's biggest water brand has pushed back after regulators said they found a sample from it to be unsafe.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ckregv25130do",
-    "publishedAt": "2026-11-30T00:20:52.000Z"
-  },
-  {
-    "id": "385776207d693250",
-    "title": "Jess Wilson sworn in as Victoria’s 51st premier after historic election victory",
-    "summary": "Liberal leader becomes state’s first popularly elected female premier, with the Nationals’ Danny O’Brien sworn in as deputy.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/nov/30/jess-wilson-sworn-in-premier-victoria-state-election-historic-victory-politics",
-    "publishedAt": "2026-11-30T00:20:13.000Z"
-  },
-  {
-    "id": "7da97da64d8fd101",
-    "title": "Harry Styles fan hospitalised after fall from balcony at Melbourne concert",
-    "summary": "Woman in a stable condition after she fell several metres at Marvel stadium, with witnesses ‘nearly vomiting and collapsing’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/music/2026/nov/30/harry-styles-fan-hospitalised-balcony-fall-melbourne-concert-marvel-stadium",
-    "publishedAt": "2026-11-30T00:17:27.000Z"
-  },
-  {
-    "id": "a0583df35399859b",
-    "title": "How Gambian women turn plastic waste into livelihoods",
-    "summary": "From discarded bags to handmade goods, women are finding value in what others throw away.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/30/how-gambian-women-turn-plastic-waste-into-livelihoods?traffic_source=rss",
-    "publishedAt": "2026-11-30T00:11:05.000Z"
-  },
-  {
-    "id": "db9e1d17297eb986",
-    "title": "Cancer-finding blood tests for patients with baffling disease",
-    "summary": "The ctDNA blood test looks for tell-tale genetic material that can suggest where the cancer began.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ck62pw71237wo",
-    "publishedAt": "2026-11-30T00:10:40.000Z"
-  },
-  {
-    "id": "95dbc29f0011391f",
-    "title": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
-    "summary": "Israeli cabinet clears first contingent of the US-backed International Stabilization Force into Palestinian territory.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss",
-    "publishedAt": "2026-11-30T00:02:34.000Z"
-  },
-  {
-    "id": "d1d2955e5239903b",
-    "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
-    "summary": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo",
-    "publishedAt": "2026-11-30T00:02:13.000Z"
-  },
-  {
-    "id": "533b47b79502d053",
-    "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
-    "summary": "Young West African migrants are taking a deadly gamble on the Atlantic crossing which can take up to two weeks.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm792ldwj01do",
-    "publishedAt": "2026-11-30T00:01:40.000Z"
-  },
-  {
-    "id": "a765bbc3844e57a3",
-    "title": "What's a tax code? And why you should check yours",
-    "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko",
-    "publishedAt": "2026-11-30T00:01:31.000Z"
-  },
-  {
-    "id": "1fca40c14b9cdea2",
-    "title": "Children as young as five to learn digital skills in national curriculum revamp in England",
-    "summary": "Overhaul also gives new priority to vocational and creative subjects to create ‘parity between academic and technical education’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/education/2026/nov/30/children-as-young-as-five-to-learn-digital-skills-in-national-curriculum-revamp-in-england",
-    "publishedAt": "2026-11-30T00:01:22.000Z"
-  },
-  {
-    "id": "d66144648adc3a8d",
-    "title": "I've been in pain for years, but dentists won't touch my Turkey teeth",
-    "summary": "Dentists warn there's a lack of options for patients who have complications after treatment abroad.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6x297rx3nkeo",
-    "publishedAt": "2026-11-30T00:00:38.000Z"
-  },
-  {
-    "id": "7ba2d9cef5aabc78",
-    "title": "Triumph of the right in Spain will send shockwaves across Europe",
-    "summary": "The defeat of Pedro Sánchez’s Socialist party will embolden conservatives in elections in other EU member states.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/nov/30/triumph-right-in-spain-shockwaves-europe",
-    "publishedAt": "2026-11-30T00:00:22.000Z"
   }
 ]
