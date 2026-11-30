@@ -1,5 +1,122 @@
 [
   {
+    "id": "b7f685edd14b354e",
+    "title": "Anthropic has found a theoretical way to crack advanced encryption",
+    "summary": "Experts say the attack poses no immediate risk to the public, and may never be truly useable.",
+    "category": "Science",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+    "publishedAt": "2026-11-30T20:10:35.000Z"
+  },
+  {
+    "id": "340c3c5a6dbc5eee",
+    "title": "Labour on collision course with unions as workers face real-terms pay cut next year",
+    "summary": "Treasury wants to limit public sector pay awards to 2.4% for 2027-28 and says bigger increase could mean cuts to services.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/nov/30/labour-unions-public-sector-pay-real-terms-cut",
+    "publishedAt": "2026-11-30T19:55:48.000Z"
+  },
+  {
+    "id": "a782cd175514613a",
+    "title": "Machado issues ‘come home and help’ plea to Venezuela’s 8m expatriates",
+    "summary": "Opposition leader sets out blueprint for her country’s future after returning from exile.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/nov/30/machado-issues-come-home-and-help-plea-to-venezuelas-8m-expatriates",
+    "publishedAt": "2026-11-30T19:51:44.000Z"
+  },
+  {
+    "id": "a2180555145c6194",
+    "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
+    "summary": "European states reiterate support for Kyiv but say they fear broader escalation of conflict with Russia.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
+    "publishedAt": "2026-11-30T19:50:30.000Z"
+  },
+  {
+    "id": "302094422aab07e9",
+    "title": "Delia Smith joins campaign against £1.2bn Norfolk datacentre",
+    "summary": "Writer and broadcaster speaks out against environmental impacts of such developments and risks of AI.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/nov/30/delia-smith-campaign-against-norfolk-datacentre-ai-risks",
+    "publishedAt": "2026-11-30T19:48:14.000Z"
+  },
+  {
+    "id": "2be39479f108761a",
+    "title": "Two children found dead in Sydney after woman’s body pulled from water near Wedding Cake Rock",
+    "summary": "Police respond to reports of body in the water and later locate a boy and a girl deceased in a unit in Sydney’s south’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/01/woman-dead-sydney-wedding-cake-rock-two-children-deceased-riverwood-ntwnfb",
+    "publishedAt": "2026-11-30T19:46:17.000Z"
+  },
+  {
+    "id": "bcd6fed14d02a468",
+    "title": "Italian court fines Netflix over movie joke about Michelangelo’s David’s penis",
+    "summary": "Court orders streamer to pay over €400,000 for comment in Michael Bay thriller 6 Underground, starring Ryan Reynolds.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/nov/30/netflix-italian-court-michelangelo-joke",
+    "publishedAt": "2026-11-30T19:45:38.000Z"
+  },
+  {
+    "id": "23e4105ca05509c4",
+    "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+    "summary": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo",
+    "publishedAt": "2026-11-30T19:37:09.000Z"
+  },
+  {
+    "id": "bad149ab669c1707",
+    "title": "Los Angeles residents receive evacuation warnings ahead of US winter storm",
+    "summary": "Authorities warn residents to take precautions as heavy rain brings potentially dangerous flash flooding to region.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/11/30/los-angeles-residents-receive-evacuation-warnings-ahead-of-us-winter-storm?traffic_source=rss",
+    "publishedAt": "2026-11-30T19:27:23.000Z"
+  },
+  {
+    "id": "d8bee2f107db5d1e",
+    "title": "What Spain's election means for Europe",
+    "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o",
+    "publishedAt": "2026-11-30T19:23:04.000Z"
+  },
+  {
+    "id": "7b697704d81b8c4a",
+    "title": "House Democrats plan to ban US officials from prediction market betting",
+    "summary": "Proposed legislation comes after multiple cases of political candidates or federal staffers placing bets on platforms like Kalshi and Polymarket.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/nov/30/democrats-propose-prediction-market-ban-on-officials",
+    "publishedAt": "2026-11-30T19:21:58.000Z"
+  },
+  {
+    "id": "4516044c9bbc326d",
+    "title": "What is Anthropic’s encryption breakthrough and how will it affect data security?",
+    "summary": "Claude maker appears to have developed algorithm that can break a widely used standard for post-quantum cryptography.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer",
+    "publishedAt": "2026-11-30T19:13:30.000Z"
+  },
+  {
+    "id": "cb8854a882f22c7a",
+    "title": "Welcome to the liaison committee, home to Andy Burnham’s cosy AI apocalypse | John Crace",
+    "summary": "In a remarkably polite committee hearing, the prime minister insisted he didn’t want to alarm anyone, having done just that.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-liaison-committee-ai-apocalypse",
+    "publishedAt": "2026-11-30T19:12:22.000Z"
+  },
+  {
     "id": "0a158ff569d1adf1",
     "title": "Naga ancestors laid to rest in India after their return from a British museum",
     "summary": "The remains of 39 Naga people have been buried in northeast India, closing a chapter in a colonial history.",
@@ -225,6 +342,24 @@
     "publishedAt": "2026-11-30T17:19:22.000Z"
   },
   {
+    "id": "8a845a307573161c",
+    "title": "Family calls for clinical trials 'sooner' after son's brain tumour death",
+    "summary": "Robbie Frew from Larkhall died in October after being diagnosed with an ependymoma in 2021.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cjr4gq9vxe21o",
+    "publishedAt": "2026-11-30T17:13:11.000Z"
+  },
+  {
+    "id": "e7cc87f09f5fe42e",
+    "title": "Deadline closes for David Jones bids as workers offered government lifeline",
+    "summary": "Tycoons Brett Blundy and Solomon Lew among potential buyers as Services Australia poised to take on laid off staff.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/nov/30/deadline-closes-for-david-jones-bids-as-workers-offered-government-lifeline",
+    "publishedAt": "2026-11-30T17:12:40.000Z"
+  },
+  {
     "id": "109a9cf344b3df88",
     "title": "US energy projects are getting dirtier as House considers fast-track approvals",
     "summary": "Bulk of projects awaiting grid connection are battery and solar – but planet-heating gas shows biggest recent growth.",
@@ -277,6 +412,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news-analysis/2026/11/30/will-pakistans-troops-be-drawn-into-saudi-arabias-conflict-in-yemen?traffic_source=rss",
     "publishedAt": "2026-11-30T16:23:48.000Z"
+  },
+  {
+    "id": "129006753a8e46a7",
+    "title": "Two men 'sorry' for break-in at Prince William and Princess Kate's home",
+    "summary": "The duo pleaded guilty to a break in at the royal couple's country residence on the Sandringham estate.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-01/royal-family-break-in-two-men-sorry/107445072",
+    "publishedAt": "2026-11-30T16:22:43.000Z"
   },
   {
     "id": "193726bcfd60e849",
@@ -945,6 +1089,15 @@
     "publishedAt": "2026-11-30T10:22:20.000Z"
   },
   {
+    "id": "90880279be81d4e9",
+    "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+    "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo",
+    "publishedAt": "2026-11-30T10:17:10.000Z"
+  },
+  {
     "id": "0a98c33dec3f920a",
     "title": "Is Israel trying to spoil any post-UNIFIL peacekeeping force in Lebanon?",
     "summary": "Israel, with US support, pushes to end UNIFIL's mandate, but officials worry about vacuum in southern Lebanon.",
@@ -1195,158 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/bus-school-trip-crashes-myanmar-ravine-killing-24-138525744",
     "publishedAt": "2026-11-30T08:00:52.000Z"
-  },
-  {
-    "id": "6cb5fc7dfbf5e990",
-    "title": "Blanchett, Winslet and McKellen call for action against ‘malicious’ AI deepfakes",
-    "summary": "Actors sign open letter seeking ‘personality rights’ to protect an individual’s voice and likeness.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes",
-    "publishedAt": "2026-11-30T08:00:33.000Z"
-  },
-  {
-    "id": "afbd6e06e21e4ef7",
-    "title": "How an alleged Gold Coast Schoolies attack by 13 teens on one boy became a political flashpoint",
-    "summary": "Queensland boy suffered broken jaw, fractured skull and bleeding on the brain in alleged attack, police say.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/nov/30/alleged-schoolies-group-attack-teenage-boy-critical-ntwnfb",
-    "publishedAt": "2026-11-30T07:58:14.000Z"
-  },
-  {
-    "id": "f63331c1bb1e4805",
-    "title": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
-    "summary": "Indonesian President Prabowo Subianto has accused a former national police chief of threatening to kill him and leading a conspiracy to try to bring down his government.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/prabowo-alleges-indonesias-former-police-chief-wanted-kill-138522478",
-    "publishedAt": "2026-11-30T07:57:58.000Z"
-  },
-  {
-    "id": "e9d8f4e041f8902f",
-    "title": "Under sanctions from Washington, the International Criminal Court holds its annual meeting",
-    "summary": "The International Criminal Court should be holding its annual meeting at United Nations’ headquarters in New York, but the Trump administration’s attacks have forced the institution to relocate to The Netherlands.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/sanctions-washington-international-criminal-court-holds-annual-meeting-138524474",
-    "publishedAt": "2026-11-30T07:56:09.000Z"
-  },
-  {
-    "id": "435725f4a22f3a7d",
-    "title": "Flop or fly? How did rugby union's Nations Championship fare in debut year?",
-    "summary": "The Nations Championship's first year was marked by a new structure and a fantastic final.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dvrq9q032o",
-    "publishedAt": "2026-11-30T07:52:13.000Z"
-  },
-  {
-    "id": "c750eb03e29f04ab",
-    "title": "Pakistan’s first astronaut returns to Earth after historic space mission",
-    "summary": "Muhammad Zeeshan Ali was the first foreigner on China's space station in landmark moment for Pakistan's space ambitions.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission?traffic_source=rss",
-    "publishedAt": "2026-11-30T07:51:28.000Z"
-  },
-  {
-    "id": "d9cdf008330dfd8b",
-    "title": "Chris Minns urges spending cuts as Labor reckons with Victoria election fallout",
-    "summary": "NSW premier says period of high inflation and high interest rates must be ‘as short as possible’, urging federal colleagues to stop obstructing business.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/nov/30/chris-minns-urges-albanese-government-to-cut-spending-amid-victoria-election-fallout",
-    "publishedAt": "2026-11-30T07:31:31.000Z"
-  },
-  {
-    "id": "001611974dc2c823",
-    "title": "Musetti guides Italy past Alcaraz’s Spain to fourth straight Davis Cup win",
-    "summary": "Musetti won his opening singles before partnering with Vavassori to take down Alcaraz and Granollers.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/11/30/musetti-guides-italy-past-alcarazs-spain-to-fourth-straight-davis-cup-win?traffic_source=rss",
-    "publishedAt": "2026-11-30T07:25:09.000Z"
-  },
-  {
-    "id": "65cc2081b1aefd49",
-    "title": "Indonesia’s Prabowo claims former police chief wanted to ‘kill’ him",
-    "summary": "The president's accusations come as his government faces criticism over handling of economy and massive wildfires.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/30/indonesias-prabowo-claims-former-police-chief-wanted-to-kill-him?traffic_source=rss",
-    "publishedAt": "2026-11-30T07:19:10.000Z"
-  },
-  {
-    "id": "d4b0837e4d32d452",
-    "title": "Ex-Philippines president Rodrigo Duterte on trial for alleged crimes against humanity",
-    "summary": "Former Philippines president Rodrigo Duterte is standing trial at the International Criminal Court accused of crimes against humanity related to his war on drugs.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-11-30/former-philippine-leader-rodrigo-duterte-on-trial/107435994",
-    "publishedAt": "2026-11-30T07:03:47.000Z"
-  },
-  {
-    "id": "0e39002625e49a44",
-    "title": "Patients in England could get blood test to identify their ‘mystery’ cancers",
-    "summary": "NHS says England is first country to offer routine genomic liquid biopsy testing for about 4,000 patients a year.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/society/2026/nov/30/gene-test-mystery-cancers",
-    "publishedAt": "2026-11-30T07:00:32.000Z"
-  },
-  {
-    "id": "ca5997015f80cf7f",
-    "title": "Aviation body launches investigation after ex-boss had relationship with employee and bought Scottish island with her",
-    "summary": "Exclusive: Iata confirms it asked law firm to conduct investigation into concerns relating to workplace conduct and potential conflicts of interest.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/nov/30/global-aviation-body-iata-investigation-willie-walsh",
-    "publishedAt": "2026-11-30T07:00:31.000Z"
-  },
-  {
-    "id": "48871c2dbc25f72f",
-    "title": "British Gas told me I must pay £920 a month bill",
-    "summary": "My husband died and I’m trying to cope, but the account shows I use seven times more than the average.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/money/2026/nov/30/british-gas-told-me-i-must-pay-920-a-month-bill",
-    "publishedAt": "2026-11-30T07:00:31.000Z"
-  },
-  {
-    "id": "40fb72f45963ba4c",
-    "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
-    "summary": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o",
-    "publishedAt": "2026-11-30T06:29:34.000Z"
-  },
-  {
-    "id": "ebcc0b0619a34fdb",
-    "title": "Sandpapergate: Can ball-tracking stats tell us what happened and when?",
-    "summary": "As accusations and denials swirl, BBC Sport looks at ball-tracking data in the search for clues over what went on during Australia's ball-tampering scandal.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cx5y1e4v68l5o",
-    "publishedAt": "2026-11-30T06:28:29.000Z"
-  },
-  {
-    "id": "284db460590e33c6",
-    "title": "'Artificial light threatens bat populations'",
-    "summary": "A new study finds 251 genes are more active in bats exposed to lighting, including stress triggers.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmn0lrpgd5k9o",
-    "publishedAt": "2026-11-30T06:28:01.000Z"
-  },
-  {
-    "id": "2beb843ef705bc92",
-    "title": "Kim Jong-un heading to China for state visit hosted by Xi Jinping",
-    "summary": "North Korean leader may head to China by train as soon as Monday, amid speculation about whether a Kim-Trump meeting is back on the cards.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
-    "publishedAt": "2026-11-30T06:14:53.000Z"
   }
 ]
