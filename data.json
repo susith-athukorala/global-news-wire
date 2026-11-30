@@ -1,5 +1,14 @@
 [
   {
+    "id": "35b152408141c408",
+    "title": "‘At least give us some evidence’: family heartbroken as Macau jails one of its few major pro-democracy figures",
+    "summary": "EU has condemned jailing of Au Kam San, the first person to be tried under national security laws in the Chinese special administrative region.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china",
+    "publishedAt": "2026-11-30T01:47:56.000Z"
+  },
+  {
     "id": "eb764128f6ef2700",
     "title": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
     "summary": "Demonstrators led by Buddhist monks accuse the ICJ's ruling on Rohingya genocide of being anti-Buddhist.",
@@ -160,6 +169,24 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po",
     "publishedAt": "2026-11-29T23:33:59.000Z"
+  },
+  {
+    "id": "46581e60f5d103c9",
+    "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+    "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o",
+    "publishedAt": "2026-11-29T23:19:35.000Z"
+  },
+  {
+    "id": "b02b0abd11a9d235",
+    "title": "Spain's conservative party wins, but will need far-right to govern",
+    "summary": "A far-right party is poised to play a key role in deciding who controls Spain's government following what many see as the most contentious election in recent memory.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives",
+    "publishedAt": "2026-11-29T22:23:49.000Z"
   },
   {
     "id": "7de1e13a8b79c3ee",
@@ -774,6 +801,15 @@
     "publishedAt": "2026-11-29T12:47:06.000Z"
   },
   {
+    "id": "23580c255c395f7f",
+    "title": "Saudi Arabia says the Yemen war could end tomorrow if Houthis accept plan",
+    "summary": "Saudi-led Coalition spokesperson Major General Turki al-Maliki says if the Houthis agree to the road map set by the Yemeni government, the conflict will end almost immediately.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-11-29/saudi-coalition-says-war-could-end-tomorrow/107440420",
+    "publishedAt": "2026-11-29T12:32:47.000Z"
+  },
+  {
     "id": "0152c89cb0c083bb",
     "title": "Paramedic talks mental health with Prince William",
     "summary": "Joe Cartwright says more support is needed for front-line workers who are dealing with trauma.",
@@ -1312,41 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss",
     "publishedAt": "2026-11-29T04:50:30.000Z"
-  },
-  {
-    "id": "daa1b0777dafc617",
-    "title": "Eight European countries call on Palestinian Authority to hold elections",
-    "summary": "The joint statement urges a vote in the first quarter of 2027, earlier than the September date set by Mahmoud Abbas.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections?traffic_source=rss",
-    "publishedAt": "2026-11-29T04:40:10.000Z"
-  },
-  {
-    "id": "3a8b954eddfa5b71",
-    "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains",
-    "summary": "Taipei responds by urging Beijing to take a pragmatic approach to the election results and engage in dialogue.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains?traffic_source=rss",
-    "publishedAt": "2026-11-29T04:14:06.000Z"
-  },
-  {
-    "id": "3ac89d26e7da792c",
-    "title": "Labor insiders say Victorian election result shows party ‘consumed by its own hubris’",
-    "summary": "Factional system, culture and candidate selection come under fire as Labor’s current primary vote at lowest since federation.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/nov/29/labor-reckoning-victorian-election-result-party-insiders-hubris",
-    "publishedAt": "2026-11-29T04:01:11.000Z"
-  },
-  {
-    "id": "7c231f34f55d7e34",
-    "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
-    "summary": "The 81-year-old former leader is facing charges at the International Criminal Court related to his ‘war on drugs’, which killed thousands.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
-    "publishedAt": "2026-11-29T04:00:04.000Z"
   }
 ]
