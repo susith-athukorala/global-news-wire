@@ -1,5 +1,77 @@
 [
   {
+    "id": "53f32825649ec313",
+    "title": "Estonia's border shutdown with Russia poses dilemma for families",
+    "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo",
+    "publishedAt": "2026-11-30T22:03:24.000Z"
+  },
+  {
+    "id": "3dbfbc7784c0c3ec",
+    "title": "Gas giant releases millions of kilograms of carcinogenic air pollutant into atmosphere near Darwin",
+    "summary": "Equipment designed to stop benzene from being released from Inpex liquefied natural gas plant was switched off, analysis finds.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/01/gas-giant-releases-millions-of-kilograms-of-carcinogenic-air-pollutant-into-atmosphere-near-darwin",
+    "publishedAt": "2026-11-30T22:00:05.000Z"
+  },
+  {
+    "id": "835560c457017ad8",
+    "title": "Criminal inquiry into Post Office Horizon scandal has identified 15 key suspects",
+    "summary": "Officer heading investigation says his 135-strong team is determined to secure ‘successful prosecutions’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/nov/30/criminal-inquiry-post-office-horizon-scandal-suspects",
+    "publishedAt": "2026-11-30T22:00:05.000Z"
+  },
+  {
+    "id": "3d6e910bfd13a9e1",
+    "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+    "summary": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cvze760e47ddo",
+    "publishedAt": "2026-11-30T21:46:01.000Z"
+  },
+  {
+    "id": "51997ca6f15a4677",
+    "title": "Cyber Monday deals under $20: Bubble blankets, Disney+, Thule packing cubes and more",
+    "summary": "Take advantage of these budget-friendly deals on home, beauty, travel and tech favorites tested by Filter staff.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/thefilter-us/2026/nov/30/best-cyber-monday-deals-under-20",
+    "publishedAt": "2026-11-30T21:42:23.000Z"
+  },
+  {
+    "id": "72fb411c854c3834",
+    "title": "Trump officials warn US companies of China risks amid Nvidia scandal",
+    "summary": "Government warns of ‘elevated risks’ and says all companies doing business in China ‘should be concerned’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
+    "publishedAt": "2026-11-30T21:23:57.000Z"
+  },
+  {
+    "id": "dc1de78b031873f4",
+    "title": "Nine nations sign charter for world’s first global defence bank",
+    "summary": "Canada has championed the creation of the DSRB bank, securing roughly $4bn to fund defence projects among member states.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss",
+    "publishedAt": "2026-11-30T21:07:11.000Z"
+  },
+  {
+    "id": "e464766325ab092d",
+    "title": "Greens to back Labor’s EU trade deal after a decade of talks with trading bloc",
+    "summary": "Under the agreement 98% of Australia’s goods exported to the EU will be duty-free.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/01/greens-support-labor-eu-trade-deal",
+    "publishedAt": "2026-11-30T20:54:51.000Z"
+  },
+  {
     "id": "d4412d5a38e700b9",
     "title": "Poland’s president blocks bid to ease restrictions on abortion",
     "summary": "The bills would have allowed abortions in ⁠cases of foetal ⁠abnormalities and decriminalised assistance in obtaining one.",
@@ -61,6 +133,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/11/30/kenyan-conservationist-arrested-after-search-reveals-guns-tusks-and-skins?traffic_source=rss",
     "publishedAt": "2026-11-30T20:38:40.000Z"
+  },
+  {
+    "id": "5f11112f70b1e14d",
+    "title": "Anthropic-backed data centre in Queensland put on pause",
+    "summary": "Deputy Queensland Premier Jarrod Bleijie says the Western Downs Digital Park is a \"complex and significant project\" with a great demand for power and water.",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-01/western-downs-anthropic-data-centre-pause/107445382",
+    "publishedAt": "2026-11-30T20:28:21.000Z"
   },
   {
     "id": "80089be4d7fa350a",
@@ -151,6 +232,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo",
     "publishedAt": "2026-11-30T19:37:09.000Z"
+  },
+  {
+    "id": "86511f5e35d29f58",
+    "title": "Burnham warns AI at 'tipping point' as he calls for global guardrails",
+    "summary": "The UK prime minister tells parliament that AI's capabilities \"could advance faster than the ability to oversee and control them\", with \"potentially significant consequences for harm\".",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-01/uk-pm-andy-burnham-warns-ai-at-tipping-point/107445066",
+    "publishedAt": "2026-11-30T19:36:29.000Z"
   },
   {
     "id": "bad149ab669c1707",
@@ -430,6 +520,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cjr4gq9vxe21o",
     "publishedAt": "2026-11-30T17:13:11.000Z"
+  },
+  {
+    "id": "e0a234139753ee9a",
+    "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+    "summary": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo",
+    "publishedAt": "2026-11-30T17:12:42.000Z"
   },
   {
     "id": "e7cc87f09f5fe42e",
@@ -981,6 +1080,15 @@
     "publishedAt": "2026-11-30T12:44:53.000Z"
   },
   {
+    "id": "41b2b093a22d2e76",
+    "title": "Chancellor to write to households advising them to fix energy bill tariffs",
+    "summary": "Millions of people face jump in costs when price cap in Great Britain rises by 26% in January.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/money/2026/nov/30/chancellor-fix-energy-bills-price-cap-great-britain",
+    "publishedAt": "2026-11-30T12:31:18.000Z"
+  },
+  {
     "id": "76724fbb2f0bfb75",
     "title": "Rail line and roads closed by flooding as heavy rain sweeps in",
     "summary": "The A83 at the Rest and Be Thankful and the rail line between Kilmarnock and Dumfries are among routes closed by rain.",
@@ -1015,6 +1123,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo",
     "publishedAt": "2026-11-30T12:09:09.000Z"
+  },
+  {
+    "id": "874dfbffe6d12b36",
+    "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
+    "summary": "Former president, 81, faces charges of crimes against humanity at international criminal court in The Hague.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
+    "publishedAt": "2026-11-30T12:03:53.000Z"
   },
   {
     "id": "0fb5ac0696c7ebfb",
@@ -1231,122 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o",
     "publishedAt": "2026-11-30T10:10:09.000Z"
-  },
-  {
-    "id": "90676ebac5243c17",
-    "title": "Modi revives bill to dramatically redraw India's political map",
-    "summary": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o",
-    "publishedAt": "2026-11-30T10:07:27.000Z"
-  },
-  {
-    "id": "52b0a99c42f746b2",
-    "title": "Can Duterte's 'drug war' trial restore faith in international justice?",
-    "summary": "Former Philippine President Rodrigo Duterte's trial at the International Criminal Court begins Monday. He is accused of crimes against humanity in connection with his years-long war on drugs.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
-    "publishedAt": "2026-11-30T10:00:00.000Z"
-  },
-  {
-    "id": "ffaf6f4ec492dfb3",
-    "title": "Could today's AI data centers become tomorrow's abandoned eyesores?",
-    "summary": "Experts and local communities are raising concerns about who pays to decommission and tear down data center campuses if the technology moves on or developers go bankrupt.",
-    "category": "Technology",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt",
-    "publishedAt": "2026-11-30T10:00:00.000Z"
-  },
-  {
-    "id": "3d33f478d7d4f913",
-    "title": "Democrats won big in Texas. Could they loosen the state's strict bans on abortion?",
-    "summary": "Democrats in Texas won races for Governor, Attorney General and U.S. Senator. Without control of the state senate, making abortion legal entirely again is unlikely, but they can change some things.",
-    "category": "Health",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/11/30/nx-s1-6039272/democrats-texas-midterm-abortion-ban-gina-hinojosa-nathan-johnson",
-    "publishedAt": "2026-11-30T10:00:00.000Z"
-  },
-  {
-    "id": "7274a96a1384a4f9",
-    "title": "A simple sleep hack could improve your health",
-    "summary": "A growing body of evidence makes a strong case that maintaining a regular sleep schedule is a powerful factor in better health.",
-    "category": "Health",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/11/30/nx-s1-6048723/sleep-bedtime-health",
-    "publishedAt": "2026-11-30T10:00:00.000Z"
-  },
-  {
-    "id": "4e89339b2f345c94",
-    "title": "Ex-Philippine leader Duterte pleads not guilty at ICC trial",
-    "summary": "The former president is accused of orchestrating years-long 'war on drugs' that rights groups say killed 30,000 people.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial?traffic_source=rss",
-    "publishedAt": "2026-11-30T09:54:06.000Z"
-  },
-  {
-    "id": "3a415a6bb3a91131",
-    "title": "Kim Jong Un to visit China, says state media",
-    "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
-    "publishedAt": "2026-11-30T09:53:36.000Z"
-  },
-  {
-    "id": "62077f48a3253abd",
-    "title": "Powerful Alaska earthquake prompts brief tsunami warning",
-    "summary": "The Bering Sea quake triggered a warning for the Aleutian Islands chain, where several thousand people live.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o",
-    "publishedAt": "2026-11-30T09:52:09.000Z"
-  },
-  {
-    "id": "b8a2e3602fe0f235",
-    "title": "A truck slams into a bus in India, killing 26 and injuring 12",
-    "summary": "A truck has collided with a passenger bus in Madhya Pradesh, India, killing at least 26 people and injuring a dozen others.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/truck-slams-bus-india-killing-26-injuring-12-138526036",
-    "publishedAt": "2026-11-30T09:44:32.000Z"
-  },
-  {
-    "id": "2c5b8147cd9dba11",
-    "title": "How likely are Manchester United to be relegated from the Premier League?",
-    "summary": "The Red Devils currently sit at 19th place with eight points from 12 matches after a 4-0 thrashing from Brentford.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/11/30/how-likely-are-manchester-united-to-be-relegated-premier-league?traffic_source=rss",
-    "publishedAt": "2026-11-30T09:34:31.000Z"
-  },
-  {
-    "id": "a765bbc3844e57a3",
-    "title": "Are you paying too much tax? Here's how to check",
-    "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko",
-    "publishedAt": "2026-11-30T09:33:20.000Z"
-  },
-  {
-    "id": "bb2c61adefcb7652",
-    "title": "DWP deploys 600 extra staff with services still offline after cyber attack",
-    "summary": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o",
-    "publishedAt": "2026-11-30T09:30:36.000Z"
-  },
-  {
-    "id": "3bd1ccbde15b4202",
-    "title": "What was the Arsenal vs Man City handball controversy in the Premier League?",
-    "summary": "Man City demand an apology and answers after VAR rejected their handball appeal during their draw against Arsenal.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/11/30/what-was-the-arsenal-vs-man-city-handball-controversy-in-the-premier-league?traffic_source=rss",
-    "publishedAt": "2026-11-30T09:23:59.000Z"
   }
 ]
