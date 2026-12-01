@@ -1,5 +1,32 @@
 [
   {
+    "id": "26f803181209cb99",
+    "title": "Thames Water's lenders submit last ditch rescue plan",
+    "summary": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o",
+    "publishedAt": "2026-12-01T07:16:15.000Z"
+  },
+  {
+    "id": "724b4e66ec6875aa",
+    "title": "TG Jones owner suggests 100 more stores may need to close",
+    "summary": "Modella Capital tells potential buyers that former WH Smith high street chain may need to shrink to 200 stores.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/01/tg-jones-owner-suggests-100-more-stores-may-need-to-close-modella-capital",
+    "publishedAt": "2026-12-01T07:00:17.000Z"
+  },
+  {
+    "id": "decbf1f6d2d51884",
+    "title": "I’m a wheelchair user and have had no lift in my building for weeks",
+    "summary": "I can’t get out to essential medical appointments, and Peabody housing association seems to have no sense of urgency.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/money/2026/dec/01/im-a-wheelchair-user-and-have-had-no-lift-in-my-building-for-weeks",
+    "publishedAt": "2026-12-01T07:00:17.000Z"
+  },
+  {
     "id": "bc4c316fa31c19d7",
     "title": "Kim Jong-un arrives in Beijing on armoured train for first state visit to China",
     "summary": "The trip underscores the importance of the Beijing-Pyongyang relationship, with Kim set to hold talks with Xi Jinping on ‘issues of common concern’",
@@ -1321,32 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/fashion/2026/nov/30/paolo-bulgari-obituary",
     "publishedAt": "2026-11-30T15:47:58.000Z"
-  },
-  {
-    "id": "92f4c18d267362bd",
-    "title": "DWP hack was enabled by AI, Andy Burnham tells MPs",
-    "summary": "PM’s disclosure to liaison committee comes as benefits claimants are warned to remain vigilant to risk of fraud.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham",
-    "publishedAt": "2026-11-30T15:45:27.000Z"
-  },
-  {
-    "id": "f3c1dc4617c5d8c5",
-    "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
-    "summary": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o",
-    "publishedAt": "2026-11-30T15:42:06.000Z"
-  },
-  {
-    "id": "cdb9fc0bb9421c9c",
-    "title": "Rihanna opens up about ‘terrifying’ shooting at LA home",
-    "summary": "The singer said she and her children were ‘lucky to still be here’ after March shooting at their Beverly Hills mansion.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/music/2026/nov/30/rihanna-shooting-los-angeles-home",
-    "publishedAt": "2026-11-30T15:39:07.000Z"
   }
 ]
