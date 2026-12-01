@@ -1,5 +1,23 @@
 [
   {
+    "id": "b4025cc0643cf6ae",
+    "title": "Israel has destroyed or damaged 98% of schools in Gaza, says Israeli rights group",
+    "summary": "Education reduced to informal lessons in tents exposed to unexploded bombs, missiles, military attacks and disease, with 327 children killed during ‘ceasefire’, says B’Tselem.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/global-development/2026/dec/01/israel-gaza-schools-children-btselem-human-rights-genocide",
+    "publishedAt": "2026-12-01T09:00:18.000Z"
+  },
+  {
+    "id": "ed29b0e4fc2d8f0a",
+    "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+    "summary": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko",
+    "publishedAt": "2026-12-01T08:40:34.000Z"
+  },
+  {
     "id": "fe2606cddc5705b2",
     "title": "Thames Water creditors put forward £10bn ‘final’ rescue offer",
     "summary": "Creditors pledge to write off £6.4bn, about 40% of their debt, as well as offering government ‘golden share’",
@@ -97,6 +115,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
     "publishedAt": "2026-12-01T06:46:14.000Z"
+  },
+  {
+    "id": "69f649b02c38290b",
+    "title": "Privacy advocates raise alarm as Bunnings announces national rollout of facial recognition technology",
+    "summary": "‘Biometric templates’ of faces will be checked against a watchlist of people linked to antisocial behaviour at Australia’s largest hardware retailer.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/01/bunnings-shoppers-to-be-scanned-with-facial-recognition-technology-in-national-rollout",
+    "publishedAt": "2026-12-01T06:31:33.000Z"
   },
   {
     "id": "cd0fa8387121d44d",
@@ -295,6 +322,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cw9876v28l8no",
     "publishedAt": "2026-12-01T04:37:10.000Z"
+  },
+  {
+    "id": "64e2fb26c7056b3c",
+    "title": "Below-inflation public sector pay would be a 'disgrace', union says",
+    "summary": "The Treasury has warned government departments against offering more than they can afford next year.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo",
+    "publishedAt": "2026-12-01T04:33:47.000Z"
   },
   {
     "id": "1650a880156cbba7",
@@ -1312,41 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm",
     "publishedAt": "2026-11-30T16:26:09.000Z"
-  },
-  {
-    "id": "75820ccdb320b435",
-    "title": "Will Pakistan’s troops be drawn into Saudi Arabia’s conflict in Yemen?",
-    "summary": "Pakistan says its troops will defend Saudi territory, but questions remain over their role and mandate.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news-analysis/2026/11/30/will-pakistans-troops-be-drawn-into-saudi-arabias-conflict-in-yemen?traffic_source=rss",
-    "publishedAt": "2026-11-30T16:23:48.000Z"
-  },
-  {
-    "id": "129006753a8e46a7",
-    "title": "Two men 'sorry' for break-in at Prince William and Princess Kate's home",
-    "summary": "The duo pleaded guilty to a break in at the royal couple's country residence on the Sandringham estate.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-01/royal-family-break-in-two-men-sorry/107445072",
-    "publishedAt": "2026-11-30T16:22:43.000Z"
-  },
-  {
-    "id": "193726bcfd60e849",
-    "title": "Modi government advances bid to expand parliament, set quota for women",
-    "summary": "The government of India's Prime Minister Narendra Modi pushes for a 50 percent increase and reserved seats for women.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/30/modi-government-advances-bid-to-expand-parliament-set-quota-for-women?traffic_source=rss",
-    "publishedAt": "2026-11-30T16:11:39.000Z"
-  },
-  {
-    "id": "8863031d4d4b749a",
-    "title": "DWP cyber attack likely carried out using AI, says Burnham",
-    "summary": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o",
-    "publishedAt": "2026-11-30T16:09:37.000Z"
   }
 ]
