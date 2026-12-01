@@ -1,5 +1,95 @@
 [
   {
+    "id": "35a98260760d98d0",
+    "title": "Channel 4 withdraws Huw Edwards documentary",
+    "summary": "Channel pulls programme shortly before broadcast after ‘unprecedented representations’ by child abuse survivors and campaigners.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/media/2026/dec/01/channel-4-withdraws-huw-edwards-documentary",
+    "publishedAt": "2026-12-01T19:06:45.000Z"
+  },
+  {
+    "id": "af052a694917a14c",
+    "title": "Pre-eclampsia in pregnancy doubles risk of later-life heart attack – study",
+    "summary": "Women in England from some minority ethnic backgrounds at even higher risk of developing cardiovascular disease, says analysis.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/lifeandstyle/2026/dec/01/pre-eclampsia-pregnancy-doubles-risk-later-life-heart-attack",
+    "publishedAt": "2026-12-01T19:00:09.000Z"
+  },
+  {
+    "id": "bacae187512cb55e",
+    "title": "Independent team probes lead contamination after US Army Iowa detonations",
+    "summary": "Investigators are searching Iowa's soil for a fuller account of what the blasts left behind, to ensure public safety.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/1/independent-team-probes-lead-contamination-after-us-army-iowa-detonations?traffic_source=rss",
+    "publishedAt": "2026-12-01T18:53:33.000Z"
+  },
+  {
+    "id": "35ec65f845816f1e",
+    "title": "Climate protesters block Hakeem Jeffries’ office over fossil fuel bill: ‘No New Data Centers’",
+    "summary": "Bill would roll back environmental protections and make greenlighting datacenters easier, protesters say.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/01/hakeem-jeffries-baaja-climate-protest",
+    "publishedAt": "2026-12-01T18:36:25.000Z"
+  },
+  {
+    "id": "cb9e36916f5089d1",
+    "title": "Faulty router caused rare nationwide ground stop of US flights, FAA chief says",
+    "summary": "Rare outage that delayed and canceled thousands of US flights happened after failed installation of fiber optic line.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/01/flights-ground-stop-router-faa",
+    "publishedAt": "2026-12-01T18:36:16.000Z"
+  },
+  {
+    "id": "e6f3ea98d11cd706",
+    "title": "Manchester United: Can protests and relegation threat lead to more change?",
+    "summary": "With football director Jason Wilcox's departure and arrival of manager Mauricio Pochettino, what's next for crisis club?",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/1/manchester-united-can-protests-and-relegation-threat-lead-to-more-change?traffic_source=rss",
+    "publishedAt": "2026-12-01T18:31:13.000Z"
+  },
+  {
+    "id": "a2ea456bca0adf52",
+    "title": "Protests erupt as Lebanon refers Hezbollah case to Judicial Council",
+    "summary": "Protesters set tyres on fire and block roads in Beirut in response to the referral over the smuggling of explosives.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/1/protests-erupt-as-lebanon-refers-hezbollah-case-to-judicial-council?traffic_source=rss",
+    "publishedAt": "2026-12-01T18:20:59.000Z"
+  },
+  {
+    "id": "a337c2ea5f261217",
+    "title": "It’s time for Burnham to choose his poison at Thames Water | Nils Pratley",
+    "summary": "After 18 agonising months, the firm’s creditors have made a £10bn offer – now the PM must decide how to respond.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/01/time-for-burnham-to-choose-thames-water",
+    "publishedAt": "2026-12-01T18:15:51.000Z"
+  },
+  {
+    "id": "81ae6d83af8d7de6",
+    "title": "FAA chief tells US lawmakers ground stop caused by bad installation",
+    "summary": "Aviation agency's head says funding is needed for upgrades that are 'an urgent national security priority'.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/1/faa-chief-tells-us-lawmakers-ground-stop-caused-by-bad-installation?traffic_source=rss",
+    "publishedAt": "2026-12-01T18:12:01.000Z"
+  },
+  {
+    "id": "f56cb015b32ed422",
+    "title": "Israeli attacks kill four in Gaza as UK urges entry of more aid",
+    "summary": "UK foreign secretary urges Israel to lift aid restrictions, citing 'avoidable' humanitarian crisis in Gaza.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/1/israeli-attacks-kill-five-in-gaza-as-uk-urges-entry-of-more-aid?traffic_source=rss",
+    "publishedAt": "2026-12-01T18:07:44.000Z"
+  },
+  {
     "id": "02e8d8dcb2d3cf3d",
     "title": "OpenAI frontier model cracks UK’s most sophisticated cyber-test in five hours",
     "summary": "Expert taken aback by speed at which challenge, which took humans five months to compile, was overcome.",
@@ -133,6 +223,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/economy/2026/12/1/uk-unveils-new-strategy-to-boost-private-investment-in-defence?traffic_source=rss",
     "publishedAt": "2026-12-01T16:55:03.000Z"
+  },
+  {
+    "id": "64e2fb26c7056b3c",
+    "title": "Below-inflation public sector pay would be a 'disgrace', union says",
+    "summary": "The Treasury has warned government departments against offering more than they can afford next year.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo",
+    "publishedAt": "2026-12-01T16:46:54.000Z"
   },
   {
     "id": "bf1b1a2fc2a50f04",
@@ -720,6 +819,15 @@
     "publishedAt": "2026-12-01T11:53:47.000Z"
   },
   {
+    "id": "42da92b528f76810",
+    "title": "Post Office Horizon scandal victim calls for action as inquiry focuses on 15 suspects",
+    "summary": "More than 900 sub-postmasters were wrongly prosecuted due to incorrect information provided by the Horizon computer system.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cw9876v28l8no",
+    "publishedAt": "2026-12-01T11:49:59.000Z"
+  },
+  {
     "id": "d7368f31d112ddad",
     "title": "India and Pakistan have a new battlefield: Netflix",
     "summary": "Netflix faces pressure from both governments as a Pakistani series becomes the latest flashpoint between the neighbours.",
@@ -1240,113 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/1/us-military-says-six-killed-in-strike-on-alleged-drug-boat-in-caribbean-sea?traffic_source=rss",
     "publishedAt": "2026-12-01T06:29:40.000Z"
-  },
-  {
-    "id": "996dad9ed205016c",
-    "title": "More islanders struggling financially, report says",
-    "summary": "Citizen Advice Guernsey says more people are going through financial hardship, especially families.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmewv4j5r4pdo",
-    "publishedAt": "2026-12-01T06:23:23.000Z"
-  },
-  {
-    "id": "90b6c078df33de7e",
-    "title": "New Zealand-India series drawn as rain washes out second Test",
-    "summary": "India needed 303 runs and New Zealand were hunting for 9 wickets to win the second Test and the series in Christchurch.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/1/new-zealand-india-series-drawn-as-rain-washes-out-second-test?traffic_source=rss",
-    "publishedAt": "2026-12-01T06:22:40.000Z"
-  },
-  {
-    "id": "bde1cf2a92597c60",
-    "title": "Chalk streams set to be restored as part of project",
-    "summary": "More than £150,000 is being spent by a city council.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm2d9rzy5wnjo",
-    "publishedAt": "2026-12-01T06:22:38.000Z"
-  },
-  {
-    "id": "36887d770b950406",
-    "title": "Canadian government detects suspected AI-assisted cyberattack",
-    "summary": "The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
-    "publishedAt": "2026-12-01T06:21:51.000Z"
-  },
-  {
-    "id": "cf14880fb4fdfd8e",
-    "title": "‘Will die fighting’: Tribals in Indian border state protest Modi’s dam plan",
-    "summary": "The Adis in Arunachal Pradesh say the 290-metre high power project will submerge their villages and displace thousands.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/1/will-die-fighting-tribals-in-indian-border-state-protest-modis-dam-plan?traffic_source=rss",
-    "publishedAt": "2026-12-01T06:15:31.000Z"
-  },
-  {
-    "id": "8a2d993374e695f1",
-    "title": "London council raises fly-tipping fines to £5k",
-    "summary": "Brent is the latest London council to increase fines for littering and fly-tipping.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmqlq9zpv64zo",
-    "publishedAt": "2026-12-01T06:12:52.000Z"
-  },
-  {
-    "id": "a13e64f1c1f05556",
-    "title": "'I should've been grieving - I was left homeless'",
-    "summary": "Jane Louvet was told she had no right to live in her home after her partner of 11 years died.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmdx144grx4ko",
-    "publishedAt": "2026-12-01T06:12:49.000Z"
-  },
-  {
-    "id": "e61d2c850f00f09e",
-    "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
-    "summary": "They are trying to prevent attacks on Palestinians harvesting olives after a surge in settler violence this year.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o",
-    "publishedAt": "2026-12-01T06:12:20.000Z"
-  },
-  {
-    "id": "653b6494fe00cc50",
-    "title": "The habitat haven that risks becoming a wildlife island",
-    "summary": "A new report finds the New Forest national park is the most biodiverse place in the UK.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/crx204wg4zj8o",
-    "publishedAt": "2026-12-01T06:09:59.000Z"
-  },
-  {
-    "id": "46a6ee9363c76f1e",
-    "title": "Christmas gift campaign to also give out blankets",
-    "summary": "Stripey Stork is supplying blankets during its Christmas gift campaign as energy bills are rising.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6d014yp5mjko",
-    "publishedAt": "2026-12-01T06:05:40.000Z"
-  },
-  {
-    "id": "b153bdbccac60bc3",
-    "title": "Man who lost two family members to diabetes reverses his own diagnosis",
-    "summary": "A County Antrim man who was diagnosed with prediabetes reduced his risk with diet and exercise.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cwlym948yjyyo",
-    "publishedAt": "2026-12-01T06:05:09.000Z"
-  },
-  {
-    "id": "c1771a5d52f05d71",
-    "title": "Update to NHS guidelines aims to identify more victims of domestic abuse",
-    "summary": "Doctors, nurses and social care workers urged to raise topic with men, older women and people from ethnic minorities.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/society/2026/dec/01/update-nhs-guidelines-domestic-abuse",
-    "publishedAt": "2026-12-01T06:00:16.000Z"
   }
 ]
