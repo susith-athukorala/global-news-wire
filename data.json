@@ -1,5 +1,59 @@
 [
   {
+    "id": "02ef9ca9da5cd01e",
+    "title": "Anthropic unveils algorithm that could theoretically break post-quantum enc",
+    "summary": "AI company says its discovery poses no practical threat to the security of encrypted information.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc?traffic_source=rss",
+    "publishedAt": "2026-12-01T04:02:53.000Z"
+  },
+  {
+    "id": "04711686ebcc5420",
+    "title": "Canada says some websites may go offline after ‘AI-enabled’ cyberattacks",
+    "summary": "Some public services could be temporarily suspended following attacks, Office of the Chief Information Officer says.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss",
+    "publishedAt": "2026-12-01T04:01:01.000Z"
+  },
+  {
+    "id": "5610b86adaf66f4a",
+    "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+    "summary": "Drone attack on Khamis Mushait comes as displaced families in Yemen's Taiz face worsening food shortages.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+    "publishedAt": "2026-12-01T03:47:08.000Z"
+  },
+  {
+    "id": "34aa2636e8c54e71",
+    "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
+    "summary": "Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo",
+    "publishedAt": "2026-12-01T03:34:54.000Z"
+  },
+  {
+    "id": "1cc2c03e628335f8",
+    "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+    "summary": "Intrusion into the country’s digital networks was found over the past several weeks and comes amid a surge in AI-driven hacking disclosures.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+    "publishedAt": "2026-12-01T03:19:08.000Z"
+  },
+  {
+    "id": "51c0ae2ecd2d2a9e",
+    "title": "Greens set to be Victorian opposition after securing more seats than Labor",
+    "summary": "Multiple Labor sources concede they will not win more seats than the minor party after losing government.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/01/greens-set-to-be-victorian-opposition-after-securing-more-seats-than-labor",
+    "publishedAt": "2026-12-01T02:48:04.000Z"
+  },
+  {
     "id": "64d4d968b5088605",
     "title": "Former RFK Jr adviser Sara Brenner named acting FDA commissioner",
     "summary": "She recently served as the department’s principal deputy commissioner before becoming a senior counselor to RFK Jr.",
@@ -142,6 +196,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo",
     "publishedAt": "2026-12-01T00:21:48.000Z"
+  },
+  {
+    "id": "e58356420eaab61e",
+    "title": "Swedish PM reinstated with far-right support after post-election deadlock",
+    "summary": "The Swedish parliament votes in a centre-right minority government reliant on the far right, bringing an end to more than two months of post-election deadlock.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-01/sweden-prime-minister-kristersson-reinstated-far-right-support/107445794",
+    "publishedAt": "2026-12-01T00:10:59.000Z"
   },
   {
     "id": "8a8a58328a4d2791",
@@ -1285,68 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-rodrigo-duterte-on-icc-trial-what-should-we-expect?traffic_source=rss",
     "publishedAt": "2026-11-30T13:33:30.000Z"
-  },
-  {
-    "id": "2d1c6dc36545fa62",
-    "title": "French court rejects Sarkozy’s appeal in Libya financing case",
-    "summary": "This is a breaking news story.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case?traffic_source=rss",
-    "publishedAt": "2026-11-30T13:32:07.000Z"
-  },
-  {
-    "id": "4feb31ee46b6613b",
-    "title": "Picasso, Miró artworks recovered in Malaysia's 1MDB scandal go on display",
-    "summary": "Four works of art linked to the massive looting of Malaysia's 1MDB fund are now on display, showcasing efforts to recover assets from one of the world's largest financial scandals.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/picasso-mir-artworks-recovered-malaysias-1mdb-scandal-display-138526019",
-    "publishedAt": "2026-11-30T13:28:25.000Z"
-  },
-  {
-    "id": "941a60e1577d4433",
-    "title": "Flights grounded at Edinburgh Airport after EasyJet plane incident",
-    "summary": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o",
-    "publishedAt": "2026-11-30T13:27:48.000Z"
-  },
-  {
-    "id": "b7f811a136e38487",
-    "title": "Israel clears ‘stabilisation’ force to enter Gaza: What happens next?",
-    "summary": "Israel insists new force has mandate to disarm Hamas, but experts point to Israel's continued violations of 'ceasefire'.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next?traffic_source=rss",
-    "publishedAt": "2026-11-30T13:22:22.000Z"
-  },
-  {
-    "id": "1319c21b6bdc7c16",
-    "title": "Jim Ratcliffe’s Ineos criticises exclusion from £2bn army Land Rover deal",
-    "summary": "Billionaire’s car company was late to submit one of the three test vehicles requested by the Ministry of Defence.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/nov/30/jim-ratcliffe-ineos-criticises-land-rover-deal",
-    "publishedAt": "2026-11-30T13:12:38.000Z"
-  },
-  {
-    "id": "857d2a3d6d3d4cde",
-    "title": "British army given another £2.2bn for troubled Ajax programme",
-    "summary": "Extra cash will help bring long-delayed armoured vehicle into service after report finds noise concerns went unheeded.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/nov/30/british-army-handed-billions-defence-ajax-programme",
-    "publishedAt": "2026-11-30T13:11:29.000Z"
-  },
-  {
-    "id": "3936429b810fec6e",
-    "title": "Australia records ‘largest and fastest’ fall in house prices in 40 years as buyers flee market",
-    "summary": "With interest rates at 18-year high, Sydney’s median house price fell 2% in November to be nearly 12% below peak.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/01/australia-housing-downturn-largest-and-fastest-price-fall-buyers-flee-market-interest-rates",
-    "publishedAt": "2026-11-30T13:01:53.000Z"
   }
 ]
