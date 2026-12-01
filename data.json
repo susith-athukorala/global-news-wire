@@ -1,5 +1,77 @@
 [
   {
+    "id": "bc4c316fa31c19d7",
+    "title": "Kim Jong-un arrives in Beijing on armoured train for first state visit to China",
+    "summary": "The trip underscores the importance of the Beijing-Pyongyang relationship, with Kim set to hold talks with Xi Jinping on ‘issues of common concern’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
+    "publishedAt": "2026-12-01T06:46:14.000Z"
+  },
+  {
+    "id": "cd0fa8387121d44d",
+    "title": "Cosmetics a luxury for Palestinians in Gaza as shortages bite",
+    "summary": "As prices soar and supplies dwindle, women in Gaza struggle to afford cosmetics once part of their daily routines.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/1/cosmetics-a-luxury-for-palestinians-in-gaza-as-shortages-bite?traffic_source=rss",
+    "publishedAt": "2026-12-01T06:30:53.000Z"
+  },
+  {
+    "id": "6f1743f171ce1e5c",
+    "title": "US military says six killed in strike on alleged drug boat in Caribbean Sea",
+    "summary": "Attack brings the number of people killed in such boat strikes since September last year to at least 246.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/1/us-military-says-six-killed-in-strike-on-alleged-drug-boat-in-caribbean-sea?traffic_source=rss",
+    "publishedAt": "2026-12-01T06:29:40.000Z"
+  },
+  {
+    "id": "996dad9ed205016c",
+    "title": "More islanders struggling financially, report says",
+    "summary": "Citizen Advice Guernsey says more people are going through financial hardship, especially families.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmewv4j5r4pdo",
+    "publishedAt": "2026-12-01T06:23:23.000Z"
+  },
+  {
+    "id": "90b6c078df33de7e",
+    "title": "New Zealand-India series drawn as rain washes out second Test",
+    "summary": "India needed 303 runs and New Zealand were hunting for 9 wickets to win the second Test and the series in Christchurch.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/1/new-zealand-india-series-drawn-as-rain-washes-out-second-test?traffic_source=rss",
+    "publishedAt": "2026-12-01T06:22:40.000Z"
+  },
+  {
+    "id": "bde1cf2a92597c60",
+    "title": "Chalk streams set to be restored as part of project",
+    "summary": "More than £150,000 is being spent by a city council.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm2d9rzy5wnjo",
+    "publishedAt": "2026-12-01T06:22:38.000Z"
+  },
+  {
+    "id": "36887d770b950406",
+    "title": "Canadian government detects suspected AI-assisted cyberattack",
+    "summary": "The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+    "publishedAt": "2026-12-01T06:21:51.000Z"
+  },
+  {
+    "id": "cf14880fb4fdfd8e",
+    "title": "‘Will die fighting’: Tribals in Indian border state protest Modi’s dam plan",
+    "summary": "The Adis in Arunachal Pradesh say the 290-metre high power project will submerge their villages and displace thousands.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/1/will-die-fighting-tribals-in-indian-border-state-protest-modis-dam-plan?traffic_source=rss",
+    "publishedAt": "2026-12-01T06:15:31.000Z"
+  },
+  {
     "id": "8a2d993374e695f1",
     "title": "London council raises fly-tipping fines to £5k",
     "summary": "Brent is the latest London council to increase fines for littering and fly-tipping.",
@@ -241,6 +313,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/north-koreas-kim-heads-china-state-visit-138547654",
     "publishedAt": "2026-12-01T02:21:54.000Z"
+  },
+  {
+    "id": "863c76e4d1414a8d",
+    "title": "Military setbacks cloud future of Yemen’s Presidential Leadership Council",
+    "summary": "Yemen's ruling body faces growing calls for restructuring after failing to reverse the Houthis' military gains.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/1/military-setbacks-cloud-future-of-yemens-presidential-leadership-council?traffic_source=rss",
+    "publishedAt": "2026-12-01T02:10:27.000Z"
   },
   {
     "id": "6ed149638d8d9566",
@@ -1017,6 +1098,15 @@
     "publishedAt": "2026-11-30T17:33:44.000Z"
   },
   {
+    "id": "fa737c9a1113c4e5",
+    "title": "Far-right Vox vows to be ‘decisive force’ in Spain’s future as Sánchez stands down",
+    "summary": "Party leader cites national priority and ‘remigration’ policies as it prepares for key role in formation of next government.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/nov/30/vox-party-spain-future-sanchez-stands-down",
+    "publishedAt": "2026-11-30T17:28:42.000Z"
+  },
+  {
     "id": "27da083651adb486",
     "title": "BBC boss says it faces ‘spiral of decline’ under current funding model",
     "summary": "Matt Brittin backs plan to extend licence fee to streamers, calling corporation a ‘tentpole’ for public service media.",
@@ -1258,95 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/music/2026/nov/30/rihanna-shooting-los-angeles-home",
     "publishedAt": "2026-11-30T15:39:07.000Z"
-  },
-  {
-    "id": "d4e43b74111682b7",
-    "title": "Spain's likely new leader looks to his right as coalition looms",
-    "summary": "Ties between the two forces must now intensify in order to form a new government - but their past relationship has been bumpy.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo",
-    "publishedAt": "2026-11-30T15:36:37.000Z"
-  },
-  {
-    "id": "d0a02336c2f02777",
-    "title": "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
-    "summary": "Bassam al-Hassan faces a French arrest warrant for war crimes charges over his alleged role in 2013 attacks.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks?traffic_source=rss",
-    "publishedAt": "2026-11-30T15:35:47.000Z"
-  },
-  {
-    "id": "922d411ca2c435d2",
-    "title": "Pedro Pascal speaks of grief about his mother's death",
-    "summary": "The star describes how he has struggled with his mother's loss - and has had therapy - almost all his life.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ck5y193llx7ro",
-    "publishedAt": "2026-11-30T15:24:17.000Z"
-  },
-  {
-    "id": "5f958c5ae8a8f37e",
-    "title": "Security shake-up in Iran hints at consolidation of power by supreme leader",
-    "summary": "New positions are created within the security council, while the Ministry of Intelligence is heading for an overhaul.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/30/security-shake-up-in-iran-hint-at-consolidation-of-power-by-supreme-leader?traffic_source=rss",
-    "publishedAt": "2026-11-30T15:22:27.000Z"
-  },
-  {
-    "id": "0c55166de525a623",
-    "title": "Are Yemen’s warring parties any closer to peace as they trade attacks?",
-    "summary": "Despite a Houthi proposal for a ceasefire with Saudi Arabia, analysts don't see peace on the horizon.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes?traffic_source=rss",
-    "publishedAt": "2026-11-30T15:20:40.000Z"
-  },
-  {
-    "id": "872b403baac6a864",
-    "title": "Former French president Sarkozy loses appeal over Libya campaign conspiracy",
-    "summary": "An appeals court upholds a prior conviction for trying to secure campaign money from Libyan dictator Muammar Gaddafi's government.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-01/sarkozy-appeal-criminal-appeal-france/107444974",
-    "publishedAt": "2026-11-30T15:12:25.000Z"
-  },
-  {
-    "id": "d3cc6699f3e4f912",
-    "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-    "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o",
-    "publishedAt": "2026-11-30T15:11:54.000Z"
-  },
-  {
-    "id": "2beb843ef705bc92",
-    "title": "Xi Jinping invites Kim Jong-un to China for state visit",
-    "summary": "North Korean leader could head to China by train on Monday amid speculation over Kim-Trump meeting.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
-    "publishedAt": "2026-11-30T15:10:33.000Z"
-  },
-  {
-    "id": "a78c251aae0337fa",
-    "title": "Two admit breaking into William and Catherine’s Norfolk home and stealing cufflinks",
-    "summary": "Mirgen Doku and Arilen Ndoci, who scaled drainpipe at Anmer Hall, said in court they were ‘so sorry’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/nov/30/two-admit-breaking-into-william-and-catherine-norfolk-home-anmer-hall",
-    "publishedAt": "2026-11-30T15:05:08.000Z"
-  },
-  {
-    "id": "004888d6c37991dd",
-    "title": "New California commissioner has bold plan for state-run wildfire insurance",
-    "summary": "Jane Kim’s election could transform how California insures homes against increasingly devastating wildfires.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/nov/30/california-insurance-commissioner-wildfire-insurance",
-    "publishedAt": "2026-11-30T15:00:56.000Z"
   }
 ]
