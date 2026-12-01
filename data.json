@@ -1,5 +1,59 @@
 [
   {
+    "id": "9784c308854c130c",
+    "title": "Greens become official opposition in Australian state for first time",
+    "summary": "The Greens' milestone in Victoria came as support for the Labor Party collapsed in state elections.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy07zjwkkro",
+    "publishedAt": "2026-12-01T05:03:43.000Z"
+  },
+  {
+    "id": "098894c0ee54f025",
+    "title": "UK business leaders join forces to protect diversity initiatives from rightwing attacks",
+    "summary": "Exclusive: Lloyds Bank, Fortnum & Mason and Bar Council among bodies to join campaign to strengthen Equality Act.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/law/2026/dec/01/uk-business-leaders-diversity-initiatives-equality-act",
+    "publishedAt": "2026-12-01T05:01:13.000Z"
+  },
+  {
+    "id": "0f29ad580c0b3e74",
+    "title": "Mass deportations and priority for Spaniards: what far-right Vox wants to do in power",
+    "summary": "Party’s record in regional government offers clues as to what it will demand in a national coalition, say observers.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/01/mass-deportations-priority-for-spaniards-vox-pp-spain-election",
+    "publishedAt": "2026-12-01T05:00:15.000Z"
+  },
+  {
+    "id": "1650a880156cbba7",
+    "title": "Meet Gambia's fathers fighting against female genital cutting",
+    "summary": "In Gambia, fathers are joining clubs to campaign against female genital mutilation.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/meet-gambias-fathers-fighting-female-genital-cutting-138554322",
+    "publishedAt": "2026-12-01T04:29:12.000Z"
+  },
+  {
+    "id": "13accd79db93d1f9",
+    "title": "Trump’s threats have united Canada like never before, former prime ministers say",
+    "summary": "Former Canadian Prime Ministers Stephen Harper and Jean Chr&eacute;tien say they have never seen Canada so united.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/trumps-threats-united-canada-former-prime-ministers-138554206",
+    "publishedAt": "2026-12-01T04:28:41.000Z"
+  },
+  {
+    "id": "0436259d035a6b58",
+    "title": "Celebrity-backed protesters march to protect Adelaide parklands as MotoGP tree felling begins",
+    "summary": "‘Stop the Chop’ protestors march through city, with Cate Blanchett, Sia and Paul Kelly among those opposing loss of 288 trees.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/01/cate-blanchett-sia-paul-kelly-celebs-march-adelaide-motogp-tree-felling",
+    "publishedAt": "2026-12-01T04:22:29.000Z"
+  },
+  {
     "id": "02ef9ca9da5cd01e",
     "title": "Anthropic unveils algorithm that could theoretically break post-quantum enc",
     "summary": "AI company says its discovery poses no practical threat to the security of encrypted information.",
@@ -675,6 +729,15 @@
     "publishedAt": "2026-11-30T18:41:40.000Z"
   },
   {
+    "id": "941a60e1577d4433",
+    "title": "Flights resume at Edinburgh Airport after 'scary' EasyJet plane incident",
+    "summary": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o",
+    "publishedAt": "2026-11-30T18:40:42.000Z"
+  },
+  {
     "id": "8ccbf7d917397cd6",
     "title": "Anthropic to announce it has cracked encryption designed to protect against quantum computers",
     "summary": "News comes as maker of Claude chatbot says it is delaying next model by at least six weeks to reduce safety threat.",
@@ -1285,68 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/uk-news/2026/nov/30/kent-pupil-referred-prevent-singing-irish-protest-song-school-assembly",
     "publishedAt": "2026-11-30T14:00:54.000Z"
-  },
-  {
-    "id": "fb66827ceb07099c",
-    "title": "Spain's right wing heads for power as Sánchez resigns as Socialist Party leader",
-    "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo",
-    "publishedAt": "2026-11-30T14:00:16.000Z"
-  },
-  {
-    "id": "73324749a04b458d",
-    "title": "UK ministers rule out ban on bosses having sex with staff aged 16 and 17",
-    "summary": "Exclusive: Ministry of Justice rejects call to extend ‘positions of trust’ rules to employers and managers.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/nov/30/uk-ministers-reject-ban-bosses-sex-with-young-staff",
-    "publishedAt": "2026-11-30T13:59:16.000Z"
-  },
-  {
-    "id": "d666f7e653fc4803",
-    "title": "Who is Santiago Abascal, Vox leader who holds the key to Spain’s government",
-    "summary": "Abascal espouses an 'ethnic, exclusionary vision' of Spain directed at both internal and external enemies.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/30/who-is-santiago-abascal-vox-leader-who-holds-the-key-to-spains-government?traffic_source=rss",
-    "publishedAt": "2026-11-30T13:57:58.000Z"
-  },
-  {
-    "id": "b61becfe3878f45d",
-    "title": "Old Acropolis Museum reopens in Athens for ‘dialogue between past and present’",
-    "summary": "Renovated institution’s new role includes hosting contemporary art alongside antiquities in ‘new chapter’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/nov/30/old-acropolis-museum-reopens-athens-contemporary-art-antiquities",
-    "publishedAt": "2026-11-30T13:57:01.000Z"
-  },
-  {
-    "id": "fddaed84a3234fa7",
-    "title": "Sánchez’s defeat is latest stage of centre left’s vertiginous fall across EU",
-    "summary": "Movement that built Europe’s postwar welfare states can now muster PMs in just three of bloc’s 27 member states.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/nov/30/sanchez-defeat-latest-stage-of-centre-left-vertiginous-fall-across-eu",
-    "publishedAt": "2026-11-30T13:53:03.000Z"
-  },
-  {
-    "id": "1358d033fc054d92",
-    "title": "Javokhir Sindarov leads Gukesh Dommaraju in World Chess Championship final",
-    "summary": "Sindarov enters the sixth game 3-2 ahead of defending champion Gukesh in a meeting between two 20-year-old grandmasters.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/11/30/javokhir-sindarov-leads-gukesh-dommaraju-in-world-chess-championship-final?traffic_source=rss",
-    "publishedAt": "2026-11-30T13:44:06.000Z"
-  },
-  {
-    "id": "5a3bd614501bef9a",
-    "title": "Ex-Philippine leader Rodrigo Duterte on ICC trial: What should we expect?",
-    "summary": "The trial is expected to last for months and extend into 2027, with a verdict unlikely before 2028.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-rodrigo-duterte-on-icc-trial-what-should-we-expect?traffic_source=rss",
-    "publishedAt": "2026-11-30T13:33:30.000Z"
   }
 ]
