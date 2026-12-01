@@ -1,5 +1,68 @@
 [
   {
+    "id": "6ed149638d8d9566",
+    "title": "French athletes face charges for trespassing on Chilean geoglyph site",
+    "summary": "Video posted online shows the group atop a hill near the 600-year-old Giant of Tarapaca geoglyph.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/1/french-athletes-face-charges-over-trespassing-on-chilean-geoglyph-site?traffic_source=rss",
+    "publishedAt": "2026-12-01T02:01:25.000Z"
+  },
+  {
+    "id": "0bbd9f7b5634ce7b",
+    "title": "US driver pleads guilty to killing NHL star Johnny Gaudreau and brother",
+    "summary": "Sean Higgins admits he was impaired by alcohol and driving recklessly and faces 20 years over 2024 New Jersey crash.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/nov/30/driver-new-jersey-johnny-gaudreau-crash-guilty",
+    "publishedAt": "2026-12-01T01:56:47.000Z"
+  },
+  {
+    "id": "aac0e76f1a40fcc9",
+    "title": "Albanese distances himself from Victorian Labor and says election disaster a ‘referendum’ on state government",
+    "summary": "Last federal election showed Victorian government ‘was not a positive for us’, says prime minister in first detailed comments since Victorian election.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/01/albanese-distances-himself-from-labor-loss-and-says-victorian-defeat-a-referendum-on-state-government",
+    "publishedAt": "2026-12-01T01:55:08.000Z"
+  },
+  {
+    "id": "5e3fdfe32e563185",
+    "title": "US issues rare warning over risks of doing business in China",
+    "summary": "The move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm8x012rged9o",
+    "publishedAt": "2026-12-01T01:55:03.000Z"
+  },
+  {
+    "id": "c0d79241115bb6ed",
+    "title": "North Korea's Kim Jong Un heads to China for first state visit",
+    "summary": "It's Kim's second visit to China in a month. Observers say Kim's train was expected to arrive in Beijing on Tuesday.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+    "publishedAt": "2026-12-01T01:47:24.000Z"
+  },
+  {
+    "id": "a46d2556542390ad",
+    "title": "Race to save chainsawed King Jarrah south of Perth could involve transplanting sapwood from another tree",
+    "summary": "WA government won’t reveal its plan but experts say damaged trees – even those vandalised with a chainsaw – can survive if there’s swift intervention.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/01/race-to-save-king-jarrah-south-tree-wa-transplanting-sapwood",
+    "publishedAt": "2026-12-01T01:29:58.000Z"
+  },
+  {
+    "id": "42f62681bfa36ad7",
+    "title": "Bodies of woman and two children found in Sydney a day after husband drowned while fishing",
+    "summary": "Two children have been found dead in an apartment hours after their mother's body was pulled from the ocean.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ck9d762pew2zo",
+    "publishedAt": "2026-12-01T00:57:54.000Z"
+  },
+  {
     "id": "f0a4da2c5875466f",
     "title": "Lawmakers in Chile vote down impeachment bid against justice minister",
     "summary": "Minister Fernando Rabat has been accused of violating a 2022 law that bars sentence reductions for child sexual abuse.",
@@ -18,6 +81,15 @@
     "publishedAt": "2026-12-01T00:43:23.000Z"
   },
   {
+    "id": "8b0bee45d5d61afb",
+    "title": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
+    "summary": "Despite travel warnings, content creators from around the world have been drawn to Burkina Faso.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo",
+    "publishedAt": "2026-12-01T00:40:19.000Z"
+  },
+  {
     "id": "8dccaf9a4bf2ea92",
     "title": "Far-right leaders across Europe cheer results of election in Spain and look ahead to 2027 elections",
     "summary": "Far-right leaders across Europe are rejoicing over the results of Spain’s nationwide election.",
@@ -25,6 +97,24 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/leaders-europe-cheer-results-election-spain-ahead-2027-138542654",
     "publishedAt": "2026-12-01T00:39:48.000Z"
+  },
+  {
+    "id": "fb28eebcd8183e6c",
+    "title": "Eight people arrested for allegedly assisting fugitive who gunned down police",
+    "summary": "Eight people have been arrested across three Australian states for assisting fugitive murderer Dezi Freeman.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqx2el4knly2o",
+    "publishedAt": "2026-12-01T00:28:30.000Z"
+  },
+  {
+    "id": "97acab269697a126",
+    "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+    "summary": "Nidal Hasan has admitted to the 2009 attack, during which he fatally shot 13 unarmed soldiers and injured dozens of others.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo",
+    "publishedAt": "2026-12-01T00:21:48.000Z"
   },
   {
     "id": "8a8a58328a4d2791",
@@ -1258,95 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/russian-air-attacks-hit-ukrainian-energy-sites-6-138528429",
     "publishedAt": "2026-11-30T12:44:53.000Z"
-  },
-  {
-    "id": "bd6cacff0edc75da",
-    "title": "Vistry shares plunge as housebuilder seeks £500m cash injection",
-    "summary": "FTSE 250 firm, which is vital to Labour’s affordable homes programme, blames worsening market for bigger forecast loss.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/nov/30/vistry-shares-housebuilder-cash-injection-ftse-250-loss",
-    "publishedAt": "2026-11-30T12:33:17.000Z"
-  },
-  {
-    "id": "41b2b093a22d2e76",
-    "title": "Chancellor to write to households advising them to fix energy bill tariffs",
-    "summary": "Millions of people face jump in costs when price cap in Great Britain rises by 26% in January.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/money/2026/nov/30/chancellor-fix-energy-bills-price-cap-great-britain",
-    "publishedAt": "2026-11-30T12:31:18.000Z"
-  },
-  {
-    "id": "76724fbb2f0bfb75",
-    "title": "Rail line and roads closed by flooding as heavy rain sweeps in",
-    "summary": "The A83 at the Rest and Be Thankful and the rail line between Kilmarnock and Dumfries are among routes closed by rain.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o",
-    "publishedAt": "2026-11-30T12:27:15.000Z"
-  },
-  {
-    "id": "ccee2678bc0673e4",
-    "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
-    "summary": "Spain's current prime minister conceded shortly after polls closed and called Alberto Núñez Feijóo to congratulate him. And, Congress returns with less than two weeks to avoid a government shutdown.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
-    "publishedAt": "2026-11-30T12:20:11.000Z"
-  },
-  {
-    "id": "34aa2636e8c54e71",
-    "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
-    "summary": "Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo",
-    "publishedAt": "2026-11-30T12:15:33.000Z"
-  },
-  {
-    "id": "f7d8e6c07cc58c8c",
-    "title": "Russian tourist killed in South Africa hippo attack",
-    "summary": "The woman's husband witnessed the attack but he was unharmed, an official tells the BBC.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo",
-    "publishedAt": "2026-11-30T12:09:09.000Z"
-  },
-  {
-    "id": "874dfbffe6d12b36",
-    "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
-    "summary": "Former president, 81, faces charges of crimes against humanity at international criminal court in The Hague.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
-    "publishedAt": "2026-11-30T12:03:53.000Z"
-  },
-  {
-    "id": "0fb5ac0696c7ebfb",
-    "title": "‘Almost impossible to escape’: how Amazon won millions of customers – then ensnared them",
-    "summary": "‘Earth’s most customer-centric company’ faces allegations of price fixing and consumer rip-offs.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/ng-interactive/2026/nov/30/amazon-dark-patterns-price-fixing-lawsuits",
-    "publishedAt": "2026-11-30T12:00:53.000Z"
-  },
-  {
-    "id": "6f8ff4dbd5c235ce",
-    "title": "Burnham must change AI strategy to protect British people and jobs, says Kendall",
-    "summary": "Exclusive: Labour ex-technology secretary says government needs to invest more in UK start-ups and have AI minister in every department.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/nov/30/burnham-must-prioritise-ai-protect-british-people-jobs-liz-kendall",
-    "publishedAt": "2026-11-30T12:00:52.000Z"
-  },
-  {
-    "id": "df98515b065954e3",
-    "title": "How Israel’s rotating PM plan might work, as Netanyahu courts Eisenkot",
-    "summary": "With Israel’s rotation law repealed, any Netanyahu-Eisenkot deal faces legal traps and bitter distrust.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/30/how-israels-rotating-pm-plan-might-work-as-netanyahu-courts-eisenkot?traffic_source=rss",
-    "publishedAt": "2026-11-30T12:00:36.000Z"
   }
 ]
