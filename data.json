@@ -1,5 +1,50 @@
 [
   {
+    "id": "f973f85e588ca423",
+    "title": "House passes second Epstein files transparency bill",
+    "summary": "Legislation brought by Trump critic Thomas Massie comes as DoJ accused of failing to comply with last year’s law.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/01/house-epstein-files-transparency-act-ii",
+    "publishedAt": "2026-12-01T23:04:05.000Z"
+  },
+  {
+    "id": "1b3e341dc31a5b19",
+    "title": "US House votes to pass sweeping reforms of federal permitting rules",
+    "summary": "Legislation will narrow environmental and legal reviews to speed up big energy and infrastructure projects.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/01/house-baaja-energy-bill",
+    "publishedAt": "2026-12-01T23:01:40.000Z"
+  },
+  {
+    "id": "2870fc5a649cfa79",
+    "title": "Storm battering Los Angeles threatens tens of thousands of unhoused people",
+    "summary": "Advocates urge county to do more to protect the 49,000 people live in tents and encampments amid storm hazards.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/01/los-angeles-storm-california-unhoused",
+    "publishedAt": "2026-12-01T22:54:36.000Z"
+  },
+  {
+    "id": "726d7a103dda9703",
+    "title": "Delcy Rodríguez says Venezuela will issue pardons in December for protest participants",
+    "summary": "Venezuela’s acting President Delcy Rodr&iacute;guez plans to issue pardons in December for those involved in opposition-led protests.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/delcy-rodrguez-venezuela-issue-pardons-december-protest-participants-138580877",
+    "publishedAt": "2026-12-01T22:34:43.000Z"
+  },
+  {
+    "id": "5782d490ac34307a",
+    "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+    "summary": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o",
+    "publishedAt": "2026-12-01T22:32:29.000Z"
+  },
+  {
     "id": "7a11a9714cdf54bb",
     "title": "Newcastle vs Manchester United: Premier League – teams, prediction, lineups",
     "summary": "Manchester United take their precarious Premier League position to Newcastle, with relegation threat becoming a reality.",
@@ -459,6 +504,15 @@
     "publishedAt": "2026-12-01T16:46:54.000Z"
   },
   {
+    "id": "507d53730fecbbf2",
+    "title": "House leaders question Jensen Huang over affair with alleged Chinese spy",
+    "summary": "Revelations of romantic affair with Alice Huang raise concerns that China may have intercepted Nvidia chips.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+    "publishedAt": "2026-12-01T16:46:08.000Z"
+  },
+  {
     "id": "bf1b1a2fc2a50f04",
     "title": "New Ghana banknote to be changed after complaints it featured wrong sister",
     "summary": "The nephew of Theodosia Okoh, who designed Ghana's national flag, says the image on the new note was actually of his mother.",
@@ -700,6 +754,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/testing-ebola-vaccine-begins-congo-6000-people-died-138562980",
     "publishedAt": "2026-12-01T14:10:35.000Z"
+  },
+  {
+    "id": "19d471ec3035b2ef",
+    "title": "Why the end of Pedro Sánchez's tenure in Spain has thrilled Trump and Europe's far right",
+    "summary": "The electoral victory by Spain’s conservatives and far-right parties that ousted the progressive government of Pedro S&aacute;nchez sets the stage for a major shift in policy priorities for the European nation.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/end-pedro-snchezs-tenure-spain-thrilled-trump-europes-138554969",
+    "publishedAt": "2026-12-01T14:10:17.000Z"
   },
   {
     "id": "cfac134213c31946",
@@ -1080,6 +1143,15 @@
     "publishedAt": "2026-12-01T11:44:16.000Z"
   },
   {
+    "id": "2dd2bf09fa5d0c8c",
+    "title": "China and North Korea to 'strengthen cooperation' after state visit",
+    "summary": "The North Korean leader has received a lavish welcome in Beijing for his first state visit and met with Chinese President Xi Jinping as Pyongyang seeks to boost ties with its biggest trading partner.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-01/kim-jong-un-visits-china-for-first-state-visit/107449288",
+    "publishedAt": "2026-12-01T11:39:00.000Z"
+  },
+  {
     "id": "8b82b192b79578e7",
     "title": "Israeli extremists set fire to churches in West Bank, drawing outrage",
     "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
@@ -1276,77 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/politics/2026/dec/01/your-party-members-vote-rebrand-the-alternative",
     "publishedAt": "2026-12-01T10:50:59.000Z"
-  },
-  {
-    "id": "26f803181209cb99",
-    "title": "Thames Water's lenders submit last ditch rescue plan",
-    "summary": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o",
-    "publishedAt": "2026-12-01T10:46:08.000Z"
-  },
-  {
-    "id": "5796df6b335fc044",
-    "title": "Reserve Bank chief warns against ‘random’ spending cuts to fight ‘uncomfortably’ high inflation",
-    "summary": "Michele Bullock says prices have stayed higher for longer than expected and that unemployment ‘is going to have to rise’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/01/reserve-bank-chief-warns-against-random-spending-cuts-to-fight-uncomfortably-high-inflation",
-    "publishedAt": "2026-12-01T10:43:07.000Z"
-  },
-  {
-    "id": "f585d31836bacd67",
-    "title": "Struggling builder Crest Nicholson gets two more months to strike debt deal",
-    "summary": "Firm’s shares rise after it says it is in ‘constructive’ talks with banks including Barclays, HSBC, Lloyds and NatWest.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/01/crest-nicholson-debt-deal-shares-banking-covenants",
-    "publishedAt": "2026-12-01T10:39:02.000Z"
-  },
-  {
-    "id": "639ca606b8641677",
-    "title": "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
-    "summary": "The U.N. human rights office says it has turned up \"reasonable grounds to believe\" that Israel committed war crimes and crimes against humanity in its conduct of the war in Lebanon since March.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
-    "publishedAt": "2026-12-01T10:38:36.000Z"
-  },
-  {
-    "id": "16ebb55b2a7b0fde",
-    "title": "U2 say death of ex-manager Paul McGuinness is 'incalculable loss'",
-    "summary": "The 75-year-old, who managed the band for 35 years, died in London on Monday.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cjn50165p149o",
-    "publishedAt": "2026-12-01T10:31:00.000Z"
-  },
-  {
-    "id": "14a178486682bdc8",
-    "title": "Uzbekistan’s Sindarov leads Gukesh 4-2 in World Chess Championship",
-    "summary": "India's reigning chess champion, Gukesh Dommaraju, trails Javokhir Sindarov in the championship in Switzerland.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/1/uzbekistans-sindarov-leads-gukesh-4-2-in-world-chess-championship?traffic_source=rss",
-    "publishedAt": "2026-12-01T10:22:49.000Z"
-  },
-  {
-    "id": "8a8a58328a4d2791",
-    "title": "How Nvidia became a money-making machine worth trillions",
-    "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do",
-    "publishedAt": "2026-12-01T10:22:28.000Z"
-  },
-  {
-    "id": "3c2a8271856a38a8",
-    "title": "HIV infections rise in several countries as prevention funding falls",
-    "summary": "December 1 marks World AIDS Day, as nearly 41 million around the world still live with HIV.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/1/hiv-infections-rise-in-several-countries-as-prevention-funding-falls?traffic_source=rss",
-    "publishedAt": "2026-12-01T10:17:13.000Z"
   }
 ]
