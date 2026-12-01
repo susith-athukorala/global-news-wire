@@ -1,5 +1,68 @@
 [
   {
+    "id": "fe2606cddc5705b2",
+    "title": "Thames Water creditors put forward £10bn ‘final’ rescue offer",
+    "summary": "Creditors pledge to write off £6.4bn, about 40% of their debt, as well as offering government ‘golden share’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/01/thames-water-creditors-final-rescue-offer",
+    "publishedAt": "2026-12-01T08:10:02.000Z"
+  },
+  {
+    "id": "219cb23e39e9e288",
+    "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+    "summary": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo",
+    "publishedAt": "2026-12-01T07:59:30.000Z"
+  },
+  {
+    "id": "1e1427905b3a0a50",
+    "title": "Israel’s Eisenkot speaks with Trump amid push to form government",
+    "summary": "The former military chief discusses Iran in first known conversation with the US president.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-speaks-with-trump-amid-push-to-form-government?traffic_source=rss",
+    "publishedAt": "2026-12-01T07:49:53.000Z"
+  },
+  {
+    "id": "244c8b3aacb2da9b",
+    "title": "UK annual house price growth flatlines in weakest performance in nearly three years",
+    "summary": "Prices down 0.2% month on month in November amid higher living costs and mortgage rates, says Nationwide.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/money/2026/dec/01/uk-house-price-growth-mortgage-rates-nationwide",
+    "publishedAt": "2026-12-01T07:47:40.000Z"
+  },
+  {
+    "id": "c25cb4c3576278d7",
+    "title": "UN report shows global human development progress has been derailed",
+    "summary": "The UN says development progress is fragile and uneven, as countries struggle to recover from compounding crises.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/1/un-report-shows-global-human-development-progress-has-been-derailed?traffic_source=rss",
+    "publishedAt": "2026-12-01T07:38:13.000Z"
+  },
+  {
+    "id": "75e719a3ec1a658a",
+    "title": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
+    "summary": "The move comes days after a controversy in India over Netflix's first Pakistani original series Jo Bachay Hain Sang Samait Lo.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo",
+    "publishedAt": "2026-12-01T07:33:52.000Z"
+  },
+  {
+    "id": "4aa57ebac5784f11",
+    "title": "India’s annual pollution season is a public health crisis. Will it ever be tackled?",
+    "summary": "An acrid haze has enveloped Delhi and for those who can afford it, there are ways to mitigate its effects. But this is an emergency that authorities have repeatedly failed to address.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/nov/30/india-annual-pollution-season-public-health-crisis-delhi",
+    "publishedAt": "2026-12-01T07:30:16.000Z"
+  },
+  {
     "id": "26f803181209cb99",
     "title": "Thames Water's lenders submit last ditch rescue plan",
     "summary": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
@@ -1062,6 +1125,15 @@
     "publishedAt": "2026-11-30T18:05:53.000Z"
   },
   {
+    "id": "ed42b2141f1ffe34",
+    "title": "Discontent being driven by a stark decline in living standards",
+    "summary": "Citizens the world over are angry about a decline in living standards and are being told improved productivity is the answer. But it's far more complicated than that.",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-01/productivity-problem-about-much-more-than-red-tape/107443524",
+    "publishedAt": "2026-11-30T18:00:00.000Z"
+  },
+  {
     "id": "49475576def630b6",
     "title": "Residents claim victory as ‘monster’ UK warehouse is blocked from expanding",
     "summary": "Whistl faces restrictions on Greater Manchester hub after campaigners said noise was causing ‘catastrophic’ impact.",
@@ -1276,77 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o",
     "publishedAt": "2026-11-30T16:09:37.000Z"
-  },
-  {
-    "id": "8cd8a13a9c62824f",
-    "title": "GCSE exam time to be cut by three hours in England under curriculum overhaul",
-    "summary": "Education secretary wants greater emphasis on practical skills and less reliance on written, theory-based tests.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/education/2026/nov/30/gcse-exam-time-cut-england-curriculum-education",
-    "publishedAt": "2026-11-30T16:04:38.000Z"
-  },
-  {
-    "id": "f94439f37e11003b",
-    "title": "Ulf Kristersson reelected as Sweden’s PM after Centre party switches support",
-    "summary": "Right-leaning minority government formed as coalition talks among left bloc that won narrow majority collapse.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/nov/30/ulf-kristersson-reelected-sweden-pm-centre-party-switches-support",
-    "publishedAt": "2026-11-30T16:04:22.000Z"
-  },
-  {
-    "id": "404b551d9b948c9a",
-    "title": "Some Scots in higher council tax bands to get £100 energy payment",
-    "summary": "The support is to be passed on to lower-income households in council tax bands E to H, John Swinney says.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o",
-    "publishedAt": "2026-11-30T16:04:08.000Z"
-  },
-  {
-    "id": "a199d260ecf2f9e1",
-    "title": "US judge delivers blow to Tate brothers’ push for release from jail",
-    "summary": "Judge supports earlier finding that brothers were flight risks as they are held pending extradition to UK on rape charges.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/news/2026/nov/30/us-judge-andrew-tristan-tate",
-    "publishedAt": "2026-11-30T16:00:02.000Z"
-  },
-  {
-    "id": "3cf61a46e44722d2",
-    "title": "ICE agent dragged man from California grocery store like ‘a dog’, witness says",
-    "summary": "Witnesses say ICE agent sprayed them with a chemical substance as they tried to stop arrest of a grocery store worker.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/nov/30/ice-dragged-man-california",
-    "publishedAt": "2026-11-30T15:54:36.000Z"
-  },
-  {
-    "id": "b55aab973ae8f77c",
-    "title": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
-    "summary": "In a televised speech, Prabowo claims police Gen. Listyo Sigit Prabowo and others sought to protect corrupt interests and prevent his administration from taking office.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot",
-    "publishedAt": "2026-11-30T15:52:50.000Z"
-  },
-  {
-    "id": "8a6247c348b036e3",
-    "title": "Margaret Thatcher's belongings, including Berlin Wall fragment, to be sold at auction",
-    "summary": "Personal items belonging to Margaret Thatcher, including a fragment of the Berlin Wall, will be sold at auction next month.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/margaret-thatchers-belongings-including-fragment-berlin-wall-sold-138534349",
-    "publishedAt": "2026-11-30T15:51:16.000Z"
-  },
-  {
-    "id": "9716db62f0b9564c",
-    "title": "Paolo Bulgari obituary",
-    "summary": "Jeweller and chairman of the family firm patronised by Hollywood stars such as Elizabeth Taylor.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/fashion/2026/nov/30/paolo-bulgari-obituary",
-    "publishedAt": "2026-11-30T15:47:58.000Z"
   }
 ]
