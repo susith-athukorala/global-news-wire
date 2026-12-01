@@ -1,5 +1,167 @@
 [
   {
+    "id": "7471d87a51ff3621",
+    "title": "Senate Dems to pick majority leader. And, SCOTUS to weigh gun law case",
+    "summary": "Sen. Chuck Schumer has more public support than Sen. Chris Van Hollen ahead of today's secret ballot vote. And, SCOTUS weighs a case on states' rights regarding decisions on semi-automatic weapons.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control",
+    "publishedAt": "2026-12-01T12:12:59.000Z"
+  },
+  {
+    "id": "572e078e3f99d014",
+    "title": "UK charity that donated to illegal Israeli settlement shuts after Guardian report",
+    "summary": "Friends of Yeshivat Shavei Hevron had sent nearly £200,000 to Israeli school in Palestinian city of Hebron in West Bank.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/01/uk-charity-shuts-friends-of-yeshivat-shavei-hevron-illegal-israeli-settlement-school",
+    "publishedAt": "2026-12-01T12:07:01.000Z"
+  },
+  {
+    "id": "2d7e0b11f430cf8f",
+    "title": "25-year-old man dies after Philadelphia Marathon from same condition that killed NYC runner",
+    "summary": "A 25-year-old man died after collapsing at the end of this year’s Philadelphia Marathon, his family confirmed.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/sport/2026/dec/01/runner-dies-philadelphia-marathon-anthony-ellis-rhabdomyolysis",
+    "publishedAt": "2026-12-01T12:00:57.000Z"
+  },
+  {
+    "id": "0f7e19948fe5841e",
+    "title": "Quebec lawmakers to forgo oath of allegiance to King Charles",
+    "summary": "Court of appeal rules oath to remain optional for provincial legislature until constitutional tussle is resolved.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/01/quebec-lawmakers-to-forgo-oath-of-allegiance-to-king-charles",
+    "publishedAt": "2026-12-01T12:00:53.000Z"
+  },
+  {
+    "id": "aaa9b9f4a918e09b",
+    "title": "Anthropic delays AI development for six weeks after encryption breakthrough | First Thing",
+    "summary": "Company says it has developed algorithm that can crack encryption designed to be secure against future quantum computers. Plus a first look at Ryan Gosling in the Star Wars universe.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/01/first-thing-anthropic-delays-ai-development-for-six-weeks-after-encryption-breakthrough",
+    "publishedAt": "2026-12-01T11:54:33.000Z"
+  },
+  {
+    "id": "8d7425d9f802ba0f",
+    "title": "Channel 4 News boss says it considered ‘harm to victims’ with Huw Edwards documentary",
+    "summary": "Louisa Compton appears to concede survivors were not directly consulted but denies broadcaster has pitched itself against them.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/media/2026/dec/01/channel-4-news-boss-considered-harm-victims-huw-edwards-documentary",
+    "publishedAt": "2026-12-01T11:54:31.000Z"
+  },
+  {
+    "id": "f1ba9a5d9413861b",
+    "title": "‘Slopaganda’ wins Oxford word of the year amid rising fears of AI influence",
+    "summary": "Oxford language experts say the word's usage increased by 1,300 percent in relative frequency compared with last year.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/1/slopaganda-wins-oxford-word-of-the-year-amid-rising-fears-of-ai-influence?traffic_source=rss",
+    "publishedAt": "2026-12-01T11:53:47.000Z"
+  },
+  {
+    "id": "d7368f31d112ddad",
+    "title": "India and Pakistan have a new battlefield: Netflix",
+    "summary": "Netflix faces pressure from both governments as a Pakistani series becomes the latest flashpoint between the neighbours.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/features/2026/12/1/india-and-pakistan-have-a-new-battlefield-netflix?traffic_source=rss",
+    "publishedAt": "2026-12-01T11:44:16.000Z"
+  },
+  {
+    "id": "8b82b192b79578e7",
+    "title": "Israeli extremists set fire to churches in West Bank, drawing outrage",
+    "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmn907005893o",
+    "publishedAt": "2026-12-01T11:36:02.000Z"
+  },
+  {
+    "id": "7b44ac24ac387e5c",
+    "title": "UN group accuses Israel of crimes against humanity in Lebanon",
+    "summary": "Human rights body cites forcible transfer and intentional killing of civilians, as it also accuses Hezbollah of war crimes.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights",
+    "publishedAt": "2026-12-01T11:33:37.000Z"
+  },
+  {
+    "id": "10a840d642e2f26c",
+    "title": "Thousands flee to Burundi as Kabila-led rebels advance in DR Congo",
+    "summary": "This is the most significant advance since former President Joseph Kabila was named leader of the new rebel alliance.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cwm2j720yjeko",
+    "publishedAt": "2026-12-01T11:29:49.000Z"
+  },
+  {
+    "id": "a4e8c43d32160f20",
+    "title": "Who is Bassam al-Hassan, the Syrian general arrested in Lebanon?",
+    "summary": "Former adviser to Bashar al-Assad wanted by France over alleged role in chemical weapons attacks in Syria in 2013.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/1/who-is-bassam-al-hassan-the-syrian-general-arrested-in-lebanon?traffic_source=rss",
+    "publishedAt": "2026-12-01T11:28:32.000Z"
+  },
+  {
+    "id": "8ca4e941343ca0bf",
+    "title": "Duterte defense tells International Criminal Court drug war killings aren't crimes against humanity",
+    "summary": "Defense lawyers for former Philippine President Rodrigo Duterte argue that killings linked to his anti-drug crackdowns aren't crimes against humanity and shouldn't be prosecuted at the International Criminal Court.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/duterte-defense-tells-international-criminal-court-drug-war-138558126",
+    "publishedAt": "2026-12-01T11:23:52.000Z"
+  },
+  {
+    "id": "131fbe938555ade1",
+    "title": "Russian aerial attack on Kyiv and other areas of Ukraine kills 5, wounds more than 20 others",
+    "summary": "Russia has launched a drone and missile attack on Kyiv and other Ukrainian cities, killing five people and wounding more than 20 others.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/russia-fires-drones-ukraine-zelenskyy-warns-ballistic-missile-138557086",
+    "publishedAt": "2026-12-01T11:22:25.000Z"
+  },
+  {
+    "id": "2b8cbd1c7a45e5f4",
+    "title": "Why is North Korea’s Kim Jong Un visiting China now?",
+    "summary": "Analysts see the visit as an opportunity for North Korea to renew diplomacy with the US through China's help.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now?traffic_source=rss",
+    "publishedAt": "2026-12-01T11:17:08.000Z"
+  },
+  {
+    "id": "2caa7bca76c626ff",
+    "title": "French mother sentenced to 16 years for role as IS propagandist",
+    "summary": "Émilie König admitted joining the armed group in Syria and her role in radicalising others at a trial in Paris.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cj04wgw4z6zno",
+    "publishedAt": "2026-12-01T11:16:35.000Z"
+  },
+  {
+    "id": "47cb2f379a9534ad",
+    "title": "Wildfires pose high risk to a third of England’s critical infrastructure, research shows",
+    "summary": "Exclusive: Charity calls for nature-based solutions to protect roads, railways, power stations and homes.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/01/wildfires-high-risk-third-england-critical-infrastructure-research",
+    "publishedAt": "2026-12-01T11:16:03.000Z"
+  },
+  {
+    "id": "549e9c68d7512725",
+    "title": "Russian daytime attacks kill four people in Ukraine’s capital, Kyiv",
+    "summary": "Strikes occur after President Zelenskyy put cities on high alert, ordered closure of roads and bridges.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv?traffic_source=rss",
+    "publishedAt": "2026-12-01T11:15:45.000Z"
+  },
+  {
     "id": "358925340c5e2507",
     "title": "Christine Lagarde set to be named as chair of Davos organiser WEF",
     "summary": "World Economic Forum board likely to back appointment of outgoing European Central Bank president, says report.",
@@ -142,6 +304,15 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
     "publishedAt": "2026-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "45631be47e8ef4c9",
+    "title": "What to know about North Korean leader's latest visit to China",
+    "summary": "North Korean leader Kim Jong Un is visiting China for the second time in a month, seeking greater economic support from his ally.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/north-korean-leaders-latest-visit-china-138552954",
+    "publishedAt": "2026-12-01T09:56:46.000Z"
   },
   {
     "id": "19d471ec3035b2ef",
@@ -1177,176 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/australia-news/2026/dec/01/woman-dead-sydney-wedding-cake-rock-two-children-deceased-riverwood-ntwnfb",
     "publishedAt": "2026-11-30T19:46:17.000Z"
-  },
-  {
-    "id": "bcd6fed14d02a468",
-    "title": "Italian court fines Netflix over movie joke about Michelangelo’s David’s penis",
-    "summary": "Court orders streamer to pay over €400,000 for comment in Michael Bay thriller 6 Underground, starring Ryan Reynolds.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/nov/30/netflix-italian-court-michelangelo-joke",
-    "publishedAt": "2026-11-30T19:45:38.000Z"
-  },
-  {
-    "id": "dee0d1bce5823375",
-    "title": "Burnham calls for global action on AI to avoid ‘significant harm’",
-    "summary": "PM says UK’s G20 presidency should be ‘a line in the sand’, as Anthropic delays its next model for security checks.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm",
-    "publishedAt": "2026-11-30T19:44:56.000Z"
-  },
-  {
-    "id": "23e4105ca05509c4",
-    "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
-    "summary": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo",
-    "publishedAt": "2026-11-30T19:37:09.000Z"
-  },
-  {
-    "id": "86511f5e35d29f58",
-    "title": "Burnham warns AI at 'tipping point' as he calls for global guardrails",
-    "summary": "The UK prime minister tells parliament that AI's capabilities \"could advance faster than the ability to oversee and control them\", with \"potentially significant consequences for harm\".",
-    "category": "Economy",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-01/uk-pm-andy-burnham-warns-ai-at-tipping-point/107445066",
-    "publishedAt": "2026-11-30T19:36:29.000Z"
-  },
-  {
-    "id": "bad149ab669c1707",
-    "title": "Los Angeles residents receive evacuation warnings ahead of US winter storm",
-    "summary": "Authorities warn residents to take precautions as heavy rain brings potentially dangerous flash flooding to region.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/30/los-angeles-residents-receive-evacuation-warnings-ahead-of-us-winter-storm?traffic_source=rss",
-    "publishedAt": "2026-11-30T19:27:23.000Z"
-  },
-  {
-    "id": "d8bee2f107db5d1e",
-    "title": "What Spain's election means for Europe",
-    "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o",
-    "publishedAt": "2026-11-30T19:23:04.000Z"
-  },
-  {
-    "id": "7b697704d81b8c4a",
-    "title": "House Democrats plan to ban US officials from prediction market betting",
-    "summary": "Proposed legislation comes after multiple cases of political candidates or federal staffers placing bets on platforms like Kalshi and Polymarket.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/nov/30/democrats-propose-prediction-market-ban-on-officials",
-    "publishedAt": "2026-11-30T19:21:58.000Z"
-  },
-  {
-    "id": "4516044c9bbc326d",
-    "title": "What is Anthropic’s encryption breakthrough and how will it affect data security?",
-    "summary": "Claude maker appears to have developed algorithm that can break a widely used standard for post-quantum cryptography.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer",
-    "publishedAt": "2026-11-30T19:13:30.000Z"
-  },
-  {
-    "id": "cb8854a882f22c7a",
-    "title": "Welcome to the liaison committee, home to Andy Burnham’s cosy AI apocalypse | John Crace",
-    "summary": "In a remarkably polite committee hearing, the prime minister insisted he didn’t want to alarm anyone, having done just that.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-liaison-committee-ai-apocalypse",
-    "publishedAt": "2026-11-30T19:12:22.000Z"
-  },
-  {
-    "id": "0a158ff569d1adf1",
-    "title": "Naga ancestors laid to rest in India after their return from a British museum",
-    "summary": "The remains of 39 Naga people have been buried in northeast India, closing a chapter in a colonial history.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/naga-ancestors-laid-rest-india-after-return-british-138538972",
-    "publishedAt": "2026-11-30T19:02:58.000Z"
-  },
-  {
-    "id": "8f29d9639a483c3b",
-    "title": "The 250 very best Cyber Monday deals and sales – vetted by Guardian US",
-    "summary": "You’ll find countless deals on Cyber Monday, but our editors have narrowed the list down to the very few actually worth your time.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals",
-    "publishedAt": "2026-11-30T18:51:27.000Z"
-  },
-  {
-    "id": "92ed2c6b0c169ffa",
-    "title": "‘New settings, new stakes’: Ryan Gosling stars in first trailer for Star Wars: Starfighter",
-    "summary": "Latest expansion in George Lucas’s franchise sees Gosling as a rogue pilot alongside Amy Adams and Matt Smith.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/film/2026/nov/30/star-wars-starfighter-ryan-gosling",
-    "publishedAt": "2026-11-30T18:43:33.000Z"
-  },
-  {
-    "id": "a5d1c6f9075fa1e0",
-    "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
-    "summary": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo",
-    "publishedAt": "2026-11-30T18:41:40.000Z"
-  },
-  {
-    "id": "941a60e1577d4433",
-    "title": "Flights resume at Edinburgh Airport after 'scary' EasyJet plane incident",
-    "summary": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o",
-    "publishedAt": "2026-11-30T18:40:42.000Z"
-  },
-  {
-    "id": "8ccbf7d917397cd6",
-    "title": "Anthropic to announce it has cracked encryption designed to protect against quantum computers",
-    "summary": "News comes as maker of Claude chatbot says it is delaying next model by at least six weeks to reduce safety threat.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
-    "publishedAt": "2026-11-30T18:30:45.000Z"
-  },
-  {
-    "id": "cd20606d721dd586",
-    "title": "Bolivia deploys army nationwide amid strike over diesel price hike",
-    "summary": "Bolivia's ⁠transport unions announce that the strike will be indefinite and ⁠nationwide.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike?traffic_source=rss",
-    "publishedAt": "2026-11-30T18:30:37.000Z"
-  },
-  {
-    "id": "76fc2d5f56fa0116",
-    "title": "Vistry’s muddle-through strategy hits a wall. A summer fundraising would have been safer | Nils Pratley",
-    "summary": "The roof has fallen in at the beleaguered housebuilder, whose share price is down 75% in a day. The board was guilty of over-optimism.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/nov/30/vistry-muddle-through-strategy-hits-wall",
-    "publishedAt": "2026-11-30T18:24:27.000Z"
-  },
-  {
-    "id": "8863031d4d4b749a",
-    "title": "DWP cyber attack likely carried out using AI, says Burnham",
-    "summary": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o",
-    "publishedAt": "2026-11-30T18:23:03.000Z"
-  },
-  {
-    "id": "d82cf6af9f924b96",
-    "title": "Man who stole Meta glasses accidentally recorded himself with them, Canadian police say",
-    "summary": "Police say they got a ‘clear view’ of a man who allegedly stole smart glasses after he recorded a video of his face.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/nov/30/meta-smart-glasses-theft-canada",
-    "publishedAt": "2026-11-30T18:21:19.000Z"
   }
 ]
