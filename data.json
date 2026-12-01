@@ -1,5 +1,32 @@
 [
   {
+    "id": "f0a4da2c5875466f",
+    "title": "Lawmakers in Chile vote down impeachment bid against justice minister",
+    "summary": "Minister Fernando Rabat has been accused of violating a 2022 law that bars sentence reductions for child sexual abuse.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/1/lawmakers-in-chile-vote-down-impeachment-bid-against-justice-minister?traffic_source=rss",
+    "publishedAt": "2026-12-01T00:48:30.000Z"
+  },
+  {
+    "id": "b462f57284cc9292",
+    "title": "How remote surgery could transform access to healthcare in Nigeria",
+    "summary": "Nigeria’s telerobotic surgery opens new possibilities for expanding access to specialist healthcare across West Africa.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/1/how-remote-surgery-could-transform-access-to-healthcare-in-nigeria?traffic_source=rss",
+    "publishedAt": "2026-12-01T00:43:23.000Z"
+  },
+  {
+    "id": "8dccaf9a4bf2ea92",
+    "title": "Far-right leaders across Europe cheer results of election in Spain and look ahead to 2027 elections",
+    "summary": "Far-right leaders across Europe are rejoicing over the results of Spain’s nationwide election.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/leaders-europe-cheer-results-election-spain-ahead-2027-138542654",
+    "publishedAt": "2026-12-01T00:39:48.000Z"
+  },
+  {
     "id": "8a8a58328a4d2791",
     "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
     "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
@@ -25,6 +52,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/money/2026/dec/01/touting-legislation-ticket-resale-websites-fines",
     "publishedAt": "2026-12-01T00:01:07.000Z"
+  },
+  {
+    "id": "7795569e2cdb8ab2",
+    "title": "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan",
+    "summary": "Hasan plans to file a habeas corpus petition, citing 'unlawful command influence' in the approval of his execution.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan?traffic_source=rss",
+    "publishedAt": "2026-11-30T23:59:43.000Z"
   },
   {
     "id": "35f016b144a02c3a",
@@ -1312,41 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/11/30/how-israels-rotating-pm-plan-might-work-as-netanyahu-courts-eisenkot?traffic_source=rss",
     "publishedAt": "2026-11-30T12:00:36.000Z"
-  },
-  {
-    "id": "9f8d8439e5fd7a7d",
-    "title": "Trump to Gaza: How will Spain’s right-wing win change its foreign policy?",
-    "summary": "Analysts expect Spain's new government to dance to a different foreign policy tune.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/30/trump-to-gaza-how-will-spains-right-wing-win-change-its-foreign-policy?traffic_source=rss",
-    "publishedAt": "2026-11-30T11:38:39.000Z"
-  },
-  {
-    "id": "45af271bfefc757c",
-    "title": "Why Senegal's president is threatening to dissolve parliament",
-    "summary": "Senegal's proposed $2.2bn IMF loan remains pending amid disputes over its budget and debt plans.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo",
-    "publishedAt": "2026-11-30T11:35:34.000Z"
-  },
-  {
-    "id": "f8fb2cf914614f04",
-    "title": "Duterte's on trial for 'fraction' of his 'overall criminality', court hears",
-    "summary": "Old wounds have resurfaced for residents in Davao City as the trial of former Philippines president Rodrigo Duterte for alleged crimes against humanity begins.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-11-30/rodrigo-duterte-icc-trial-begins/107444604",
-    "publishedAt": "2026-11-30T11:33:58.000Z"
-  },
-  {
-    "id": "4c4bbd3e3bbe8e29",
-    "title": "Democrats prepare to question Nvidia CEO over China chip affair | First Thing",
-    "summary": "Jensen Huang is due to appear twice at the Capitol this week, with questions about his relationship with a suspected Chinese spy on the agenda. Plus, why even religious sites are not immune from a wave of thefts in Japan.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/nov/30/first-thing-democrats-prepare-to-question-nvidia-ceo-over-china-chip-affair",
-    "publishedAt": "2026-11-30T11:29:21.000Z"
   }
 ]
