@@ -1,5 +1,95 @@
 [
   {
+    "id": "cab62582af0f8c74",
+    "title": "US supreme court to weigh semiautomatic weapon bans before pivotal gun rights decision",
+    "summary": "The dispute is one of the most prominent gun rights cases before the high court since it expanded protections in 2022.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/02/gun-rights-supreme-court-semiautomatic",
+    "publishedAt": "2026-12-02T11:00:29.000Z"
+  },
+  {
+    "id": "265aadef04eab83f",
+    "title": "Abdul El-Sayed takes his gun violence prevention agenda to Washington",
+    "summary": "Michigan’s new senator, a doctor and epidemiologist, sees gun violence as a public health issue. But competing demands could make it hard to move his ideas into policy.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/02/abdul-el-sayed-gun-violence-prevention-agenda-washington",
+    "publishedAt": "2026-12-02T11:00:28.000Z"
+  },
+  {
+    "id": "96b03e1790027d81",
+    "title": "Barcelona vs Atletico: La Liga — preview, team news, predictions",
+    "summary": "The two sides lead La Liga standings and meet for a record seventh time this year.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/2/barca-v-atletico-preview?traffic_source=rss",
+    "publishedAt": "2026-12-02T10:57:01.000Z"
+  },
+  {
+    "id": "05a6a3e2a258befe",
+    "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
+    "summary": "Ed Miliband says Britain's support for Ukraine is \"unshakeable\" as he arrived to a meeting of Nato foreign secretaries.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o",
+    "publishedAt": "2026-12-02T10:48:04.000Z"
+  },
+  {
+    "id": "eb6ec45434b91989",
+    "title": "Germany rejects call for Nato to shoot down Russian missiles over Ukraine",
+    "summary": "Berlin’s rejection of Polish idea comes as Nato members meet in Brussels amid rapidly escalating air war between Moscow and Kyiv.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
+    "publishedAt": "2026-12-02T10:40:46.000Z"
+  },
+  {
+    "id": "8c6081c5f480bc05",
+    "title": "US Supreme Court to hear cases against assault weapon bans: What we know",
+    "summary": "Judges will decide whether bans on semiautomatic rifles violate the Second Amendment.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/2/us-supreme-court-to-hear-cases-against-assault-weapon-bans-what-we-know?traffic_source=rss",
+    "publishedAt": "2026-12-02T10:38:46.000Z"
+  },
+  {
+    "id": "20a1408649ab1181",
+    "title": "Nvidia’s Huang denies sharing secrets: Key takeaways from Congress hearing",
+    "summary": "Jensen Huang denies allegations of knowingly leaking Nvidia secrets amid US-China tensions over chip technology access.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/2/nvidias-huang-denies-sharing-secrets-key-takeaways-from-congress-hearing?traffic_source=rss",
+    "publishedAt": "2026-12-02T10:36:24.000Z"
+  },
+  {
+    "id": "419aec6fd7dd1efc",
+    "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+    "summary": "China and North Korea lauded their deepening cooperation Wednesday on the second day of North Korean leader Kim Jong Un 's first state visit to China, as Beijing and Pyongyang draw closer.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
+    "publishedAt": "2026-12-02T10:22:26.000Z"
+  },
+  {
+    "id": "362f723583b828b6",
+    "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+    "summary": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo",
+    "publishedAt": "2026-12-02T10:18:44.000Z"
+  },
+  {
+    "id": "88a0bb8d3aa5921d",
+    "title": "How community supermarkets are a vital 'stop gap'",
+    "summary": "The county could get more community supermarkets to help people navigate the cost of living.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqwy4vlzp7jgo",
+    "publishedAt": "2026-12-02T10:17:35.000Z"
+  },
+  {
     "id": "1df9a6ce8a111c71",
     "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
     "summary": "Hundreds of migrants have been deported from the US to third-party African countries they have no ties to.",
@@ -7,6 +97,24 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cme8766k31l5o",
     "publishedAt": "2026-12-02T10:12:34.000Z"
+  },
+  {
+    "id": "c98a5199a07d0750",
+    "title": "Winter storm exposes Gaza’s fragile shelters, risks meningitis outbreak",
+    "summary": "Displaced Palestinians face harsh winter with torn tarpaulins as at least 20,000 tents are flooded.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak?traffic_source=rss",
+    "publishedAt": "2026-12-02T10:10:35.000Z"
+  },
+  {
+    "id": "0c498cfed132bf45",
+    "title": "Greek students solve housing problems by becoming ‘refugees’",
+    "summary": "A century-old refugee housing estate is coming back to life as Greek property rentals soar out of reach of students.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/2/greece-housing-challenges-students?traffic_source=rss",
+    "publishedAt": "2026-12-02T10:02:28.000Z"
   },
   {
     "id": "cbc9a2262288f2e2",
@@ -520,6 +628,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do",
     "publishedAt": "2026-12-02T04:17:13.000Z"
+  },
+  {
+    "id": "507d53730fecbbf2",
+    "title": "Top Republican accuses Jensen Huang of ‘wilful blindness’ after Nvidia CEO appears before House members",
+    "summary": "Revelations of romantic affair with Alice Huang raise concerns that China may have intercepted Nvidia chips.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+    "publishedAt": "2026-12-02T04:13:24.000Z"
   },
   {
     "id": "29efdf179c47c406",
@@ -1231,122 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/indias-lower-house-passes-landmark-legislation-expand-parliament-138562660",
     "publishedAt": "2026-12-01T18:28:16.000Z"
-  },
-  {
-    "id": "a2ea456bca0adf52",
-    "title": "Protests erupt as Lebanon refers Hezbollah case to Judicial Council",
-    "summary": "Protesters set tyres on fire and block roads in Beirut in response to the referral over the smuggling of explosives.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/1/protests-erupt-as-lebanon-refers-hezbollah-case-to-judicial-council?traffic_source=rss",
-    "publishedAt": "2026-12-01T18:20:59.000Z"
-  },
-  {
-    "id": "a337c2ea5f261217",
-    "title": "It’s time for Burnham to choose his poison at Thames Water | Nils Pratley",
-    "summary": "After 18 agonising months, the firm’s creditors have made a £10bn offer – now the PM must decide how to respond.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/01/time-for-burnham-to-choose-thames-water",
-    "publishedAt": "2026-12-01T18:15:51.000Z"
-  },
-  {
-    "id": "81ae6d83af8d7de6",
-    "title": "FAA chief tells US lawmakers ground stop caused by bad installation",
-    "summary": "Aviation agency's head says funding is needed for upgrades that are 'an urgent national security priority'.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/1/faa-chief-tells-us-lawmakers-ground-stop-caused-by-bad-installation?traffic_source=rss",
-    "publishedAt": "2026-12-01T18:12:01.000Z"
-  },
-  {
-    "id": "f56cb015b32ed422",
-    "title": "Israeli attacks kill four in Gaza as UK urges entry of more aid",
-    "summary": "UK foreign secretary urges Israel to lift aid restrictions, citing 'avoidable' humanitarian crisis in Gaza.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/1/israeli-attacks-kill-five-in-gaza-as-uk-urges-entry-of-more-aid?traffic_source=rss",
-    "publishedAt": "2026-12-01T18:07:44.000Z"
-  },
-  {
-    "id": "02e8d8dcb2d3cf3d",
-    "title": "OpenAI frontier model cracks UK’s most sophisticated cyber-test in five hours",
-    "summary": "Expert taken aback by speed at which challenge, which took humans five months to compile, was overcome.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
-    "publishedAt": "2026-12-01T18:07:21.000Z"
-  },
-  {
-    "id": "c6ed421ab1d469e2",
-    "title": "New children's hospital now £130m over budget, says whistleblower",
-    "summary": "The new Children's Hospital in Belfast is now up to £130m over budget and its opening date is set to be further delayed.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw62pl773346o",
-    "publishedAt": "2026-12-01T18:02:08.000Z"
-  },
-  {
-    "id": "9badf2468f30ffde",
-    "title": "Suspect in DC Thanksgiving crime spree IDs himself as Grand Theft Auto VI protagonist",
-    "summary": "Carjacking and burglary allegations follow police warnings against imitating the game’s criminal mayhem.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/01/grand-theft-auto-dc-carjacking-thanksgiving",
-    "publishedAt": "2026-12-01T17:59:08.000Z"
-  },
-  {
-    "id": "687950a0145d25b5",
-    "title": "Iran prepares for regional economic summit as it defies US siege",
-    "summary": "Tehran's top diplomat says holding summit despite pressure shows neighbours consider Iran to be a major partner.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/1/iran-prepares-for-regional-economic-summit-as-it-defies-us-siege?traffic_source=rss",
-    "publishedAt": "2026-12-01T17:54:55.000Z"
-  },
-  {
-    "id": "6e937196dd445d05",
-    "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-    "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o",
-    "publishedAt": "2026-12-01T17:47:29.000Z"
-  },
-  {
-    "id": "2f2d968f7c0530b9",
-    "title": "‘It puts us back in the game’: meat exporter says EU reset to save firm £1.3m a year",
-    "summary": "Toby Ovens of Broughton Transport tells MPs new deal to cut paperwork from five hours to two minutes.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/01/it-puts-us-back-in-the-game-meat-exporter-says-eu-reset-to-save-firm-13m-a-year",
-    "publishedAt": "2026-12-01T17:47:03.000Z"
-  },
-  {
-    "id": "c1fe9b706e2df89b",
-    "title": "UNESCO adds Black Christ pilgrimage and Maya cooking traditions to cultural heritage list",
-    "summary": "UNESCO has added the pilgrimage honoring the Black Christ of Esquipulas and Guatemala’s Maya sauces, known as recados, to its list of intangible cultural heritage.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/unesco-adds-black-christ-pilgrimage-maya-cooking-traditions-138571569",
-    "publishedAt": "2026-12-01T17:45:56.000Z"
-  },
-  {
-    "id": "5c255e4ee6dc4475",
-    "title": "Michael Caine, British star of The Italian Job and Batman trilogy, dies aged 93",
-    "summary": "Two-time Oscar winner Sir Michael Caine, who starred in The Batman trilogy, Get Carter and The Italian Job, died \"peacefully\" at home on Tuesday morning, his family says.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-02/michael-caine-actor-of-italian-job-and-batman-fame-dies/106879550",
-    "publishedAt": "2026-12-01T17:27:21.000Z"
-  },
-  {
-    "id": "0b375ea56ffc820c",
-    "title": "Michael Caine, Oscar-winning British actor, dies aged 93",
-    "summary": "The acting legend, with a distinct Cockney accent, was famous for his roles in Alfie and The Italian Job.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/1/british-actor-michael-caine-dies-at-age-93?traffic_source=rss",
-    "publishedAt": "2026-12-01T17:23:23.000Z"
   }
 ]
