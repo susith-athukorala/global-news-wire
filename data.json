@@ -1,5 +1,23 @@
 [
   {
+    "id": "233f599bbaaf38f9",
+    "title": "Thailand court acquits Thaksin Shinawatra of royal defamation charge",
+    "summary": "Courts find insufficient evidence to prove former leader's 2015 comments violated the country's lese-majeste laws.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/2/thailand-court-acquits-thaksin-shinawatra-of-royal-defamation-charge?traffic_source=rss",
+    "publishedAt": "2026-12-02T07:38:19.000Z"
+  },
+  {
+    "id": "8235855a9b32cb61",
+    "title": "From the ruins of Bara and al-Obeid, Sudan’s shifting front lines",
+    "summary": "Residents return to a market town scarred by months of fighting in Sudan's war.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/2/from-the-ruins-of-bara-sudans-shifting-front?traffic_source=rss",
+    "publishedAt": "2026-12-02T07:26:46.000Z"
+  },
+  {
     "id": "5733b408f9d63a13",
     "title": "Public advised to get vaccinated after flu and Covid surge",
     "summary": "Latest figures show a sharp increase in flu and Covid hospital admissions across Northern Ireland.",
@@ -61,6 +79,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/australia-news/2026/dec/02/victoria-big-build-official-deleted-text-messages-former-cfmeu-organiser-royal-commission-hears-ntwnfb",
     "publishedAt": "2026-12-02T06:54:25.000Z"
+  },
+  {
+    "id": "1677f1a9c400cfa9",
+    "title": "Baghdad, Erbil reach agreement on three of four longstanding issues",
+    "summary": "A joint committee will oversee the implementation of the agreement and follow up on the unresolved issues.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/2/baghdad-erbil-reach-agreement-on-three-of-four-longstanding-issues?traffic_source=rss",
+    "publishedAt": "2026-12-02T06:51:07.000Z"
   },
   {
     "id": "3a7743b1ff6f5e2d",
@@ -729,6 +756,15 @@
     "publishedAt": "2026-12-01T21:38:35.000Z"
   },
   {
+    "id": "ce1094a3a7886797",
+    "title": "Testing of Ebola vaccine begins in Congo, where more than 6,000 people have died",
+    "summary": "The first vaccine designed specifically to protect against a rare virus that causes Ebola has begun testing in Congo, where the disease has killed more than 6,000 people in the country’s deadliest outbreak.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/testing-ebola-vaccine-begins-congo-6000-people-died-138562980",
+    "publishedAt": "2026-12-01T21:38:20.000Z"
+  },
+  {
     "id": "cff5387fbd816c95",
     "title": "US advocacy group refers Trump and Rubio to ICC over Gaza, sanctions",
     "summary": "Washington, DC-based group submits evidence to ICC it says shows US aided war crimes, sought to subvert justice.",
@@ -1312,41 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o",
     "publishedAt": "2026-12-01T15:11:53.000Z"
-  },
-  {
-    "id": "94e6e1fca70975c9",
-    "title": "Nvidia CEO denies sharing information with Chinese spy during 11-hour questioning",
-    "summary": "Jensen Huang has appeared before US House committees as members investigate national security concerns about his affair with an alleged Chinese intelligence asset.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-02/huang-appears-before-us-committee/107449668",
-    "publishedAt": "2026-12-01T15:05:38.000Z"
-  },
-  {
-    "id": "159c89a4a56c721b",
-    "title": "Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy",
-    "summary": "The Nvidia CEO will face questions from members of two congressional committees on Capitol Hill today.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
-    "publishedAt": "2026-12-01T15:03:24.000Z"
-  },
-  {
-    "id": "6afd31b4d9855f6d",
-    "title": "Tell us: have you been struggling to buy or sell a UK home and for how long?",
-    "summary": "How has the flatlining property market affected you? What has held up transactions and what are your hopes for next year?",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/global/2026/dec/01/tell-us-have-you-been-struggling-to-buy-or-sell-a-uk-home-and-for-how-long",
-    "publishedAt": "2026-12-01T15:02:06.000Z"
-  },
-  {
-    "id": "48a7518612949f7b",
-    "title": "Israeli settler attacks on churches in the occupied West Bank: What we know",
-    "summary": "US ambassador condemns settler attacks on churches as terrorism, as Israeli pogroms continue unabated.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/1/israeli-settler-attacks-on-churches-in-the-occupied-west-bank-what-we-know?traffic_source=rss",
-    "publishedAt": "2026-12-01T14:52:25.000Z"
   }
 ]
