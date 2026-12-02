@@ -1,5 +1,14 @@
 [
   {
+    "id": "29efdf179c47c406",
+    "title": "Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation",
+    "summary": "Motion to ratify a 2019 referendum defeated by 81 votes to 25, ending a decades-long pursuit by Bougainville to secede.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote",
+    "publishedAt": "2026-12-02T04:11:43.000Z"
+  },
+  {
     "id": "b9211ab0477689ef",
     "title": "Lanlan Yang admits drunken Sydney crash of $1.5m Rolls Royce that injured Kyle Sandilands’ driver",
     "summary": "Police withdraw remaining charges after high-profile defendant pleads guilty to dangerous driving occasioning grievous bodily harm.",
@@ -70,6 +79,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/2/two-explosions-rock-mexicos-zacatecas-state-amid-cartel-turf-war?traffic_source=rss",
     "publishedAt": "2026-12-02T01:46:52.000Z"
+  },
+  {
+    "id": "10c398b384a8d1f7",
+    "title": "UN believes Israel may have committed crimes against humanity in Lebanon",
+    "summary": "The UN human rights office says it has \"reasonable grounds to believe\" Israel committed war crimes and crimes against humanity in its conduct of the war in Lebanon.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-02/un-israel-lebanon-war-crimes-against-humanity/107451022",
+    "publishedAt": "2026-12-02T01:37:16.000Z"
   },
   {
     "id": "ad85b141b7fdfad4",
@@ -1330,23 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/duterte-defense-tells-international-criminal-court-drug-war-138558126",
     "publishedAt": "2026-12-01T12:50:15.000Z"
-  },
-  {
-    "id": "90bc1c8e21180beb",
-    "title": "Canada warns some public websites may go offline after AI cyber threats",
-    "summary": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o",
-    "publishedAt": "2026-12-01T12:44:26.000Z"
-  },
-  {
-    "id": "ccc3fa4200c54c6d",
-    "title": "Houthi strike on Saudi Arabia reportedly kills 60 Yemeni soldiers",
-    "summary": "Another 150 soldiers reported to be injured in attack across border on soil of Yemen’s main sponsor.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/01/houthi-strike-saudi-arabia-reportedly-kills-yemeni-soldiers",
-    "publishedAt": "2026-12-01T12:40:28.000Z"
   }
 ]
