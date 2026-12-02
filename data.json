@@ -1,5 +1,122 @@
 [
   {
+    "id": "ef45019e6321e4ee",
+    "title": "Rosebank oilfield decision looks likely to be postponed until 2027",
+    "summary": "Energy secretary has not told regulators whether she wants to approve project which has split Labour party.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/02/rosebank-oilfield-decision-likely-postponed-2027",
+    "publishedAt": "2026-12-02T16:11:53.000Z"
+  },
+  {
+    "id": "0d28c48c4aec8efb",
+    "title": "Two children and police officer killed by man in New Jersey",
+    "summary": "The suspect, Landy Acevedo-Rodriguez, was later killed after he fired at police, the authorities say.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c8qlqkpr4n0wo",
+    "publishedAt": "2026-12-02T16:11:27.000Z"
+  },
+  {
+    "id": "0f3b58006a52eb18",
+    "title": "17 killed in Indonesia’s Papua region in independence anniversary unrest",
+    "summary": "Police say buildings and vehicles destroyed by mobs as separatists say attacks are retaliation for military operations.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest?traffic_source=rss",
+    "publishedAt": "2026-12-02T16:08:12.000Z"
+  },
+  {
+    "id": "008b062e3b37c870",
+    "title": "As US, China deploy weapons into orbit, Is a space war on the horizon?",
+    "summary": "The US, China and Russia move to weaponise space, prompting concerns about future global security.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/2/as-us-china-deploy-weapons-into-orbit-is-a-space-war-on-the-horizon?traffic_source=rss",
+    "publishedAt": "2026-12-02T16:01:06.000Z"
+  },
+  {
+    "id": "d59f5535a854dd4a",
+    "title": "Yemen’s southern separatists see opening for resurgence after Houthi gains",
+    "summary": "Yemen's separatist Southern Transitional Council sees an opportunity to capitalise on government losses to the Houthis.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news-analysis/2026/12/2/yemens-southern-separatists-see-opening-for-resurgence-after-houthi-gains?traffic_source=rss",
+    "publishedAt": "2026-12-02T15:58:11.000Z"
+  },
+  {
+    "id": "174f29bdacb05149",
+    "title": "At least three children among four killed by roadside bomb in Pakistan",
+    "summary": "Police say the bomb went off as rickshaws carrying schoolchildren home passed through Bannu city in Khyber Pakhtunkhwa.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/2/roadside-bombing-kills-schoolchildren-in-northwest-pakistan?traffic_source=rss",
+    "publishedAt": "2026-12-02T15:49:40.000Z"
+  },
+  {
+    "id": "86851c6b2b76fd47",
+    "title": "Romania and Bulgaria discuss Black Sea security following a series of deadly drone attacks",
+    "summary": "Romanian President Nicușor Dan has hosted Bulgarian President Iliana Yotova for talks on strengthening Black Sea security.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/romania-bulgaria-discuss-black-sea-security-series-deadly-138600990",
+    "publishedAt": "2026-12-02T15:44:34.000Z"
+  },
+  {
+    "id": "fdb657f394d4ef78",
+    "title": "Rubio warns Ukraine war risks spreading into other countries",
+    "summary": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o",
+    "publishedAt": "2026-12-02T15:39:51.000Z"
+  },
+  {
+    "id": "1b92348a410ff519",
+    "title": "Britons should open two bank accounts in case of AI cyber-attacks, says minister",
+    "summary": "Kanishka Narayan urge public to protect themselves after government warnings to stock up on food and water.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks",
+    "publishedAt": "2026-12-02T15:27:49.000Z"
+  },
+  {
+    "id": "b64b1c12f71e2779",
+    "title": "The Sánchez era is over as Spain tilts to the right – but no one knows quite how far",
+    "summary": "Alberto Nunez Feijóo of the People’s party will likely lead a government that will include a far-right party for the first time since Franco’s dictatorship.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/02/the-sanchez-era-is-over-as-spain-moves-to-the-right-but-no-one-knows-quite-how-far",
+    "publishedAt": "2026-12-02T15:27:38.000Z"
+  },
+  {
+    "id": "41678b326ff049af",
+    "title": "What’s behind Netanyahu’s call for protests against Eisenkot’s coalition?",
+    "summary": "Netanyahu calls for 'Zionist unity' as opponents warn against violence.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/2/whats-behind-netanyahus-call-for-protests-against-eisenkots-coalition?traffic_source=rss",
+    "publishedAt": "2026-12-02T15:26:09.000Z"
+  },
+  {
+    "id": "c0803f59b4511744",
+    "title": "Paraguay's ex-first lady arrested in wake of bank collapse",
+    "summary": "Leticia Ocampos, wife of jailed former President Santiago Peña, is suspected of money laundering, which she denies.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o",
+    "publishedAt": "2026-12-02T15:24:09.000Z"
+  },
+  {
+    "id": "22b8ff70043e3ea5",
+    "title": "Russia says detained Japanese reporter was not operating as a journalist",
+    "summary": "Foreign Ministry accuses Yuki Imai of acting 'counter to the stated objectives of journalistic work'.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/2/russia-says-detained-japanese-reporter-was-not-operating-as-a-journalist?traffic_source=rss",
+    "publishedAt": "2026-12-02T15:16:28.000Z"
+  },
+  {
     "id": "4b58babc4434258d",
     "title": "Don’t bet your house and prioritise saving: Warren Buffett’s best money tips",
     "summary": "The US billionaire, who has died aged 96, left behind a wealth of advice on how to make and look after your money.",
@@ -43,6 +160,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo",
     "publishedAt": "2026-12-02T14:53:53.000Z"
+  },
+  {
+    "id": "2f5660077bfdb390",
+    "title": "Decision on Rosebank oil field likely to be pushed into next year, MPs believe",
+    "summary": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o",
+    "publishedAt": "2026-12-02T14:50:22.000Z"
   },
   {
     "id": "0290c2ca1249c616",
@@ -1222,131 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california",
     "publishedAt": "2026-12-02T01:21:48.000Z"
-  },
-  {
-    "id": "a307bba45ef20858",
-    "title": "Pentagon says China recently tested space weapon in Earth’s orbit",
-    "summary": "Chinese weapon system can reportedly attack another satellite, as Donald Trump says US also ‘testing a lot of things in space’",
-    "category": "Science",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/02/china-space-weapons-test-pentagon-trump",
-    "publishedAt": "2026-12-02T01:21:42.000Z"
-  },
-  {
-    "id": "a3455295e5e5f81d",
-    "title": "England's waste mountains are growing. Why are they so hard to stop?",
-    "summary": "Why is fly-tipping so widespread - and will the government’s pledges to tackle it make any difference?",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo",
-    "publishedAt": "2026-12-02T01:19:35.000Z"
-  },
-  {
-    "id": "e62517463112839b",
-    "title": "Economic growth slows as Australians tighten their belts amid higher interest rates and oil prices",
-    "summary": "Real GDP grew by 0.3% in the September quarter – weaker than economists had been expecting.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/02/australia-economy-gdp-slows-interest-rates-oil-prices-consumer-spending",
-    "publishedAt": "2026-12-02T01:18:23.000Z"
-  },
-  {
-    "id": "6740b6200378ddd9",
-    "title": "India wants a bigger parliament – but who wins, who loses?",
-    "summary": "India's delimitation will redraw electoral boundaries and test the balance between population and federal fairness.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go",
-    "publishedAt": "2026-12-02T01:15:13.000Z"
-  },
-  {
-    "id": "1eae031658917ee4",
-    "title": "UN migration agency ends support for US deportees sent to Cameroon",
-    "summary": "IOM says Cameroon's government has failed to meet 'basic rights and conditions' for people deported by the US.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/2/un-migration-agency-ends-support-for-us-deportees-sent-to-cameroon?traffic_source=rss",
-    "publishedAt": "2026-12-02T01:04:56.000Z"
-  },
-  {
-    "id": "439e5ee3656da7fc",
-    "title": "Major League Baseball lockout to begin as owners and players hit impasse",
-    "summary": "Commissioner Rob Manfred says owners will lock out players seeking a salary cap during collective bargaining.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/sport/2026/dec/01/major-league-baseball-lockout",
-    "publishedAt": "2026-12-02T00:51:18.000Z"
-  },
-  {
-    "id": "c14b4587e0ce9a1e",
-    "title": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips – and why it still needs them",
-    "summary": "Allegations Nvidia’s chips have been continually diverted to China have rocked the AI industry and sent global stock markets reeling.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls",
-    "publishedAt": "2026-12-02T00:50:46.000Z"
-  },
-  {
-    "id": "19304b3b79feb258",
-    "title": "Could hackers take control of your car?",
-    "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o",
-    "publishedAt": "2026-12-02T00:49:42.000Z"
-  },
-  {
-    "id": "a01afeab0300e87a",
-    "title": "Venezuela’s interim president announces pardons for jailed protesters",
-    "summary": "President Delcy Rodriguez hopes to promote 'democratic coexistence' with pardons for an unspecified number of prisoners.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/2/venezuelas-interim-president-announces-pardons-for-jailed-protesters?traffic_source=rss",
-    "publishedAt": "2026-12-02T00:42:53.000Z"
-  },
-  {
-    "id": "858c867616b89620",
-    "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
-    "summary": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo",
-    "publishedAt": "2026-12-02T00:23:36.000Z"
-  },
-  {
-    "id": "a654168c9a5f9a53",
-    "title": "Christa Pike to be released from prison infirmary despite 'severe wounds'",
-    "summary": "According to her legal team, Christa Pike's renewed seclusion caused her \"significant psychological harm and trauma\" in the wake of the September execution attempt.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-02/christa-pike-to-be-released-from-prison-infirmary/107450702",
-    "publishedAt": "2026-12-02T00:23:28.000Z"
-  },
-  {
-    "id": "2cb3b961678b3b47",
-    "title": "UN General Assembly backs end to Israel’s ‘unlawful presence’ in Palestine",
-    "summary": "UN backs resolutions reaffirming Palestinian self-determination and opposing Israel’s occupation of the Syrian Golan.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/2/un-general-assembly-backs-end-to-israels-unlawful-presence-in-palestine?traffic_source=rss",
-    "publishedAt": "2026-12-02T00:18:17.000Z"
-  },
-  {
-    "id": "c8658b56320c86fa",
-    "title": "Shareholders who took on Australia's biggest bank lose High Court challenge",
-    "summary": "A group of shareholders who took on the Commonwealth Bank have lost a High Court challenge for damages over inflated share prices.",
-    "category": "Economy",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-02/commonwealth-bank-shareholders-lose-high-court-challenge/107450176",
-    "publishedAt": "2026-12-02T00:12:43.000Z"
-  },
-  {
-    "id": "3b6c6d1994d23072",
-    "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
-    "summary": "The US billionaire and philanthropist nicknamed the \"the Sage of Omaha\" has died at the age of 96.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko",
-    "publishedAt": "2026-12-02T00:09:36.000Z"
   }
 ]
