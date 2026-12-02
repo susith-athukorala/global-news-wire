@@ -1,5 +1,95 @@
 [
   {
+    "id": "45a68aaba9531a2f",
+    "title": "A new wildlife crossing could help Southern California's threatened mountain lions",
+    "summary": "A new bridge over the 101 freeway will allow wildlife — like mountain lions — to pass between fragmented habitats in the mountains ringing Los Angeles.",
+    "category": "Science",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/02/nx-s1-5848157/a-new-wildlife-crossing-could-help-southern-californias-threatened-mountain-lions",
+    "publishedAt": "2026-12-02T22:04:10.000Z"
+  },
+  {
+    "id": "0de23e69e51ef75d",
+    "title": "Bernie Sanders calls AI a national emergency, urges bold action",
+    "summary": "The US senator pushes for AI guardrails amid warnings of risks to humanity, employment and critical infrastructure.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/2/bernie-sanders-calls-ai-a-national-emergency-urges-bold-action?traffic_source=rss",
+    "publishedAt": "2026-12-02T21:54:19.000Z"
+  },
+  {
+    "id": "f928a9a75e89f002",
+    "title": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
+    "summary": "Ford said owners \"can continue to drive their vehicles\" however urged people to stay alert for issues including the smell of exhaust fumes.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq98x906k86go",
+    "publishedAt": "2026-12-02T21:35:09.000Z"
+  },
+  {
+    "id": "8312b771e2144f04",
+    "title": "Chanel's Blazy brings the house to Rome, where Renaissance grandeur meets street style",
+    "summary": "Chanel artistic director Matthieu Blazy showcases the brand's craftsmanship with a runway show inside a famous Renaissance palace in Rome.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/chanels-blazy-brings-house-rome-renaissance-grandeur-meets-138610745",
+    "publishedAt": "2026-12-02T21:26:55.000Z"
+  },
+  {
+    "id": "f5a20e9afe2b4a64",
+    "title": "Haiti opens new public hospital in major triumph over violent gangs",
+    "summary": "Haiti opens a new public hospital two years after the main one was shuttered when gangs opened fire, killing two journalists and a police officer.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/haiti-opens-new-public-hospital-major-triumph-violent-138611776",
+    "publishedAt": "2026-12-02T21:26:52.000Z"
+  },
+  {
+    "id": "2cc628da4bb48afe",
+    "title": "California sues Kalshi, accusing it of running ‘illegal sports gambling’ operation",
+    "summary": "State condemns controversial prediction market and accuses it of placing ‘a casino inside consumers’ pockets’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/02/california-sues-kalshi-gambling",
+    "publishedAt": "2026-12-02T21:25:00.000Z"
+  },
+  {
+    "id": "b6cac4a886021421",
+    "title": "Lebanon extradites Syrian general to France over 2013 chemical attacks",
+    "summary": "Lebanon extradited Bassam al-Hassan over alleged complicity in sarin attacks that killed 1,400 people in August 2013.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/2/lebanon-extradites-syrian-general-to-france-over-2013-chemical-attacks?traffic_source=rss",
+    "publishedAt": "2026-12-02T21:24:49.000Z"
+  },
+  {
+    "id": "05b614ddbe07a533",
+    "title": "US judge signs off on settlement of up to $35m for Epstein survivors",
+    "summary": "Lawsuit against Jeffrey Epstein’s personal lawyer and accountant alleges they were ‘personally essential’ to his enterprise’s success.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/02/epstein-survivor-settlement",
+    "publishedAt": "2026-12-02T21:12:52.000Z"
+  },
+  {
+    "id": "0b4a28960a18eb8e",
+    "title": "US parents sue Google demanding removal of Gemini AI from schools",
+    "summary": "Parents allege Gemini AI harms students' critical thinking as company says it would consider claims.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/2/us-parents-sue-google-demanding-removal-of-gemini-ai-from-schools?traffic_source=rss",
+    "publishedAt": "2026-12-02T21:10:24.000Z"
+  },
+  {
+    "id": "79a315681a9ac05e",
+    "title": "US Congress passes a new Epstein files bill. What would it do?",
+    "summary": "Lawmakers are pushing for more information from the Department of Justice to ensure accountability and justice.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/2/us-congress-passes-a-new-epstein-files-bill-what-would-it-do?traffic_source=rss",
+    "publishedAt": "2026-12-02T21:01:05.000Z"
+  },
+  {
     "id": "0fedbe76f5489b31",
     "title": "Heavy rain floods tents, hospitals in war-battered Gaza",
     "summary": "Heavy rain has flooded thousands of tents in displacement camps in Gaza, with Israel coming under pressure to allow in more shelters and winter supplies.",
@@ -232,6 +322,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/technology/2026/dec/02/smart-glasses-perv-glasses-banned-uk-parliament-security-meta",
     "publishedAt": "2026-12-02T18:03:55.000Z"
+  },
+  {
+    "id": "38813dc908d77ee4",
+    "title": "Nvidia's top lawyer grilled as questions mount over AI chip exports to China",
+    "summary": "Tim Teter appears before senior politicians a day after Nvidia's chief executive Jensen Huang pointed to him as the decision-maker on issues involving suspected smuggling of advanced chips to China.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-03/nvidia-lawyer-questioned-on-smuggling-ai-chips-to-china/107454638",
+    "publishedAt": "2026-12-02T18:03:54.000Z"
   },
   {
     "id": "a8b7a781badff2fa",
@@ -738,6 +837,15 @@
     "publishedAt": "2026-12-02T14:02:20.000Z"
   },
   {
+    "id": "658228bee5d93d65",
+    "title": "Poland urges NATO to destroy Russian missiles, drones before they land in Europe",
+    "summary": "The United States is warning against the spread of Russia’s war on Ukraine as Poland urges NATO to consider shooting down threatening missiles and drones.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/poland-urges-nato-destroying-russian-missiles-drones-land-138591720",
+    "publishedAt": "2026-12-02T14:02:15.000Z"
+  },
+  {
     "id": "da8f6d160439534e",
     "title": "Coles and Woolworths multi-buy deals can leave shoppers worse off and at risk of exploitation, data shows",
     "summary": "Multi-buy offers might offer customers ‘illusion of saving’ when in fact they are spending more than when individual items on special, one expert says.",
@@ -1116,6 +1224,15 @@
     "publishedAt": "2026-12-02T11:10:28.000Z"
   },
   {
+    "id": "72914967e2c0e1f2",
+    "title": "China and North Korea draw closer as Xi says he and Kim agree to deepen cooperation",
+    "summary": "China and North Korea are celebrating their deepening cooperation during North Korean leader Kim Jong Un's state visit to China.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/china-north-korea-draw-closer-xi-kim-agree-138591813",
+    "publishedAt": "2026-12-02T11:06:26.000Z"
+  },
+  {
     "id": "cab62582af0f8c74",
     "title": "US supreme court to weigh semiautomatic weapon bans before pivotal gun rights decision",
     "summary": "The dispute is one of the most prominent gun rights cases before the high court since it expanded protections in 2022.",
@@ -1231,122 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/2/greece-housing-challenges-students?traffic_source=rss",
     "publishedAt": "2026-12-02T10:02:28.000Z"
-  },
-  {
-    "id": "cbc9a2262288f2e2",
-    "title": "Victims’ commissioner welcomes move not to air Huw Edwards documentary",
-    "summary": "Claire Waxman says Channel 4’s decision took too long and ‘caused further upset and distress to victims and survivors’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/media/2026/dec/02/victims-commissioner-welcomes-move-not-air-huw-edwards-documentary-channel-4",
-    "publishedAt": "2026-12-02T10:02:01.000Z"
-  },
-  {
-    "id": "8beb7017e4eed2a1",
-    "title": "Gaza documentary NAZA to stream on the Guardian for free on 7 December",
-    "summary": "Award-winning film about technological systems behind Israel’s killing of Palestinian civilians in Gaza to be released for free to all global audiences.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/film/2026/dec/02/gaza-documentary-naza-stream-on-guardian-for-free-7-december",
-    "publishedAt": "2026-12-02T10:00:29.000Z"
-  },
-  {
-    "id": "2c317d9c30e62313",
-    "title": "Women feared for colleagues as company ignored workplace safety, inquest hears",
-    "summary": "A former ExpressX employee tells a coronial inquest examining the death of a taxi driver and his passenger that her concerns for staff safety were ignored by her manager.",
-    "category": "Economy",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-02/expressx-former-employee-feared-for-staff-safety-/107452136",
-    "publishedAt": "2026-12-02T10:00:06.000Z"
-  },
-  {
-    "id": "2d3022003450d9b3",
-    "title": "Why Nvidia's AI chips matter to China's military, according to an expert",
-    "summary": "Gregory Allen, who helped develop AI weapons at the Pentagon, explains why advanced American chips reaching China could threaten U.S. military superiority.",
-    "category": "Technology",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/02/nx-s1-6060252/nvidia-ai-chips-china-military-national-security",
-    "publishedAt": "2026-12-02T09:42:54.000Z"
-  },
-  {
-    "id": "03f48ecfccae42bf",
-    "title": "Cambodia to investigate viral plea purportedly from man forced to fight in Ukraine",
-    "summary": "Cambodian Prime Minister Hun Manet has ordered an investigation into claims that citizens are being lured to Russia with job offers, only to be forced into fighting in Ukraine.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/cambodia-investigate-viral-plea-purportedly-man-forced-fight-138592351",
-    "publishedAt": "2026-12-02T09:42:34.000Z"
-  },
-  {
-    "id": "b556a54cd20a1476",
-    "title": "What happens to Warren Buffett’s $160bn fortune after his death?",
-    "summary": "Warren Buffett has died at 96, leaving a fortune to be distributed by his three children to family foundations by 2034.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death?traffic_source=rss",
-    "publishedAt": "2026-12-02T09:41:06.000Z"
-  },
-  {
-    "id": "b9e74bf69e0bd1fe",
-    "title": "Builder Berkeley warns of market challenges as UK house hunters struggle to afford homes",
-    "summary": "Firm’s shares tumble as it expects sales prices to be about 2% below previous forecasts amid weak housing market.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/02/builder-berkeley-market-challenges-uk-house-hunters-struggle-to-afford-homes",
-    "publishedAt": "2026-12-02T09:40:21.000Z"
-  },
-  {
-    "id": "0aa13d5f7bf440f7",
-    "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-    "summary": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko",
-    "publishedAt": "2026-12-02T09:37:40.000Z"
-  },
-  {
-    "id": "11305bab90600e90",
-    "title": "A Russian strike on Kharkiv bus station kills 6 and wounds 12",
-    "summary": "Local authorities report that a Russian strike on a bus station in Kharkiv, Ukraine, killed at least six people and injured 12 others.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/russian-strike-kharkiv-bus-station-kills-6-wounds-138592078",
-    "publishedAt": "2026-12-02T09:30:19.000Z"
-  },
-  {
-    "id": "cc379fe9dd88b5f1",
-    "title": "Ugandan music legend Jose Chameleone dies aged 47",
-    "summary": "No official cause of death has been announced but the singer had been battling ill health in recent years.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo",
-    "publishedAt": "2026-12-02T09:25:26.000Z"
-  },
-  {
-    "id": "568e441ad6ecf600",
-    "title": "Britons advised to open second bank account in case of cyber attack",
-    "summary": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o",
-    "publishedAt": "2026-12-02T09:16:10.000Z"
-  },
-  {
-    "id": "0034073cd629f8b8",
-    "title": "Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack",
-    "summary": "At least three people died in the overnight strikes, one of Kyiv's biggest assaults in the nearly five-year war.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack?traffic_source=rss",
-    "publishedAt": "2026-12-02T09:08:20.000Z"
-  },
-  {
-    "id": "66cfb39db022c4b6",
-    "title": "Chinese copycats? Cars that look like European brands, from Range Rover to BMW",
-    "summary": "As BYD is banned from selling a ‘Defender clone’ in the EU, we look at vehicles that seemed to take inspiration from western models.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/02/chinese-cars-european-brands-range-rover-bmw",
-    "publishedAt": "2026-12-02T09:00:26.000Z"
   }
 ]
