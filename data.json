@@ -1,5 +1,59 @@
 [
   {
+    "id": "0fedbe76f5489b31",
+    "title": "Heavy rain floods tents, hospitals in war-battered Gaza",
+    "summary": "Heavy rain has flooded thousands of tents in displacement camps in Gaza, with Israel coming under pressure to allow in more shelters and winter supplies.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-03/gaza-palestine-floods-displacement-camps-hospital-tents/107454798",
+    "publishedAt": "2026-12-02T20:54:09.000Z"
+  },
+  {
+    "id": "7006d8f67d547cde",
+    "title": "He won the lottery in Massachusetts. Days later he was arrested by ICE",
+    "summary": "Ariel Velasquez-Morales’s lawyer says ICE ‘targeted’ him after he came to their attention by winning $1m prize.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/02/massachusetts-lottery-winner-ice-arrest",
+    "publishedAt": "2026-12-02T20:27:30.000Z"
+  },
+  {
+    "id": "0741963166833179",
+    "title": "Public inquiry call after toxic waste documentary",
+    "summary": "Petitions to the Welsh government have called for a public inquiry as well as a blood testing regime.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c3j4rq072er7o",
+    "publishedAt": "2026-12-02T20:27:07.000Z"
+  },
+  {
+    "id": "e88b6295b3d04bc6",
+    "title": "Suspected arson attacks gut two mosques in Texas",
+    "summary": "An official from one of the mosques estimated more than $1m in damage had been done.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/2/suspected-arson-attacks-gut-two-mosques-in-texas?traffic_source=rss",
+    "publishedAt": "2026-12-02T20:25:21.000Z"
+  },
+  {
+    "id": "52741f69a0775aa5",
+    "title": "Trump administration clears Syria to receive military assistance",
+    "summary": "The move is the latest sign of improving US-Syria ties, nearly two years after the fall of Bashar al-Assad.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/2/trump-administration-clears-syria-to-receive-military-assistance?traffic_source=rss",
+    "publishedAt": "2026-12-02T20:22:40.000Z"
+  },
+  {
+    "id": "6487a15920a24b81",
+    "title": "Nvidia CEO back on US Capitol Hill as company’s top lawyer is questioned",
+    "summary": "Nvidia's general counsel is being interviewed by US House committees overseeing foreign affairs and US-China issues.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/2/nvidia-ceo-back-on-us-capitol-hill-as-companys-top-lawyer-is-questioned?traffic_source=rss",
+    "publishedAt": "2026-12-02T20:15:09.000Z"
+  },
+  {
     "id": "e64caa3d20e18a87",
     "title": "Business Insider to cut a quarter of their staff as AI disrupts website traffic",
     "summary": "Marking its third round of job cuts this year, an internal memo sent to staff said the company is ‘making significant changes’",
@@ -466,6 +520,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news-analysis/2026/12/2/yemens-southern-separatists-see-opening-for-resurgence-after-houthi-gains?traffic_source=rss",
     "publishedAt": "2026-12-02T15:58:11.000Z"
+  },
+  {
+    "id": "85e25add4318d0c9",
+    "title": "Rubio warns Ukraine war risks spreading beyond its borders",
+    "summary": "The US secretary of state says the conflict has been \"metastasising\" into NATO territory in recent months and the threat \"needs to be addressed\".",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-03/rubio-ukraine-war-spreadng/107454582",
+    "publishedAt": "2026-12-02T15:55:06.000Z"
   },
   {
     "id": "78dc1019262447dd",
@@ -1251,6 +1314,15 @@
     "publishedAt": "2026-12-02T09:30:19.000Z"
   },
   {
+    "id": "cc379fe9dd88b5f1",
+    "title": "Ugandan music legend Jose Chameleone dies aged 47",
+    "summary": "No official cause of death has been announced but the singer had been battling ill health in recent years.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo",
+    "publishedAt": "2026-12-02T09:25:26.000Z"
+  },
+  {
     "id": "568e441ad6ecf600",
     "title": "Britons advised to open second bank account in case of cyber attack",
     "summary": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
@@ -1276,77 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/business/2026/dec/02/chinese-cars-european-brands-range-rover-bmw",
     "publishedAt": "2026-12-02T09:00:26.000Z"
-  },
-  {
-    "id": "86a6edf86df71b27",
-    "title": "‘Goldmine’ of data from Gaia telescope unwraps mysteries of Milky Way",
-    "summary": "Finds of European mission include thousands of potential planets and nearest black hole to Earth – with more to come.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/science/2026/dec/02/goldmine-data-gaia-space-telescope-milky-way",
-    "publishedAt": "2026-12-02T09:00:26.000Z"
-  },
-  {
-    "id": "74fe02074063b18f",
-    "title": "UAE withdraws from Quad group set up to end war in Sudan",
-    "summary": "The four-country Quad ⁠group set up to end the war in Sudan also included the US, Saudi Arabia, and Egypt.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan?traffic_source=rss",
-    "publishedAt": "2026-12-02T08:59:25.000Z"
-  },
-  {
-    "id": "13058debcfb3c402",
-    "title": "NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary",
-    "summary": "Film features testimony from 24 Israeli officials involved in surveillance and remote killing of Palestinian civilians.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/global/2026/nov/12/naza-how-where-to-watch-gaza-film-documentary",
-    "publishedAt": "2026-12-02T08:57:35.000Z"
-  },
-  {
-    "id": "72914967e2c0e1f2",
-    "title": "China and North Korea draw closer as Xi says he and Kim agree to deepen cooperation",
-    "summary": "China and North Korea are celebrating their deepening cooperation during North Korean leader Kim Jong Un's state visit to China.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/china-north-korea-draw-closer-xi-kim-agree-138591813",
-    "publishedAt": "2026-12-02T08:33:01.000Z"
-  },
-  {
-    "id": "c1ca0c7875297a77",
-    "title": "National Trust launches 'radical' river restoration",
-    "summary": "The National Trust is restoring a stretch of the River Cole at the Buscot and Coleshill Estate.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw4gn5z58e3ro",
-    "publishedAt": "2026-12-02T08:29:02.000Z"
-  },
-  {
-    "id": "658228bee5d93d65",
-    "title": "Poland urges NATO to destroy Russian missiles, drones before they land in Europe",
-    "summary": "Poland is urging its NATO allies to find ways to destroy Russian missiles and drones before they land in Europe.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/poland-urges-nato-destroying-russian-missiles-drones-land-138591720",
-    "publishedAt": "2026-12-02T08:26:21.000Z"
-  },
-  {
-    "id": "8ab6818d94262574",
-    "title": "Chinese cuisine gains Unesco cultural heritage status",
-    "summary": "Techniques for making Lanzhou beef noodles, fermented tofu and steamed buns were part of China's submission.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko",
-    "publishedAt": "2026-12-02T08:23:26.000Z"
-  },
-  {
-    "id": "cdd334a90eace7a7",
-    "title": "US lawmakers hit out at Jensen Huang over alleged spy links",
-    "summary": "US lawmakers said Huang showed 'wilful blindness' to the risks regarding chip technology and national security.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/2/us-lawmakers-hit-out-at-jensen-huang-over-alleged-spy-links?traffic_source=rss",
-    "publishedAt": "2026-12-02T08:10:37.000Z"
   }
 ]
