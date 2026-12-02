@@ -1,5 +1,95 @@
 [
   {
+    "id": "5733b408f9d63a13",
+    "title": "Public advised to get vaccinated after flu and Covid surge",
+    "summary": "Latest figures show a sharp increase in flu and Covid hospital admissions across Northern Ireland.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ckg5rm2rqy63o",
+    "publishedAt": "2026-12-02T07:15:40.000Z"
+  },
+  {
+    "id": "5b25475722b94cf9",
+    "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
+    "summary": "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo",
+    "publishedAt": "2026-12-02T07:15:18.000Z"
+  },
+  {
+    "id": "a6e83039c2d291c8",
+    "title": "Strictly and Star Wars studio Elstree ‘could shut if homes plan goes ahead’",
+    "summary": "Exclusive: Developer’s plan for 14-storey block of flats poses ‘direct risk’ to production, says 100-year-old studio.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/media/2026/dec/02/strictly-star-wars-studio-elstree-shut-homes-plan-flats",
+    "publishedAt": "2026-12-02T07:00:26.000Z"
+  },
+  {
+    "id": "b567bc210d0c7256",
+    "title": "AI-enabled hack appears to spook Andy Burnham into pushing for safeguards",
+    "summary": "Cyber-attack on government department compels PM to try to position UK as a global dealmaker on AI controls.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards",
+    "publishedAt": "2026-12-02T07:00:26.000Z"
+  },
+  {
+    "id": "7241bf264b345490",
+    "title": "Milan’s La Scala to drop blackface from Otello for first time in its history",
+    "summary": "Decision to abandon practice in new production of Verdi’s opera reignites debate in Italy.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera",
+    "publishedAt": "2026-12-02T07:00:25.000Z"
+  },
+  {
+    "id": "a490b909f4bdcd74",
+    "title": "EVs outsell petrol cars in EU over a full year for the first time",
+    "summary": "Analysts hail milestone in shift to cleaner vehicles as EV sales reach record market shares in 49 countries.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time",
+    "publishedAt": "2026-12-02T07:00:23.000Z"
+  },
+  {
+    "id": "c16f33b226df4ae7",
+    "title": "‘Sleeps with the fishes’: Big Build official deleted text messages with former CFMEU organiser, inquiry hears",
+    "summary": "Victorian government bureaucrat Darren Driscoll received message from organiser Joe Myles in June 2022.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/02/victoria-big-build-official-deleted-text-messages-former-cfmeu-organiser-royal-commission-hears-ntwnfb",
+    "publishedAt": "2026-12-02T06:54:25.000Z"
+  },
+  {
+    "id": "3a7743b1ff6f5e2d",
+    "title": "Israeli forces launch operation targeting six illegal West Bank settlements",
+    "summary": "The operation targeting 'flashpoints of violence' comes a day after Israelis from illegal settlements attacked churches.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements?traffic_source=rss",
+    "publishedAt": "2026-12-02T06:28:31.000Z"
+  },
+  {
+    "id": "cc409eb7eee63757",
+    "title": "New support hub opens after surge in demand",
+    "summary": "A new one-stop shop opens in Hanley, with Citizen's Advice services, a charity shop and internet café.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm70293ypp48o",
+    "publishedAt": "2026-12-02T06:23:57.000Z"
+  },
+  {
+    "id": "260c6fb6a56266b1",
+    "title": "N Korea’s Kim pledges ‘most special’ ties with China in talks with Xi",
+    "summary": "Kim Jong Un, who is on his first state visit to Beijing, says his primary strategic task is developing ties with China.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi?traffic_source=rss",
+    "publishedAt": "2026-12-02T06:22:45.000Z"
+  },
+  {
     "id": "f01655cfd3e4b631",
     "title": "Christmas toy exchange cancelled over venue woes",
     "summary": "Organisers were left looking for a new site after they had to leave Darlington Market.",
@@ -99,6 +189,15 @@
     "publishedAt": "2026-12-02T05:04:30.000Z"
   },
   {
+    "id": "4790667f0e753652",
+    "title": "North Korea and China pledged closer ties in Kim's first state visit",
+    "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo",
+    "publishedAt": "2026-12-02T05:04:02.000Z"
+  },
+  {
     "id": "44486827eddb7062",
     "title": "OpenAI models beat UK’s toughest-ever cybersecurity test",
     "summary": "AI Security Institute says GPT-6.2 Astra and GPT-6 Astra can defeat best-practice cybersecurity measures.",
@@ -171,6 +270,15 @@
     "publishedAt": "2026-12-02T04:34:39.000Z"
   },
   {
+    "id": "30e2720b4a69cd5d",
+    "title": "China tested a new space-based weapon, Pentagon says",
+    "summary": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do",
+    "publishedAt": "2026-12-02T04:17:13.000Z"
+  },
+  {
     "id": "29efdf179c47c406",
     "title": "Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation",
     "summary": "Motion to ratify a 2019 referendum defeated by 81 votes to 25, ending a decades-long pursuit by Bougainville to secede.",
@@ -205,6 +313,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement?traffic_source=rss",
     "publishedAt": "2026-12-02T02:52:13.000Z"
+  },
+  {
+    "id": "08c51855f8b1a9cb",
+    "title": "California officials vote to strip John Wayne's name from airport",
+    "summary": "California officials voted to strip the late star's name from an Orange County airport over past racist remarks he'd made.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo",
+    "publishedAt": "2026-12-02T02:40:16.000Z"
   },
   {
     "id": "d51513731d1f8e33",
@@ -324,6 +441,15 @@
     "publishedAt": "2026-12-02T01:18:23.000Z"
   },
   {
+    "id": "6740b6200378ddd9",
+    "title": "India wants a bigger parliament – but who wins, who loses?",
+    "summary": "India's delimitation will redraw electoral boundaries and test the balance between population and federal fairness.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go",
+    "publishedAt": "2026-12-02T01:15:13.000Z"
+  },
+  {
     "id": "1eae031658917ee4",
     "title": "UN migration agency ends support for US deportees sent to Cameroon",
     "summary": "IOM says Cameroon's government has failed to meet 'basic rights and conditions' for people deported by the US.",
@@ -367,6 +493,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/2/venezuelas-interim-president-announces-pardons-for-jailed-protesters?traffic_source=rss",
     "publishedAt": "2026-12-02T00:42:53.000Z"
+  },
+  {
+    "id": "858c867616b89620",
+    "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+    "summary": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo",
+    "publishedAt": "2026-12-02T00:23:36.000Z"
   },
   {
     "id": "a654168c9a5f9a53",
@@ -1213,140 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/1/israeli-settler-attacks-on-churches-in-the-occupied-west-bank-what-we-know?traffic_source=rss",
     "publishedAt": "2026-12-01T14:52:25.000Z"
-  },
-  {
-    "id": "bc4c316fa31c19d7",
-    "title": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
-    "summary": "Trip underscores importance of Beijing-Pyongyang relationship, with two leaders discussing ‘issues of common concern’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
-    "publishedAt": "2026-12-01T14:50:35.000Z"
-  },
-  {
-    "id": "131fbe938555ade1",
-    "title": "UK ambassador residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
-    "summary": "Russia has fired drones and missiles at Kyiv and other Ukrainian cities.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/russia-fires-drones-ukraine-zelenskyy-warns-ballistic-missile-138557086",
-    "publishedAt": "2026-12-01T14:50:28.000Z"
-  },
-  {
-    "id": "5636714c342cfc99",
-    "title": "UPS Pokémon card theft alleged when shop offers $46,000 worth of packs back to owner",
-    "summary": "The victim and store owner ‘were smart enough to put two and two together’, Florida sheriff says.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/01/pokemon-card-theft-florida",
-    "publishedAt": "2026-12-01T14:49:40.000Z"
-  },
-  {
-    "id": "4f07a144a030d7e3",
-    "title": "ICC urged to prosecute Trump and Rubio for complicity in Israel’s crimes in Gaza",
-    "summary": "Rights group Dawn also argues that Trump administration’s sanctions against ICC was a ‘campaign to dismantle’ court.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/01/icc-trump-rubio-investigation-israel-gaza",
-    "publishedAt": "2026-12-01T14:39:05.000Z"
-  },
-  {
-    "id": "30b9b805288993d9",
-    "title": "Two women race for top UN job: What’s their track record on women’s rights?",
-    "summary": "Both are trailblazers, but questions remain over whether they can speak with integrity about women’s rights.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/1/two-women-race-for-top-un-job-whats-their-track-record-on-womens-rights?traffic_source=rss",
-    "publishedAt": "2026-12-01T14:27:46.000Z"
-  },
-  {
-    "id": "c0a3e548549148ca",
-    "title": "Feijóo omits mention of Vox as he vows to govern for all Spaniards",
-    "summary": "People’s party leader makes no reference to potential coalition partners in speech while promising to end ‘lies and incompetence’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/01/feijoo-speech-spain-election-peoples-party-vox",
-    "publishedAt": "2026-12-01T14:26:36.000Z"
-  },
-  {
-    "id": "8737a0207bbc69ca",
-    "title": "Eisenkot inks deal with Bennett: Can he form a government now?",
-    "summary": "Gadi Eiskenkot has until December 6 to secure a parliamentary majority and form a new government.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now?traffic_source=rss",
-    "publishedAt": "2026-12-01T14:24:05.000Z"
-  },
-  {
-    "id": "88428f2eab378353",
-    "title": "London restaurant wins noise row with neighbour over ‘chatter and singing’ on terrace",
-    "summary": "Owners of Italian restaurant La Famiglia, which opened in 1975, say complaint from resident who arrived in 2024 was ‘incredibly difficult’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/01/london-italian-restaurant-la-famiglia-wins-noise-row-neighbour",
-    "publishedAt": "2026-12-01T14:14:28.000Z"
-  },
-  {
-    "id": "b36413282aac842d",
-    "title": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
-    "summary": "Defence lawyers for the former Philippine president question the existence of a death squad in the city where he was once mayor.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o",
-    "publishedAt": "2026-12-01T14:11:21.000Z"
-  },
-  {
-    "id": "ce1094a3a7886797",
-    "title": "Testing of Ebola vaccine begins in Congo, where more than 6,000 people have died",
-    "summary": "Researchers have announced the start of evaluation for a vaccine designed to combat the rare Bundibugyo virus.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/testing-ebola-vaccine-begins-congo-6000-people-died-138562980",
-    "publishedAt": "2026-12-01T14:10:35.000Z"
-  },
-  {
-    "id": "19d471ec3035b2ef",
-    "title": "Why the end of Pedro Sánchez's tenure in Spain has thrilled Trump and Europe's far right",
-    "summary": "The electoral victory by Spain’s conservatives and far-right parties that ousted the progressive government of Pedro S&aacute;nchez sets the stage for a major shift in policy priorities for the European nation.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/end-pedro-snchezs-tenure-spain-thrilled-trump-europes-138554969",
-    "publishedAt": "2026-12-01T14:10:17.000Z"
-  },
-  {
-    "id": "cfac134213c31946",
-    "title": "Cape Town imposes water restrictions as El Niño looms over parts of South Africa",
-    "summary": "South Africa’s second-biggest city of Cape Town is enforcing water restrictions on residents and businesses because of lower dam levels caused by below-average rainfall.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/cape-town-imposes-water-restrictions-el-nio-looms-138562192",
-    "publishedAt": "2026-12-01T14:02:20.000Z"
-  },
-  {
-    "id": "227a197ac3a87118",
-    "title": "Xi gives North Korea’s Kim a lavish welcome in Beijing, pledges closer economic ties",
-    "summary": "Chinese President Xi Jinping welcomed North Korean leader Kim Jong Un to Beijing for Kim’s first state visit to China, pledging stronger high-level exchanges, stable trade ties and closer cooperation on cross-border infrastructure.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/north-koreas-kim-heads-china-state-visit-138547654",
-    "publishedAt": "2026-12-01T14:02:15.000Z"
-  },
-  {
-    "id": "51f2e059b7307b73",
-    "title": "‘A gas tax is something I really support’: cracks appear in federal Labor as MPs call for ‘bold’ action from Albanese",
-    "summary": "Exclusive: In wake of Victoria election disaster, prime minister faces calls from parliamentary colleagues to revisit taxes on big business.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/02/a-gas-tax-is-something-i-really-support-cracks-appear-in-federal-labor-as-mps-call-for-bold-action-from-albanese",
-    "publishedAt": "2026-12-01T14:00:04.000Z"
-  },
-  {
-    "id": "0fc5ce94676e5f3c",
-    "title": "Barbie smartwatch sparks eating disorder fears after calorie-counting feature revealed",
-    "summary": "Health experts say children should never be tracking calories and smart devices can lead to obsessive behaviour.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
-    "publishedAt": "2026-12-01T14:00:03.000Z"
   }
 ]
