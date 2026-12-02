@@ -1,5 +1,95 @@
 [
   {
+    "id": "f01655cfd3e4b631",
+    "title": "Christmas toy exchange cancelled over venue woes",
+    "summary": "Organisers were left looking for a new site after they had to leave Darlington Market.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq99e7rypz3no",
+    "publishedAt": "2026-12-02T06:14:05.000Z"
+  },
+  {
+    "id": "a34a4e8eb0792dbb",
+    "title": "'Soaring cost has forced us to stop selling fuel'",
+    "summary": "Garage owners in East Taphouse say they can no longer cover their running costs.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c3ewv5n0r9n5o",
+    "publishedAt": "2026-12-02T06:11:33.000Z"
+  },
+  {
+    "id": "53e092005d120941",
+    "title": "Trump’s Operation Economic Outcast at 100 days: How much has Iran suffered?",
+    "summary": "Iran's currency has hit an all-time low while people struggle to cope with the rising cost of basic goods.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/2/trumps-operation-economic-outcast-at-100-days-how-much-has-iran-suffered?traffic_source=rss",
+    "publishedAt": "2026-12-02T06:02:06.000Z"
+  },
+  {
+    "id": "d2ac82b9475dac77",
+    "title": "Children prioritised for new hearts after NHS transplant policy criticised",
+    "summary": "Until now, when a heart became available from a donor aged 16 or older, children were placed behind adults in the queue.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmz9d3nxjz57o",
+    "publishedAt": "2026-12-02T06:02:03.000Z"
+  },
+  {
+    "id": "1733263e953801aa",
+    "title": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance",
+    "summary": "World-first technology that detects hidden signs of inflammation in coronary arteries could help prevent thousands of deaths.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
+    "publishedAt": "2026-12-02T06:00:25.000Z"
+  },
+  {
+    "id": "b490b0cda6b998ee",
+    "title": "Judge orders CPS to review case of disabled wife’s alleged rape it refused to prosecute",
+    "summary": "Ruling finds CPS failed to apply law correctly, was ‘guided by myths’ and misjudged incriminating messages.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/law/2026/dec/02/judge-orders-review-alleged-rape-disabled-wife-cps-refused-to-prosecute",
+    "publishedAt": "2026-12-02T06:00:24.000Z"
+  },
+  {
+    "id": "34997914bdcd82df",
+    "title": "Fewer than half of women would be confident reporting sexual assault to police – UK poll",
+    "summary": "Poll show society needs ‘cultural reset to stamp out epidemic of violence against women and girls’, say Lib Dems.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/dec/02/fewer-than-half-women-confident-reporting-sexual-assault-uk-poll",
+    "publishedAt": "2026-12-02T06:00:23.000Z"
+  },
+  {
+    "id": "7fcfa7c707be71ba",
+    "title": "Cold case police appeal over unsolved 1978 killing of Bath woman",
+    "summary": "Detectives in Beryl Culverwell murder inquiry want to trace cheating salesperson who said he saw car leaving her home.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/02/beryl-culverwell-1978-murder-inquiry-cold-case-police-appeal-bath",
+    "publishedAt": "2026-12-02T06:00:22.000Z"
+  },
+  {
+    "id": "9eaad299b544b202",
+    "title": "Israeli landfill closure fuels environmental crisis in occupied West Bank",
+    "summary": "Waste piled up for three weeks across Palestinian towns near Jerusalem, forcing residents to burn or bury rubbish.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/2/israeli-landfill-closure-fuels-environmental-crisis-in-occupied-west-bank?traffic_source=rss",
+    "publishedAt": "2026-12-02T05:52:42.000Z"
+  },
+  {
+    "id": "5a6f19d006f0ac75",
+    "title": "Bulldozer at glacial lake: Kashmiris protest India building Himalayan road",
+    "summary": "Excavation near Sheshnag Lake sparks fears of ecological destruction as India pushes through infrastructure projects.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/2/bulldozer-at-glacial-lake-kashmiris-protest-india-building-himalayan-road?traffic_source=rss",
+    "publishedAt": "2026-12-02T05:37:40.000Z"
+  },
+  {
     "id": "2515d0082a9a72f0",
     "title": "Grassroots club revolt sparked by $5 gate fees ends as Football Queensland agrees to review",
     "summary": "Rebel clubs say governing body’s changes are ‘positive’ after months of complaints about transparency, fees and centralised control.",
@@ -7,6 +97,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/australia-news/2026/dec/02/football-queensland-kids-soccer-gate-fee-review-grassroots-clubs",
     "publishedAt": "2026-12-02T05:04:30.000Z"
+  },
+  {
+    "id": "44486827eddb7062",
+    "title": "OpenAI models beat UK’s toughest-ever cybersecurity test",
+    "summary": "AI Security Institute says GPT-6.2 Astra and GPT-6 Astra can defeat best-practice cybersecurity measures.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/2/openai-models-beat-uks-toughest-ever-cybersecurity-test?traffic_source=rss",
+    "publishedAt": "2026-12-02T05:03:15.000Z"
   },
   {
     "id": "67779946be9bf4b4",
@@ -828,6 +927,15 @@
     "publishedAt": "2026-12-01T17:45:56.000Z"
   },
   {
+    "id": "5c255e4ee6dc4475",
+    "title": "Michael Caine, British star of The Italian Job and Batman trilogy, dies aged 93",
+    "summary": "Two-time Oscar winner Sir Michael Caine, who starred in The Batman trilogy, Get Carter and The Italian Job, died \"peacefully\" at home on Tuesday morning, his family says.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-02/michael-caine-actor-of-italian-job-and-batman-fame-dies/106879550",
+    "publishedAt": "2026-12-01T17:27:21.000Z"
+  },
+  {
     "id": "0b375ea56ffc820c",
     "title": "Michael Caine, Oscar-winning British actor, dies aged 93",
     "summary": "The acting legend, with a distinct Cockney accent, was famous for his roles in Alfie and The Italian Job.",
@@ -1071,6 +1179,15 @@
     "publishedAt": "2026-12-01T15:11:53.000Z"
   },
   {
+    "id": "94e6e1fca70975c9",
+    "title": "Nvidia CEO denies sharing information with Chinese spy during 11-hour questioning",
+    "summary": "Jensen Huang has appeared before US House committees as members investigate national security concerns about his affair with an alleged Chinese intelligence asset.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-02/huang-appears-before-us-committee/107449668",
+    "publishedAt": "2026-12-01T15:05:38.000Z"
+  },
+  {
     "id": "159c89a4a56c721b",
     "title": "Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy",
     "summary": "The Nvidia CEO will face questions from members of two congressional committees on Capitol Hill today.",
@@ -1231,122 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
     "publishedAt": "2026-12-01T14:00:03.000Z"
-  },
-  {
-    "id": "e15f5466538faa4f",
-    "title": "Ford to end car production in Germany after more than 100 years",
-    "summary": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko",
-    "publishedAt": "2026-12-01T13:54:09.000Z"
-  },
-  {
-    "id": "8b82b192b79578e7",
-    "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-    "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmn907005893o",
-    "publishedAt": "2026-12-01T13:46:27.000Z"
-  },
-  {
-    "id": "f35d34bd54f27335",
-    "title": "Iraq’s oil smuggling crackdown puts federalism and Kurdish unity on trial",
-    "summary": "Baghdad’s oil crackdown puts Iraq’s federal bargain, budget rifts and fragile Kurdish unity to a decisive test.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/1/iraqs-oil-smuggling-crackdown-puts-federalism-and-kurdish-unity-on-trial?traffic_source=rss",
-    "publishedAt": "2026-12-01T13:44:42.000Z"
-  },
-  {
-    "id": "cdd2730b6368e0db",
-    "title": "Israeli militants set fire to churches in West Bank ‘acts of terrorism’",
-    "summary": "Attacks draw rare condemnation from across political spectrum inside Israel, including from far right.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism",
-    "publishedAt": "2026-12-01T13:43:25.000Z"
-  },
-  {
-    "id": "bb415fa0dd2f6e6a",
-    "title": "More than 100 killed after boat carrying migrants capsizes off Mauritania",
-    "summary": "Senegalese boat en route to Spain capsizes near Mauritania.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania?traffic_source=rss",
-    "publishedAt": "2026-12-01T13:41:44.000Z"
-  },
-  {
-    "id": "262da3f3fd29b6a8",
-    "title": "South African police open inquest after a hippo kills a Russian tourist",
-    "summary": "South African authorities are investigating the death of a Russian tourist attacked by a hippopotamus in St Lucia.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/south-african-police-open-inquest-after-hippo-kills-138560981",
-    "publishedAt": "2026-12-01T13:38:28.000Z"
-  },
-  {
-    "id": "75bb6eddcc5b5ef5",
-    "title": "Modi government's bills to expand parliament clear first hurdle",
-    "summary": "The bills have been passed in the parliament's lower House and will go to the upper House for approval.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o",
-    "publishedAt": "2026-12-01T13:35:54.000Z"
-  },
-  {
-    "id": "237a0d6c9ee2045e",
-    "title": "Philippines murder rate fell under ex-President Duterte, ICC hears",
-    "summary": "Lawyers for the former Philippines president told the ICC many witnesses in the case had received \"promises, pardons, promotions and money in exchange for their testimony\".",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-02/rodrigo-duterte-made-philippines-safer-lawyers-tell-icc/107449294",
-    "publishedAt": "2026-12-01T13:32:43.000Z"
-  },
-  {
-    "id": "181d085c150e052c",
-    "title": "Manchester United’s Jason Wilcox leaves role as football director",
-    "summary": "Man United part company with football director Jason Wilcox as Premier League giants rebuild management structure.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/1/manchester-uniteds-jason-wilcox-leaves-role-as-technical-director?traffic_source=rss",
-    "publishedAt": "2026-12-01T13:28:39.000Z"
-  },
-  {
-    "id": "c0d916e73e092d97",
-    "title": "India’s lower house passes divisive bill to increase number of MPs and redraw political map",
-    "summary": "Narendra Modi’s government narrowly wins vote at second attempt as several opposition parties switch sides.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/01/india-passes-bill-increase-number-mps-redraw-political-map-modi",
-    "publishedAt": "2026-12-01T13:26:17.000Z"
-  },
-  {
-    "id": "ee32e0dc8b1cde0d",
-    "title": "'Slopaganda' is Oxford's word of the year, reflecting concerns about AI content",
-    "summary": "Oxford University Press has named \"slopaganda\" its word of the year, highlighting the surge of low-quality propaganda generated by AI and spread on social media.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/slopaganda-oxfords-word-year-reflecting-concern-flood-ai-138557093",
-    "publishedAt": "2026-12-01T13:15:12.000Z"
-  },
-  {
-    "id": "8dccaf9a4bf2ea92",
-    "title": "Far-right leaders across Europe cheer results of election in Spain and look ahead to 2027 elections",
-    "summary": "Far-right leaders across Europe are rejoicing over the results of Spain’s nationwide election.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/leaders-europe-cheer-results-election-spain-ahead-2027-138542654",
-    "publishedAt": "2026-12-01T13:14:14.000Z"
-  },
-  {
-    "id": "e63d1b4f352fa027",
-    "title": "Funeral director charged after remains of 315 people found in Nevada desert",
-    "summary": "Federal officials had been investigating discovery of hundreds of piles of cremated human remains since 2025.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/01/funeral-director-charged-remains-315-people-found-nevada-desert",
-    "publishedAt": "2026-12-01T13:09:36.000Z"
   }
 ]
