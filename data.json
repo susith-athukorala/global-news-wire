@@ -1,5 +1,104 @@
 [
   {
+    "id": "de5ae44e2c923338",
+    "title": "Ex-first lady of Paraguay charged over alleged money laundering scheme",
+    "summary": "Prosecutors have accused Leticia Ocampos and her husband, Santiago Pena, of directing $350,000 towards summer home.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/2/ex-first-lady-of-paraguay-charged-over-alleged-money-laundering-scheme?traffic_source=rss",
+    "publishedAt": "2026-12-02T19:10:02.000Z"
+  },
+  {
+    "id": "0e689d0bba2e41c6",
+    "title": "UK police arrest two on suspicion of aiding Iranian intelligence",
+    "summary": "Counter Terrorist Police say the arrests are unrelated to a series of incidents linked to airbases used by US forces.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/2/uk-police-arrest-two-on-suspicion-of-aiding-iranian-intelligence?traffic_source=rss",
+    "publishedAt": "2026-12-02T19:04:19.000Z"
+  },
+  {
+    "id": "e2e2f7f8aa6d1e27",
+    "title": "King Charles speaks out against Israeli settler attacks on churches",
+    "summary": "The British monarch met Arab Christians in London, who called on countries to support persecuted followers of the faith.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/2/king-charles-speaks-out-against-israeli-settler-attacks-on-churches?traffic_source=rss",
+    "publishedAt": "2026-12-02T19:03:13.000Z"
+  },
+  {
+    "id": "699c7b9dfb72759e",
+    "title": "Australian outback land to become vast wildlife sanctuary after UK-based family’s donation",
+    "summary": "Nonprofit buys Wooleen Station after biggest sum of money given by UK philanthropy for Australian conservation.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/02/australian-outback-wooleen-station-wildlife-sanctuary-donation",
+    "publishedAt": "2026-12-02T19:00:28.000Z"
+  },
+  {
+    "id": "007cdd337c0ddc26",
+    "title": "Bernie Sanders declares AI ‘national emergency’ in Senate speech",
+    "summary": "Independent senator urges pause on advanced AI systems as the industry’s own leaders call for safeguards on development.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech",
+    "publishedAt": "2026-12-02T18:50:27.000Z"
+  },
+  {
+    "id": "e7ca2c50a1859489",
+    "title": "At Trump Tower, they’re making Christmas cheap again",
+    "summary": "In the White House, you’ll find relatively tasteful Christmas decorations. At Trump Tower, you can purchase a rubber hybrid of a chicken and the president.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/02/at-trump-tower-theyre-making-christmas-cheap-again",
+    "publishedAt": "2026-12-02T18:49:26.000Z"
+  },
+  {
+    "id": "5a8356e91e7e0419",
+    "title": "Business Insider cuts a quarter of its staff in major layoffs",
+    "summary": "The publisher’s latest job cuts follow earlier layoffs this year, including a 5 percent workforce reduction in May.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/2/business-insider-cuts-a-quarter-of-its-staff-in-major-layoffs?traffic_source=rss",
+    "publishedAt": "2026-12-02T18:42:51.000Z"
+  },
+  {
+    "id": "1d64340c1f9db57a",
+    "title": "White House: Lutnick to testify at ‘rescheduled’ US Senate panel hearing",
+    "summary": "Lawmakers said the US commerce secretary had initially agreed to testify before reversing course earlier this week.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/2/white-house-lutnick-to-testify-at-rescheduled-us-senate-panel-hearing?traffic_source=rss",
+    "publishedAt": "2026-12-02T18:35:23.000Z"
+  },
+  {
+    "id": "d08ba6996d7316b5",
+    "title": "EPA to hold paraquat roundtable with RFK Jr over Parkinson’s link concerns",
+    "summary": "Agency says event aims to explore health concerns around the controversial herbicide widely used by farmers.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/02/trump-epa-roundtable-rfk-jr-paraquat-herbicide-parkinsons-disease",
+    "publishedAt": "2026-12-02T18:31:03.000Z"
+  },
+  {
+    "id": "8f0e2465fde836ba",
+    "title": "US Senate unanimously passes Epstein Files Transparency Act II now headed to Trump",
+    "summary": "The new legislation would compel the release of additional Epstein records and allow lawsuits against the DoJ.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/02/senate-pass-epstein-files-transparency-act-ii",
+    "publishedAt": "2026-12-02T18:30:17.000Z"
+  },
+  {
+    "id": "1d42f31c31a2e3c7",
+    "title": "BBC to launch review of its coverage of Israel-Palestine conflict",
+    "summary": "Corporation says ‘independent’ and ‘thorough’ scrutiny will be applied to its reporting on Israel, Gaza, West Bank and southern Lebanon.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/media/2026/dec/02/bbc-announces-independent-review-israel-palestine-lebanon-conflict",
+    "publishedAt": "2026-12-02T18:06:56.000Z"
+  },
+  {
     "id": "8a5daac1e673a7a1",
     "title": "Smart glasses to be banned from UK parliament amid security concerns",
     "summary": "New restrictions, which will apply to any wearable devices capable of recording, to come into effect on 7 December.",
@@ -97,6 +196,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/2/us-carmaker-ford-recalls-nearly-800000-suvs-over-carbon-monoxide-risk?traffic_source=rss",
     "publishedAt": "2026-12-02T17:38:01.000Z"
+  },
+  {
+    "id": "ed7d5231d6d146be",
+    "title": "Board split and victims’ voices: how Channel 4 faced pressure to shelve Huw Edwards documentary",
+    "summary": "Insiders says weight of campaigners’ criticisms, rather than political scrutiny, made up boss Priya Dogra’s mind.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/media/2026/dec/02/how-decision-to-spike-huw-edwards-documentary-unfolded",
+    "publishedAt": "2026-12-02T17:32:57.000Z"
   },
   {
     "id": "07641ba79f657350",
@@ -223,6 +331,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/environment/2026/dec/02/england-designated-river-swimming-spots-fail-water-quality-tests-environment-agency",
     "publishedAt": "2026-12-02T16:15:55.000Z"
+  },
+  {
+    "id": "b7ccf5ce94ff6977",
+    "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+    "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno",
+    "publishedAt": "2026-12-02T16:12:07.000Z"
   },
   {
     "id": "c6e57a6ef8e54af7",
@@ -367,6 +484,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/2/russia-says-detained-japanese-reporter-was-not-operating-as-a-journalist?traffic_source=rss",
     "publishedAt": "2026-12-02T15:16:28.000Z"
+  },
+  {
+    "id": "61c6395f9e087734",
+    "title": "Inside billionaire Buffett's frugal lifestyle - from McDonald's breakfasts to modest cars",
+    "summary": "Buffett's plainspoken approach to life and business set him apart from his peers - both in the world of finance and among the super-rich.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo",
+    "publishedAt": "2026-12-02T15:15:51.000Z"
   },
   {
     "id": "4b58babc4434258d",
@@ -837,6 +963,15 @@
     "publishedAt": "2026-12-02T11:30:29.000Z"
   },
   {
+    "id": "30e2720b4a69cd5d",
+    "title": "China tested a new space-based weapon, Pentagon says",
+    "summary": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do",
+    "publishedAt": "2026-12-02T11:10:28.000Z"
+  },
+  {
     "id": "cab62582af0f8c74",
     "title": "US supreme court to weigh semiautomatic weapon bans before pivotal gun rights decision",
     "summary": "The dispute is one of the most prominent gun rights cases before the high court since it expanded protections in 2022.",
@@ -1213,140 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards",
     "publishedAt": "2026-12-02T07:00:26.000Z"
-  },
-  {
-    "id": "7241bf264b345490",
-    "title": "Milan’s La Scala to drop blackface from Otello for first time in its history",
-    "summary": "Decision to abandon practice in new production of Verdi’s opera reignites debate in Italy.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera",
-    "publishedAt": "2026-12-02T07:00:25.000Z"
-  },
-  {
-    "id": "a490b909f4bdcd74",
-    "title": "EVs outsell petrol cars in EU over a full year for the first time",
-    "summary": "Analysts hail milestone in shift to cleaner vehicles as EV sales reach record market shares in 49 countries.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time",
-    "publishedAt": "2026-12-02T07:00:23.000Z"
-  },
-  {
-    "id": "c16f33b226df4ae7",
-    "title": "‘Sleeps with the fishes’: Big Build official deleted text messages with former CFMEU organiser, inquiry hears",
-    "summary": "Victorian government bureaucrat Darren Driscoll received message from organiser Joe Myles in June 2022.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/02/victoria-big-build-official-deleted-text-messages-former-cfmeu-organiser-royal-commission-hears-ntwnfb",
-    "publishedAt": "2026-12-02T06:54:25.000Z"
-  },
-  {
-    "id": "1677f1a9c400cfa9",
-    "title": "Baghdad, Erbil reach agreement on three of four longstanding issues",
-    "summary": "A joint committee will oversee the implementation of the agreement and follow up on the unresolved issues.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/2/baghdad-erbil-reach-agreement-on-three-of-four-longstanding-issues?traffic_source=rss",
-    "publishedAt": "2026-12-02T06:51:07.000Z"
-  },
-  {
-    "id": "18cc6769de704b77",
-    "title": "By rolling out red carpet for Kim, China is positioning itself as world’s mediator",
-    "summary": "Xi knows it will be a major diplomatic coup if he can deliver Donald Trump a meeting with North Korean leader.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin",
-    "publishedAt": "2026-12-02T06:28:52.000Z"
-  },
-  {
-    "id": "3a7743b1ff6f5e2d",
-    "title": "Israeli forces launch operation targeting six illegal West Bank settlements",
-    "summary": "The operation targeting 'flashpoints of violence' comes a day after Israelis from illegal settlements attacked churches.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements?traffic_source=rss",
-    "publishedAt": "2026-12-02T06:28:31.000Z"
-  },
-  {
-    "id": "cc409eb7eee63757",
-    "title": "New support hub opens after surge in demand",
-    "summary": "A new one-stop shop opens in Hanley, with Citizen's Advice services, a charity shop and internet café.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm70293ypp48o",
-    "publishedAt": "2026-12-02T06:23:57.000Z"
-  },
-  {
-    "id": "260c6fb6a56266b1",
-    "title": "N Korea’s Kim pledges ‘most special’ ties with China in talks with Xi",
-    "summary": "Kim Jong Un, who is on his first state visit to Beijing, says his primary strategic task is developing ties with China.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi?traffic_source=rss",
-    "publishedAt": "2026-12-02T06:22:45.000Z"
-  },
-  {
-    "id": "f01655cfd3e4b631",
-    "title": "Christmas toy exchange cancelled over venue woes",
-    "summary": "Organisers were left looking for a new site after they had to leave Darlington Market.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cq99e7rypz3no",
-    "publishedAt": "2026-12-02T06:14:05.000Z"
-  },
-  {
-    "id": "a34a4e8eb0792dbb",
-    "title": "'Soaring cost has forced us to stop selling fuel'",
-    "summary": "Garage owners in East Taphouse say they can no longer cover their running costs.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c3ewv5n0r9n5o",
-    "publishedAt": "2026-12-02T06:11:33.000Z"
-  },
-  {
-    "id": "53e092005d120941",
-    "title": "Trump’s Operation Economic Outcast at 100 days: How much has Iran suffered?",
-    "summary": "Iran's currency has hit an all-time low while people struggle to cope with the rising cost of basic goods.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/2/trumps-operation-economic-outcast-at-100-days-how-much-has-iran-suffered?traffic_source=rss",
-    "publishedAt": "2026-12-02T06:02:06.000Z"
-  },
-  {
-    "id": "d2ac82b9475dac77",
-    "title": "Children prioritised for new hearts after NHS transplant policy criticised",
-    "summary": "Until now, when a heart became available from a donor aged 16 or older, children were placed behind adults in the queue.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmz9d3nxjz57o",
-    "publishedAt": "2026-12-02T06:02:03.000Z"
-  },
-  {
-    "id": "1733263e953801aa",
-    "title": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance",
-    "summary": "World-first technology that detects hidden signs of inflammation in coronary arteries could help prevent thousands of deaths.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
-    "publishedAt": "2026-12-02T06:00:25.000Z"
-  },
-  {
-    "id": "b490b0cda6b998ee",
-    "title": "Judge orders CPS to review case of disabled wife’s alleged rape it refused to prosecute",
-    "summary": "Ruling finds CPS failed to apply law correctly, was ‘guided by myths’ and misjudged incriminating messages.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/law/2026/dec/02/judge-orders-review-alleged-rape-disabled-wife-cps-refused-to-prosecute",
-    "publishedAt": "2026-12-02T06:00:24.000Z"
-  },
-  {
-    "id": "34997914bdcd82df",
-    "title": "Fewer than half of women would be confident reporting sexual assault to police – UK poll",
-    "summary": "Poll show society needs ‘cultural reset to stamp out epidemic of violence against women and girls’, say Lib Dems.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/society/2026/dec/02/fewer-than-half-women-confident-reporting-sexual-assault-uk-poll",
-    "publishedAt": "2026-12-02T06:00:23.000Z"
   }
 ]
