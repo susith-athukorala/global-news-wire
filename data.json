@@ -1,5 +1,59 @@
 [
   {
+    "id": "e64caa3d20e18a87",
+    "title": "Business Insider to cut a quarter of their staff as AI disrupts website traffic",
+    "summary": "Marking its third round of job cuts this year, an internal memo sent to staff said the company is ‘making significant changes’",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai",
+    "publishedAt": "2026-12-02T20:01:10.000Z"
+  },
+  {
+    "id": "dddca25b19570516",
+    "title": "EU citizens to face lottery for UK youth mobility scheme visas",
+    "summary": "Cap of 100,000 visas will be divided among member states by population and each country will run a ballot.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/02/eu-citizens-face-lottery-uk-youth-mobility-scheme-visas",
+    "publishedAt": "2026-12-02T20:00:04.000Z"
+  },
+  {
+    "id": "415b634c6d82f902",
+    "title": "US Senate passes new Epstein transparency bill, sending it to Trump’s desk",
+    "summary": "Legislation would create new pathways for access to Jeffrey Epstein-related files amid criticism of earlier releases.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/2/us-senate-passes-new-epstein-transparency-bill-sending-it-to-trumps-desk?traffic_source=rss",
+    "publishedAt": "2026-12-02T19:22:56.000Z"
+  },
+  {
+    "id": "88623e2e3acb0a00",
+    "title": "Bluebottle forecasting app takes the sting out of trips to the beach",
+    "summary": "Many Australian beachgoers have felt the pain inflicted by the iridescent blue siphonophore. A new tool is helping swimmers avoid the scourge.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/03/bluebottle-watch-app-helping-swimmers-jellyfish-stingers",
+    "publishedAt": "2026-12-02T19:18:29.000Z"
+  },
+  {
+    "id": "799e1d9f2a767430",
+    "title": "Union leaders urge business secretary to scrap strict strike ballot requirements",
+    "summary": "Exclusive: Heads of Unison and Unite fear 50% turnout rule could prevent industrial action over potential 2027 pay cut.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/02/union-leaders-urge-business-secretary-to-scrap-strict-strike-ballot-requirements",
+    "publishedAt": "2026-12-02T19:17:18.000Z"
+  },
+  {
+    "id": "580a5fdf9ba05c60",
+    "title": "Chanel’s love letter to Italy delivers colour, movement – and joy",
+    "summary": "Matthieu Blazy’s playful tribute to Roman culture features farfalle -shaped tweed and cherubic putti frolicking on Italian silks.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/fashion/2026/dec/02/chanels-love-letter-to-italy-delivers-colour-movement-and-joy",
+    "publishedAt": "2026-12-02T19:10:08.000Z"
+  },
+  {
     "id": "de5ae44e2c923338",
     "title": "Ex-first lady of Paraguay charged over alleged money laundering scheme",
     "summary": "Prosecutors have accused Leticia Ocampos and her husband, Santiago Pena, of directing $350,000 towards summer home.",
@@ -25,6 +79,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/2/king-charles-speaks-out-against-israeli-settler-attacks-on-churches?traffic_source=rss",
     "publishedAt": "2026-12-02T19:03:13.000Z"
+  },
+  {
+    "id": "db37050347ae9f7c",
+    "title": "Spain’s far-right Vox faces business lobby pushback over mass deportation plans",
+    "summary": "Main business association chief says immigration is good and ‘orderly regularisation’ vital to ease labour shortages.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/02/spain-vox-pushback-business-lobby-mass-deportation-plans",
+    "publishedAt": "2026-12-02T19:01:20.000Z"
   },
   {
     "id": "699c7b9dfb72759e",
@@ -88,6 +151,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/02/senate-pass-epstein-files-transparency-act-ii",
     "publishedAt": "2026-12-02T18:30:17.000Z"
+  },
+  {
+    "id": "735bf0057b44165d",
+    "title": "Five UK trade unions urge PM to ditch plans for third Heathrow runway",
+    "summary": "Letter to Andy Burnham expressed scepticism about job creation claims and fears for environment.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/02/five-uk-trade-unions-urge-pm-to-ditch-plans-for-third-heathrow-runway",
+    "publishedAt": "2026-12-02T18:09:21.000Z"
   },
   {
     "id": "1d42f31c31a2e3c7",
@@ -756,6 +828,15 @@
     "publishedAt": "2026-12-02T13:01:31.000Z"
   },
   {
+    "id": "a82b7a039fb4a77b",
+    "title": "Energy watchdog says households can save big by fully electrifying",
+    "summary": "Australia's energy watchdog calls on government and industry to remove barriers to household electrification, ensuring no consumer is left behind in the fast-moving energy transition.",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-03/power-price-trends-amid-calls-for-full-household-electrification/107447752",
+    "publishedAt": "2026-12-02T13:01:00.000Z"
+  },
+  {
     "id": "fce1f9c889ab2ec6",
     "title": "Scenic California coastal road to be pushed inland before it’s swallowed by rising Pacific",
     "summary": "Section of picturesque West Cliff Drive Road in Santa Cruz to be moved by 60ft in ‘managed retreat’ as sea levels rise.",
@@ -1107,6 +1188,15 @@
     "publishedAt": "2026-12-02T10:00:29.000Z"
   },
   {
+    "id": "2c317d9c30e62313",
+    "title": "Women feared for colleagues as company ignored workplace safety, inquest hears",
+    "summary": "A former ExpressX employee tells a coronial inquest examining the death of a taxi driver and his passenger that her concerns for staff safety were ignored by her manager.",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-02/expressx-former-employee-feared-for-staff-safety-/107452136",
+    "publishedAt": "2026-12-02T10:00:06.000Z"
+  },
+  {
     "id": "2d3022003450d9b3",
     "title": "Why Nvidia's AI chips matter to China's military, according to an expert",
     "summary": "Gregory Allen, who helped develop AI weapons at the Pentagon, explains why advanced American chips reaching China could threaten U.S. military superiority.",
@@ -1258,95 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/2/us-lawmakers-hit-out-at-jensen-huang-over-alleged-spy-links?traffic_source=rss",
     "publishedAt": "2026-12-02T08:10:37.000Z"
-  },
-  {
-    "id": "cc379fe9dd88b5f1",
-    "title": "Ugandan music legend Jose Chameleone dies aged 47",
-    "summary": "No official cause of death has been announced but the singer had been battling ill health in recent years.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo",
-    "publishedAt": "2026-12-02T07:54:45.000Z"
-  },
-  {
-    "id": "233f599bbaaf38f9",
-    "title": "Thailand court acquits Thaksin Shinawatra of royal defamation charge",
-    "summary": "Courts find insufficient evidence to prove former leader's 2015 comments violated the country's lese-majeste laws.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/2/thailand-court-acquits-thaksin-shinawatra-of-royal-defamation-charge?traffic_source=rss",
-    "publishedAt": "2026-12-02T07:38:19.000Z"
-  },
-  {
-    "id": "8235855a9b32cb61",
-    "title": "From the ruins of Bara and al-Obeid, Sudan’s shifting front lines",
-    "summary": "Residents return to a market town scarred by months of fighting in Sudan's war.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/2/from-the-ruins-of-bara-sudans-shifting-front?traffic_source=rss",
-    "publishedAt": "2026-12-02T07:26:46.000Z"
-  },
-  {
-    "id": "6b2b077edf11ffdf",
-    "title": "MLB lockout begins after failure to agree deal",
-    "summary": "The start of the 2027 Major League Baseball season is in doubt after owners and the players' union fail to agree on a collective bargaining agreement.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/sport/baseball/articles/cwp9dk7eyxkjo",
-    "publishedAt": "2026-12-02T07:26:22.000Z"
-  },
-  {
-    "id": "f8dd132c17070473",
-    "title": "'Like Hogwarts' - why rising female tennis stars are off to US colleges",
-    "summary": "BBC Sport explores why a rising number of British women are heading to the US to play tennis in the college system.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/sport/tennis/articles/cq2e8x9mlyrro",
-    "publishedAt": "2026-12-02T07:25:46.000Z"
-  },
-  {
-    "id": "ab2c3ba81681e6f4",
-    "title": "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
-    "summary": "The man said he targeted the woman so that he would receive the death penalty.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo",
-    "publishedAt": "2026-12-02T07:19:41.000Z"
-  },
-  {
-    "id": "5733b408f9d63a13",
-    "title": "Public advised to get vaccinated after flu and Covid surge",
-    "summary": "Latest figures show a sharp increase in flu and Covid hospital admissions across Northern Ireland.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ckg5rm2rqy63o",
-    "publishedAt": "2026-12-02T07:15:40.000Z"
-  },
-  {
-    "id": "5b25475722b94cf9",
-    "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
-    "summary": "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo",
-    "publishedAt": "2026-12-02T07:15:18.000Z"
-  },
-  {
-    "id": "a6e83039c2d291c8",
-    "title": "Strictly and Star Wars studio Elstree ‘could shut if homes plan goes ahead’",
-    "summary": "Exclusive: Developer’s plan for 14-storey block of flats poses ‘direct risk’ to production, says 100-year-old studio.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/media/2026/dec/02/strictly-star-wars-studio-elstree-shut-homes-plan-flats",
-    "publishedAt": "2026-12-02T07:00:26.000Z"
-  },
-  {
-    "id": "b567bc210d0c7256",
-    "title": "AI-enabled hack appears to spook Andy Burnham into pushing for safeguards",
-    "summary": "Cyber-attack on government department compels PM to try to position UK as a global dealmaker on AI controls.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards",
-    "publishedAt": "2026-12-02T07:00:26.000Z"
   }
 ]
