@@ -1,5 +1,77 @@
 [
   {
+    "id": "a9919e80aabf9f93",
+    "title": "Two explosions rock Mexico’s Zacatecas state amid cartel turf war",
+    "summary": "Authorities have yet to establish whether the explosions are connected as experts report a rise in bomb attacks.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/2/two-explosions-rock-mexicos-zacatecas-state-amid-cartel-turf-war?traffic_source=rss",
+    "publishedAt": "2026-12-02T01:46:52.000Z"
+  },
+  {
+    "id": "ad85b141b7fdfad4",
+    "title": "Paying cash and ‘swimming naked’: Warren Buffett’s words of wisdom",
+    "summary": "Billionaire investor gave shareholders his best business advice in his pithy annual letters – here’s a pick of his sharpest tips.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-business-letters-advice",
+    "publishedAt": "2026-12-02T01:31:11.000Z"
+  },
+  {
+    "id": "0b483cb0697560c4",
+    "title": "A royal look for the perfect shot at Thailand’s Buddhist temples",
+    "summary": "At Bangkok’s Buddhist temples, tourists dress in traditional Thai clothing to pose for photographs.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/royal-perfect-shot-thailands-buddhist-temples-138585488",
+    "publishedAt": "2026-12-02T01:26:27.000Z"
+  },
+  {
+    "id": "10ac7ce7e500613b",
+    "title": "Thousands of one-year-olds invited for flu vaccine across England",
+    "summary": "Some one-year-olds are being offered the nasal flu vaccine this winter to see if it could be offered to all young toddlers across the UK.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6x2e5n5kgnko",
+    "publishedAt": "2026-12-02T01:24:37.000Z"
+  },
+  {
+    "id": "27169c49789c4a78",
+    "title": "One person missing and many others rescued as powerful storm hits southern California",
+    "summary": "Firefighters rescue several people trapped by rising waters as torrential downpour sparks flash floods across LA region.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california",
+    "publishedAt": "2026-12-02T01:21:48.000Z"
+  },
+  {
+    "id": "a307bba45ef20858",
+    "title": "Pentagon says China recently tested space weapon in Earth’s orbit",
+    "summary": "Chinese weapon system can reportedly attack another satellite, as Donald Trump says US also ‘testing a lot of things in space’",
+    "category": "Science",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/02/china-space-weapons-test-pentagon-trump",
+    "publishedAt": "2026-12-02T01:21:42.000Z"
+  },
+  {
+    "id": "a3455295e5e5f81d",
+    "title": "England's waste mountains are growing. Why are they so hard to stop?",
+    "summary": "Why is fly-tipping so widespread - and will the government’s pledges to tackle it make any difference?",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo",
+    "publishedAt": "2026-12-02T01:19:35.000Z"
+  },
+  {
+    "id": "e62517463112839b",
+    "title": "Economic growth slows as Australians tighten their belts amid higher interest rates and oil prices",
+    "summary": "Real GDP grew by 0.3% in the September quarter – weaker than economists had been expecting.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/02/australia-economy-gdp-slows-interest-rates-oil-prices-consumer-spending",
+    "publishedAt": "2026-12-02T01:18:23.000Z"
+  },
+  {
     "id": "1eae031658917ee4",
     "title": "UN migration agency ends support for US deportees sent to Cameroon",
     "summary": "IOM says Cameroon's government has failed to meet 'basic rights and conditions' for people deported by the US.",
@@ -855,6 +927,15 @@
     "publishedAt": "2026-12-01T14:50:35.000Z"
   },
   {
+    "id": "131fbe938555ade1",
+    "title": "UK ambassador residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
+    "summary": "Russia has fired drones and missiles at Kyiv and other Ukrainian cities.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/russia-fires-drones-ukraine-zelenskyy-warns-ballistic-missile-138557086",
+    "publishedAt": "2026-12-01T14:50:28.000Z"
+  },
+  {
     "id": "5636714c342cfc99",
     "title": "UPS Pokémon card theft alleged when shop offers $46,000 worth of packs back to owner",
     "summary": "The victim and store owner ‘were smart enough to put two and two together’, Florida sheriff says.",
@@ -1152,6 +1233,15 @@
     "publishedAt": "2026-12-01T12:51:01.000Z"
   },
   {
+    "id": "8ca4e941343ca0bf",
+    "title": "Duterte defense tells International Criminal Court drug war killings aren't crimes against humanity",
+    "summary": "Defense lawyers for former Philippine President Rodrigo Duterte argue that killings linked to his anti-drug crackdowns aren't crimes against humanity and shouldn't be prosecuted at the International Criminal Court.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/duterte-defense-tells-international-criminal-court-drug-war-138558126",
+    "publishedAt": "2026-12-01T12:50:15.000Z"
+  },
+  {
     "id": "90bc1c8e21180beb",
     "title": "Canada warns some public websites may go offline after AI cyber threats",
     "summary": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
@@ -1258,95 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cqx2elevj3e5o",
     "publishedAt": "2026-12-01T12:02:35.000Z"
-  },
-  {
-    "id": "2d7e0b11f430cf8f",
-    "title": "25-year-old man dies after Philadelphia Marathon from same condition that killed NYC runner",
-    "summary": "A 25-year-old man died after collapsing at the end of this year’s Philadelphia Marathon, his family confirmed.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/sport/2026/dec/01/runner-dies-philadelphia-marathon-anthony-ellis-rhabdomyolysis",
-    "publishedAt": "2026-12-01T12:00:57.000Z"
-  },
-  {
-    "id": "0f7e19948fe5841e",
-    "title": "Quebec lawmakers to forgo oath of allegiance to King Charles",
-    "summary": "Court of appeal rules oath to remain optional for provincial legislature until constitutional tussle is resolved.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/01/quebec-lawmakers-to-forgo-oath-of-allegiance-to-king-charles",
-    "publishedAt": "2026-12-01T12:00:53.000Z"
-  },
-  {
-    "id": "aaa9b9f4a918e09b",
-    "title": "Anthropic delays AI development for six weeks after encryption breakthrough | First Thing",
-    "summary": "Company says it has developed algorithm that can crack encryption designed to be secure against future quantum computers. Plus a first look at Ryan Gosling in the Star Wars universe.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/01/first-thing-anthropic-delays-ai-development-for-six-weeks-after-encryption-breakthrough",
-    "publishedAt": "2026-12-01T11:54:33.000Z"
-  },
-  {
-    "id": "8d7425d9f802ba0f",
-    "title": "Channel 4 News boss says it considered ‘harm to victims’ with Huw Edwards documentary",
-    "summary": "Louisa Compton appears to concede survivors were not directly consulted but denies broadcaster has pitched itself against them.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/media/2026/dec/01/channel-4-news-boss-considered-harm-victims-huw-edwards-documentary",
-    "publishedAt": "2026-12-01T11:54:31.000Z"
-  },
-  {
-    "id": "f1ba9a5d9413861b",
-    "title": "‘Slopaganda’ wins Oxford word of the year amid rising fears of AI influence",
-    "summary": "Oxford language experts say the word's usage increased by 1,300 percent in relative frequency compared with last year.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/1/slopaganda-wins-oxford-word-of-the-year-amid-rising-fears-of-ai-influence?traffic_source=rss",
-    "publishedAt": "2026-12-01T11:53:47.000Z"
-  },
-  {
-    "id": "42da92b528f76810",
-    "title": "Post Office Horizon scandal victim calls for action as inquiry focuses on 15 suspects",
-    "summary": "More than 900 sub-postmasters were wrongly prosecuted due to incorrect information provided by the Horizon computer system.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw9876v28l8no",
-    "publishedAt": "2026-12-01T11:49:59.000Z"
-  },
-  {
-    "id": "d7368f31d112ddad",
-    "title": "India and Pakistan have a new battlefield: Netflix",
-    "summary": "Netflix faces pressure from both governments as a Pakistani series becomes the latest flashpoint between the neighbours.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/features/2026/12/1/india-and-pakistan-have-a-new-battlefield-netflix?traffic_source=rss",
-    "publishedAt": "2026-12-01T11:44:16.000Z"
-  },
-  {
-    "id": "2dd2bf09fa5d0c8c",
-    "title": "China and North Korea to 'strengthen cooperation' after state visit",
-    "summary": "The North Korean leader has received a lavish welcome in Beijing for his first state visit and met with Chinese President Xi Jinping as Pyongyang seeks to boost ties with its biggest trading partner.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-01/kim-jong-un-visits-china-for-first-state-visit/107449288",
-    "publishedAt": "2026-12-01T11:39:00.000Z"
-  },
-  {
-    "id": "8b82b192b79578e7",
-    "title": "Israeli extremists set fire to churches in West Bank, drawing outrage",
-    "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmn907005893o",
-    "publishedAt": "2026-12-01T11:36:02.000Z"
-  },
-  {
-    "id": "7b44ac24ac387e5c",
-    "title": "UN group accuses Israel of crimes against humanity in Lebanon",
-    "summary": "Human rights body cites forcible transfer and intentional killing of civilians, as it also accuses Hezbollah of war crimes.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights",
-    "publishedAt": "2026-12-01T11:33:37.000Z"
   }
 ]
