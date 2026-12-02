@@ -1,5 +1,104 @@
 [
   {
+    "id": "1df9a6ce8a111c71",
+    "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
+    "summary": "Hundreds of migrants have been deported from the US to third-party African countries they have no ties to.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cme8766k31l5o",
+    "publishedAt": "2026-12-02T10:12:34.000Z"
+  },
+  {
+    "id": "cbc9a2262288f2e2",
+    "title": "Victims’ commissioner welcomes move not to air Huw Edwards documentary",
+    "summary": "Claire Waxman says Channel 4’s decision took too long and ‘caused further upset and distress to victims and survivors’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/media/2026/dec/02/victims-commissioner-welcomes-move-not-air-huw-edwards-documentary-channel-4",
+    "publishedAt": "2026-12-02T10:02:01.000Z"
+  },
+  {
+    "id": "8beb7017e4eed2a1",
+    "title": "Gaza documentary NAZA to stream on the Guardian for free on 7 December",
+    "summary": "Award-winning film about technological systems behind Israel’s killing of Palestinian civilians in Gaza to be released for free to all global audiences.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/film/2026/dec/02/gaza-documentary-naza-stream-on-guardian-for-free-7-december",
+    "publishedAt": "2026-12-02T10:00:29.000Z"
+  },
+  {
+    "id": "03f48ecfccae42bf",
+    "title": "Cambodia to investigate viral plea purportedly from man forced to fight in Ukraine",
+    "summary": "Cambodian Prime Minister Hun Manet has ordered an investigation into claims that citizens are being lured to Russia with job offers, only to be forced into fighting in Ukraine.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/cambodia-investigate-viral-plea-purportedly-man-forced-fight-138592351",
+    "publishedAt": "2026-12-02T09:42:34.000Z"
+  },
+  {
+    "id": "b556a54cd20a1476",
+    "title": "What happens to Warren Buffett’s $160bn fortune after his death?",
+    "summary": "Warren Buffett has died at 96, leaving a fortune to be distributed by his three children to family foundations by 2034.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death?traffic_source=rss",
+    "publishedAt": "2026-12-02T09:41:06.000Z"
+  },
+  {
+    "id": "b9e74bf69e0bd1fe",
+    "title": "Builder Berkeley warns of market challenges as UK house hunters struggle to afford homes",
+    "summary": "Firm’s shares tumble as it expects sales prices to be about 2% below previous forecasts amid weak housing market.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/02/builder-berkeley-market-challenges-uk-house-hunters-struggle-to-afford-homes",
+    "publishedAt": "2026-12-02T09:40:21.000Z"
+  },
+  {
+    "id": "0aa13d5f7bf440f7",
+    "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+    "summary": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko",
+    "publishedAt": "2026-12-02T09:37:40.000Z"
+  },
+  {
+    "id": "11305bab90600e90",
+    "title": "A Russian strike on Kharkiv bus station kills 6 and wounds 12",
+    "summary": "Local authorities report that a Russian strike on a bus station in Kharkiv, Ukraine, killed at least six people and injured 12 others.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/russian-strike-kharkiv-bus-station-kills-6-wounds-138592078",
+    "publishedAt": "2026-12-02T09:30:19.000Z"
+  },
+  {
+    "id": "568e441ad6ecf600",
+    "title": "Britons advised to open second bank account in case of cyber attack",
+    "summary": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o",
+    "publishedAt": "2026-12-02T09:16:10.000Z"
+  },
+  {
+    "id": "0034073cd629f8b8",
+    "title": "Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack",
+    "summary": "At least three people died in the overnight strikes, one of Kyiv's biggest assaults in the nearly five-year war.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack?traffic_source=rss",
+    "publishedAt": "2026-12-02T09:08:20.000Z"
+  },
+  {
+    "id": "66cfb39db022c4b6",
+    "title": "Chinese copycats? Cars that look like European brands, from Range Rover to BMW",
+    "summary": "As BYD is banned from selling a ‘Defender clone’ in the EU, we look at vehicles that seemed to take inspiration from western models.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/02/chinese-cars-european-brands-range-rover-bmw",
+    "publishedAt": "2026-12-02T09:00:26.000Z"
+  },
+  {
     "id": "86a6edf86df71b27",
     "title": "‘Goldmine’ of data from Gaia telescope unwraps mysteries of Milky Way",
     "summary": "Finds of European mission include thousands of potential planets and nearest black hole to Earth – with more to come.",
@@ -97,6 +196,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/2/from-the-ruins-of-bara-sudans-shifting-front?traffic_source=rss",
     "publishedAt": "2026-12-02T07:26:46.000Z"
+  },
+  {
+    "id": "f8dd132c17070473",
+    "title": "'Like Hogwarts' - why rising female tennis stars are off to US colleges",
+    "summary": "BBC Sport explores why a rising number of British women are heading to the US to play tennis in the college system.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/sport/tennis/articles/cq2e8x9mlyrro",
+    "publishedAt": "2026-12-02T07:25:46.000Z"
   },
   {
     "id": "ab2c3ba81681e6f4",
@@ -738,6 +846,15 @@
     "publishedAt": "2026-12-01T23:20:47.000Z"
   },
   {
+    "id": "8c447a1dde5ca44f",
+    "title": "US House passes bill to force release of more Epstein files",
+    "summary": "The US House of Representatives has passed legislation to compel the release of more files related to late convicted sex offender Jeffrey Epstein.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-02/epstein-files-release-transparency-act-2-passes/107450530",
+    "publishedAt": "2026-12-01T23:20:04.000Z"
+  },
+  {
     "id": "01b845cde6540d7d",
     "title": "Warren Buffett, US investor who built Berkshire Hathaway, dies at 96",
     "summary": "The legendary businessman beat the market for decades with his slow-and-steady philosophy.",
@@ -808,6 +925,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o",
     "publishedAt": "2026-12-01T22:32:29.000Z"
+  },
+  {
+    "id": "10cf2092d7570d2d",
+    "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
+    "summary": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o",
+    "publishedAt": "2026-12-01T22:23:25.000Z"
   },
   {
     "id": "7a11a9714cdf54bb",
@@ -1222,131 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/1/british-actor-michael-caine-dies-at-age-93?traffic_source=rss",
     "publishedAt": "2026-12-01T17:23:23.000Z"
-  },
-  {
-    "id": "75d6b4a4987b68d5",
-    "title": "‘Ghastly eyesore’: São Paulo’s Christmas decorations spark public outcry",
-    "summary": "Mayor forced to remove displays as prosecutors investigate ‘incompatibility’ between cost and appearance of ornaments.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/01/ghastly-eyesore-sao-paulo-christmas-decorations-spark-public-outcry",
-    "publishedAt": "2026-12-01T17:18:09.000Z"
-  },
-  {
-    "id": "fe2606cddc5705b2",
-    "title": "Thames Water creditors put forward £10bn ‘final’ rescue offer",
-    "summary": "Creditors pledge to write off £6.4bn, about 40% of their debt, as well as offering government ‘golden share’",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/01/thames-water-creditors-final-rescue-offer",
-    "publishedAt": "2026-12-01T17:12:19.000Z"
-  },
-  {
-    "id": "b79197415ac2ded8",
-    "title": "Tory amendment risks scuppering Northern Ireland Troubles legislation",
-    "summary": "Bereaved families say any further delay in the House of Lords will cause ‘incalculable damage’ to survivors.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/01/tory-amendment-risks-scuppering-northern-ireland-troubles-legislation",
-    "publishedAt": "2026-12-01T17:09:29.000Z"
-  },
-  {
-    "id": "9894dfb200f538ed",
-    "title": "Michael Caine, icon of British cinema, dies aged 93",
-    "summary": "One of the most recognisable British actors, his long career included 60s classics Alfie and The Italian Job, and hits such as The Dark Knight.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/film/2026/dec/01/michael-caine-alfie-get-carter-british-cinema-dies",
-    "publishedAt": "2026-12-01T17:08:35.000Z"
-  },
-  {
-    "id": "138307b401693d6b",
-    "title": "Switzerland jails Gambian ex-minister for life for crimes against humanity",
-    "summary": "The case was brought by Ousman Sonko himself, who was appealing a decision to sentence him to 20 years in jail in 2024.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/1/swiss-court-increases-jail-term-for-former-gambian-interior-minister?traffic_source=rss",
-    "publishedAt": "2026-12-01T17:04:14.000Z"
-  },
-  {
-    "id": "f5b4375853fea0e5",
-    "title": "Threat of cyber-attacks today akin to that of war in 1939, head of UK financial regulator says",
-    "summary": "Nikhil Rathi says financial sector could be at risk because public authorities and banks have delayed building proper defences.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/01/cyber-attacks-threat-nikhil-rathi-financial-conduct-authority",
-    "publishedAt": "2026-12-01T17:00:06.000Z"
-  },
-  {
-    "id": "82d4abd4c5ef915c",
-    "title": "Hakeem Jeffries says House Democrats have deep concerns over permitting bill",
-    "summary": "Fears over Senate-passed law to speed up energy projects concern tribal sovereignty and limits to legal challenges.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/01/baaja-house-democrats-jeffries",
-    "publishedAt": "2026-12-01T16:59:44.000Z"
-  },
-  {
-    "id": "f8bbeba10745c141",
-    "title": "UK unveils new strategy to boost private investment in defence",
-    "summary": "Measures include making it easier for defence and dual-use companies to take out loans.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/1/uk-unveils-new-strategy-to-boost-private-investment-in-defence?traffic_source=rss",
-    "publishedAt": "2026-12-01T16:55:03.000Z"
-  },
-  {
-    "id": "64e2fb26c7056b3c",
-    "title": "Below-inflation public sector pay would be a 'disgrace', union says",
-    "summary": "The Treasury has warned government departments against offering more than they can afford next year.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo",
-    "publishedAt": "2026-12-01T16:46:54.000Z"
-  },
-  {
-    "id": "507d53730fecbbf2",
-    "title": "House leaders question Jensen Huang over affair with alleged Chinese spy",
-    "summary": "Revelations of romantic affair with Alice Huang raise concerns that China may have intercepted Nvidia chips.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
-    "publishedAt": "2026-12-01T16:46:08.000Z"
-  },
-  {
-    "id": "bf1b1a2fc2a50f04",
-    "title": "New Ghana banknote to be changed after complaints it featured wrong sister",
-    "summary": "The nephew of Theodosia Okoh, who designed Ghana's national flag, says the image on the new note was actually of his mother.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm62pd9ey59zo",
-    "publishedAt": "2026-12-01T16:44:17.000Z"
-  },
-  {
-    "id": "9f6499a76d51c3cb",
-    "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
-    "summary": "It is the latest in a series of tragedies along the dangerous migration route to Spain's Canary Islands.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o",
-    "publishedAt": "2026-12-01T16:35:00.000Z"
-  },
-  {
-    "id": "3bb57dd14eba9e44",
-    "title": "Fears of hardship in Estonian border city as crossing to Russia closed after spate of attacks",
-    "summary": "Residents of Narva, mostly Russian speakers, say closure will make life more difficult, causing more collateral damage from war.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/01/estonia-border-city-narva-russia-crossing-closed",
-    "publishedAt": "2026-12-01T16:23:10.000Z"
-  },
-  {
-    "id": "39e7cd909eb3f298",
-    "title": "Nvidia CEO faces congressional grilling after affair with alleged spy",
-    "summary": "Jensen Huang faces congressional scrutiny over alleged ties to Alice Huang, a suspected Chinese spy.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/1/nvidia-ceo-faces-congressional-grilling-after-affair-with-alleged-spy?traffic_source=rss",
-    "publishedAt": "2026-12-01T16:08:25.000Z"
   }
 ]
