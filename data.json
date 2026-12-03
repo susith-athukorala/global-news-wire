@@ -1,5 +1,77 @@
 [
   {
+    "id": "f98334fa0fe2f2cc",
+    "title": "Adrienne Kennedy, influential US playwright, dies aged 95",
+    "summary": "Writer of celebrated plays Funnyhouse of a Negro and Ohio State Murders made her Broadway debut in her nineties.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/stage/2026/dec/03/adrienne-kennedy-influential-us-playwright-dies-aged-95",
+    "publishedAt": "2026-12-03T01:48:16.000Z"
+  },
+  {
+    "id": "edb07b5ccf3a918a",
+    "title": "Swiss police appeal for help to solve mystery of body trapped in glacier for 70 years",
+    "summary": "Coins found on the body show the man died between 1925 and the 1950s but police are yet to identify him.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/03/swiss-body-found-hufi-glacier-switzerland-police-appeal",
+    "publishedAt": "2026-12-03T01:46:03.000Z"
+  },
+  {
+    "id": "60b976f4f2e81f71",
+    "title": "US appeals court clears the way for Nidal Hasan’s execution",
+    "summary": "The appeals court finds that a lower court erred in granting Hasan a stay of execution pending a habeas corpus petition.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/3/us-appeals-court-clears-the-way-for-nidal-hasans-execution?traffic_source=rss",
+    "publishedAt": "2026-12-03T01:45:39.000Z"
+  },
+  {
+    "id": "7440bfe5d854928f",
+    "title": "US lawmakers say Nvidia’s top lawyer ‘absolutely’ contradicted Huang in closed-door testimony",
+    "summary": "Tim Teter reportedly was forthright with answers that at times differed from Jensen Huang’s testimony a day earlier.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/02/nvidia-tim-teter-jenson-huang",
+    "publishedAt": "2026-12-03T01:38:26.000Z"
+  },
+  {
+    "id": "513830284ecd0738",
+    "title": "‘We were told it was impossible’: world’s largest wildlife bridge opens in Los Angeles",
+    "summary": "Vast bridge offers animals safe passage over one of America’s busiest roadways – and is already being used.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/02/los-angeles-bridge-wildlife-crossing",
+    "publishedAt": "2026-12-03T01:31:42.000Z"
+  },
+  {
+    "id": "a45c2ace21f9c309",
+    "title": "Israel’s Bennett rejects an Eisenkot government backed by Arab-led parties",
+    "summary": "Naftali Bennett's decision complicates Gadi Eisenkot's bid to remove Benjamin Netanyahu from power.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties?traffic_source=rss",
+    "publishedAt": "2026-12-03T01:30:20.000Z"
+  },
+  {
+    "id": "d5bd82ec7aeea0e6",
+    "title": "Albanese government approves largest coalmine expansion in NSW history",
+    "summary": "Hunter Valley Operations project, which will create more than 800m tonnes of climate pollution, will continue until 2045.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/03/albanese-government-approves-hunter-valley-operations-singleton-largest-coalmine-expansion-nsw-history",
+    "publishedAt": "2026-12-03T01:24:16.000Z"
+  },
+  {
+    "id": "f75db597bd42547c",
+    "title": "Australians urged to limit time outside as all mainland states swelter through first summer heatwave",
+    "summary": "Temperatures in the 40s forecast for parts of Western Australia, South Australia, Northern Territory, Queensland and New South Wales.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/03/australia-extreme-weather-warning-summer-heatwave-wa-sa-nt-qld-nsw",
+    "publishedAt": "2026-12-03T01:14:47.000Z"
+  },
+  {
     "id": "ea17d49f9a5f57ae",
     "title": "Got the winter itch? Here's why - and how to treat it",
     "summary": "Experts explain why it's common for skin to feel itchy and dry in the winter and what you can do to treat it.",
@@ -7,6 +79,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cv5y12pelzkro",
     "publishedAt": "2026-12-03T00:57:45.000Z"
+  },
+  {
+    "id": "681661c01deb7634",
+    "title": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
+    "summary": "Poland urges missile interceptions over Ukraine, as Italy warns against escalation beyond NATO's southern flank.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in?traffic_source=rss",
+    "publishedAt": "2026-12-03T00:55:43.000Z"
   },
   {
     "id": "115d1915b4cc7838",
@@ -1267,86 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c94gn4415lmgo",
     "publishedAt": "2026-12-02T13:50:13.000Z"
-  },
-  {
-    "id": "2a540e49dc821048",
-    "title": "Trump, who has mocked threat of rising seas, now wants a sea wall – for a golf course",
-    "summary": "Administration says new $304m wall is required at golf course he is pushing to redevelop in Washington DC.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/02/trump-east-potomac-golf-course-sea-wall",
-    "publishedAt": "2026-12-02T13:46:39.000Z"
-  },
-  {
-    "id": "c7abb98fdd875748",
-    "title": "As Spain’s far right eyes power, millions of migrants fear for their future",
-    "summary": "Vox’s gains leave migrants on edge about their right to stay and their children’s future.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/2/as-spains-far-right-eyes-power-millions-of-migrants-fear-for-their-future?traffic_source=rss",
-    "publishedAt": "2026-12-02T13:35:27.000Z"
-  },
-  {
-    "id": "90cc24b446c689f1",
-    "title": "Russia’s war against Ukraine could spread across the globe, US warns",
-    "summary": "US secretary of state, Marco Rubio, says there is growing risk of war ‘metastasising’, as he meets Nato foreign ministers.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/02/russia-ukraine-war-nato-marco-rubio-europe",
-    "publishedAt": "2026-12-02T13:22:56.000Z"
-  },
-  {
-    "id": "0f67c8bfba4cddd3",
-    "title": "‘It’s humiliating’: Common Iranians bear the brunt of US siege",
-    "summary": "Iranian economy is projected to take more blows, while US sanctions also isolate people, ostensibly to hurt the state.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/2/common-iranians-bear-the-brunt-of-us-siege?traffic_source=rss",
-    "publishedAt": "2026-12-02T13:13:54.000Z"
-  },
-  {
-    "id": "eccaca01b25537c2",
-    "title": "Poverty in France reaches record levels as millions struggle ahead of presidential election",
-    "summary": "Poverty in metropolitan France has reached its highest level in 20 years, affecting 5.6 million people.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/poverty-france-reaches-record-levels-millions-struggle-ahead-138596121",
-    "publishedAt": "2026-12-02T13:12:23.000Z"
-  },
-  {
-    "id": "220fad2f5064023b",
-    "title": "What to know about North Korean leader Kim's summit with Chinese President Xi",
-    "summary": "In their closely watched summit in Beijing this week, Chinese President Xi Jinping and North Korean leader Kim Jong Un have reaffirmed their commitment to deepening cooperation.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/north-korean-leader-kims-summit-chinese-president-xi-138596389",
-    "publishedAt": "2026-12-02T13:12:20.000Z"
-  },
-  {
-    "id": "f06715b0fbc3bf81",
-    "title": "Where will Warren Buffett's billions go?",
-    "summary": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o",
-    "publishedAt": "2026-12-02T13:11:25.000Z"
-  },
-  {
-    "id": "6fba7f1cd16cb936",
-    "title": "Universal Credit back online six days after cyber attack hit DWP",
-    "summary": "Millions of people lost access to online services following the cyber attack.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o",
-    "publishedAt": "2026-12-02T13:10:16.000Z"
-  },
-  {
-    "id": "f3b029cbdd5625b9",
-    "title": "UNESCO recognises Jerusalem bagel as Palestinian cultural heritage",
-    "summary": "Palestinian Foreign Ministry says the decision affirms the 'tangible and intangible Palestinian heritage of Jerusalem'.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/2/unesco-recognises-jerusalem-bagel-as-palestinian-cultural-heritage?traffic_source=rss",
-    "publishedAt": "2026-12-02T13:04:46.000Z"
   }
 ]
