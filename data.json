@@ -1,5 +1,68 @@
 [
   {
+    "id": "ea17d49f9a5f57ae",
+    "title": "Got the winter itch? Here's why - and how to treat it",
+    "summary": "Experts explain why it's common for skin to feel itchy and dry in the winter and what you can do to treat it.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cv5y12pelzkro",
+    "publishedAt": "2026-12-03T00:57:45.000Z"
+  },
+  {
+    "id": "115d1915b4cc7838",
+    "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+    "summary": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo",
+    "publishedAt": "2026-12-03T00:52:38.000Z"
+  },
+  {
+    "id": "51aa4babb5ca5074",
+    "title": "Victorian upper house MP touted as potential Labor leader sends missive to supporters on party’s ‘darkest hour’",
+    "summary": "Ryan Batchelor blames ‘policy mistakes, delivery failures’ for Labor’s crushing defeat in email.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/03/ryan-batchelor-email-to-supporters-victorian-labor-election-defeat",
+    "publishedAt": "2026-12-03T00:52:04.000Z"
+  },
+  {
+    "id": "2206ef5f9605209c",
+    "title": "Watchdog finds ICE training ‘ineffective’ after sharp cuts for hiring spree",
+    "summary": "Inspector general for homeland security says officers got up to 45% less in-person basic training before deploying.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/02/ice-watchdog-training-hiring",
+    "publishedAt": "2026-12-03T00:49:03.000Z"
+  },
+  {
+    "id": "a7c361e07157f89f",
+    "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+    "summary": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo",
+    "publishedAt": "2026-12-03T00:31:07.000Z"
+  },
+  {
+    "id": "931c8c7c2be4fdc6",
+    "title": "Judge dismisses Trump administration transgender sports case against Maine",
+    "summary": "A federal judge has ruled that the administration did not properly apply Title IX in seeking to overturn Maine's policy.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/3/judge-dismisses-trump-administration-transgender-sports-case-against-maine?traffic_source=rss",
+    "publishedAt": "2026-12-03T00:29:00.000Z"
+  },
+  {
+    "id": "27f60c9ec8c49bb5",
+    "title": "Famine warnings ‘flashing red’ in Somalia, South Sudan and Sudan, UN says",
+    "summary": "Antonio Guterres calls for urgent action, saying millions in the three African countries were facing acute hunger.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/3/famine-signs-flashing-red-in-somalia-south-sudan-and-sudan-un-says?traffic_source=rss",
+    "publishedAt": "2026-12-03T00:15:55.000Z"
+  },
+  {
     "id": "02c6c4826afc7265",
     "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
     "summary": "The Nvidia boss is set to be questioned again in a US Senate hearing on Thursday.",
@@ -1269,6 +1332,15 @@
     "publishedAt": "2026-12-02T13:11:25.000Z"
   },
   {
+    "id": "6fba7f1cd16cb936",
+    "title": "Universal Credit back online six days after cyber attack hit DWP",
+    "summary": "Millions of people lost access to online services following the cyber attack.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o",
+    "publishedAt": "2026-12-02T13:10:16.000Z"
+  },
+  {
     "id": "f3b029cbdd5625b9",
     "title": "UNESCO recognises Jerusalem bagel as Palestinian cultural heritage",
     "summary": "Palestinian Foreign Ministry says the decision affirms the 'tangible and intangible Palestinian heritage of Jerusalem'.",
@@ -1276,77 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/2/unesco-recognises-jerusalem-bagel-as-palestinian-cultural-heritage?traffic_source=rss",
     "publishedAt": "2026-12-02T13:04:46.000Z"
-  },
-  {
-    "id": "ceea519de2a92688",
-    "title": "Electricity disconnections surge, costing Australia $200m as households struggle with cost of living",
-    "summary": "Governments, counsellors and charities spent $114m supporting affected households while energy companies bore lowest share of cost, report finds.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/03/electricity-disconnections-surge-australia-cost-of-living",
-    "publishedAt": "2026-12-02T13:01:31.000Z"
-  },
-  {
-    "id": "a82b7a039fb4a77b",
-    "title": "Energy watchdog says households can save big by fully electrifying",
-    "summary": "Australia's energy watchdog calls on government and industry to remove barriers to household electrification, ensuring no consumer is left behind in the fast-moving energy transition.",
-    "category": "Economy",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-03/power-price-trends-amid-calls-for-full-household-electrification/107447752",
-    "publishedAt": "2026-12-02T13:01:00.000Z"
-  },
-  {
-    "id": "fce1f9c889ab2ec6",
-    "title": "Scenic California coastal road to be pushed inland before it’s swallowed by rising Pacific",
-    "summary": "Section of picturesque West Cliff Drive Road in Santa Cruz to be moved by 60ft in ‘managed retreat’ as sea levels rise.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/02/california-coastal-road-santa-cruz-pacific",
-    "publishedAt": "2026-12-02T13:00:31.000Z"
-  },
-  {
-    "id": "3f70ad1fe2766b81",
-    "title": "A bigger Parliament, redrawn districts: What Modi's plan could mean for India",
-    "summary": "The expansion could further shift political influence toward populous northern states, raising concerns about unequal representation.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india",
-    "publishedAt": "2026-12-02T12:59:13.000Z"
-  },
-  {
-    "id": "7690540b3ff93e98",
-    "title": "Displaced families seek shelter from another storm as flooding hits Gaza",
-    "summary": "Palestinians fear another night of flooding as heavy rain exposes the dangers of life in Gaza.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/features/2026/12/2/displaced-families-seek-shelter-from-another-storm-as-flooding-hits-gaza?traffic_source=rss",
-    "publishedAt": "2026-12-02T12:47:28.000Z"
-  },
-  {
-    "id": "7fcf44d6c42db2f2",
-    "title": "Universal credit online platform available again after DWP hack",
-    "summary": "Other affected benefits and welfare services including pensions remain offline after AI-enabled cyber-attack.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/02/universal-credit-online-platform-dwp-hack-ai-cyber-attack",
-    "publishedAt": "2026-12-02T12:46:52.000Z"
-  },
-  {
-    "id": "66b5480a89a2f5cb",
-    "title": "100 experts ‘wargamed’ the collapse of a vital Atlantic current. This is what happened",
-    "summary": "Roleplaying exercises show Europe and US ill-prepared to deal with catastrophic consequences of Amoc collapsing.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/02/100-experts-wargame-collapse-atlantic-meridional-overturning-circulation-amoc-europe-us-climate",
-    "publishedAt": "2026-12-02T12:42:25.000Z"
-  },
-  {
-    "id": "49caae19db9d8da4",
-    "title": "Monster rainstorm leaves Los Angeles assessing damage after trail of flooding",
-    "summary": "More than 10in of rain reported in some areas and one person missing presumed dead after debris engulfs home.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/02/los-angeles-storm-flooding-damage",
-    "publishedAt": "2026-12-02T12:38:27.000Z"
   }
 ]
