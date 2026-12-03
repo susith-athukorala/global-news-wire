@@ -1,5 +1,104 @@
 [
   {
+    "id": "47d6e907d6275fe6",
+    "title": "Tech giants urge shift to post-quantum encryption after US gov’t warning",
+    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issue rare joint call after NSA warning.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning?traffic_source=rss",
+    "publishedAt": "2026-12-03T07:04:45.000Z"
+  },
+  {
+    "id": "26a7152fa0162ea9",
+    "title": "Record-breaking El Niño pushes global temperatures to new heights",
+    "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o",
+    "publishedAt": "2026-12-03T07:01:13.000Z"
+  },
+  {
+    "id": "b0a5244c4b78fe59",
+    "title": "The best science, tech and nature books of 2026",
+    "summary": "From the invention of chemistry to tech fascism and the complex life and legacy of Stephen Hawking – plus reasons to feel hopeful about climate change.",
+    "category": "Science",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/books/2026/dec/03/the-best-science-tech-and-nature-books-of-2026",
+    "publishedAt": "2026-12-03T07:00:44.000Z"
+  },
+  {
+    "id": "c5359d5fe5010408",
+    "title": "'Crazy' November record heat hit levels not expected until the 2030s",
+    "summary": "Earth's average temperature for November soared to a level of warmth many climate models didn't expect for seven or eight more years. Scientists called the readings \"horrifying,\" \"insane\" and \"crazy.\"",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
+    "publishedAt": "2026-12-03T06:55:46.000Z"
+  },
+  {
+    "id": "d5aaf1c11fd98794",
+    "title": "Cubans brave the sea to scavenge goods from a sunken cargo ship",
+    "summary": "The sinking of the Halima container ship near a Cuban port last week has been a windfall for residents suffering from the country's severe economic crisis.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/03/nx-s1-6063350/cuba-sunken-cargo-ship",
+    "publishedAt": "2026-12-03T06:42:51.000Z"
+  },
+  {
+    "id": "529a490e8b57e692",
+    "title": "The risks of selling your gold in 'Wild West' market",
+    "summary": "A BBC test and Trading Standards investigation found gold valuations can vary by hundreds of pounds.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ck792l83ee8eo",
+    "publishedAt": "2026-12-03T06:24:57.000Z"
+  },
+  {
+    "id": "150f6f9db0e75f40",
+    "title": "‘Do ⁠not ignore this’: OpenAI, Anthropic and Microsoft issue urgent call for switch to advanced encryption",
+    "summary": "Google and Cloudflare also among tech companies urging quick adoption of post-quantum cryptography in wake of AI threat.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+    "publishedAt": "2026-12-03T06:24:45.000Z"
+  },
+  {
+    "id": "a18c580492088246",
+    "title": "Nurses begin industrial action over pay",
+    "summary": "The RCN say the action is the result of a failure to implement the 2026-27 pay award.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c39w97xwk1vzo",
+    "publishedAt": "2026-12-03T06:22:08.000Z"
+  },
+  {
+    "id": "342aa6c4060259b6",
+    "title": "Nepal confirms thousands more deaths from August floods",
+    "summary": "The 4,000 victims were previously listed as missing, meaning grieving families will no longer be stuck in legal limbo.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o",
+    "publishedAt": "2026-12-03T06:21:46.000Z"
+  },
+  {
+    "id": "3d4765a637e3d835",
+    "title": "Queensland to limit public service workers’ compensation claims for psychological injury under proposed laws",
+    "summary": "Bill will also give minister powers to halt industrial action by public sector workers.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/03/queensland-workers-compensation-psychological-injury-ptsd-public-service-proposed-laws",
+    "publishedAt": "2026-12-03T06:21:28.000Z"
+  },
+  {
+    "id": "b02103568f48d9f0",
+    "title": "Call for water pollution plan to be approved",
+    "summary": "Andrew Muir has called on the first and deputy first ministers to urgently approve regulations aimed at reducing water pollution from farming.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqm2jvm4dg0mo",
+    "publishedAt": "2026-12-03T06:19:53.000Z"
+  },
+  {
     "id": "af02016af5bf5c79",
     "title": "Major tree and hedgerow planting drive to begin",
     "summary": "More than 6,000 trees will be planted as well as a kilometre of new hedgerow and an orchard.",
@@ -70,6 +169,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
     "publishedAt": "2026-12-03T05:00:42.000Z"
+  },
+  {
+    "id": "52aded32bd4d6840",
+    "title": "She bought her dream home – then found out it’s falling off a cliff. Should she have been allowed to buy it?",
+    "summary": "Lynn Sweet paid £145,000 for her four-bedroom cottage in August. Weeks later, the council told her it wanted to tear it down.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/03/dream-home-falling-off-a-cliff-uk",
+    "publishedAt": "2026-12-03T05:00:41.000Z"
   },
   {
     "id": "b58e718f347034e4",
@@ -162,6 +270,15 @@
     "publishedAt": "2026-12-03T04:32:36.000Z"
   },
   {
+    "id": "51c76d0d54004c52",
+    "title": "Norway ousts Nobel Peace Prize chair in rare move",
+    "summary": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo",
+    "publishedAt": "2026-12-03T04:17:36.000Z"
+  },
+  {
     "id": "e0c579553836f1f6",
     "title": "AI users as satisfied with life as general public, Anthropic study says",
     "summary": "Claude users who engage with AI intentionally report greater wellbeing, study finds.",
@@ -187,6 +304,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/australia-news/2026/dec/03/jess-wilson-rewards-loyal-mps-and-former-liberal-leaders-as-she-reveals-new-cabinet-ntwnfb",
     "publishedAt": "2026-12-03T03:38:40.000Z"
+  },
+  {
+    "id": "84a96ed4620cbd6d",
+    "title": "Afghans face deportation from US despite fears for their safety",
+    "summary": "Some Afghan nationals, including those who served under the US-backed government, face deportation and fear reprisals if returned home.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o",
+    "publishedAt": "2026-12-03T03:32:31.000Z"
   },
   {
     "id": "1743e1f8fdabe025",
@@ -1062,6 +1188,15 @@
     "publishedAt": "2026-12-02T18:03:54.000Z"
   },
   {
+    "id": "8cabc0e51717b428",
+    "title": "Builders say 'insane' red tape making housing more expensive",
+    "summary": "A tangle of local, state and territory regulations could be costing the construction industry more than $2 billion annually and making house building harder, according to a report calling for a single national market.",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-03/industry-blasts-utterly-insane-rules-adding-to-housing-cost/107449146",
+    "publishedAt": "2026-12-02T18:00:00.000Z"
+  },
+  {
     "id": "9a19e82c516b926e",
     "title": "Growth numbers make interest rate juggle easier for Reserve Bank",
     "summary": "Australia's annual GDP numbers rose well below expectations, making the Reserve Bank's desperate juggling act a tad easier.",
@@ -1213,140 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cqkg7dpwe4dgo",
     "publishedAt": "2026-12-02T16:57:18.000Z"
-  },
-  {
-    "id": "dec93f581983b707",
-    "title": "Maceo Parker, funk saxophonist for James Brown, Prince, Funkadelic and more, dies aged 83",
-    "summary": "The North Carolina-born musician was also courted by artists including Keith Richards, De La Soul and James Taylor.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/music/2026/dec/02/maceo-parker-funk-saxophonist-for-james-brown-prince-funkadelic-and-more-dies-aged-83",
-    "publishedAt": "2026-12-02T16:57:15.000Z"
-  },
-  {
-    "id": "b38e9e16f5c36ae8",
-    "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
-    "summary": "Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in Sudan.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
-    "publishedAt": "2026-12-02T16:56:00.000Z"
-  },
-  {
-    "id": "5021711ab572e2ce",
-    "title": "Warren Buffett will be remembered for his killer zingers as much as his economic prowess",
-    "summary": "Berkshire Hathaway chair’s annual shareholder letters contained gems that would be quoted for years.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/02/warren-buffett-remembered-zingers-economic-prowess",
-    "publishedAt": "2026-12-02T16:48:36.000Z"
-  },
-  {
-    "id": "16ff01383a10e91c",
-    "title": "Animal Farm, Lord of the Flies and An Inspector Calls set to be dropped from English GCSE curriculum",
-    "summary": "Draft plans for secondary schools in England to reclassify ‘modern’ literature as starting in 1960, with the aim of making education ‘more engaging’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/books/2026/dec/02/animal-farm-lord-of-the-flies-and-an-inspector-calls-set-to-be-dropped-from-english-gcse-curriculum",
-    "publishedAt": "2026-12-02T16:45:26.000Z"
-  },
-  {
-    "id": "5a58b2acf2661c60",
-    "title": "Swimming spots 'not meeting minimum standards'",
-    "summary": "",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw1l0r29l337o",
-    "publishedAt": "2026-12-02T16:38:35.000Z"
-  },
-  {
-    "id": "96325691b3d6ab35",
-    "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
-    "summary": "Six others have been killed in a Russian air strike on the main bus terminal in Ukraine's second largest city, Kharkiv, local officials say.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo",
-    "publishedAt": "2026-12-02T16:31:39.000Z"
-  },
-  {
-    "id": "f28e82129f4237de",
-    "title": "Kyle Kennedy’s death revealed to be due to complications from blunt force injuries",
-    "summary": "Granddaughter of RFK had been paralyzed from spinal cord injury, which a family spokesperson said contributed to her death.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/02/kyle-kennedy-cause-of-death",
-    "publishedAt": "2026-12-02T16:27:59.000Z"
-  },
-  {
-    "id": "381124ad237508a4",
-    "title": "Scotland's health boards to be cut from 14 to two by 2028",
-    "summary": "The government has announced its timetable for the sweeping reforms to the country's health service.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cvrlg9p8xk99o",
-    "publishedAt": "2026-12-02T16:19:52.000Z"
-  },
-  {
-    "id": "991324a103363af8",
-    "title": "Historic pond to be restored after protest",
-    "summary": "The pond has relied on rainwater in recent years, causing it to dry out during hot summers.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm9d79484y4go",
-    "publishedAt": "2026-12-02T16:19:14.000Z"
-  },
-  {
-    "id": "f59be70e0cb79b12",
-    "title": "Four in five of England’s designated river swimming spots fail water quality tests",
-    "summary": "Environment Agency rates water quality at 16 of the 20 river sites ‘poor’, meaning swimming is not recommended.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/02/england-designated-river-swimming-spots-fail-water-quality-tests-environment-agency",
-    "publishedAt": "2026-12-02T16:15:55.000Z"
-  },
-  {
-    "id": "b7ccf5ce94ff6977",
-    "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-    "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno",
-    "publishedAt": "2026-12-02T16:12:07.000Z"
-  },
-  {
-    "id": "c6e57a6ef8e54af7",
-    "title": "Iran’s leaders vow to break US naval blockade as government braces for protests",
-    "summary": "Regime nervous about unrest at anniversary of January’s fatal protests amid strait of Hormuz stalemate.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests",
-    "publishedAt": "2026-12-02T16:12:06.000Z"
-  },
-  {
-    "id": "ef45019e6321e4ee",
-    "title": "Rosebank oilfield decision looks likely to be postponed until 2027",
-    "summary": "Energy secretary has not told regulators whether she wants to approve project which has split Labour party.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/02/rosebank-oilfield-decision-likely-postponed-2027",
-    "publishedAt": "2026-12-02T16:11:53.000Z"
-  },
-  {
-    "id": "0d28c48c4aec8efb",
-    "title": "Two children and police officer killed by man in New Jersey",
-    "summary": "The suspect, Landy Acevedo-Rodriguez, was later killed after he fired at police, the authorities say.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c8qlqkpr4n0wo",
-    "publishedAt": "2026-12-02T16:11:27.000Z"
-  },
-  {
-    "id": "0f3b58006a52eb18",
-    "title": "17 killed in Indonesia’s Papua region in independence anniversary unrest",
-    "summary": "Police say buildings and vehicles destroyed by mobs as separatists say attacks are retaliation for military operations.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest?traffic_source=rss",
-    "publishedAt": "2026-12-02T16:08:12.000Z"
   }
 ]
