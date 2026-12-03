@@ -1,5 +1,77 @@
 [
   {
+    "id": "5a030fb849be2cee",
+    "title": "Scottish Budget 2027-28: What could you be paying in tax?",
+    "summary": "A guide to how your tax bill will affected by the latest Scottish government budget.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cw9876neegg6o",
+    "publishedAt": "2026-12-03T19:07:34.000Z"
+  },
+  {
+    "id": "ab3ff625485494db",
+    "title": "Home Office strips university of licence to sponsor international students",
+    "summary": "Buckinghamshire New University calls decision ‘unjustified’ as hundreds of students face upheaval.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/education/2026/dec/03/home-office-buckinghamshire-new-university-licence-international-students",
+    "publishedAt": "2026-12-03T19:06:28.000Z"
+  },
+  {
+    "id": "f8eb2b55ebd4bfdb",
+    "title": "China seeks to regulate relationships between humans and robots",
+    "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o",
+    "publishedAt": "2026-12-03T18:53:03.000Z"
+  },
+  {
+    "id": "5b559d4139c02db0",
+    "title": "Millions in US skip essentials to afford healthcare, survey finds",
+    "summary": "The financial burden of household healthcare is a routine source of stress for a majority of Americans, poll finds.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/3/millions-in-us-skip-essentials-to-afford-healthcare-survey-finds?traffic_source=rss",
+    "publishedAt": "2026-12-03T18:48:24.000Z"
+  },
+  {
+    "id": "22fe7d0d8e1c996e",
+    "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+    "summary": "The UK and France dismissed it as fake, but the Kremlin reacts angrily to a transcript, purporting to be a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo",
+    "publishedAt": "2026-12-03T18:48:17.000Z"
+  },
+  {
+    "id": "b2a4568cd97d1df5",
+    "title": "Unusual yellow warning for fog could cause longer journey times",
+    "summary": "The weather warning covers most of the central belt and is expected to last until 06:00 on Friday.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqr7gj95rxp8o",
+    "publishedAt": "2026-12-03T18:34:15.000Z"
+  },
+  {
+    "id": "7417e805d431ae43",
+    "title": "Maternity hospital whistleblowers to meet committee",
+    "summary": "The whistleblowers alleged trust bosses were advised not to accept the building because of ongoing issues.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmx2rxq3d0gro",
+    "publishedAt": "2026-12-03T18:23:22.000Z"
+  },
+  {
+    "id": "85d72db23b231bd0",
+    "title": "Only Fools and Horses actor David Jason denies online claims of sexual misconduct",
+    "summary": "Jason, 86, says he is ‘not a sexual predator’ and that ‘gossip’ has left his career in tatters.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/tv-and-radio/2026/dec/03/only-fools-and-horses-actor-david-jason-denies-claims",
+    "publishedAt": "2026-12-03T18:15:08.000Z"
+  },
+  {
     "id": "6d35aa8b06e69685",
     "title": "Browns restaurateur and sister cleared of attempting to murder their mother",
     "summary": "Jeremy Mogford and Sarah Pickering acquitted after being accused of trying to ‘speed up’ mother’s death with dose of morphine.",
@@ -16,6 +88,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/uk-news/2026/dec/03/jewel-thieves-likely-released-cs-gas-don-toliver-manchester-gig",
     "publishedAt": "2026-12-03T18:05:56.000Z"
+  },
+  {
+    "id": "006f82d11bafaa97",
+    "title": "'There's nothing tangible in this budget - it's performative empathy'",
+    "summary": "Scots on a range of incomes react to the Scottish Budget and how it will affect them.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o",
+    "publishedAt": "2026-12-03T18:00:36.000Z"
   },
   {
     "id": "3310bf4199819d88",
@@ -99,6 +180,15 @@
     "publishedAt": "2026-12-03T17:23:24.000Z"
   },
   {
+    "id": "b02103568f48d9f0",
+    "title": "Farmers could be 'legally exposed' unless water pollution rules approved",
+    "summary": "Andrew Muir has called on the first and deputy first ministers to urgently approve regulations aimed at reducing water pollution from farming.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqm2jvm4dg0mo",
+    "publishedAt": "2026-12-03T17:14:10.000Z"
+  },
+  {
     "id": "de05c7480ade5ab5",
     "title": "Flu in five charts: How bad could it get this winter?",
     "summary": "Flu is hitting earlier and harder this year, with hospital cases in England already double last year's level. How bad might it get?",
@@ -151,6 +241,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/03/ohio-democrat-fournier-schimmel-midterms",
     "publishedAt": "2026-12-03T16:26:31.000Z"
+  },
+  {
+    "id": "150f6f9db0e75f40",
+    "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+    "summary": "Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveries.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+    "publishedAt": "2026-12-03T16:23:58.000Z"
   },
   {
     "id": "545b70964c4dcb30",
@@ -340,6 +439,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c68083x9240ko",
     "publishedAt": "2026-12-03T15:07:38.000Z"
+  },
+  {
+    "id": "a18c580492088246",
+    "title": "Nurses begin industrial action over pay",
+    "summary": "The RCN saya the action is the result of a failure to implement a pay rises for nurses this year.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c39w97xwk1vzo",
+    "publishedAt": "2026-12-03T15:03:52.000Z"
   },
   {
     "id": "c41e1c3165cba506",
@@ -1080,6 +1188,15 @@
     "publishedAt": "2026-12-03T09:36:05.000Z"
   },
   {
+    "id": "342aa6c4060259b6",
+    "title": "Nepal confirms thousands more deaths from August floods",
+    "summary": "Grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o",
+    "publishedAt": "2026-12-03T09:28:18.000Z"
+  },
+  {
     "id": "b388759016191150",
     "title": "Five-year-old boy drowns in Gaza as winter storm floods worsen",
     "summary": "Thousands of tents have been flooded, forcing families to flee their shelters as harsh weather continues.",
@@ -1231,122 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo",
     "publishedAt": "2026-12-03T08:10:06.000Z"
-  },
-  {
-    "id": "1d30c697be7338d4",
-    "title": "Jailed Lebanese Sunni cleric may soon walk free",
-    "summary": "Sunni preacher's potential release highlights longstanding grievances and Lebanon's shifting balance of power.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/3/ahmed-al-assir-lebanons-most-notorious-prisoner-to-be-released?traffic_source=rss",
-    "publishedAt": "2026-12-03T08:09:44.000Z"
-  },
-  {
-    "id": "e8ee5ceaec140de7",
-    "title": "Lamine Yamal shines in Barcelona’s 2-1 win over Atletico Madrid",
-    "summary": "Barcelona are six points clear at the top of La Liga table, with Real Madrid second after their 4-0 win over Sociedad.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/3/lamine-yamal-shines-in-barcelonas-2-1-win-over-atletico-madrid?traffic_source=rss",
-    "publishedAt": "2026-12-03T08:06:50.000Z"
-  },
-  {
-    "id": "af94afe2f9e6da40",
-    "title": "ABC ombudsman to investigate Victorian election night coverage after Greens leader makes complaint",
-    "summary": "David Shoebridge claimed public broadcaster showed ‘clear bias’ in Saturday night coverage.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/03/abc-ombudsman-to-investigate-victorian-election-night-coverage-greens-complaint",
-    "publishedAt": "2026-12-03T07:17:04.000Z"
-  },
-  {
-    "id": "692018f406000f2f",
-    "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
-    "summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo",
-    "publishedAt": "2026-12-03T07:16:28.000Z"
-  },
-  {
-    "id": "2a32d724ab62a6b0",
-    "title": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
-    "summary": "Authorities say they have already removed half a million microdramas deemed crass or formulaic.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o",
-    "publishedAt": "2026-12-03T07:15:29.000Z"
-  },
-  {
-    "id": "e9c7ed4b310f96b8",
-    "title": "Trump pardons boxing legend Joe Louis over tax issues",
-    "summary": "Louis, who defended his heavyweight title 25 times, was 'one of the Greatest Boxing Champions of All Time', Trump said.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/3/trump-pardons-boxing-legend-joe-louis-over-tax-issues?traffic_source=rss",
-    "publishedAt": "2026-12-03T07:15:29.000Z"
-  },
-  {
-    "id": "56ea59bc72bbcdae",
-    "title": "Palestinian sesame bread recognized by UNESCO as intangible cultural heritage",
-    "summary": "UNESCO added ka'ak al-Quds, Jerusalem’s ring-shaped sesame bread, to its Intangible Cultural Heritage list on Wednesday.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/unesco-recognizes-palestinian-bread-intangible-world-heritage-138599708",
-    "publishedAt": "2026-12-03T07:14:15.000Z"
-  },
-  {
-    "id": "c6808d3215399e13",
-    "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
-    "summary": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo",
-    "publishedAt": "2026-12-03T07:12:58.000Z"
-  },
-  {
-    "id": "6398b4c1cc23b62d",
-    "title": "What does the UAE’s Quad withdrawal mean for Sudan’s peace process?",
-    "summary": "Disagreements over the approach to ending Sudan's war raise questions about the future of international mediation.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/3/what-does-the-uaes-quad-withdrawal-mean-for-sudans-peace-process?traffic_source=rss",
-    "publishedAt": "2026-12-03T07:11:32.000Z"
-  },
-  {
-    "id": "47d6e907d6275fe6",
-    "title": "Tech giants urge shift to post-quantum encryption after US gov’t warning",
-    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issue rare joint call after NSA warning.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning?traffic_source=rss",
-    "publishedAt": "2026-12-03T07:04:45.000Z"
-  },
-  {
-    "id": "26a7152fa0162ea9",
-    "title": "Record-breaking El Niño pushes global temperatures to new heights",
-    "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o",
-    "publishedAt": "2026-12-03T07:01:13.000Z"
-  },
-  {
-    "id": "b0a5244c4b78fe59",
-    "title": "The best science, tech and nature books of 2026",
-    "summary": "From the invention of chemistry to tech fascism and the complex life and legacy of Stephen Hawking – plus reasons to feel hopeful about climate change.",
-    "category": "Science",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/books/2026/dec/03/the-best-science-tech-and-nature-books-of-2026",
-    "publishedAt": "2026-12-03T07:00:44.000Z"
-  },
-  {
-    "id": "c5359d5fe5010408",
-    "title": "'Crazy' November record heat hit levels not expected until the 2030s",
-    "summary": "Earth's average temperature for November soared to a level of warmth many climate models didn't expect for seven or eight more years. Scientists called the readings \"horrifying,\" \"insane\" and \"crazy.\"",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
-    "publishedAt": "2026-12-03T06:55:46.000Z"
   }
 ]
