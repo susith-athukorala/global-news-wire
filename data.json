@@ -1,5 +1,104 @@
 [
   {
+    "id": "6d35aa8b06e69685",
+    "title": "Browns restaurateur and sister cleared of attempting to murder their mother",
+    "summary": "Jeremy Mogford and Sarah Pickering acquitted after being accused of trying to ‘speed up’ mother’s death with dose of morphine.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/03/browns-restaurateur-jeremy-mogford-and-sister-cleared-of-attempting-to-murder-their-mother",
+    "publishedAt": "2026-12-03T18:10:09.000Z"
+  },
+  {
+    "id": "f74f69a673e32cb0",
+    "title": "Jewel thieves ‘likely’ released CS gas into crowd at Don Toliver Manchester gig",
+    "summary": "Fans experienced burning eyes and chest tightness at US rapper’s concert prompting police to evacuate 12,000-strong crowd.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/03/jewel-thieves-likely-released-cs-gas-don-toliver-manchester-gig",
+    "publishedAt": "2026-12-03T18:05:56.000Z"
+  },
+  {
+    "id": "3310bf4199819d88",
+    "title": "Three men charged over alleged breach of MoD-owned steelworks",
+    "summary": "British nationals accused of attempting to enter Forgemasters site in Sheffield, which produces artillery barrels for Ukraine.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/03/three-men-charged-mod-steelworks",
+    "publishedAt": "2026-12-03T18:00:36.000Z"
+  },
+  {
+    "id": "0616fb5bdc36585f",
+    "title": "Licence fee decision will be made with cost of living in mind, PM says",
+    "summary": "Andy Burnham's comments come after speculation that streaming subscribers may be made to pay a levy to fund the BBC.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c61wrz3njvlgo",
+    "publishedAt": "2026-12-03T17:51:43.000Z"
+  },
+  {
+    "id": "5bc16ab69145f39c",
+    "title": "Leeds tram system could cost up to £5.1bn, double previous estimates",
+    "summary": "West Yorkshire mayor defends plan despite authority’s business case showing buses would be £1bn cheaper.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/03/leeds-tram-system-could-cost-up-to-51bn-double-previous-estimates-report-finds",
+    "publishedAt": "2026-12-03T17:38:54.000Z"
+  },
+  {
+    "id": "5411172cab56757b",
+    "title": "Jared Kushner sues after book alleged ties to secret bank accounts funded by Gulf states",
+    "summary": "Trump son-in-law condemns ‘categorically false allegations’ of financial links published in Princes and Thieves book.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/03/jared-kushner-lawsuit-book-princes-and-thieves",
+    "publishedAt": "2026-12-03T17:37:19.000Z"
+  },
+  {
+    "id": "04aedff96e388fb8",
+    "title": "Greetings from Bahrain, whose ancient fort stands as empires come and go",
+    "summary": "Bahrain's fort, known as Qal'at al-Bahrain, represents what UNESCO calls an \"exceptional example\" of nearly 4,500 years of continuous occupation.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/03/nx-s1-6060476/bahrain-fort-qalat-al-bahrain",
+    "publishedAt": "2026-12-03T17:34:54.000Z"
+  },
+  {
+    "id": "583876932e2fe91a",
+    "title": "Le Pen vows to revoke France’s recognition of Palestinian state if elected",
+    "summary": "Polls position far-right Marine Le Pen as the frontrunner in France’s 2027 presidential election.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/3/le-pen-vows-to-revoke-frances-recognition-of-palestinian-state-if-elected?traffic_source=rss",
+    "publishedAt": "2026-12-03T17:33:05.000Z"
+  },
+  {
+    "id": "eef807537aa1dd2b",
+    "title": "Criminal drug groups strengthening hold on Brazilian Amazon, report finds",
+    "summary": "Factions now in 423 of 773 municipalities, researchers say, with 56% of Amazon’s economy exposed to organised crime.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/03/criminal-drug-groups-strengthening-hold-on-brazilian-amazon-report-finds",
+    "publishedAt": "2026-12-03T17:27:47.000Z"
+  },
+  {
+    "id": "3c0ec811f6fa471b",
+    "title": "Five hundred international troops to deploy to Gaza ‘within two months’",
+    "summary": "The UN-mandated 'stabilisation' force will include troops from several countries.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months?traffic_source=rss",
+    "publishedAt": "2026-12-03T17:25:16.000Z"
+  },
+  {
+    "id": "56072bc0085e0cb3",
+    "title": "Trump’s CDC director blames lawsuit for faulty tool to look up vaccines in the US",
+    "summary": "The agency’s leader faces questions on the widening measles outbreak and loss of US measles elimination status.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/03/cdc-vaccines-tool",
+    "publishedAt": "2026-12-03T17:23:24.000Z"
+  },
+  {
     "id": "de05c7480ade5ab5",
     "title": "Flu in five charts: How bad could it get this winter?",
     "summary": "Flu is hitting earlier and harder this year, with hospital cases in England already double last year's level. How bad might it get?",
@@ -88,6 +187,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/03/trump-pete-hegseth-replacement-rumors",
     "publishedAt": "2026-12-03T16:07:41.000Z"
+  },
+  {
+    "id": "f2b6507cdbe8e15d",
+    "title": "What are the concerns about encryption and what secrets are at stake?",
+    "summary": "AI advances are said to be weakening protections for sensitive information. Here is what you need to know.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/03/encryption-ai-artificial-intelligence-secrets-cryptography",
+    "publishedAt": "2026-12-03T16:05:57.000Z"
   },
   {
     "id": "e8058e293fe8d91e",
@@ -945,6 +1053,15 @@
     "publishedAt": "2026-12-03T09:48:56.000Z"
   },
   {
+    "id": "b74d99b95efe9131",
+    "title": "Kim Jong Un gets a look at China’s urban development as he wraps up a rare state visit",
+    "summary": "North Korean leader Kim Jong Un has wrapped up his first state visit to China after two days of talks and ceremonies in Beijing.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/kim-jong-gets-chinas-urban-development-wraps-rare-138623011",
+    "publishedAt": "2026-12-03T09:38:20.000Z"
+  },
+  {
     "id": "862d7c8c51968527",
     "title": "Rayman Legends Retold review – where else are you going to find an ogre doing the Macarena?",
     "summary": "PC, PlayStation 5, Nintendo Switch/Switch 2, Xbox; Ubisoft.",
@@ -1051,6 +1168,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/business/2026/dec/03/thames-water-pollution-heatwaves-profits",
     "publishedAt": "2026-12-03T08:26:07.000Z"
+  },
+  {
+    "id": "48748f839e4bce5d",
+    "title": "Court upholds prison sentence for former South Korean first lady over luxury gifts",
+    "summary": "South Korea’s Supreme Court has upheld a five-year prison sentence against the wife of ousted President Yoon Suk Yeol for accepting luxury gifts from people seeking business and political favors.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/court-upholds-5-year-prison-sentence-former-south-138623104",
+    "publishedAt": "2026-12-03T08:26:04.000Z"
   },
   {
     "id": "7c68d2c12480888c",
@@ -1222,131 +1348,5 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
     "publishedAt": "2026-12-03T06:55:46.000Z"
-  },
-  {
-    "id": "d5aaf1c11fd98794",
-    "title": "Cubans brave the sea to scavenge goods from a sunken cargo ship",
-    "summary": "The sinking of the Halima container ship near a Cuban port last week has been a windfall for residents suffering from the country's severe economic crisis.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/03/nx-s1-6063350/cuba-sunken-cargo-ship",
-    "publishedAt": "2026-12-03T06:42:51.000Z"
-  },
-  {
-    "id": "006f82d11bafaa97",
-    "title": "'I'm on a low income - this economy's like a bin fire'",
-    "summary": "Scots on a range of incomes talk about their finances and how the Scottish Budget affects them.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o",
-    "publishedAt": "2026-12-03T06:39:10.000Z"
-  },
-  {
-    "id": "529a490e8b57e692",
-    "title": "The risks of selling your gold in 'Wild West' market",
-    "summary": "A BBC test and Trading Standards investigation found gold valuations can vary by hundreds of pounds.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ck792l83ee8eo",
-    "publishedAt": "2026-12-03T06:24:57.000Z"
-  },
-  {
-    "id": "150f6f9db0e75f40",
-    "title": "‘Do ⁠not ignore this’: OpenAI, Anthropic and Microsoft issue urgent call for switch to advanced encryption",
-    "summary": "Google and Cloudflare also among tech companies urging quick adoption of post-quantum cryptography in wake of AI threat.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
-    "publishedAt": "2026-12-03T06:24:45.000Z"
-  },
-  {
-    "id": "a18c580492088246",
-    "title": "Nurses begin industrial action over pay",
-    "summary": "The RCN say the action is the result of a failure to implement the 2026-27 pay award.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c39w97xwk1vzo",
-    "publishedAt": "2026-12-03T06:22:08.000Z"
-  },
-  {
-    "id": "342aa6c4060259b6",
-    "title": "Nepal confirms thousands more deaths from August floods",
-    "summary": "The 4,000 victims were previously listed as missing, meaning grieving families will no longer be stuck in legal limbo.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o",
-    "publishedAt": "2026-12-03T06:21:46.000Z"
-  },
-  {
-    "id": "3d4765a637e3d835",
-    "title": "Queensland to limit public service workers’ compensation claims for psychological injury under proposed laws",
-    "summary": "Bill will also give minister powers to halt industrial action by public sector workers.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/03/queensland-workers-compensation-psychological-injury-ptsd-public-service-proposed-laws",
-    "publishedAt": "2026-12-03T06:21:28.000Z"
-  },
-  {
-    "id": "b02103568f48d9f0",
-    "title": "Call for water pollution plan to be approved",
-    "summary": "Andrew Muir has called on the first and deputy first ministers to urgently approve regulations aimed at reducing water pollution from farming.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqm2jvm4dg0mo",
-    "publishedAt": "2026-12-03T06:19:53.000Z"
-  },
-  {
-    "id": "f5a20e9afe2b4a64",
-    "title": "Haiti opens new public hospital in major triumph over violent gangs",
-    "summary": "Haiti opens a new public hospital two years after the main one was shuttered when gangs opened fire, killing two journalists and a police officer.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/haiti-opens-new-public-hospital-major-triumph-violent-138611776",
-    "publishedAt": "2026-12-03T06:18:15.000Z"
-  },
-  {
-    "id": "af02016af5bf5c79",
-    "title": "Major tree and hedgerow planting drive to begin",
-    "summary": "More than 6,000 trees will be planted as well as a kilometre of new hedgerow and an orchard.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmr4ge1zl6w3o",
-    "publishedAt": "2026-12-03T06:05:09.000Z"
-  },
-  {
-    "id": "fea63f62955f9961",
-    "title": "Can Danish prison with Airbnb-style conjugal units offer blueprint for prison reform in England?",
-    "summary": "A far cry from prisons plagued by drones and drugs, jails like Storstrøm are inspiring initiatives such as ‘Scandi wings’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/society/2026/dec/03/danish-prison-storstrom-blueprint-prison-reform-england",
-    "publishedAt": "2026-12-03T06:00:43.000Z"
-  },
-  {
-    "id": "c488b454d97abd15",
-    "title": "Lightning strikes could increase 140% as world heats up, study finds",
-    "summary": "New forecast says global incidence of cloud-to-ground lightning could soar by end of century.",
-    "category": "Science",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/news/2026/dec/03/lightning-strikes-cloud-to-ground-rise-global-heating-study",
-    "publishedAt": "2026-12-03T06:00:42.000Z"
-  },
-  {
-    "id": "9979ffa933110a8a",
-    "title": "UK petrol prices fall by record 16p a litre in November",
-    "summary": "RAC welcomes drop but notes motorists are still paying significantly more than before US-Israel war on Iran.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/money/2026/dec/03/uk-petrol-prices-fall-by-record-16p-a-litre-in-november",
-    "publishedAt": "2026-12-03T06:00:42.000Z"
-  },
-  {
-    "id": "934f4dfaa19fd1ae",
-    "title": "Grace Tame calls resignations of ex-Murdoch media executive a ‘vindication’ after ‘looking to be raped’ comments",
-    "summary": "Matt Handbury, nephew of Rupert Murdoch, resigns from Blueshyft and The Sydney Retreat after admitting comment was in ‘highly objectionable taste’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/03/grace-tame-says-resignations-of-ex-murdoch-media-executive-a-vindication-after-looking-to-be-raped-comments-ntwnfb",
-    "publishedAt": "2026-12-03T05:37:16.000Z"
   }
 ]
