@@ -1,5 +1,131 @@
 [
   {
+    "id": "3d4a23e70ad6abd3",
+    "title": "Trump denies ‘false’ report he wants to replace Hegseth as US defense secretary",
+    "summary": "Trump insists he’s ‘very happy’ with Hegseth after reports the president was seeking a new Pentagon head.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/03/trump-pete-hegseth-replacement-rumors",
+    "publishedAt": "2026-12-03T16:07:41.000Z"
+  },
+  {
+    "id": "e8058e293fe8d91e",
+    "title": "Extreme weather cost EU more than twice as much this summer, study says",
+    "summary": "Research estimates short-term damages from heat, drought and floods rose from £43bn in 2025 to £112bn in 2026.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/03/extreme-weather-costs-eu-europe-2026-heat-drought-floods",
+    "publishedAt": "2026-12-03T16:00:19.000Z"
+  },
+  {
+    "id": "70b70938b18446e3",
+    "title": "Burnham to end ban on Catholic and Jewish PMs advising monarch on Church of England appointments",
+    "summary": "New law expected to come into effect ending ‘historical injustice’ after prime minister refuses to renounce faith.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/03/andy-burnham-end-ban-catholic-jewish-prime-ministers-advising-monarch-church-of-england-appointments",
+    "publishedAt": "2026-12-03T16:00:19.000Z"
+  },
+  {
+    "id": "73d0730a8cc7700e",
+    "title": "Bennett’s demands backfire in Israel, leaving Netanyahu’s future in doubt",
+    "summary": "Netanyahu may be running out of political lifelines, but Israeli opposition still faces hurdles.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/3/bennetts-demands-backfire-in-israel-leaving-netanyahus-future-in-doubt?traffic_source=rss",
+    "publishedAt": "2026-12-03T15:53:12.000Z"
+  },
+  {
+    "id": "d4fb26207d3144d1",
+    "title": "Trump denies planning to fire ‘smart’ and ‘tough’ defence secretary Hegseth",
+    "summary": "US president says report is ‘false and completely without merit’ as Pentagon chief faces mounting scrutiny.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/3/trump-denies-planning-to-fire-smart-and-tough-defence-secretary-hegseth?traffic_source=rss",
+    "publishedAt": "2026-12-03T15:42:21.000Z"
+  },
+  {
+    "id": "acbc248980d7f131",
+    "title": "Flydubai resumes flights to Israel after ‘terrorist’ axe attack on board",
+    "summary": "Israel's transport minister approved flydubai’s operations after two-month halt following talks with officials in Dubai.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/3/flydubai-resumes-flights-to-israel-after-terrorist-axe-attack-on-board?traffic_source=rss",
+    "publishedAt": "2026-12-03T15:35:08.000Z"
+  },
+  {
+    "id": "4c30c715946ade91",
+    "title": "Russian embassy demands release of journalist allegedly detained by ICE",
+    "summary": "Embassy says DHS agents detained Mikhail Akinchenko, a journalist for Russian state broadcaster Channel One.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/03/russia-channel-one-journalist-ice-detainment",
+    "publishedAt": "2026-12-03T15:33:38.000Z"
+  },
+  {
+    "id": "5227c425fd2f30fb",
+    "title": "There's a better way to FaceTime with your grandkids",
+    "summary": "Video chatting with little kids can be chaotic for everyone involved. Here's how to make it a more pleasant and meaningful experience.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/03/g-s1-156611/theres-a-better-way-to-facetime-with-your-grandkids",
+    "publishedAt": "2026-12-03T15:28:16.000Z"
+  },
+  {
+    "id": "1017faf0431677cb",
+    "title": "Carney concedes Canada will miss climate targets, shifts to investment-led plan",
+    "summary": "Canadian Prime Minister Mark Carney says that Canada will miss the climate targets set by his predecessor, Justin Trudeau, as he outlined a strategy favoring investments over bans and regulations in his push to make Canada an energy superpower.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/carney-concedes-canada-miss-climate-targets-shifts-investment-138634593",
+    "publishedAt": "2026-12-03T15:23:58.000Z"
+  },
+  {
+    "id": "a61ac916dbaefb09",
+    "title": "Amid Trump attacks, Nobel Prize panel shake-up puts Israel critic in charge",
+    "summary": "Experts say shuffle reflects Norwegian domestic political dynamics more than a shift within the Nobel Committee itself.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news-analysis/2026/12/3/amid-trump-attacks-norway-nobel-panel-shakeup-puts-israel-critic-in-charge?traffic_source=rss",
+    "publishedAt": "2026-12-03T15:23:38.000Z"
+  },
+  {
+    "id": "f520a52b41e6e605",
+    "title": "Russia strikes shopping centre in third day in a row of attacks on Kyiv",
+    "summary": "Five killed and 19 hospitalised in Thursday’s strikes on mall in Obolon district and elsewhere in Ukraine’s capital.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
+    "publishedAt": "2026-12-03T15:20:28.000Z"
+  },
+  {
+    "id": "e8d5f826de17f048",
+    "title": "122 bodies found in storage facility and communal graves in South Africa funeral homes investigation",
+    "summary": "The discovery of 122 bodies that were meant to have been cremated has prompted an investigation into alleged malpractice by funeral homes in South Africa.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/122-bodies-found-storage-facility-communal-graves-south-138633421",
+    "publishedAt": "2026-12-03T15:17:38.000Z"
+  },
+  {
+    "id": "44b448076aa96e3e",
+    "title": "Kyiv opera house staff clear debris after Russian strike that killed longtime musician",
+    "summary": "Artists and staff at Kyiv's opera house are clearing debris after a Russian attack that damaged the historic building and killed an 80-year-old musician.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/kyiv-opera-house-staff-clear-debris-after-russian-138633437",
+    "publishedAt": "2026-12-03T15:17:34.000Z"
+  },
+  {
+    "id": "fcd4d86218a65993",
+    "title": "Forces snatch critical territory back from Haitian gangs as many celebrate",
+    "summary": "Local and international forces in Haiti have seized back critical territory and infrastructure from gangs on the outskirts of Port-au-Prince, including a power plant and Coast Guard headquarters.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/forces-snatch-critical-territory-back-haitian-gangs-celebrate-138634005",
+    "publishedAt": "2026-12-03T15:17:16.000Z"
+  },
+  {
     "id": "850a5914ad02fc85",
     "title": "US oil reserve hits lowest level in more than four decades",
     "summary": "US oil reserves reach 270.5 million barrels, the lowest in more than 40 years.",
@@ -106,6 +232,15 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
     "publishedAt": "2026-12-03T14:26:00.000Z"
+  },
+  {
+    "id": "9ef9cd0d8b0998ef",
+    "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
+    "summary": "Parliament also raised concern about the risk of counterfeit and substandard goods.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo",
+    "publishedAt": "2026-12-03T14:20:47.000Z"
   },
   {
     "id": "5d61f5c026c7f346",
@@ -324,6 +459,15 @@
     "publishedAt": "2026-12-03T12:47:07.000Z"
   },
   {
+    "id": "d4235d0fc1ff62cb",
+    "title": "Bolivian ex-army chief found guilty of armed uprising in 2024",
+    "summary": "Gen Juan José Zúñiga has been sentenced to 15 years in prison for what the court says was an uprising in June 2024.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmzxv1dq970ro",
+    "publishedAt": "2026-12-03T12:44:57.000Z"
+  },
+  {
     "id": "cd8be668bbfca330",
     "title": "'Christmas arrives' for Alstom with £1.7bn rail deal",
     "summary": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby.",
@@ -475,6 +619,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/vatican-report-finds-worlds-nuns-friars-religious-orders-138626762",
     "publishedAt": "2026-12-03T11:23:44.000Z"
+  },
+  {
+    "id": "ea17d49f9a5f57ae",
+    "title": "Got the winter itch? Here's why - and how to treat it",
+    "summary": "Experts explain why it's common for skin to feel itchy and dry in the winter and what you can do to ease the symptoms.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cv5y12pelzkro",
+    "publishedAt": "2026-12-03T11:22:38.000Z"
   },
   {
     "id": "77168b1d6ae4e713",
@@ -1195,158 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/australia-news/2026/dec/03/donna-markwell-accused-of-helping-dezi-freeman-answers-to-empress-refused-bail-ntwnfb",
     "publishedAt": "2026-12-03T04:46:29.000Z"
-  },
-  {
-    "id": "7b00d454ea0165d0",
-    "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
-    "summary": "Saudi authorities say two Saudis and two Egyptians were hurt after air defences intercepted a Houthi missile.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower?traffic_source=rss",
-    "publishedAt": "2026-12-03T04:41:00.000Z"
-  },
-  {
-    "id": "b74d99b95efe9131",
-    "title": "Kim Jong Un gets a look at China’s urban development as he wraps up a rare state visit",
-    "summary": "North Korean leader Kim Jong Un is wrapping up his first state visit to China after two days of talks and ceremonies in Beijing.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/kim-jong-gets-chinas-urban-development-wraps-rare-138623011",
-    "publishedAt": "2026-12-03T04:39:34.000Z"
-  },
-  {
-    "id": "220fad2f5064023b",
-    "title": "What to know about North Korean leader Kim's summit with Chinese President Xi",
-    "summary": "In their closely watched summit in Beijing this week, Chinese President Xi Jinping and North Korean leader Kim Jong Un have reaffirmed their commitment to deepening cooperation.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/north-korean-leader-kims-summit-chinese-president-xi-138596389",
-    "publishedAt": "2026-12-03T04:34:20.000Z"
-  },
-  {
-    "id": "828dc93562f68106",
-    "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
-    "summary": "The Trump administration proposal calls for cutting sugar levels and boosting protein in student meals.",
-    "category": "Health",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
-    "publishedAt": "2026-12-03T04:32:36.000Z"
-  },
-  {
-    "id": "51c76d0d54004c52",
-    "title": "Norway ousts Nobel Peace Prize chair in rare move",
-    "summary": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo",
-    "publishedAt": "2026-12-03T04:17:36.000Z"
-  },
-  {
-    "id": "e0c579553836f1f6",
-    "title": "AI users as satisfied with life as general public, Anthropic study says",
-    "summary": "Claude users who engage with AI intentionally report greater wellbeing, study finds.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/3/ai-users-as-satisfied-with-life-as-general-public-anthropic-study-says?traffic_source=rss",
-    "publishedAt": "2026-12-03T03:50:29.000Z"
-  },
-  {
-    "id": "a8b7a781badff2fa",
-    "title": "Trump condemns decision to strip John Wayne's name from California airport",
-    "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo",
-    "publishedAt": "2026-12-03T03:46:06.000Z"
-  },
-  {
-    "id": "181e7fae4022a30e",
-    "title": "Coroner may hold public inquest into death of Kumanjayi Little Baby",
-    "summary": "Five-year-old’s death has already triggered a review of the NT’s child protection system, but man accused of killing her is yet to stand trial.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/03/coroner-may-hold-public-inquest-into-death-of-kumanjayi-little-baby-ntwnfb",
-    "publishedAt": "2026-12-03T03:39:44.000Z"
-  },
-  {
-    "id": "dc00521067286851",
-    "title": "Jess Wilson rewards loyal MPs and former Liberal leaders as she reveals new cabinet",
-    "summary": "Former opposition leader John Pesutto to become lower house speaker as new Victorian premier says he will bring ‘gravitas’ to role.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/03/jess-wilson-rewards-loyal-mps-and-former-liberal-leaders-as-she-reveals-new-cabinet-ntwnfb",
-    "publishedAt": "2026-12-03T03:38:40.000Z"
-  },
-  {
-    "id": "84a96ed4620cbd6d",
-    "title": "Afghans face deportation from US despite fears for their safety",
-    "summary": "Some Afghan nationals, including those who served under the US-backed government, face deportation and fear reprisals if returned home.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o",
-    "publishedAt": "2026-12-03T03:32:31.000Z"
-  },
-  {
-    "id": "1743e1f8fdabe025",
-    "title": "Italy’s Salvini calls ‘Islamic hatred’ the country’s ‘number one problem’",
-    "summary": "The deputy prime minister attacks Islam as he rallies young League supporters ahead of next year's elections.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/3/italys-salvini-calls-islamic-hatred-the-countrys-number-one-problem?traffic_source=rss",
-    "publishedAt": "2026-12-03T03:05:08.000Z"
-  },
-  {
-    "id": "6e50bde3818874d4",
-    "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
-    "summary": "Regulator introduces measures to improve quality as artificial intelligence sees hundreds of thousands of microdramas launched in less than a year.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
-    "publishedAt": "2026-12-03T03:00:38.000Z"
-  },
-  {
-    "id": "5ff83400e295b38c",
-    "title": "Trump posthumously pardons boxing legend Joe Louis over tax debt",
-    "summary": "President hails world heavyweight champion and ‘great American’ who was forced back into ring to pay IRS debt.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/sport/2026/dec/02/trump-pardons-joe-louis",
-    "publishedAt": "2026-12-03T02:57:29.000Z"
-  },
-  {
-    "id": "c16909f591f89028",
-    "title": "At least 17 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
-    "summary": "Unrest follows demonstrations in several cities marking the region’s 1961 declaration of independence.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
-    "publishedAt": "2026-12-03T02:48:06.000Z"
-  },
-  {
-    "id": "ac3817b3df2389fe",
-    "title": "BBC launches independent review of its coverage of Israel and Palestine",
-    "summary": "Five-member panel to spend a year assessing the BBC's reporting for accuracy, fairness and context.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/3/bbc-launches-independent-review-of-its-coverage-of-israel-and-palestine?traffic_source=rss",
-    "publishedAt": "2026-12-03T02:41:59.000Z"
-  },
-  {
-    "id": "6661a05bc9f0917e",
-    "title": "A hedgehog in NZ scampered a record-breaking 4km in one night ... and that’s a big worry",
-    "summary": "Female adult hedgehog named HH7 covered a huge distance, but scientist fear its sizeable range puts threatened native species in peril.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/03/this-nz-hedgehog-scampered-a-record-breaking-4km-in-one-night-and-thats-a-big-worry",
-    "publishedAt": "2026-12-03T02:19:42.000Z"
-  },
-  {
-    "id": "6ed2a80769e90ff9",
-    "title": "US Supreme Court weighs challenge to bans on AR-15-style rifles",
-    "summary": "A major Second Amendment case could determine how far states can go in banning the firearms owned by millions.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/3/us-supreme-court-weighs-challenge-to-bans-on-ar-15-style-rifles?traffic_source=rss",
-    "publishedAt": "2026-12-03T02:18:48.000Z"
   }
 ]
