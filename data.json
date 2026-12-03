@@ -1,5 +1,59 @@
 [
   {
+    "id": "2c4cce3c402a1b5d",
+    "title": "Sydney residents pressured into paying thousands for possum removal",
+    "summary": "Some residents have fallen victim to unlawful and costly possum removal and pressured into paying more than $5,000 for services that include so-called possum repellent spray that is ineffective.",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-04/wires-wildlife-carers-warn-of-illegal-possum-removal-businesses/107417756",
+    "publishedAt": "2026-12-03T21:05:32.000Z"
+  },
+  {
+    "id": "907e39c4b352602c",
+    "title": "UK court finds eight activists guilty over break-in at Israel-linked firm",
+    "summary": "Prosecutor alleged the group targeted the factory because of its links to Elbit Systems.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/3/uk-court-finds-eight-activists-guilty-over-break-in-at-israel-linked-firm?traffic_source=rss",
+    "publishedAt": "2026-12-03T20:49:33.000Z"
+  },
+  {
+    "id": "8855a88767680e48",
+    "title": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
+    "summary": "Huang acknowledges chip smuggling in grilling over affair with alleged Chinese espionage, Trump’s intervention.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss",
+    "publishedAt": "2026-12-03T20:45:35.000Z"
+  },
+  {
+    "id": "7a91f148a7c0d6e3",
+    "title": "One in three Americans have skipped medical care due to costs, survey finds",
+    "summary": "Rising healthcare costs are forcing millions of people in US to choose between medical care and everyday essentials.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/03/americans-skipping-medical-care-costs",
+    "publishedAt": "2026-12-03T20:39:10.000Z"
+  },
+  {
+    "id": "aa228b9f15b8756d",
+    "title": "Trump signs Baaja energy permitting bill into law despite environmental concerns",
+    "summary": "The law will fast-track US datacenter and fracking projects, undermining tribal sovereignty, critics say.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/03/trump-signs-baaja-law",
+    "publishedAt": "2026-12-03T20:33:32.000Z"
+  },
+  {
+    "id": "840e10ddb551cabc",
+    "title": "Bitcoin plunges on encryption warnings",
+    "summary": "Bitcoin slumped nearly 14 percent on concerns that the industry may need to adopt stronger encryption standards.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings?traffic_source=rss",
+    "publishedAt": "2026-12-03T20:29:09.000Z"
+  },
+  {
     "id": "689746cd5a84e577",
     "title": "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing",
     "summary": "The Nvidia boss faces an intense grilling from US lawmakers over AI chip smuggling, his extramarital affair with an alleged Chinese spy, and national security concerns.",
@@ -16,6 +70,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/3/vatican-finds-many-nuns-friars-abused-by-superiors-in-new-report?traffic_source=rss",
     "publishedAt": "2026-12-03T20:09:38.000Z"
+  },
+  {
+    "id": "1f6cf7f9201622bc",
+    "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+    "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
+    "publishedAt": "2026-12-03T20:08:37.000Z"
   },
   {
     "id": "9bc2909e089b7a3e",
@@ -639,6 +702,15 @@
     "publishedAt": "2026-12-03T14:56:18.000Z"
   },
   {
+    "id": "67ba908493e00d33",
+    "title": "Tech companies issue urgent call for advanced security over AI threat",
+    "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no",
+    "publishedAt": "2026-12-03T14:55:41.000Z"
+  },
+  {
     "id": "c2e6a27bcb65fd12",
     "title": "Hospital patients and visitors told to wear a mask to stop spread of flu",
     "summary": "Public Health Wales says flu cases are rising, but Covid levels are low and \"stable\".",
@@ -783,6 +855,15 @@
     "publishedAt": "2026-12-03T13:56:38.000Z"
   },
   {
+    "id": "89925426db8e9dd7",
+    "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+    "summary": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo",
+    "publishedAt": "2026-12-03T13:56:25.000Z"
+  },
+  {
     "id": "c16909f591f89028",
     "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
     "summary": "Unrest follows demonstrations in several cities marking the region’s 1961 declaration of independence.",
@@ -882,6 +963,15 @@
     "publishedAt": "2026-12-03T13:15:18.000Z"
   },
   {
+    "id": "488b5d0b881278a4",
+    "title": "Nepal declares thousands missing in August floods dead, clearing way for closure",
+    "summary": "Nepal has declared thousands missing in August's devastating floods as dead, including hundreds of foreign nationals.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/nepal-declares-thousands-missing-august-floods-dead-clearing-138625196",
+    "publishedAt": "2026-12-03T13:06:21.000Z"
+  },
+  {
     "id": "5744631f73bd7678",
     "title": "Fake nudes and spying: a third of workers experienced tech-facilitated abuse in past three years, eSafety finds",
     "summary": "Online safety commissioner says abusive behaviour is disturbing and has no place in Australian workplaces – yet only 15% of incidents are reported.",
@@ -961,6 +1051,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o",
     "publishedAt": "2026-12-03T12:36:41.000Z"
+  },
+  {
+    "id": "4074bf9aeec5d292",
+    "title": "Ice Love: 80-year-old ice dancers glide across Budapest's City Park rink as it marks 100 years",
+    "summary": "Two octogenarian ice dancers glide gracefully through the winter air at Budapest's City Park Ice Rink.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/ice-love-80-year-ice-dancers-glide-budapests-138625048",
+    "publishedAt": "2026-12-03T12:34:14.000Z"
   },
   {
     "id": "44f7baedf6011715",
@@ -1116,6 +1215,15 @@
     "publishedAt": "2026-12-03T11:22:38.000Z"
   },
   {
+    "id": "beb61cbf8e058a29",
+    "title": "Hasina says her return could be delayed as Bangladesh's government insists on extradition",
+    "summary": "Bangladesh’s former Prime Minister Sheikh Hasina says her return from exile could be delayed after the government refused her terms and her initial announcement triggered political violence.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/hasina-return-delayed-bangladeshs-government-insists-extradition-138624777",
+    "publishedAt": "2026-12-03T11:22:14.000Z"
+  },
+  {
     "id": "77168b1d6ae4e713",
     "title": "North Korea’s taekwondo added to UNESCO’s Intangible Cultural Heritage list",
     "summary": "The North Korean version of the martial art has emphasised its traditional martial arts roots.",
@@ -1240,113 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cw987n0j7g03o",
     "publishedAt": "2026-12-03T10:34:10.000Z"
-  },
-  {
-    "id": "8ce41bbcef2a0fe9",
-    "title": "Thousands missing since Nepal flood disaster declared dead",
-    "summary": "Announcement by Nepali authorities brings death toll from August catastrophe to more than 5,000.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead",
-    "publishedAt": "2026-12-03T10:29:57.000Z"
-  },
-  {
-    "id": "d050622da10c2f55",
-    "title": "India’s electoral overhaul: Will Muslims, marginalised groups lose out?",
-    "summary": "Modi government is expanding parliamentary seats and redrawing electoral maps. How will it impact marginalised groups?",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/features/2026/12/3/indias-electoral-overhaul-will-muslims-marginalised-groups-lose-out?traffic_source=rss",
-    "publishedAt": "2026-12-03T10:29:03.000Z"
-  },
-  {
-    "id": "ea07ca82b06c0d1d",
-    "title": "Nepal declares dead thousands of people missing after August floods",
-    "summary": "Nepal had previously listed over 5,500 missing, but the exact number after Thursday's announcement was still unclear.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods?traffic_source=rss",
-    "publishedAt": "2026-12-03T10:20:11.000Z"
-  },
-  {
-    "id": "c6b5f4dd3c08bbfc",
-    "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-    "summary": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo",
-    "publishedAt": "2026-12-03T10:18:30.000Z"
-  },
-  {
-    "id": "105f3421314c042c",
-    "title": "Asio warns Jewish communities face ‘heightened’ terrorism threat as Hanukah begins",
-    "summary": "National spy agency issues new threat assessment as anniversary of Bondi terror attack approaches.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/03/asio-warns-jewish-communities-face-heightened-threat-period-for-terrorism-as-hanukah-begins-ntwnfb",
-    "publishedAt": "2026-12-03T10:07:42.000Z"
-  },
-  {
-    "id": "5e184b62ace6859e",
-    "title": "British charity runner in critical condition after Colombia road incident",
-    "summary": "Mike Humphreys from East Yorkshire was only 150 miles from end of epic challenge when he was seriously injured.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/03/british-charity-runner-critical-condition-colombia-road-incident-mike-humphreys",
-    "publishedAt": "2026-12-03T10:06:02.000Z"
-  },
-  {
-    "id": "2e319678e3f831c9",
-    "title": "Nvidia’s Jensen Huang to be grilled by US lawmakers over affair with alleged Chinese spy",
-    "summary": "Senate testimony comes after House lawmakers accused Huang of ‘willful blindness’ to national security concerns.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
-    "publishedAt": "2026-12-03T10:00:48.000Z"
-  },
-  {
-    "id": "69264ea461fce294",
-    "title": "Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks",
-    "summary": "The CEO will face questions over how his company's advanced AI chips are reaching China, as well as his relationship with Alice Huang, whom U.S. officials say had contact with Chinese intelligence.",
-    "category": "Technology",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
-    "publishedAt": "2026-12-03T10:00:00.000Z"
-  },
-  {
-    "id": "c1f0ea2504b7c932",
-    "title": "How Ohio’s missing ballots could flip a seat for the Democrats",
-    "summary": "Democrat Fournier takes 312-vote lead in recount of US election; poised to flip another Ohio House seat for Democrats.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/3/how-ohios-missing-ballots-could-flip-a-seat-for-the-democrats?traffic_source=rss",
-    "publishedAt": "2026-12-03T09:57:18.000Z"
-  },
-  {
-    "id": "26a7152fa0162ea9",
-    "title": "Record-breaking El Niño pushes global temperatures to new heights",
-    "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o",
-    "publishedAt": "2026-12-03T09:49:12.000Z"
-  },
-  {
-    "id": "02c6c4826afc7265",
-    "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
-    "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo",
-    "publishedAt": "2026-12-03T09:48:56.000Z"
-  },
-  {
-    "id": "b74d99b95efe9131",
-    "title": "Kim Jong Un gets a look at China’s urban development as he wraps up a rare state visit",
-    "summary": "North Korean leader Kim Jong Un has wrapped up his first state visit to China after two days of talks and ceremonies in Beijing.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/kim-jong-gets-chinas-urban-development-wraps-rare-138623011",
-    "publishedAt": "2026-12-03T09:38:20.000Z"
   }
 ]
