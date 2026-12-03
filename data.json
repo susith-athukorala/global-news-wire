@@ -1,5 +1,86 @@
 [
   {
+    "id": "de05c7480ade5ab5",
+    "title": "Flu in five charts: How bad could it get this winter?",
+    "summary": "Flu is hitting earlier and harder this year, with hospital cases in England already double last year's level. How bad might it get?",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cwyvd5epv77vo",
+    "publishedAt": "2026-12-03T17:04:54.000Z"
+  },
+  {
+    "id": "0b8e1444258e6cad",
+    "title": "UK man sexually assaulted and murdered 81-year-old in ‘brutal’ cocaine-fuelled attack",
+    "summary": "Edward Holden convicted of killing retired postal worker Jenny Firth, who had Alzheimer’s, at her home in Cornwall.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/03/uk-man-sexually-assaulted-murdered-81-year-old-cocaine-cornwall",
+    "publishedAt": "2026-12-03T17:03:52.000Z"
+  },
+  {
+    "id": "cd71ad316d709f3c",
+    "title": "Bitcoin dips to lowest level in two years after encryption warnings stoke fear",
+    "summary": "US intelligence agencies and tech giants urgently called for switch to advanced encryption, rattling investors.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/03/bitcoin-market-value-drops-lowest-level-two-years-encryption-warnings",
+    "publishedAt": "2026-12-03T16:52:27.000Z"
+  },
+  {
+    "id": "7406e69149a10251",
+    "title": "Burnham revives idea of levy on all households to replace BBC licence fee",
+    "summary": "Exclusive: PM believed to have shown fresh interest in funding model previously rejected over concerns it would be seen as new tax.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/media/2026/dec/03/household-levy-back-on-table-in-bbc-funding-talks",
+    "publishedAt": "2026-12-03T16:43:16.000Z"
+  },
+  {
+    "id": "488af072de7fac9d",
+    "title": "3 men charged with trying to enter UK steel plant that forges barrels for Ukraine guns",
+    "summary": "Three British men have been charged with trying to enter a U.K. military-operated steel plant.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/3-men-charged-enter-uk-steel-plant-forges-138637384",
+    "publishedAt": "2026-12-03T16:34:57.000Z"
+  },
+  {
+    "id": "0fb8d67a0c972793",
+    "title": "US Democrat flips Ohio house seat after 2,567 missing ballots discovered",
+    "summary": "David Fournier overtakes Edward Schimmel by 312 votes after wife spots ballots absent from certified totals.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/03/ohio-democrat-fournier-schimmel-midterms",
+    "publishedAt": "2026-12-03T16:26:31.000Z"
+  },
+  {
+    "id": "545b70964c4dcb30",
+    "title": "Pakistan to UAE: What is Iran’s ‘shadow banking’ network US is targeting?",
+    "summary": "US curbs UAE branches of Pakistan's UBL, alleging facilitation of $775m in transactions linked to Iran’s shadow banking.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/3/pakistan-to-uae-what-is-irans-shadow-banking-network-us-is-targeting?traffic_source=rss",
+    "publishedAt": "2026-12-03T16:14:19.000Z"
+  },
+  {
+    "id": "dd11825d01417899",
+    "title": "Norway ousts Nobel peace prize head, handing Donald Trump ‘political bias’ ammunition",
+    "summary": "Ruling Labour politicians decline to nominate Jørgen Watne Frydnes for customary second term and offer zero explanation.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/03/norway-ousts-nobel-peace-prize-head-jrgen-watne-frydnes-handing-donald-trump-politcal-bias-ammunition",
+    "publishedAt": "2026-12-03T16:14:00.000Z"
+  },
+  {
+    "id": "7a58829d9927b7c9",
+    "title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
+    "summary": "Daniel Ojukwu and Fisayo Soyombo, who investigated alleged government corruption, remanded in custody in run-up to general elections.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
+    "publishedAt": "2026-12-03T16:13:15.000Z"
+  },
+  {
     "id": "3d4a23e70ad6abd3",
     "title": "Trump denies ‘false’ report he wants to replace Hegseth as US defense secretary",
     "summary": "Trump insists he’s ‘very happy’ with Hegseth after reports the president was seeking a new Pentagon head.",
@@ -97,6 +178,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
     "publishedAt": "2026-12-03T15:20:28.000Z"
+  },
+  {
+    "id": "51c76d0d54004c52",
+    "title": "Norway ousts Nobel Peace Prize chair in rare move",
+    "summary": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo",
+    "publishedAt": "2026-12-03T15:17:53.000Z"
   },
   {
     "id": "e8d5f826de17f048",
@@ -304,6 +394,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/world/2026/dec/03/abortion-rates-england-wales-hit-highest-level-on-record-2024",
     "publishedAt": "2026-12-03T13:56:38.000Z"
+  },
+  {
+    "id": "c16909f591f89028",
+    "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
+    "summary": "Unrest follows demonstrations in several cities marking the region’s 1961 declaration of independence.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+    "publishedAt": "2026-12-03T13:55:56.000Z"
   },
   {
     "id": "2f3bc30f85323e4a",
@@ -1249,104 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/australia-news/2026/dec/03/grace-tame-says-resignations-of-ex-murdoch-media-executive-a-vindication-after-looking-to-be-raped-comments-ntwnfb",
     "publishedAt": "2026-12-03T05:37:16.000Z"
-  },
-  {
-    "id": "e9670572ce1634e4",
-    "title": "Trump wants the ICC to change Rome Statute rules: Why that’s controversial",
-    "summary": "The US is not an ICC member. But the Trump administration opposes the world's top court.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/3/trump-wants-the-icc-to-change-rome-statute-rules-why-thats-controversial?traffic_source=rss",
-    "publishedAt": "2026-12-03T05:06:10.000Z"
-  },
-  {
-    "id": "bec0b31d3104793f",
-    "title": "AI boom in Europe could create as much annual pollution as Belgium",
-    "summary": "Large-scale investigation finds planned datacentres would produce extra 116m tonnes of pollution by 2035.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/03/ai-datacentres-europe-annual-pollution",
-    "publishedAt": "2026-12-03T05:00:44.000Z"
-  },
-  {
-    "id": "e9eaba2f654589b5",
-    "title": "From TikTok to AI, what is really in Labour’s education plans for England?",
-    "summary": "Proposals include a new definition of modern literature, ending compulsory spelling tests and condensing some GCSE courses.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/03/tiktok-ai-labour-education-reforms-england",
-    "publishedAt": "2026-12-03T05:00:44.000Z"
-  },
-  {
-    "id": "56152db95f9d7d77",
-    "title": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
-    "summary": "System dates back to colonial era and country’s first universal suffrage election, and endures due to simplicity and transparency.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
-    "publishedAt": "2026-12-03T05:00:42.000Z"
-  },
-  {
-    "id": "52aded32bd4d6840",
-    "title": "She bought her dream home – then found out it’s falling off a cliff. Should she have been allowed to buy it?",
-    "summary": "Lynn Sweet paid £145,000 for her four-bedroom cottage in August. Weeks later, the council told her it wanted to tear it down.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/03/dream-home-falling-off-a-cliff-uk",
-    "publishedAt": "2026-12-03T05:00:41.000Z"
-  },
-  {
-    "id": "b58e718f347034e4",
-    "title": "Czech MPs urged to pull the plug on ‘cruel’ Christmas bathtub carp tradition",
-    "summary": "Animal welfare activists want to ban the sale of live fish to the public, a festive staple in much of central Europe.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/03/czech-christmas-carp-tradition-risk-politicians-consider-banning-sale-of-live-fish-to-public",
-    "publishedAt": "2026-12-03T05:00:41.000Z"
-  },
-  {
-    "id": "cabb56ffed72ea15",
-    "title": "Nvidia’s top lawyer contradicted CEO Huang in testimony, US lawmakers say",
-    "summary": "Tim Teter gives nine-hour interview to lawmakers amid scrutiny of US chip exports to China.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/3/nvidias-top-lawyer-contradicted-ceo-huang-in-testimony-us-lawmakers-say?traffic_source=rss",
-    "publishedAt": "2026-12-03T04:54:52.000Z"
-  },
-  {
-    "id": "52a93f234feae4a1",
-    "title": "Cubans brave the sea and the authorities to scavenge goods from a sunken cargo ship",
-    "summary": "The sinking of the Halima container ship near a Cuban port last week has been a windfall for residents suffering from the country’s severe economic crisis.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/cubans-brave-sea-authorities-scavenge-goods-sunken-cargo-138623561",
-    "publishedAt": "2026-12-03T04:51:58.000Z"
-  },
-  {
-    "id": "5bee867f1922d94b",
-    "title": "Chi McBride, actor in Pushing Daisies, House and Hawaii Five-O, dies aged 65",
-    "summary": "Actor who got his big break on The John Larroquette Show played memorable characters across television and films including The Terminal and I, Robot.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/tv-and-radio/2026/dec/03/chi-mcbride-dies-aged-65-actor-in-pushing-daisies-house-and-hawaii-five-o",
-    "publishedAt": "2026-12-03T04:50:17.000Z"
-  },
-  {
-    "id": "48748f839e4bce5d",
-    "title": "Court upholds 5-year prison sentence for former South Korean first lady over luxury gifts",
-    "summary": "South Korea’s Supreme Court has upheld a five-year prison sentence against the wife of ousted President Yoon Suk Yeol for accepting luxury gifts from people seeking business and political favors.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/court-upholds-5-year-prison-sentence-former-south-138623104",
-    "publishedAt": "2026-12-03T04:49:45.000Z"
-  },
-  {
-    "id": "1d960bcdb90928c4",
-    "title": "Woman accused of helping Dezi Freeman says she answers to Empress and asks magistrate to pass on regards to Trump",
-    "summary": "Donna Markwell refused bail after Melbourne court told she allegedly coached Freeman on how to prevent authorities from removing a child from his care.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/03/donna-markwell-accused-of-helping-dezi-freeman-answers-to-empress-refused-bail-ntwnfb",
-    "publishedAt": "2026-12-03T04:46:29.000Z"
   }
 ]
