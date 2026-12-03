@@ -1,5 +1,59 @@
 [
   {
+    "id": "5e184b62ace6859e",
+    "title": "British charity runner in critical condition after Colombia road incident",
+    "summary": "Mike Humphreys from East Yorkshire was only 150 miles from end of epic challenge when he was seriously injured.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/03/british-charity-runner-critical-condition-colombia-road-incident-mike-humphreys",
+    "publishedAt": "2026-12-03T10:06:02.000Z"
+  },
+  {
+    "id": "2e319678e3f831c9",
+    "title": "Nvidia’s Jensen Huang to be grilled by US lawmakers over affair with alleged Chinese spy",
+    "summary": "Senate testimony comes after House lawmakers accused Huang of ‘willful blindness’ to national security concerns.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
+    "publishedAt": "2026-12-03T10:00:48.000Z"
+  },
+  {
+    "id": "69264ea461fce294",
+    "title": "Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks",
+    "summary": "The CEO will face questions over how his company's advanced AI chips are reaching China, as well as his relationship with Alice Huang, whom U.S. officials say had contact with Chinese intelligence.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
+    "publishedAt": "2026-12-03T10:00:00.000Z"
+  },
+  {
+    "id": "862d7c8c51968527",
+    "title": "Rayman Legends Retold review – where else are you going to find an ogre doing the Macarena?",
+    "summary": "PC, PlayStation 5, Nintendo Switch/Switch 2, Xbox; Ubisoft.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/games/2026/dec/03/rayman-legends-retold-review",
+    "publishedAt": "2026-12-03T09:36:43.000Z"
+  },
+  {
+    "id": "58b9ac97d90ccd5b",
+    "title": "‘Where do you go?’: Pakistan’s farm workers hold economy up without rights",
+    "summary": "Millions work in Pakistan’s fields, but many remain outside labour laws and social protection, a new HRW report says.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/3/where-do-you-go-pakistans-farm-workers-hold-economy-up-without-rights?traffic_source=rss",
+    "publishedAt": "2026-12-03T09:36:05.000Z"
+  },
+  {
+    "id": "b388759016191150",
+    "title": "Five-year-old boy drowns in Gaza as winter storm floods worsen",
+    "summary": "Thousands of tents have been flooded, forcing families to flee their shelters as harsh weather continues.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen?traffic_source=rss",
+    "publishedAt": "2026-12-03T09:21:16.000Z"
+  },
+  {
     "id": "e9761e23657859f4",
     "title": "Paul Smith announces plans to leave his entire estate to charitable foundation",
     "summary": "Valued at £242m in 2020, designer’s assets include property portfolio and David Hockney and Grayson Perry artworks.",
@@ -25,6 +79,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake?traffic_source=rss",
     "publishedAt": "2026-12-03T08:49:53.000Z"
+  },
+  {
+    "id": "1f6cf7f9201622bc",
+    "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+    "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
+    "publishedAt": "2026-12-03T08:42:30.000Z"
   },
   {
     "id": "89925426db8e9dd7",
@@ -90,6 +153,15 @@
     "publishedAt": "2026-12-03T08:15:21.000Z"
   },
   {
+    "id": "beb61cbf8e058a29",
+    "title": "Hasina says her return could be delayed as Bangladesh's government insists on extradition",
+    "summary": "Bangladesh’s former Prime Minister Sheikh Hasina says her return from exile could be delayed after the government refused her terms and her initial announcement triggered political violence.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/hasina-return-delayed-bangladeshs-government-insists-extradition-138624777",
+    "publishedAt": "2026-12-03T08:14:36.000Z"
+  },
+  {
     "id": "4074bf9aeec5d292",
     "title": "Ice Love: 80-year-old ice dancers glide across Budapest's City Park rink as it marks 100 years",
     "summary": "Two octogenarian ice dancers glide gracefully through the winter air at Budapest's City Park Ice Rink.",
@@ -97,6 +169,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/ice-love-80-year-ice-dancers-glide-budapests-138625048",
     "publishedAt": "2026-12-03T08:14:01.000Z"
+  },
+  {
+    "id": "f8f482d6f0e026b8",
+    "title": "Murdoch nephew resigns from board roles after Australia child sex abuse survivor comments",
+    "summary": "Matt Handbury admitted saying Grace Tame \"must be looking to be raped again\" because of the way she was dressed.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo",
+    "publishedAt": "2026-12-03T08:10:06.000Z"
   },
   {
     "id": "1d30c697be7338d4",
@@ -466,6 +547,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/economy/2026/12/3/ai-users-as-satisfied-with-life-as-general-public-anthropic-study-says?traffic_source=rss",
     "publishedAt": "2026-12-03T03:50:29.000Z"
+  },
+  {
+    "id": "a8b7a781badff2fa",
+    "title": "Trump condemns decision to strip John Wayne's name from California airport",
+    "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo",
+    "publishedAt": "2026-12-03T03:46:06.000Z"
   },
   {
     "id": "181e7fae4022a30e",
@@ -1258,95 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/2/king-charles-speaks-out-against-israeli-settler-attacks-on-churches?traffic_source=rss",
     "publishedAt": "2026-12-02T19:03:13.000Z"
-  },
-  {
-    "id": "db37050347ae9f7c",
-    "title": "Spain’s far-right Vox faces business lobby pushback over mass deportation plans",
-    "summary": "Main business association chief says immigration is good and ‘orderly regularisation’ vital to ease labour shortages.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/02/spain-vox-pushback-business-lobby-mass-deportation-plans",
-    "publishedAt": "2026-12-02T19:01:20.000Z"
-  },
-  {
-    "id": "699c7b9dfb72759e",
-    "title": "Australian outback land to become vast wildlife sanctuary after UK-based family’s donation",
-    "summary": "Nonprofit buys Wooleen Station after biggest sum of money given by UK philanthropy for Australian conservation.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/02/australian-outback-wooleen-station-wildlife-sanctuary-donation",
-    "publishedAt": "2026-12-02T19:00:28.000Z"
-  },
-  {
-    "id": "007cdd337c0ddc26",
-    "title": "Bernie Sanders declares AI ‘national emergency’ in Senate speech",
-    "summary": "Independent senator urges pause on advanced AI systems as the industry’s own leaders call for safeguards on development.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech",
-    "publishedAt": "2026-12-02T18:50:27.000Z"
-  },
-  {
-    "id": "e7ca2c50a1859489",
-    "title": "At Trump Tower, they’re making Christmas cheap again",
-    "summary": "In the White House, you’ll find relatively tasteful Christmas decorations. At Trump Tower, you can purchase a rubber hybrid of a chicken and the president.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/02/at-trump-tower-theyre-making-christmas-cheap-again",
-    "publishedAt": "2026-12-02T18:49:26.000Z"
-  },
-  {
-    "id": "5a8356e91e7e0419",
-    "title": "Business Insider cuts a quarter of its staff in major layoffs",
-    "summary": "The publisher’s latest job cuts follow earlier layoffs this year, including a 5 percent workforce reduction in May.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/2/business-insider-cuts-a-quarter-of-its-staff-in-major-layoffs?traffic_source=rss",
-    "publishedAt": "2026-12-02T18:42:51.000Z"
-  },
-  {
-    "id": "1d64340c1f9db57a",
-    "title": "White House: Lutnick to testify at ‘rescheduled’ US Senate panel hearing",
-    "summary": "Lawmakers said the US commerce secretary had initially agreed to testify before reversing course earlier this week.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/2/white-house-lutnick-to-testify-at-rescheduled-us-senate-panel-hearing?traffic_source=rss",
-    "publishedAt": "2026-12-02T18:35:23.000Z"
-  },
-  {
-    "id": "d08ba6996d7316b5",
-    "title": "EPA to hold paraquat roundtable with RFK Jr over Parkinson’s link concerns",
-    "summary": "Agency says event aims to explore health concerns around the controversial herbicide widely used by farmers.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/02/trump-epa-roundtable-rfk-jr-paraquat-herbicide-parkinsons-disease",
-    "publishedAt": "2026-12-02T18:31:03.000Z"
-  },
-  {
-    "id": "8f0e2465fde836ba",
-    "title": "US Senate unanimously passes Epstein Files Transparency Act II now headed to Trump",
-    "summary": "The new legislation would compel the release of additional Epstein records and allow lawsuits against the DoJ.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/02/senate-pass-epstein-files-transparency-act-ii",
-    "publishedAt": "2026-12-02T18:30:17.000Z"
-  },
-  {
-    "id": "b27d358d164036f6",
-    "title": "Avoidable deaths still happening in 'overwhelmed' NHS Grampian hospitals, MSPs told",
-    "summary": "While MSPs heard of dangerous conditions, one former surgeon took aim at a fellow whistleblower.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c94gn4415lmgo",
-    "publishedAt": "2026-12-02T18:29:22.000Z"
-  },
-  {
-    "id": "722f02000abf5cb3",
-    "title": "Households could pay hundreds more on annual power bills as data centres surge",
-    "summary": "Households could be slugged hundreds of dollars more in power bills by 2030 if an explosion of data centres across the country continues, according to new economic modelling.",
-    "category": "Economy",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-03/ai-data-centres-household-electric-bills-modelling/107450680",
-    "publishedAt": "2026-12-02T18:22:23.000Z"
   }
 ]
