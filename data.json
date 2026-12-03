@@ -1,5 +1,86 @@
 [
   {
+    "id": "e9761e23657859f4",
+    "title": "Paul Smith announces plans to leave his entire estate to charitable foundation",
+    "summary": "Valued at £242m in 2020, designer’s assets include property portfolio and David Hockney and Grayson Perry artworks.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/fashion/2026/dec/03/paul-smith-leave-entire-estate-charitable-foundation",
+    "publishedAt": "2026-12-03T09:00:47.000Z"
+  },
+  {
+    "id": "18e796035b1f4d6b",
+    "title": "Unrwa fired 70 Gaza staff over fears of Israeli targeting, head of agency says",
+    "summary": "UN relief agency’s acting commissioner general says workers were dismissed because their presence could endanger others.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/02/unrwa-sacked-gaza-staff-israeli-hitlist-safety-fears",
+    "publishedAt": "2026-12-03T08:59:58.000Z"
+  },
+  {
+    "id": "26fac65c3e0669d7",
+    "title": "Nvidia’s Jensen Huang to face the US Senate: What to know, what’s at stake",
+    "summary": "Jensen Huang faces Senate questioning over China chip sales, US national security and the AI race.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake?traffic_source=rss",
+    "publishedAt": "2026-12-03T08:49:53.000Z"
+  },
+  {
+    "id": "89925426db8e9dd7",
+    "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+    "summary": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo",
+    "publishedAt": "2026-12-03T08:40:03.000Z"
+  },
+  {
+    "id": "0c9aa0caa4e6060d",
+    "title": "Sheikh Hasina says return to Bangladesh could be delayed",
+    "summary": "Aide says Hasina's return is inevitable and she may travel on any day between December 16 and 31, or even earlier.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/3/sheikh-hasina-says-return-to-bangladesh-could-be-delayed?traffic_source=rss",
+    "publishedAt": "2026-12-03T08:31:29.000Z"
+  },
+  {
+    "id": "2c22863c1eb0bcb5",
+    "title": "Sudan her focus, claims UAE’s Nusseibeh, as she remains in UN chief race",
+    "summary": "As Sudan’s war shadows her bid, Nusseibeh tells Al Jazeera she will put the conflict 'at centre' of her work if elected.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/features/2026/12/3/lana-nusseibehs-un-bid-puts-sudan-war-and-independence-at-heart-of-un-power?traffic_source=rss",
+    "publishedAt": "2026-12-03T08:29:58.000Z"
+  },
+  {
+    "id": "488b5d0b881278a4",
+    "title": "Nepal declares thousands missing in August floods dead, clearing way for closure",
+    "summary": "Nepal has declared thousands missing in August's devastating floods as dead, including hundreds of foreign nationals.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/nepal-declares-thousands-missing-august-floods-dead-clearing-138625196",
+    "publishedAt": "2026-12-03T08:26:31.000Z"
+  },
+  {
+    "id": "ced92de1421344c8",
+    "title": "Thames Water reports rise in serious pollution as heatwaves hit profits",
+    "summary": "Utility firm, which is struggling to avoid being taken into government control, says extreme heat adds to costs.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/03/thames-water-pollution-heatwaves-profits",
+    "publishedAt": "2026-12-03T08:26:07.000Z"
+  },
+  {
+    "id": "7c68d2c12480888c",
+    "title": "Six Israeli MPs defect from Bennett’s party, enter talks with Eisenkot",
+    "summary": "This is a breaking news story.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot?traffic_source=rss",
+    "publishedAt": "2026-12-03T08:23:55.000Z"
+  },
+  {
     "id": "67ba908493e00d33",
     "title": "Tech companies issue urgent call for advanced security over AI threat",
     "summary": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
@@ -7,6 +88,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no",
     "publishedAt": "2026-12-03T08:15:21.000Z"
+  },
+  {
+    "id": "4074bf9aeec5d292",
+    "title": "Ice Love: 80-year-old ice dancers glide across Budapest's City Park rink as it marks 100 years",
+    "summary": "Two octogenarian ice dancers glide gracefully through the winter air at Budapest's City Park Ice Rink.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/ice-love-80-year-ice-dancers-glide-budapests-138625048",
+    "publishedAt": "2026-12-03T08:14:01.000Z"
   },
   {
     "id": "1d30c697be7338d4",
@@ -196,6 +286,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/society/2026/dec/03/danish-prison-storstrom-blueprint-prison-reform-england",
     "publishedAt": "2026-12-03T06:00:43.000Z"
+  },
+  {
+    "id": "c488b454d97abd15",
+    "title": "Lightning strikes could increase 140% as world heats up, study finds",
+    "summary": "New forecast says global incidence of cloud-to-ground lightning could soar by end of century.",
+    "category": "Science",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/news/2026/dec/03/lightning-strikes-cloud-to-ground-rise-global-heating-study",
+    "publishedAt": "2026-12-03T06:00:42.000Z"
   },
   {
     "id": "9979ffa933110a8a",
@@ -1249,104 +1348,5 @@
     "source": "ABC Australia",
     "link": "https://www.abc.net.au/news/2026-12-03/ai-data-centres-household-electric-bills-modelling/107450680",
     "publishedAt": "2026-12-02T18:22:23.000Z"
-  },
-  {
-    "id": "735bf0057b44165d",
-    "title": "Five UK trade unions urge PM to ditch plans for third Heathrow runway",
-    "summary": "Letter to Andy Burnham expressed scepticism about job creation claims and fears for environment.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/02/five-uk-trade-unions-urge-pm-to-ditch-plans-for-third-heathrow-runway",
-    "publishedAt": "2026-12-02T18:09:21.000Z"
-  },
-  {
-    "id": "1d42f31c31a2e3c7",
-    "title": "BBC to launch review of its coverage of Israel-Palestine conflict",
-    "summary": "Corporation says ‘independent’ and ‘thorough’ scrutiny will be applied to its reporting on Israel, Gaza, West Bank and southern Lebanon.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/media/2026/dec/02/bbc-announces-independent-review-israel-palestine-lebanon-conflict",
-    "publishedAt": "2026-12-02T18:06:56.000Z"
-  },
-  {
-    "id": "8a5daac1e673a7a1",
-    "title": "Smart glasses to be banned from UK parliament amid security concerns",
-    "summary": "New restrictions, which will apply to any wearable devices capable of recording, to come into effect on 7 December.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/02/smart-glasses-perv-glasses-banned-uk-parliament-security-meta",
-    "publishedAt": "2026-12-02T18:03:55.000Z"
-  },
-  {
-    "id": "38813dc908d77ee4",
-    "title": "Nvidia's top lawyer grilled as questions mount over AI chip exports to China",
-    "summary": "Tim Teter appears before senior politicians a day after Nvidia's chief executive Jensen Huang pointed to him as the decision-maker on issues involving suspected smuggling of advanced chips to China.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-03/nvidia-lawyer-questioned-on-smuggling-ai-chips-to-china/107454638",
-    "publishedAt": "2026-12-02T18:03:54.000Z"
-  },
-  {
-    "id": "8cabc0e51717b428",
-    "title": "Builders say 'insane' red tape making housing more expensive",
-    "summary": "A tangle of local, state and territory regulations could be costing the construction industry more than $2 billion annually and making house building harder, according to a report calling for a single national market.",
-    "category": "Economy",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-03/industry-blasts-utterly-insane-rules-adding-to-housing-cost/107449146",
-    "publishedAt": "2026-12-02T18:00:00.000Z"
-  },
-  {
-    "id": "9a19e82c516b926e",
-    "title": "Growth numbers make interest rate juggle easier for Reserve Bank",
-    "summary": "Australia's annual GDP numbers rose well below expectations, making the Reserve Bank's desperate juggling act a tad easier.",
-    "category": "Economy",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-03/gdp-growth-slows-but-provides-some-christmas-cheer/107452978",
-    "publishedAt": "2026-12-02T18:00:00.000Z"
-  },
-  {
-    "id": "a8b7a781badff2fa",
-    "title": "Trump condemns decision to strip John Wayne's name from California airport",
-    "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo",
-    "publishedAt": "2026-12-02T17:59:24.000Z"
-  },
-  {
-    "id": "7896c685e3d62deb",
-    "title": "British police arrest 2 in London suburb on suspicion of aiding Iranian intelligence",
-    "summary": "Counterterror police have arrested a man and woman in a London suburb on suspicion of assisting Iran’s foreign intelligence service.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/british-police-arrest-2-london-suburb-suspicion-aiding-138605996",
-    "publishedAt": "2026-12-02T17:56:13.000Z"
-  },
-  {
-    "id": "5235bd64537c8d60",
-    "title": "Lead azide detonation in Iowa left no toxic dust, says independent testing team",
-    "summary": "University of Iowa researchers found no elevated levels of lead in expected path of toxic plume after army detonation.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/02/iowa-lead-detonation-toxicity-testing",
-    "publishedAt": "2026-12-02T17:54:07.000Z"
-  },
-  {
-    "id": "5f9f39ca271e18be",
-    "title": "Channel 4 fights claim ‘paused’ Huw Edwards documentary was due to political pressure",
-    "summary": "Broadcaster defends its decision to pull documentary, but critics fear 11th hour removal may embolden MPs to get shows cancelled.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/media/2026/dec/02/channel-4-huw-edwards-documentary-political-pressure",
-    "publishedAt": "2026-12-02T17:51:14.000Z"
-  },
-  {
-    "id": "da099daf9f0cc901",
-    "title": "Two children and a police officer killed in New Jersey shooting spree",
-    "summary": "The shooting takes place the same day the supreme court will be hearing arguments that could dismantle the state’s decades-old assault weapons ban.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/02/manahawkin-stafford-new-jersey-shooting",
-    "publishedAt": "2026-12-02T17:50:27.000Z"
   }
 ]
