@@ -1,5 +1,104 @@
 [
   {
+    "id": "80d22801f85a4ff4",
+    "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+    "summary": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo",
+    "publishedAt": "2026-12-04T13:17:20.000Z"
+  },
+  {
+    "id": "c2893823fc6cc62a",
+    "title": "Top US retailers abandon commitments to reduce plastic and toxic chemical use",
+    "summary": "Analysis finds percent of firms with plans to cut plastic and toxic chemical use dropped from 44% in 2024 to 10% in 2026.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/04/retailers-abandon-commitments-plastic-toxic-chemical-use",
+    "publishedAt": "2026-12-04T13:00:53.000Z"
+  },
+  {
+    "id": "6c9b42b6e9e33b92",
+    "title": "Bonhams withdraws ancient Greek object from London auction after looting claims",
+    "summary": "Exclusive: Auction house originally refused to cancel sale of marble grave stele, estimated to fetch between £25,000 and £30,000.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/science/2026/dec/04/bonhams-withdraws-ancient-greek-object-london-auction-looting-claims",
+    "publishedAt": "2026-12-04T12:48:12.000Z"
+  },
+  {
+    "id": "0005dd2782847c8b",
+    "title": "Grenade attack injures Lebanese soldiers amid Hezbollah protests",
+    "summary": "Incident is the latest in a series as confrontation grows between Iran-backed Hezbollah and Lebanese army.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests?traffic_source=rss",
+    "publishedAt": "2026-12-04T12:38:40.000Z"
+  },
+  {
+    "id": "829574ffa987fcb7",
+    "title": "Student jailed for at least 25 years over ‘kill room’ murder of woman",
+    "summary": "Benjamin Day, 20, stabbed Maria Saceanu more than 70 times in West Midlands attack.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/04/student-jailed-for-at-least-25-years-over-kill-room-of-woman",
+    "publishedAt": "2026-12-04T12:33:32.000Z"
+  },
+  {
+    "id": "948cca4be595eba3",
+    "title": "Republicans attack climate program teaching judges about ties to fossil fuels",
+    "summary": "Critics say congressional hearing designed to negate accountability for oil and gas companies.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/04/republicans-attack-climate-science-us-courts-fossil-fuels",
+    "publishedAt": "2026-12-04T12:30:52.000Z"
+  },
+  {
+    "id": "fabf6f3dae75eabe",
+    "title": "First Thing: Leading Democrats threaten more action over Nvidia after contentious Huang hearing",
+    "summary": "Jensen Huang told: ‘You obviously don’t care about protecting the safety and security of the American people’ during heated exchanges. Plus: delightful seasonal tipples.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/04/first-thing-leading-democrats-threaten-more-action-over-nvidia-after-contentious-huang-hearing",
+    "publishedAt": "2026-12-04T12:28:27.000Z"
+  },
+  {
+    "id": "1cfb06aa78fc75e9",
+    "title": "Sold out in six minutes: Endo, the London restaurant that is harder to book than Glastonbury",
+    "summary": "There was a scramble for tables at sushi chef Endo Kazutoshi’s new 10-seat venue and critics say the buzz is justified.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/food/2026/dec/04/london-restaurant-endo-sushi-bookings",
+    "publishedAt": "2026-12-04T12:24:08.000Z"
+  },
+  {
+    "id": "54e5866b655f13e1",
+    "title": "Man from West Yorkshire charged with 110 offences of online child sexual abuse",
+    "summary": "Alex Bean, 38, accused of crimes relating to young boys around the world after four-year investigation.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/04/man-west-yorkshire-charged-offences-online-child-sexual-abuse",
+    "publishedAt": "2026-12-04T12:20:05.000Z"
+  },
+  {
+    "id": "a8ccd188d6b22828",
+    "title": "Maresca calls for VAR audio after Pro Ref admits Arsenal review error",
+    "summary": "Manchester City were not given a handball in the Premier League match against Arsenal, leading to a VAR debate.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/4/maresca-calls-for-var-audio-after-pro-ref-admits-arsenal-review-error?traffic_source=rss",
+    "publishedAt": "2026-12-04T12:16:58.000Z"
+  },
+  {
+    "id": "a6802c0aa26fe389",
+    "title": "Dutch FA condemns 3 players for racist remarks on old social media posts",
+    "summary": "Posts by Caitlin Dijkstra, ⁠Janou Levels ⁠and Marisa Olislagers in 2017 have led to criticism from their football body.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/4/dutch-fa-condemns-three-players-for-racist-comments-on-old-social-media-pos?traffic_source=rss",
+    "publishedAt": "2026-12-04T12:15:52.000Z"
+  },
+  {
     "id": "2f71eb53ce4ebf33",
     "title": "Health board reintroduces mandatory face masks as flu cases rise",
     "summary": "The measures come as flu numbers rose by nearly 40% in the last week of November, according to the latest data from Public Health Scotland.",
@@ -7,6 +106,24 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/crjeq1x99l8eo",
     "publishedAt": "2026-12-04T12:15:27.000Z"
+  },
+  {
+    "id": "f1dc61a35a996931",
+    "title": "Jensen Huang Senate hearing exposes Republicans’ growing rift with Trump",
+    "summary": "Lawmakers appear to be breaking with Trump’s reign after dozens of Republican candidates lost midterm races.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-hearing-republicans-trump",
+    "publishedAt": "2026-12-04T12:08:21.000Z"
+  },
+  {
+    "id": "d6a194ff758e1704",
+    "title": "Why are attacks intensifying in the Strait of Hormuz and what’s next?",
+    "summary": "The escalation in the Strait of Hormuz reflects Iran’s efforts to break the US blockade.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next?traffic_source=rss",
+    "publishedAt": "2026-12-04T12:02:10.000Z"
   },
   {
     "id": "e4e12c909c862827",
@@ -1231,122 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/03/russia-channel-one-journalist-ice-detainment",
     "publishedAt": "2026-12-03T20:12:48.000Z"
-  },
-  {
-    "id": "689746cd5a84e577",
-    "title": "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing",
-    "summary": "The Nvidia boss faces an intense grilling from US lawmakers over AI chip smuggling, his extramarital affair with an alleged Chinese spy, and national security concerns.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
-    "publishedAt": "2026-12-03T20:11:57.000Z"
-  },
-  {
-    "id": "1cae2e525b3b22b8",
-    "title": "Vatican finds ‘many’ nuns, friars abused by superiors in new report",
-    "summary": "Vatican commission faults Catholic Church for 'gaslighting' abuse victims, says 24,000 cases reported last year alone.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/3/vatican-finds-many-nuns-friars-abused-by-superiors-in-new-report?traffic_source=rss",
-    "publishedAt": "2026-12-03T20:09:38.000Z"
-  },
-  {
-    "id": "1f6cf7f9201622bc",
-    "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-    "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
-    "publishedAt": "2026-12-03T20:08:37.000Z"
-  },
-  {
-    "id": "9bc2909e089b7a3e",
-    "title": "Head of Canada’s human rights museum resigns over Palestine exhibit controversy",
-    "summary": "Isha Khan told staff of her departure after Nakba exhibition drew heavy criticism from Jewish Canadian groups.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine",
-    "publishedAt": "2026-12-03T20:07:38.000Z"
-  },
-  {
-    "id": "9238e81a4dca2507",
-    "title": "US plans to send 500 international troops to Gaza – with no winter relief for Palestinians",
-    "summary": "Maj Gen Jasper Jeffers describes vague mission to ‘establish security and control and facilitate demilitarisation’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers",
-    "publishedAt": "2026-12-03T20:06:58.000Z"
-  },
-  {
-    "id": "060805b4ee6eb277",
-    "title": "Detained immigrants on mass hunger strike at six ICE facilities across the US",
-    "summary": "Advocates say more than 200 people in detention are striking to protest against poor treatment and conditions.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/03/detained-immigrants-mass-hunger-strike-ice-facilities",
-    "publishedAt": "2026-12-03T20:04:15.000Z"
-  },
-  {
-    "id": "9e9f5112a596dddb",
-    "title": "Flu hospitalisations in England hit record number for time of year",
-    "summary": "Christmas socialising could put extra pressure on NHS, as experts cite low vaccine uptake.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/society/2026/dec/03/flu-hospital-england-record-number-nhs-vaccine",
-    "publishedAt": "2026-12-03T20:04:04.000Z"
-  },
-  {
-    "id": "8fa8a3fe6d880fc5",
-    "title": "Manchester United crisis: How much would Premier League relegation cost?",
-    "summary": "Man United face Coventry on Saturday in what is seen as a must win in scrap against the financial hazard of relegation.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/3/manchester-united-crisis-how-much-would-premier-league-relegation-cost?traffic_source=rss",
-    "publishedAt": "2026-12-03T20:02:09.000Z"
-  },
-  {
-    "id": "f3bcdfb1b0e1f49a",
-    "title": "Russia summons UK and French ambassadors over dubious transcript of alleged plot to aid Ukraine",
-    "summary": "The Kremlin’s embrace of the transcript seems to bolster its strategy of portraying France and the UK as hostile powers.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine",
-    "publishedAt": "2026-12-03T20:00:46.000Z"
-  },
-  {
-    "id": "fd02d45185b4d97a",
-    "title": "Jared Kushner sues publisher over book claiming he controlled ‘slush fund’",
-    "summary": "The book alleges Kushner received billions from Middle Eastern leaders in his role as a senior government adviser.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/3/jared-kushner-sues-publisher-over-book-claiming-he-controlled-slush-fund?traffic_source=rss",
-    "publishedAt": "2026-12-03T19:59:56.000Z"
-  },
-  {
-    "id": "ac84fc86bb969231",
-    "title": "Coroner says police 'hamstrung' by crash data laws",
-    "summary": "A state coroner says police are missing out on crucial evidence in the majority of vehicle crash investigations, prompting a call for changes to Commonwealth legislation.",
-    "category": "Economy",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-04/coroner-recommends-legislative-changes-crash-data-vehicles-cars/107451056",
-    "publishedAt": "2026-12-03T19:45:14.000Z"
-  },
-  {
-    "id": "f3e8bfe20e0f0e44",
-    "title": "Australia faces uphill battle to loosen China's critical minerals grip",
-    "summary": "The Australian and US governments have promised $6 billion for new critical minerals projects in Australia but there are questions about how much has actually been delivered.",
-    "category": "Economy",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-04/australia-us-critical-minerals-deal-one-year-high-costs-funding/107349190",
-    "publishedAt": "2026-12-03T19:30:32.000Z"
-  },
-  {
-    "id": "f442663fbd71e1df",
-    "title": "Lebanon’s government faces test of will in clashes with Hezbollah over arms shipment",
-    "summary": "Seizure of explosives destined for militants has sparked country’s sharpest civil confrontation in almost 20 years.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel",
-    "publishedAt": "2026-12-03T19:22:03.000Z"
   }
 ]
