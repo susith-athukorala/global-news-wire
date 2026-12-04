@@ -1,5 +1,32 @@
 [
   {
+    "id": "2155354d3714c4b9",
+    "title": "Salvadoran troops in Haiti seize critical infrastructure from gangs",
+    "summary": "Salvadoran forces help local units to capture a power facility and coastguard headquarters in a gang-controlled area.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs?traffic_source=rss",
+    "publishedAt": "2026-12-04T02:23:24.000Z"
+  },
+  {
+    "id": "1ac6f69a22b87513",
+    "title": "US State Department’s top lawyer Brock Dahl resigns amid wave of exits",
+    "summary": "Brock Dahl resigns as legal adviser amid expected congressional probes into the Trump administration's foreign policy.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/4/us-state-departments-top-lawyer-brock-dahl-resigns-amid-wave-of-exits?traffic_source=rss",
+    "publishedAt": "2026-12-04T02:21:36.000Z"
+  },
+  {
+    "id": "5255295227b63d14",
+    "title": "Canada’s controversial bill to fast-track projects clears House of Commons",
+    "summary": "The vote came hours after Carney unveiled a climate plan and conceded Canada would miss its 2030 emissions target.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/4/canadas-controversial-bill-to-fast-track-projects-clears-house-of-commons?traffic_source=rss",
+    "publishedAt": "2026-12-04T02:03:44.000Z"
+  },
+  {
     "id": "d9227fb9c2b84d54",
     "title": "Number of billionaires hits record high, report says",
     "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
@@ -477,6 +504,15 @@
     "publishedAt": "2026-12-03T19:45:14.000Z"
   },
   {
+    "id": "f3e8bfe20e0f0e44",
+    "title": "Australia faces uphill battle to loosen China's critical minerals grip",
+    "summary": "The Australian and US governments have promised $6 billion for new critical minerals projects in Australia but there are questions about how much has actually been delivered.",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-04/australia-us-critical-minerals-deal-one-year-high-costs-funding/107349190",
+    "publishedAt": "2026-12-03T19:30:32.000Z"
+  },
+  {
     "id": "f442663fbd71e1df",
     "title": "Lebanon’s government faces test of will in clashes with Hezbollah over arms shipment",
     "summary": "Seizure of explosives destined for militants has sparked country’s sharpest civil confrontation in almost 20 years.",
@@ -666,6 +702,15 @@
     "publishedAt": "2026-12-03T18:00:36.000Z"
   },
   {
+    "id": "456764c51a2aa684",
+    "title": "Ban on gun used in Sandy Hook massacre splits US Supreme Court",
+    "summary": "A decision to ban the semiautomatic assault weapon used to shoot dead 20 children and six teachers in Connecticut, as well as in other mass shootings, has split the US Supreme Court.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-04/sandy-hook-supreme-court-ar15-ban/107455764",
+    "publishedAt": "2026-12-03T18:00:00.000Z"
+  },
+  {
     "id": "ad37ff260c0a8c1c",
     "title": "Australia 'flirting with recession' but some feel they're already in one",
     "summary": "As the economy slows, workers and businesses are already feeling the burden of higher interest rates, inflation and unemployment. Are these signs of a recession that Australia is about to have?",
@@ -691,6 +736,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c61wrz3njvlgo",
     "publishedAt": "2026-12-03T17:51:43.000Z"
+  },
+  {
+    "id": "8401cc545a4014ac",
+    "title": "Electricity grid operator boss resigns as government backs fresh leadership",
+    "summary": "The government says it supports the decision by Neso's board that fresh leadership was needed.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o",
+    "publishedAt": "2026-12-03T17:49:22.000Z"
   },
   {
     "id": "5bc16ab69145f39c",
@@ -1188,6 +1242,15 @@
     "publishedAt": "2026-12-03T14:20:47.000Z"
   },
   {
+    "id": "714bf9206c32fbbb",
+    "title": "Former Assad aide held in France over chemical attack that killed hundreds in Syria",
+    "summary": "A Syrian general who served as a top aide to ousted President Bashar Assad has been handed over to French judicial authorities.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/former-assad-aide-detained-france-2013-chemical-attack-138627858",
+    "publishedAt": "2026-12-03T14:11:33.000Z"
+  },
+  {
     "id": "5d61f5c026c7f346",
     "title": "New Ebola vaccine now being tested in DRC: Is it a silver bullet?",
     "summary": "International health advocacy groups welcome rapid progress of the vaccine into human trials amid ongoing outbreak.",
@@ -1285,68 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news-analysis/2026/12/3/tragedy-rains-flood-tents-hospitals-in-gaza-amid-israeli-aid-curbs?traffic_source=rss",
     "publishedAt": "2026-12-03T13:52:13.000Z"
-  },
-  {
-    "id": "29c6d0ea6010d7c7",
-    "title": "Race to form new Israeli governing coalition hit by ultimatum",
-    "summary": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro",
-    "publishedAt": "2026-12-03T13:51:18.000Z"
-  },
-  {
-    "id": "45f7f0add7e300b5",
-    "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
-    "summary": "Norwegian lawmakers declined to nominate the head of the Nobel Peace Prize committee for a second term, effectively ousting him.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/head-nobel-peace-prize-committee-term-rare-move-138628745",
-    "publishedAt": "2026-12-03T13:47:37.000Z"
-  },
-  {
-    "id": "5284ca3a26d5d1bf",
-    "title": "Florence exhibition reunites a prized triptych from the Medici dynasty",
-    "summary": "A prized triptych from Florence's Medici dynasty has been reunited for the first time in two centuries.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/florence-exhibition-reunites-prized-triptych-medici-dynasty-138627488",
-    "publishedAt": "2026-12-03T13:45:03.000Z"
-  },
-  {
-    "id": "440f7f75a705664c",
-    "title": "At least 4 Syrian military personnel killed in Houthi attack in Saudi Arabia, officials say",
-    "summary": "At least four Syrian military personnel were killed and a number of others wounded Thursday in a Houthi strike on a military base in Saudi Arabia, according to three officials speaking to The Associated Press.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/4-syrian-military-personnel-killed-houthi-attack-saudi-138627769",
-    "publishedAt": "2026-12-03T13:44:34.000Z"
-  },
-  {
-    "id": "4a78aad119e395dd",
-    "title": "India’s parliamentary expansion draws scrutiny over gerrymandering and political gains for Modi",
-    "summary": "Prime Minister Narendra Modi has initiated a significant electoral overhaul in India, aiming to expand Parliament and redraw voting boundaries before the 2029 general election.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/indias-parliamentary-expansion-draws-scrutiny-gerrymandering-political-gains-138628937",
-    "publishedAt": "2026-12-03T13:38:27.000Z"
-  },
-  {
-    "id": "a30267cdbcdf6dcb",
-    "title": "Rafter whose ill-fated trip during LA storm prompted huge rescue faces legal threat",
-    "summary": "Los Angeles officials seek to recover costs and explore other options after individual rescued by air ambulance.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/03/los-angeles-river-storm-influencer",
-    "publishedAt": "2026-12-03T13:30:51.000Z"
-  },
-  {
-    "id": "96b7c6ddfef02a8f",
-    "title": "Boss of Great Britain’s grid operator quits amid concern over power blackouts",
-    "summary": "Fintan Slye resigns weeks after investigation finds ‘cultural, governance and control issues’ at Neso.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/03/neso-grid-operator-fintan-slye-resigns-concern-power-blackouts",
-    "publishedAt": "2026-12-03T13:19:34.000Z"
   }
 ]
