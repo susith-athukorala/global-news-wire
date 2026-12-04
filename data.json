@@ -1,5 +1,68 @@
 [
   {
+    "id": "a91ef633310bce30",
+    "title": "Why unhappy US consumers are spending $17.5m every minute",
+    "summary": "The psychology of money and spending is complicated, so the reason for the gap is complex.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/04/us-consumer-spending-economy",
+    "publishedAt": "2026-12-04T11:00:42.000Z"
+  },
+  {
+    "id": "69f58de5ada5629a",
+    "title": "Frozen bits of bats could harbor hints about the next spillover virus",
+    "summary": "How do you find the next virus that might spillover from animals to humans? Fieldwork is essential.",
+    "category": "Health",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/04/nx-s1-6062460/coronavirus-covid-bats-frozen",
+    "publishedAt": "2026-12-04T10:58:32.000Z"
+  },
+  {
+    "id": "992d71921a5d72a1",
+    "title": "BBC in ‘genuine jeopardy’ without more secure funding, director general says",
+    "summary": "Matt Brittin says public service broadcasting will enter ‘spiral of decline’ if it continues to rely on existing licence fee.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/media/2026/dec/04/bbc-jeopardy-without-secure-funding-director-general-licence-fee",
+    "publishedAt": "2026-12-04T10:56:47.000Z"
+  },
+  {
+    "id": "ed775e6b9c5bc11b",
+    "title": "Ex-husband and in-laws guilty of killing Hong Kong influencer Abby Choi",
+    "summary": "A Hong Kong judge says it was not just a case of murder but \"butchery\", sentencing Abby Choi's ex-husband and in-laws to life in prison.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-04/abby-choi-killers-found-guilty/107464492",
+    "publishedAt": "2026-12-04T10:50:31.000Z"
+  },
+  {
+    "id": "2ac07fc7ca8aa9f1",
+    "title": "Game companies told to do more to protect children from loot boxes",
+    "summary": "The government says agreements with game companies are not working, but stops short of legislation.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno",
+    "publishedAt": "2026-12-04T10:31:29.000Z"
+  },
+  {
+    "id": "b264f129765e5ceb",
+    "title": "UK, France ambassadors summoned by Russia after ‘fake’ call: What we know",
+    "summary": "UK and France say 'transcript' of call in which leaders allegedly discussed prolonging the Ukraine war is fake.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss",
+    "publishedAt": "2026-12-04T10:24:28.000Z"
+  },
+  {
+    "id": "99efecc542af0908",
+    "title": "Indian minister, an aide to Modi, uses Islamophobic slur in Parliament",
+    "summary": "Home Minister Amit Shah faces heat for using an Islamophobic slur deemed derogatory towards Muslims.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/4/indian-minister-an-aide-to-modi-uses-islamophobic-slur-in-parliament?traffic_source=rss",
+    "publishedAt": "2026-12-04T10:11:57.000Z"
+  },
+  {
     "id": "8b5ae6a91baa262e",
     "title": "UK growth forecast upgraded for next year by OECD",
     "summary": "The research organisation says there will be continued challenges with higher energy costs and interest rates next year.",
@@ -27,6 +90,15 @@
     "publishedAt": "2026-12-04T10:00:42.000Z"
   },
   {
+    "id": "4fa50fd1d7810692",
+    "title": "‘I haven’t been able to chew since August’: the pains of UK dentistry",
+    "summary": "Amid calls for private care shake-up, patients share tales of prices rises, apparent upselling and treatment abroad.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/dec/04/nhs-dental-crisis-private-healthcare-clinics-upsell",
+    "publishedAt": "2026-12-04T10:00:41.000Z"
+  },
+  {
     "id": "8427f991981ac806",
     "title": "They left Iraq for a better life. They died on the front lines of Russia's war",
     "summary": "Lured by the promise of big paychecks, or tricked by recruiters, Iraqis seeking a better life abroad find themselves fighting, and dying, on the front lines of Russia's war on Ukraine.",
@@ -43,6 +115,15 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping",
     "publishedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+    "id": "b81a8752d874cf90",
+    "title": "Young Africans increasingly keen to study and work in China, report shows",
+    "summary": "Economic and educational opportunities remain key drivers of migration in several African countries.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo",
+    "publishedAt": "2026-12-04T09:59:28.000Z"
   },
   {
     "id": "0951e3ed50e4019c",
@@ -936,6 +1017,15 @@
     "publishedAt": "2026-12-03T21:34:24.000Z"
   },
   {
+    "id": "0616fb5bdc36585f",
+    "title": "Licence fee decision will be made with cost of living in mind, PM says",
+    "summary": "Andy Burnham's comments come after speculation that streaming subscribers may be made to pay a levy to fund the BBC.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c61wrz3njvlgo",
+    "publishedAt": "2026-12-03T21:29:18.000Z"
+  },
+  {
     "id": "aec2c2c7f015d850",
     "title": "The six biggest moments from Jensen Huang’s grilling in Congress",
     "summary": "The Nvidia CEO endured brutal questioning from Republicans and Democrats during a three-hour public hearing.",
@@ -1258,95 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo",
     "publishedAt": "2026-12-03T18:48:17.000Z"
-  },
-  {
-    "id": "802071be00cd68cb",
-    "title": "Vatican report finds 'many' of the world's nuns and friars abused by superiors",
-    "summary": "A Vatican commission reports clear evidence of sexual and spiritual abuse of nuns and friars by their superiors.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/vatican-report-finds-worlds-nuns-friars-religious-orders-138626762",
-    "publishedAt": "2026-12-03T18:42:22.000Z"
-  },
-  {
-    "id": "b2a4568cd97d1df5",
-    "title": "Unusual yellow warning for fog could cause longer journey times",
-    "summary": "The weather warning covers most of the central belt and is expected to last until 06:00 on Friday.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqr7gj95rxp8o",
-    "publishedAt": "2026-12-03T18:34:15.000Z"
-  },
-  {
-    "id": "680d650f673d816a",
-    "title": "FBI investigating suspected arson attacks on two mosques in Texas",
-    "summary": "An official from one of the mosques estimated more than $1m in damage had been done.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/3/suspected-arson-attacks-gut-two-mosques-in-texas?traffic_source=rss",
-    "publishedAt": "2026-12-03T18:32:21.000Z"
-  },
-  {
-    "id": "7417e805d431ae43",
-    "title": "Maternity hospital whistleblowers to meet committee",
-    "summary": "The whistleblowers alleged trust bosses were advised not to accept the building because of ongoing issues.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmx2rxq3d0gro",
-    "publishedAt": "2026-12-03T18:23:22.000Z"
-  },
-  {
-    "id": "85d72db23b231bd0",
-    "title": "Only Fools and Horses actor David Jason denies online claims of sexual misconduct",
-    "summary": "Jason, 86, says he is ‘not a sexual predator’ and that ‘gossip’ has left his career in tatters.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/tv-and-radio/2026/dec/03/only-fools-and-horses-actor-david-jason-denies-claims",
-    "publishedAt": "2026-12-03T18:15:08.000Z"
-  },
-  {
-    "id": "6d35aa8b06e69685",
-    "title": "Browns restaurateur and sister cleared of attempting to murder their mother",
-    "summary": "Jeremy Mogford and Sarah Pickering acquitted after being accused of trying to ‘speed up’ mother’s death with dose of morphine.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/03/browns-restaurateur-jeremy-mogford-and-sister-cleared-of-attempting-to-murder-their-mother",
-    "publishedAt": "2026-12-03T18:10:09.000Z"
-  },
-  {
-    "id": "f74f69a673e32cb0",
-    "title": "Jewel thieves ‘likely’ released CS gas into crowd at Don Toliver Manchester gig",
-    "summary": "Fans experienced burning eyes and chest tightness at US rapper’s concert prompting police to evacuate 12,000-strong crowd.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/03/jewel-thieves-likely-released-cs-gas-don-toliver-manchester-gig",
-    "publishedAt": "2026-12-03T18:05:56.000Z"
-  },
-  {
-    "id": "006f82d11bafaa97",
-    "title": "'There's nothing tangible in this budget - it's performative empathy'",
-    "summary": "Scots on a range of incomes react to the Scottish Budget and how it will affect them.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o",
-    "publishedAt": "2026-12-03T18:00:36.000Z"
-  },
-  {
-    "id": "3310bf4199819d88",
-    "title": "Three men charged over alleged breach of MoD-owned steelworks",
-    "summary": "British nationals accused of attempting to enter Forgemasters site in Sheffield, which produces artillery barrels for Ukraine.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/03/three-men-charged-mod-steelworks",
-    "publishedAt": "2026-12-03T18:00:36.000Z"
-  },
-  {
-    "id": "456764c51a2aa684",
-    "title": "Ban on gun used in Sandy Hook massacre splits US Supreme Court",
-    "summary": "A decision to ban the semiautomatic assault weapon used to shoot dead 20 children and six teachers in Connecticut, as well as in other mass shootings, has split the US Supreme Court.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-04/sandy-hook-supreme-court-ar15-ban/107455764",
-    "publishedAt": "2026-12-03T18:00:00.000Z"
   }
 ]
