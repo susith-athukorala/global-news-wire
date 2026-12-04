@@ -1,5 +1,14 @@
 [
   {
+    "id": "f3b1ceaa7874a198",
+    "title": "King Charles III and tech leaders unveil principles to head off 'existential risks' of AI",
+    "summary": "King Charles III is hosting tech leaders in Britain to discuss responsible AI development.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/king-charles-iii-tech-leaders-unveil-principles-head-138661349",
+    "publishedAt": "2026-12-04T14:57:21.000Z"
+  },
+  {
     "id": "3236cf065048a67e",
     "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
     "summary": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.",
@@ -900,6 +909,15 @@
     "publishedAt": "2026-12-04T06:14:51.000Z"
   },
   {
+    "id": "2b656b95912b6836",
+    "title": "I had chemo in a hospital with a picture of me on the wall, says comedian Rhod Gilbert",
+    "summary": "The comedian says there's nothing funny about cancer but the irony and humour inspired his new show.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6808154en8go",
+    "publishedAt": "2026-12-04T06:07:31.000Z"
+  },
+  {
     "id": "bd65e33d7c9600a5",
     "title": "Locked in: England’s growing crisis of disabled people trapped at home",
     "summary": "Broken lifts and poor wheelchair access disrupting lives as housing crisis worsens and accessibility targets are cut.",
@@ -1330,23 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo",
     "publishedAt": "2026-12-03T23:15:32.000Z"
-  },
-  {
-    "id": "7a6163ac77342099",
-    "title": "US Muslim groups report bomb threat against mosques in North Carolina",
-    "summary": "So far, authorities have not verified the authenticity of the threat, which prompted the closure of facilities.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/3/us-muslim-groups-report-bomb-threat-against-mosques-in-north-carolina?traffic_source=rss",
-    "publishedAt": "2026-12-03T23:10:25.000Z"
-  },
-  {
-    "id": "fbc0b7469efc0677",
-    "title": "UNESCO approval of Algeria’s zellige mosaic art reignites Morocco row",
-    "summary": "UNESCO's decision is a symbolic victory for Algeria in its long-running cultural tug-of-war with regional rival Morocco.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/3/unesco-approval-of-algerias-zellige-mosaic-art-reignites-morocco-row?traffic_source=rss",
-    "publishedAt": "2026-12-03T23:06:42.000Z"
   }
 ]
