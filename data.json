@@ -1,5 +1,131 @@
 [
   {
+    "id": "8b5ae6a91baa262e",
+    "title": "UK growth forecast upgraded for next year by OECD",
+    "summary": "The research organisation says there will be continued challenges with higher energy costs and interest rates next year.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo",
+    "publishedAt": "2026-12-04T10:02:13.000Z"
+  },
+  {
+    "id": "9dab335714dbf50f",
+    "title": "Hospital doors destroyed when car ploughed into them still broken 3 years on",
+    "summary": "A car crashed through the main entrance to the hospital in 2023 but the revolving door still has not been replaced.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq4gnw27k2yzo",
+    "publishedAt": "2026-12-04T10:01:02.000Z"
+  },
+  {
+    "id": "1e601d858bddd349",
+    "title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
+    "summary": "Organisation says energy price shocks sparked by Iran war and possible stock market crash could cut global growth.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
+    "publishedAt": "2026-12-04T10:00:42.000Z"
+  },
+  {
+    "id": "8427f991981ac806",
+    "title": "They left Iraq for a better life. They died on the front lines of Russia's war",
+    "summary": "Lured by the promise of big paychecks, or tricked by recruiters, Iraqis seeking a better life abroad find themselves fighting, and dying, on the front lines of Russia's war on Ukraine.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
+    "publishedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+    "id": "dfa8d4f25c35f7d9",
+    "title": "AI agents can save you money — but this is what you have to give up",
+    "summary": "Getting the most out of agents requires handing over more privacy to tech companies with a mixed record on user data.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping",
+    "publishedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+    "id": "0951e3ed50e4019c",
+    "title": "National Trust buys block of land on Jurassic Coast",
+    "summary": "Lower Hogchester near Charmouth will be improved for wildlife and given circular walking routes.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c3y0x9141nd5o",
+    "publishedAt": "2026-12-04T09:58:48.000Z"
+  },
+  {
+    "id": "48ed235a07b8a762",
+    "title": "NSA says AI labs have discovered vulnerabilities in encryption tools",
+    "summary": "The National Security Agency says the AI labs have discovered a potential threat to encryption, targeting the mathematical underpinnings of the security of the entire internet.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/04/nx-s1-6064015/nsa-says-ai-labs-have-discovered-vulnerabilities-in-encryption-tools",
+    "publishedAt": "2026-12-04T09:42:10.000Z"
+  },
+  {
+    "id": "3e4e8a569d46afe5",
+    "title": "Professor discusses the efforts underway to prepare for AI that can crack encryptions",
+    "summary": "NPR's A Martinez speaks with University of Michigan professor Chris Peikert on the importance of the U.S. government and U.S. tech companies transitioning to post-quantum cryptography.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/04/nx-s1-6063612/professor-discusses-the-efforts-underway-to-prepare-for-ai-that-can-crack-encryptions",
+    "publishedAt": "2026-12-04T09:42:05.000Z"
+  },
+  {
+    "id": "841d8ae6874abbf7",
+    "title": "Philippine VP Duterte blasts ‘persecution’ at impeachment trial",
+    "summary": "Duterte faces questions about her wealth, business and real estate holdings while taking the stand for the first time.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/4/philippine-vp-duterte-blasts-persecution-at-impeachment-trial?traffic_source=rss",
+    "publishedAt": "2026-12-04T09:39:19.000Z"
+  },
+  {
+    "id": "04bf45dac483e999",
+    "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+    "summary": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo",
+    "publishedAt": "2026-12-04T09:35:40.000Z"
+  },
+  {
+    "id": "8ef246ce88f186aa",
+    "title": "Record rainfall in California triggers widespread flooding and mudslides",
+    "summary": "Some places receive up to 25cm of rain in 24 hours as US state feels impact of powerful low-pressure system.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/04/record-rainfall-california-flooding-mudslides",
+    "publishedAt": "2026-12-04T09:32:55.000Z"
+  },
+  {
+    "id": "31b6a3bbb63499aa",
+    "title": "Blazers rally from 18 down to beat Jazz in NBA; Heat and Cavaliers also win",
+    "summary": "Portland Trail Blazers beat Utah Jazz 118-109 in NBA as Deni Avdija shines. Miami Heat and Cleveland Cavaliers also win.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/4/blazers-rally-from-18-down-to-beat-jazz-in-nba-heat-and-cavaliers-also-win?traffic_source=rss",
+    "publishedAt": "2026-12-04T09:32:36.000Z"
+  },
+  {
+    "id": "735f9e0ac6095413",
+    "title": "Number of youth mobility scheme places in UK for each EU country revealed",
+    "summary": "Exclusive: Only 15,000 young people from France to come to Britain under scheme – and just 1,400 from Bulgaria.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/04/uk-eu-youth-mobility-scheme-france-germany-bulgaria",
+    "publishedAt": "2026-12-04T09:12:47.000Z"
+  },
+  {
+    "id": "a2eda9cd8e8c2f1c",
+    "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
+    "summary": "UN says Israeli restrictions hampering relief efforts. Board of Peace reports allegations against Hamas.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss",
+    "publishedAt": "2026-12-04T09:09:16.000Z"
+  },
+  {
     "id": "4f5bd0c1e5526ea4",
     "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
     "summary": "Firm, which has struggled to increase sales since September, under pressure before potential flotation.",
@@ -1222,131 +1348,5 @@
     "source": "ABC Australia",
     "link": "https://www.abc.net.au/news/2026-12-04/sandy-hook-supreme-court-ar15-ban/107455764",
     "publishedAt": "2026-12-03T18:00:00.000Z"
-  },
-  {
-    "id": "ad37ff260c0a8c1c",
-    "title": "Australia 'flirting with recession' but some feel they're already in one",
-    "summary": "As the economy slows, workers and businesses are already feeling the burden of higher interest rates, inflation and unemployment. Are these signs of a recession that Australia is about to have?",
-    "category": "Economy",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-04/australian-workers-businesses-economic-slowdown-recession/107452834",
-    "publishedAt": "2026-12-03T18:00:00.000Z"
-  },
-  {
-    "id": "b97078f3148dbb67",
-    "title": "Shoppers unleash at Woolies over container giveaway fail",
-    "summary": "The supermarket has been warned it might have broken \"bait advertising\" laws after promising popular food containers in exchange for shopping credits then failing to order enough.",
-    "category": "Economy",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-04/bait-advertising-concerns-woolworths-container-giveaway/107450752",
-    "publishedAt": "2026-12-03T18:00:00.000Z"
-  },
-  {
-    "id": "1017faf0431677cb",
-    "title": "Carney concedes Canada will miss climate targets, shifts to investment-led plan",
-    "summary": "Canadian Prime Minister Mark Carney says that Canada will miss the climate targets set by his predecessor, Justin Trudeau, as he outlined a strategy favoring investments over bans and regulations in his push to make Canada an energy superpower.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/carney-concedes-canada-miss-climate-targets-shifts-investment-138634593",
-    "publishedAt": "2026-12-03T17:55:47.000Z"
-  },
-  {
-    "id": "0616fb5bdc36585f",
-    "title": "Licence fee decision will be made with cost of living in mind, PM says",
-    "summary": "Andy Burnham's comments come after speculation that streaming subscribers may be made to pay a levy to fund the BBC.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c61wrz3njvlgo",
-    "publishedAt": "2026-12-03T17:51:43.000Z"
-  },
-  {
-    "id": "8401cc545a4014ac",
-    "title": "Electricity grid operator boss resigns as government backs fresh leadership",
-    "summary": "The government says it supports the decision by Neso's board that fresh leadership was needed.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o",
-    "publishedAt": "2026-12-03T17:49:22.000Z"
-  },
-  {
-    "id": "5bc16ab69145f39c",
-    "title": "Leeds tram system could cost up to £5.1bn, double previous estimates",
-    "summary": "West Yorkshire mayor defends plan despite authority’s business case showing buses would be £1bn cheaper.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/03/leeds-tram-system-could-cost-up-to-51bn-double-previous-estimates-report-finds",
-    "publishedAt": "2026-12-03T17:38:54.000Z"
-  },
-  {
-    "id": "5411172cab56757b",
-    "title": "Jared Kushner sues after book alleged ties to secret bank accounts funded by Gulf states",
-    "summary": "Trump son-in-law condemns ‘categorically false allegations’ of financial links published in Princes and Thieves book.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/03/jared-kushner-lawsuit-book-princes-and-thieves",
-    "publishedAt": "2026-12-03T17:37:19.000Z"
-  },
-  {
-    "id": "04aedff96e388fb8",
-    "title": "Greetings from Bahrain, whose ancient fort stands as empires come and go",
-    "summary": "Bahrain's fort, known as Qal'at al-Bahrain, represents what UNESCO calls an \"exceptional example\" of nearly 4,500 years of continuous occupation.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/03/nx-s1-6060476/bahrain-fort-qalat-al-bahrain",
-    "publishedAt": "2026-12-03T17:34:54.000Z"
-  },
-  {
-    "id": "6070a3e4294b5a6b",
-    "title": "Drilling down into the grounds for Rosebank oilfield | Letters",
-    "summary": "Readers on whether Labour should approve the project.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/03/drilling-down-into-the-grounds-for-rosebank-oilfield",
-    "publishedAt": "2026-12-03T17:34:16.000Z"
-  },
-  {
-    "id": "72ac716349015ced",
-    "title": "What is the threat to online security and how worried should we be?",
-    "summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o",
-    "publishedAt": "2026-12-03T17:33:59.000Z"
-  },
-  {
-    "id": "583876932e2fe91a",
-    "title": "Le Pen vows to revoke France’s recognition of Palestinian state if elected",
-    "summary": "Polls position far-right Marine Le Pen as the frontrunner in France’s 2027 presidential election.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/3/le-pen-vows-to-revoke-frances-recognition-of-palestinian-state-if-elected?traffic_source=rss",
-    "publishedAt": "2026-12-03T17:33:05.000Z"
-  },
-  {
-    "id": "440f7f75a705664c",
-    "title": "Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say",
-    "summary": "Four Syrian military officers, including the navy commander, were killed Thursday in a Houthi strike on a Saudi military base.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/4-syrian-military-personnel-killed-houthi-attack-saudi-138627769",
-    "publishedAt": "2026-12-03T17:30:18.000Z"
-  },
-  {
-    "id": "84f559ebe81bc20e",
-    "title": "Nvidia boss accused of lying over alleged Chinese spy affair",
-    "summary": "Jensen Huang has appeared before the US Senate Banking Committee in his first public hearing since he was reinstated as Nvidia chief executive.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-04/nvidia-ceo-jensen-huang-in-public-testimony/107459830",
-    "publishedAt": "2026-12-03T17:28:18.000Z"
-  },
-  {
-    "id": "eef807537aa1dd2b",
-    "title": "Criminal drug groups strengthening hold on Brazilian Amazon, report finds",
-    "summary": "Factions now in 423 of 773 municipalities, researchers say, with 56% of Amazon’s economy exposed to organised crime.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/03/criminal-drug-groups-strengthening-hold-on-brazilian-amazon-report-finds",
-    "publishedAt": "2026-12-03T17:27:47.000Z"
   }
 ]
