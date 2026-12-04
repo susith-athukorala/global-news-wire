@@ -1,5 +1,86 @@
 [
   {
+    "id": "968c691917a982bd",
+    "title": "Thirst for power: rush to build 140 UK datacentres could blow up net zero goals",
+    "summary": "Planned datacentres would consume more than half the electricity used by entire UK in 2025 every year, analysis finds.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals",
+    "publishedAt": "2026-12-04T07:00:38.000Z"
+  },
+  {
+    "id": "73793493a74d0d41",
+    "title": "The chancellor wants us all to fix our energy bills. But what’s the best deal for you?",
+    "summary": "With the price cap for households in Great Britain jumping 26% in January, experts and even the government are urging people to switch.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/money/2026/dec/04/the-chancellor-wants-us-all-to-fix-our-energy-bills-but-whats-the-best-deal-for-you",
+    "publishedAt": "2026-12-04T07:00:38.000Z"
+  },
+  {
+    "id": "1b3e322726c4bc12",
+    "title": "Trump seems more than willing to hand control to the Huang gang",
+    "summary": "The president has no problem with the Nvidia CEO – just another unelected billionaire with control over our future.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power",
+    "publishedAt": "2026-12-04T07:00:37.000Z"
+  },
+  {
+    "id": "2a730cc60226b1fe",
+    "title": "Bruised hearts and resignation as residents of Senegalese town await survivors of deadly shipwreck",
+    "summary": "Cheikh Amadou Sarr managed to dissuade his son twice from taking the sea route from Senegal to Spain, a voyage so dangerous it’s been dubbed “Barcelona or die.”",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/bruised-hearts-resignation-residents-senegalese-town-await-survivors-138657454",
+    "publishedAt": "2026-12-04T06:57:29.000Z"
+  },
+  {
+    "id": "07aa577d6b5ac705",
+    "title": "Dolphin sightings off west coast of Scotland reach record levels",
+    "summary": "Sightings of common dolphins in Scotland are 80 times higher than when monitoring began in 2003.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o",
+    "publishedAt": "2026-12-04T06:37:32.000Z"
+  },
+  {
+    "id": "a46ebe4b599e5df6",
+    "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+    "summary": "González, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+    "publishedAt": "2026-12-04T06:32:22.000Z"
+  },
+  {
+    "id": "3f95afad892f6893",
+    "title": "Who are the winners and losers from the Scottish Budget?",
+    "summary": "BBC Verify has examined what we know about how the Scottish Budget is likely to affect different groups across the country.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm868vjl9502o",
+    "publishedAt": "2026-12-04T06:26:00.000Z"
+  },
+  {
+    "id": "572db03a45a83053",
+    "title": "Quail farming becoming a lifeline for families in Gaza Strip",
+    "summary": "Gaza quail breeders are rebuilding their flocks to feed their families and make a living.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/4/quail-farming-grows-as-lifeline-for-families-in-gaza-strip?traffic_source=rss",
+    "publishedAt": "2026-12-04T06:14:51.000Z"
+  },
+  {
+    "id": "bd65e33d7c9600a5",
+    "title": "Locked in: England’s growing crisis of disabled people trapped at home",
+    "summary": "Broken lifts and poor wheelchair access disrupting lives as housing crisis worsens and accessibility targets are cut.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/04/disabled-people-trapped-at-home-wheelchair-access-england",
+    "publishedAt": "2026-12-04T06:00:37.000Z"
+  },
+  {
     "id": "652b2accbad44e02",
     "title": "Coles and Woolworths illegally misled customers on prices. You can bet your Tiny Teddy they’re still playing tricks",
     "summary": "The supermarket chains have been formally found to have acted unlawfully, but there are troubling tactics still playing out in the aisles.",
@@ -70,6 +151,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/world/2026/dec/04/irish-trivia-game-boreen-global-quiz",
     "publishedAt": "2026-12-04T05:00:37.000Z"
+  },
+  {
+    "id": "8519b9326024c801",
+    "title": "Cop31 host Turkey leads push to sink shipping carbon levy",
+    "summary": "Decade-long plan to tax maritime emissions faces collapse at talks in London as countries perform climate U-turn under US pressure.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/04/turkey-global-shipping-carbon-levy",
+    "publishedAt": "2026-12-04T05:00:36.000Z"
   },
   {
     "id": "147d326ae76959b1",
@@ -378,6 +468,15 @@
     "publishedAt": "2026-12-03T23:38:27.000Z"
   },
   {
+    "id": "483922fca7045312",
+    "title": "New York city council passes legislation banning fastest ebikes",
+    "summary": "Law phases out class 3 ebike sales after one year and their operation after three years, and offers a trade-in program.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/03/ebike-restrictions-new-york-city",
+    "publishedAt": "2026-12-03T23:23:21.000Z"
+  },
+  {
     "id": "f8f482d6f0e026b8",
     "title": "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'",
     "summary": "Matt Handbury admitted he said Tame was \"looking to be raped again\" because of the way she was dressed.",
@@ -547,6 +646,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/3/report-finds-illicit-groups-expanding-their-reach-across-brazilian-amazon?traffic_source=rss",
     "publishedAt": "2026-12-03T21:09:36.000Z"
+  },
+  {
+    "id": "0b9eb9440bb96b12",
+    "title": "Senior Fifa executive raised concerns about Gianni Infantino tax arrangement",
+    "summary": "Fifa’s third-in-command expressed serious concerns about Gianni Infantino’s tax arrangements before last summer’s World Cup, saying a proposal that the governing body pay the president’s $4m (£3.1m) US bill in full made him feel “uncomfortable” and was “at odds with the spirit” of its policy for other staff.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/football/2026/dec/03/senior-fifa-executive-concerns-gianni-infantino-tax-arrangement",
+    "publishedAt": "2026-12-03T21:07:48.000Z"
   },
   {
     "id": "2c4cce3c402a1b5d",
@@ -972,6 +1080,15 @@
     "publishedAt": "2026-12-03T17:34:54.000Z"
   },
   {
+    "id": "6070a3e4294b5a6b",
+    "title": "Drilling down into the grounds for Rosebank oilfield | Letters",
+    "summary": "Readers on whether Labour should approve the project.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/03/drilling-down-into-the-grounds-for-rosebank-oilfield",
+    "publishedAt": "2026-12-03T17:34:16.000Z"
+  },
+  {
     "id": "72ac716349015ced",
     "title": "What is the threat to online security and how worried should we be?",
     "summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
@@ -1116,6 +1233,15 @@
     "publishedAt": "2026-12-03T16:43:16.000Z"
   },
   {
+    "id": "540f0dfceb5156f5",
+    "title": "‘I wish I’d thought of it myself’: how shower heat recovery stops money going down the drain",
+    "summary": "With energy costs rising, some hotels and homes are investing in systems that recoup up to 60% of a shower’s waste heat, reducing heating bills.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/03/how-shower-heat-recovery-belfast-switzerland",
+    "publishedAt": "2026-12-03T16:35:58.000Z"
+  },
+  {
     "id": "488af072de7fac9d",
     "title": "3 men charged with trying to enter UK steel plant that forges barrels for Ukraine guns",
     "summary": "Three British men have been charged with trying to enter a U.K. military-operated steel plant.",
@@ -1222,131 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cm0qj5ywlkj0o",
     "publishedAt": "2026-12-03T15:57:23.000Z"
-  },
-  {
-    "id": "73d0730a8cc7700e",
-    "title": "Bennett’s demands backfire in Israel, leaving Netanyahu’s future in doubt",
-    "summary": "Netanyahu may be running out of political lifelines, but Israeli opposition still faces hurdles.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/3/bennetts-demands-backfire-in-israel-leaving-netanyahus-future-in-doubt?traffic_source=rss",
-    "publishedAt": "2026-12-03T15:53:12.000Z"
-  },
-  {
-    "id": "d4fb26207d3144d1",
-    "title": "Trump denies planning to fire ‘smart’ and ‘tough’ defence secretary Hegseth",
-    "summary": "US president says report is ‘false and completely without merit’ as Pentagon chief faces mounting scrutiny.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/3/trump-denies-planning-to-fire-smart-and-tough-defence-secretary-hegseth?traffic_source=rss",
-    "publishedAt": "2026-12-03T15:42:21.000Z"
-  },
-  {
-    "id": "98eaccad4c38008f",
-    "title": "EU accuses Meta of failing to protect users of its sites from scam ads",
-    "summary": "European Commission says Facebook and Instagram owner has left users exposed to ‘risk of severe financial losses’",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads",
-    "publishedAt": "2026-12-03T15:39:28.000Z"
-  },
-  {
-    "id": "c41e1c3165cba506",
-    "title": "China proposes ‘emotions kill switch’ for robot companions",
-    "summary": "Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependent.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
-    "publishedAt": "2026-12-03T15:37:09.000Z"
-  },
-  {
-    "id": "acbc248980d7f131",
-    "title": "Flydubai resumes flights to Israel after ‘terrorist’ axe attack on board",
-    "summary": "Israel's transport minister approved flydubai’s operations after two-month halt following talks with officials in Dubai.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/3/flydubai-resumes-flights-to-israel-after-terrorist-axe-attack-on-board?traffic_source=rss",
-    "publishedAt": "2026-12-03T15:35:08.000Z"
-  },
-  {
-    "id": "4c30c715946ade91",
-    "title": "Russian embassy demands release of journalist allegedly detained by ICE",
-    "summary": "Embassy says DHS agents detained Mikhail Akinchenko, a journalist for Russian state broadcaster Channel One.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/03/russia-channel-one-journalist-ice-detainment",
-    "publishedAt": "2026-12-03T15:33:38.000Z"
-  },
-  {
-    "id": "5227c425fd2f30fb",
-    "title": "There's a better way to FaceTime with your grandkids",
-    "summary": "Video chatting with little kids can be chaotic for everyone involved. Here's how to make it a more pleasant and meaningful experience.",
-    "category": "Technology",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/03/g-s1-156611/theres-a-better-way-to-facetime-with-your-grandkids",
-    "publishedAt": "2026-12-03T15:28:16.000Z"
-  },
-  {
-    "id": "1017faf0431677cb",
-    "title": "Carney concedes Canada will miss climate targets, shifts to investment-led plan",
-    "summary": "Canadian Prime Minister Mark Carney says that Canada will miss the climate targets set by his predecessor, Justin Trudeau, as he outlined a strategy favoring investments over bans and regulations in his push to make Canada an energy superpower.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/carney-concedes-canada-miss-climate-targets-shifts-investment-138634593",
-    "publishedAt": "2026-12-03T15:23:58.000Z"
-  },
-  {
-    "id": "a61ac916dbaefb09",
-    "title": "Amid Trump attacks, Nobel Prize panel shake-up puts Israel critic in charge",
-    "summary": "Experts say shuffle reflects Norwegian domestic political dynamics more than a shift within the Nobel Committee itself.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news-analysis/2026/12/3/amid-trump-attacks-norway-nobel-panel-shakeup-puts-israel-critic-in-charge?traffic_source=rss",
-    "publishedAt": "2026-12-03T15:23:38.000Z"
-  },
-  {
-    "id": "f520a52b41e6e605",
-    "title": "Russia strikes shopping centre in third day in a row of attacks on Kyiv",
-    "summary": "Five killed and 19 hospitalised in Thursday’s strikes on mall in Obolon district and elsewhere in Ukraine’s capital.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
-    "publishedAt": "2026-12-03T15:20:28.000Z"
-  },
-  {
-    "id": "51c76d0d54004c52",
-    "title": "Norway ousts Nobel Peace Prize chair in rare move",
-    "summary": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo",
-    "publishedAt": "2026-12-03T15:17:53.000Z"
-  },
-  {
-    "id": "e8d5f826de17f048",
-    "title": "122 bodies found in storage facility and communal graves in South Africa funeral homes investigation",
-    "summary": "The discovery of 122 bodies that were meant to have been cremated has prompted an investigation into alleged malpractice by funeral homes in South Africa.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/122-bodies-found-storage-facility-communal-graves-south-138633421",
-    "publishedAt": "2026-12-03T15:17:38.000Z"
-  },
-  {
-    "id": "44b448076aa96e3e",
-    "title": "Kyiv opera house staff clear debris after Russian strike that killed longtime musician",
-    "summary": "Artists and staff at Kyiv's opera house are clearing debris after a Russian attack that damaged the historic building and killed an 80-year-old musician.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/kyiv-opera-house-staff-clear-debris-after-russian-138633437",
-    "publishedAt": "2026-12-03T15:17:34.000Z"
-  },
-  {
-    "id": "fcd4d86218a65993",
-    "title": "Forces snatch critical territory back from Haitian gangs as many celebrate",
-    "summary": "Local and international forces in Haiti have seized back critical territory and infrastructure from gangs on the outskirts of Port-au-Prince, including a power plant and Coast Guard headquarters.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/forces-snatch-critical-territory-back-haitian-gangs-celebrate-138634005",
-    "publishedAt": "2026-12-03T15:17:16.000Z"
   }
 ]
