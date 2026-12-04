@@ -1,5 +1,158 @@
 [
   {
+    "id": "bcdca36a33d25ead",
+    "title": "Girl dies after incident on small boat trying to cross Channel",
+    "summary": "Kent police say investigation has begun into death of the child, who is believed to be of primary school age.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
+    "publishedAt": "2026-12-04T18:08:58.000Z"
+  },
+  {
+    "id": "88aa0dd3b9cd3391",
+    "title": "Ukraine’s Western allies vow tougher clampdown on Russia’s ‘shadow fleet’",
+    "summary": "Statement after Paris meeting says countries to impose stricter inspections, sanctions, interdictions on oil tankers.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss",
+    "publishedAt": "2026-12-04T18:00:30.000Z"
+  },
+  {
+    "id": "5547f137f612d6d4",
+    "title": "Cliff Richard becomes oldest man to have a UK No 1 album: ‘I’m definitely not stopping here’",
+    "summary": "Richard returns to the top with 48th studio album Only Number Ones, featuring covers of artists including the Beatles and Harry Styles.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/music/2026/dec/04/cliff-richard-becomes-oldest-man-to-have-a-uk-no-1-album-im-definitely-not-stopping-here",
+    "publishedAt": "2026-12-04T18:00:03.000Z"
+  },
+  {
+    "id": "d40bf4e4f5c4ad82",
+    "title": "Marco Rubio dropped the Nvidia bomb then watched a White House fight erupt",
+    "summary": "The US secretary of state set in motion what has become one of the country's biggest national security scandals, triggering White House infighting, fiery hearings and calls for resignations. But Marco Rubio has so far managed to sidestep the saga.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-05/scott-bessent-marco-rubio-and-howard-lutnick-nvidia-scandal/107450666",
+    "publishedAt": "2026-12-04T18:00:00.000Z"
+  },
+  {
+    "id": "17b57b55a74cce5e",
+    "title": "Europe is divided over Ukraine, and a fake phone call transcript didn't help",
+    "summary": "A diplomatic stoush over a phone call about the war in Ukraine shows just how tenuous attempts at a peace deal are. And as the political mood heats up in Europe, it could get even harder.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-05/urgency-to-end-ukraine-war-grows/107463552",
+    "publishedAt": "2026-12-04T18:00:00.000Z"
+  },
+  {
+    "id": "beed264fe18fddef",
+    "title": "US regulator announces new prediction market rule limiting bets contrary to the ‘public interest’",
+    "summary": "Democrats are also pushing bill to ban president, Congress members, supreme court justices from prediction markets.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/04/regulator-prediction-markets",
+    "publishedAt": "2026-12-04T17:50:11.000Z"
+  },
+  {
+    "id": "9e6a7a5505c18c83",
+    "title": "Oil firms warned they could be liable for damages Syria owes Marie Colvin family",
+    "summary": "Chevron and ConocoPhillips among companies receiving letters about $302.5m award for journalist killed in 2012.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/media/2026/dec/04/marie-colvin-syria-damages-chevron-conocophillips",
+    "publishedAt": "2026-12-04T17:47:23.000Z"
+  },
+  {
+    "id": "86887f0c1fceaa45",
+    "title": "Planes drop leaflets over Havana calling for free Cuban elections",
+    "summary": "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+    "publishedAt": "2026-12-04T17:45:22.000Z"
+  },
+  {
+    "id": "6903b530b7024263",
+    "title": "FBI interviews former USAID officials about documents newly posted on agency website",
+    "summary": "The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted — and the FBI interviewed some of the staffers cited.",
+    "category": "Health",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
+    "publishedAt": "2026-12-04T17:42:40.000Z"
+  },
+  {
+    "id": "8a943787b17932db",
+    "title": "Israeli army kills at least four people near southern Syria buffer zone",
+    "summary": "Syrian news agency reports that the government is investigating armed group suspected of trying to enter zone.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/4/israeli-army-kills-at-least-four-people-near-southern-syria-buffer-zone?traffic_source=rss",
+    "publishedAt": "2026-12-04T17:37:57.000Z"
+  },
+  {
+    "id": "d0498e27c2f6274a",
+    "title": "Reform deputy calls for transparency after zoo award",
+    "summary": "He is calling for information on the grant approval process and a potential conflict of interest.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6x29095xnx0o",
+    "publishedAt": "2026-12-04T17:37:23.000Z"
+  },
+  {
+    "id": "66caca8e3ca46c9b",
+    "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+    "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo",
+    "publishedAt": "2026-12-04T17:30:48.000Z"
+  },
+  {
+    "id": "d26e1ee116a631c2",
+    "title": "Jet drops leaflets over Havana that call for free elections in Cuba",
+    "summary": "President Miguel Diaz-Canal decried the incident as 'escalating aggression against Cuba'.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss",
+    "publishedAt": "2026-12-04T17:14:47.000Z"
+  },
+  {
+    "id": "8cf5b5a2e6812351",
+    "title": "Last-minute scramble to inject more AI policies into Burnham’s 10-year plan",
+    "summary": "Issue rises to top of government agenda as King Charles calls for ‘real urgency’ at palace event with tech leaders.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
+    "publishedAt": "2026-12-04T17:12:59.000Z"
+  },
+  {
+    "id": "acc41f790d916be7",
+    "title": "British people are ‘ready to talk’ about closer EU ties, says Louise Haigh",
+    "summary": "Exclusive: De facto deputy PM, who represents Brexit-voting constituency, backs Burnham to pursue renewed links with Europe.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/04/louise-haigh-labour-must-seek-closer-ties-eu-despite-fraught-debates",
+    "publishedAt": "2026-12-04T17:12:27.000Z"
+  },
+  {
+    "id": "d23024669e8c5e44",
+    "title": "Gallery’s Gaza disclaimer ‘outrageous and unnecessary’, says Nan Goldin",
+    "summary": "Artist condemns decision to place notice beside her film at Hayward Gallery exhibition in London.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/artanddesign/2026/dec/04/disclaimer-about-gaza-film-hayward-gallery-nan-goldin-southbank-centre",
+    "publishedAt": "2026-12-04T17:11:00.000Z"
+  },
+  {
+    "id": "6dcd9f2b15894cae",
+    "title": "‘We need to be far more innovative’: Louise Haigh outlines plans to reshape British state",
+    "summary": "First secretary of state says with clear political direction, ‘we can make things happen’ to tackle biggest issues.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/04/louise-haigh-outlines-plans-to-reshape-british-state-interview",
+    "publishedAt": "2026-12-04T17:09:38.000Z"
+  },
+  {
     "id": "ccc5a56007d8a0a8",
     "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
     "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
@@ -277,6 +430,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/4/us-backed-peacekeeping-force-to-enter-gaza-what-are-the-risks?traffic_source=rss",
     "publishedAt": "2026-12-04T14:06:02.000Z"
+  },
+  {
+    "id": "e8f488db86ba91a5",
+    "title": "Second US judge blocks Trump's plan to build giant arch",
+    "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do",
+    "publishedAt": "2026-12-04T14:05:34.000Z"
   },
   {
     "id": "7de6c092a4caf19a",
@@ -583,6 +745,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next?traffic_source=rss",
     "publishedAt": "2026-12-04T12:02:10.000Z"
+  },
+  {
+    "id": "997052347d7f35dc",
+    "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+    "summary": "There has been a backlash against extending the TV licence to cover streaming services.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o",
+    "publishedAt": "2026-12-04T12:00:42.000Z"
   },
   {
     "id": "e4e12c909c862827",
@@ -1071,6 +1242,15 @@
     "publishedAt": "2026-12-04T07:00:39.000Z"
   },
   {
+    "id": "b25614bbe8e5c2bc",
+    "title": "Australia swelters through ‘scorcher’ heatwave with train delays, pet warnings and free pool entry",
+    "summary": "Hottest temperature recorded by early evening Friday was at Morawa, north of Perth, at 44.9C.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger",
+    "publishedAt": "2026-12-04T07:00:38.000Z"
+  },
+  {
     "id": "279b45da00977ad8",
     "title": "GPs in rich parts of England get 15 times more money to boost child vaccination than poorest areas, study finds",
     "summary": "Exclusive: NHS scheme to improve immunisation rates risks making health inequalities worse, says doctors’ chief.",
@@ -1168,185 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c6808154en8go",
     "publishedAt": "2026-12-04T06:07:31.000Z"
-  },
-  {
-    "id": "bd65e33d7c9600a5",
-    "title": "Locked in: England’s growing crisis of disabled people trapped at home",
-    "summary": "Broken lifts and poor wheelchair access disrupting lives as housing crisis worsens and accessibility targets are cut.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/04/disabled-people-trapped-at-home-wheelchair-access-england",
-    "publishedAt": "2026-12-04T06:00:37.000Z"
-  },
-  {
-    "id": "652b2accbad44e02",
-    "title": "Coles and Woolworths illegally misled customers on prices. You can bet your Tiny Teddy they’re still playing tricks",
-    "summary": "The supermarket chains have been formally found to have acted unlawfully, but there are troubling tactics still playing out in the aisles.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/04/coles-and-woolworths-illegally-misled-customers-on-prices-you-can-bet-your-tiny-teddy-theyre-still-playing-tricks",
-    "publishedAt": "2026-12-04T05:42:14.000Z"
-  },
-  {
-    "id": "618404acf4c33d27",
-    "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
-    "summary": "The verdict comes nearly four years after the discovery of parts of her dismembered body in the city.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
-    "publishedAt": "2026-12-04T05:24:48.000Z"
-  },
-  {
-    "id": "a29e51161d9bb7ae",
-    "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
-    "summary": "Prime minister says the certainties around previous climate plan are now ‘long gone’ as he outlines strategy favouring investments over regulations.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
-    "publishedAt": "2026-12-04T05:24:32.000Z"
-  },
-  {
-    "id": "cda033464aeb1e47",
-    "title": "Why is the UK delaying a decision on Rosebank oil until 2027?",
-    "summary": "UK pushes Rosebank oilfield decision to next year as Labour MPs split over climate, jobs and energy security.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027?traffic_source=rss",
-    "publishedAt": "2026-12-04T05:24:06.000Z"
-  },
-  {
-    "id": "47d823c07f230e6a",
-    "title": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
-    "summary": "The maritime incidents have been confirmed in and around the Strait of Hormuz, disrupting oil flow.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss",
-    "publishedAt": "2026-12-04T05:22:45.000Z"
-  },
-  {
-    "id": "96c1bacc177f63e0",
-    "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-    "summary": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo",
-    "publishedAt": "2026-12-04T05:10:30.000Z"
-  },
-  {
-    "id": "c9c97835f37a67c1",
-    "title": "Canadian Museum for Human Rights CEO quits following Nakba exhibit backlash",
-    "summary": "Isha Khan's resignation follows criticism by Canadian-Jewish groups over the controversial exhibit.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/4/canadian-museum-for-human-rights-ceo-quits-following-nakba-exhibit-backlash?traffic_source=rss",
-    "publishedAt": "2026-12-04T05:07:15.000Z"
-  },
-  {
-    "id": "fc5120e9961021c2",
-    "title": "‘Setting the agenda’: Meloni to welcome Le Pen and Abascal at meeting of Europe’s aspiring far right",
-    "summary": "Gathering in Rome allows Italian PM to position herself as a unifying figure of various political factions ahead of series of key elections.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/04/giorgia-meloni-welcomes-marine-le-pen-meeting-europe-aspiring-far-right",
-    "publishedAt": "2026-12-04T05:00:37.000Z"
-  },
-  {
-    "id": "4889cba095e2f802",
-    "title": "Irish trivia game Boreen goes global as players take a trip down memory lane",
-    "summary": "Free daily quiz, originally designed for a group of friends, has spawned versions in England, Scotland and US.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/04/irish-trivia-game-boreen-global-quiz",
-    "publishedAt": "2026-12-04T05:00:37.000Z"
-  },
-  {
-    "id": "8519b9326024c801",
-    "title": "Cop31 host Turkey leads push to sink shipping carbon levy",
-    "summary": "Decade-long plan to tax maritime emissions faces collapse at talks in London as countries perform climate U-turn under US pressure.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/04/turkey-global-shipping-carbon-levy",
-    "publishedAt": "2026-12-04T05:00:36.000Z"
-  },
-  {
-    "id": "147d326ae76959b1",
-    "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
-    "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro",
-    "publishedAt": "2026-12-04T04:38:48.000Z"
-  },
-  {
-    "id": "2464b1829ac9da91",
-    "title": "Man shot dead at suburban Sydney pub",
-    "summary": "Paramedics pronounce man found with gunshot wounds at Canley hotel in Sydney’s south-west dead at the scene.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/04/sydney-pub-shooting-canley-heights-man-shot-dead-ntwnfb",
-    "publishedAt": "2026-12-04T04:36:55.000Z"
-  },
-  {
-    "id": "7018a0071cd8ec38",
-    "title": "Ex-husband and former in-laws of Hong Kong socialite Abby Choi found guilty of murder",
-    "summary": "",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/husband-former-laws-hong-kong-socialite-abby-choi-138655461",
-    "publishedAt": "2026-12-04T04:36:15.000Z"
-  },
-  {
-    "id": "038094963f6a14dd",
-    "title": "Bitcoin hits two-year low over AI encryption fears",
-    "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no",
-    "publishedAt": "2026-12-04T04:33:50.000Z"
-  },
-  {
-    "id": "c6a4c315e99e0950",
-    "title": "Exiled opposition leader Edmundo González returns to Venezuela",
-    "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o",
-    "publishedAt": "2026-12-04T04:22:31.000Z"
-  },
-  {
-    "id": "288a677e630baae6",
-    "title": "AI enables mass surveillance and profiling of the public, study warns",
-    "summary": "AI agents are eroding 'practical obscurity' that made mass surveillance impractical in the past, researchers say.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/4/ai-enables-mass-surveillance-and-profiling-of-the-public-study-warns?traffic_source=rss",
-    "publishedAt": "2026-12-04T04:20:32.000Z"
-  },
-  {
-    "id": "3c64f73f2ebd8a69",
-    "title": "Minns denies pledge to end logging a bid to head off Greens at election after Victorian success",
-    "summary": "NSW government move welcomed as ‘momentous win for trees, koalas, and people’ despite accusations decision motivated by Greens threat.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/04/native-forest-logging-to-cease-in-nsw-by-2030-protecting-15m-hectares-of-bushland-if-labor-wins-election",
-    "publishedAt": "2026-12-04T04:11:09.000Z"
-  },
-  {
-    "id": "8026693e283a53d7",
-    "title": "Big Build royal commission: ex-Daniel Andrews staffer describes ‘sleazy’ lunch with CFMEU",
-    "summary": "Matthew Toner attended events with union boss John Setka while a senior adviser in then Victorian premier’s office between August 2021 and March 2024.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/04/big-build-cfmeu-dan-andrews-adviser-matthew-toner-sleazy-lunch-royal-commission-ntwnfb",
-    "publishedAt": "2026-12-04T04:00:22.000Z"
-  },
-  {
-    "id": "cc73845f24cc44f0",
-    "title": "Sydney bakes in first major heatwave of Australia’s bushfire season",
-    "summary": "Heatwave comes as Australia braces for a severe El Nino this summer, raising fears of a challenging bushfire season.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/4/sydney-bakes-in-first-major-heatwave-of-australias-bushfire-season?traffic_source=rss",
-    "publishedAt": "2026-12-04T03:50:26.000Z"
   }
 ]
