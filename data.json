@@ -1071,6 +1071,15 @@
     "publishedAt": "2026-12-03T17:03:52.000Z"
   },
   {
+    "id": "a04187fe8e3a6135",
+    "title": "As weather gets rocky at vineyards, winemakers turn to geologists",
+    "summary": "Grapevines have very long roots, so understanding the rock underneath and its capacity to hold water is invaluable during our climate crisis.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/03/as-weather-gets-rocky-at-vineyards-winemakers-turn-to-geologists",
+    "publishedAt": "2026-12-03T17:00:20.000Z"
+  },
+  {
     "id": "cd71ad316d709f3c",
     "title": "Bitcoin dips to lowest level in two years after encryption warnings stoke fear",
     "summary": "US intelligence agencies and tech giants urgently called for switch to advanced encryption, rattling investors.",
@@ -1233,6 +1242,24 @@
     "publishedAt": "2026-12-03T15:42:21.000Z"
   },
   {
+    "id": "98eaccad4c38008f",
+    "title": "EU accuses Meta of failing to protect users of its sites from scam ads",
+    "summary": "European Commission says Facebook and Instagram owner has left users exposed to ‘risk of severe financial losses’",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads",
+    "publishedAt": "2026-12-03T15:39:28.000Z"
+  },
+  {
+    "id": "c41e1c3165cba506",
+    "title": "China proposes ‘emotions kill switch’ for robot companions",
+    "summary": "Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependent.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
+    "publishedAt": "2026-12-03T15:37:09.000Z"
+  },
+  {
     "id": "acbc248980d7f131",
     "title": "Flydubai resumes flights to Israel after ‘terrorist’ axe attack on board",
     "summary": "Israel's transport minister approved flydubai’s operations after two-month halt following talks with officials in Dubai.",
@@ -1321,32 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/forces-snatch-critical-territory-back-haitian-gangs-celebrate-138634005",
     "publishedAt": "2026-12-03T15:17:16.000Z"
-  },
-  {
-    "id": "850a5914ad02fc85",
-    "title": "US oil reserve hits lowest level in more than four decades",
-    "summary": "US oil reserves reach 270.5 million barrels, the lowest in more than 40 years.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/3/us-oil-reserve-hits-lowest-level-in-more-than-four-decades?traffic_source=rss",
-    "publishedAt": "2026-12-03T15:10:21.000Z"
-  },
-  {
-    "id": "4fd8e4384df30619",
-    "title": "Free Christmas Day lunch for those facing hardship",
-    "summary": "Little Marrakesh is arranging a free takeaway meal on Christmas Day.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c68083x9240ko",
-    "publishedAt": "2026-12-03T15:07:38.000Z"
-  },
-  {
-    "id": "a18c580492088246",
-    "title": "Nurses begin industrial action over pay",
-    "summary": "The RCN saya the action is the result of a failure to implement a pay rises for nurses this year.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c39w97xwk1vzo",
-    "publishedAt": "2026-12-03T15:03:52.000Z"
   }
 ]
