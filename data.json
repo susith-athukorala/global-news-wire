@@ -1,5 +1,41 @@
 [
   {
+    "id": "78dfcdf7582668ac",
+    "title": "How 2026 became one of the most extraordinary weather years on record",
+    "summary": "From severe storms, drought, wildfires and extreme summer heatwaves, 2026 has seen some remarkable weather conditions, as Simon King explains.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o",
+    "publishedAt": "2026-12-04T00:56:00.000Z"
+  },
+  {
+    "id": "23d9fe559d8752c0",
+    "title": "More than 260 animals die at ranch in southern California amid flood waters",
+    "summary": "Grand Topham Ranch in Camarillo, which housed pigs, horses, geese and chickens, got 5in of rain in one day.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/03/animals-die-southern-california-ranch-flood",
+    "publishedAt": "2026-12-04T00:52:57.000Z"
+  },
+  {
+    "id": "0682b75df1e6165b",
+    "title": "Can Ghana turn its raw commodities into industrial wealth?",
+    "summary": "Ghana wants to process more of its cocoa, rubber and cashew at home, but who stands to benefit?",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/4/can-ghana-turn-its-raw-commodities-into-industrial-wealth?traffic_source=rss",
+    "publishedAt": "2026-12-04T00:48:55.000Z"
+  },
+  {
+    "id": "ac55f5b04cf1e1dd",
+    "title": "Your go-to hangover foods could be making you feel worse - try these swaps instead",
+    "summary": "Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo",
+    "publishedAt": "2026-12-04T00:42:54.000Z"
+  },
+  {
     "id": "1b8197db36e8f7e9",
     "title": "Why people see totally different social media comments",
     "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
@@ -711,6 +747,15 @@
     "publishedAt": "2026-12-03T16:52:27.000Z"
   },
   {
+    "id": "2f71eb53ce4ebf33",
+    "title": "Health board reintroduces mandatory face masks as flu cases rise",
+    "summary": "The measures come as flu numbers rose by nearly 40% in the last week of November, according to the latest data from Public Health Scotland.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/crjeq1x99l8eo",
+    "publishedAt": "2026-12-03T16:48:05.000Z"
+  },
+  {
     "id": "692018f406000f2f",
     "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
     "summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
@@ -1303,50 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/former-assad-aide-detained-france-2013-chemical-attack-138627858",
     "publishedAt": "2026-12-03T12:49:53.000Z"
-  },
-  {
-    "id": "72ac716349015ced",
-    "title": "Cyber security and quantum warning - how worried should we be?",
-    "summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o",
-    "publishedAt": "2026-12-03T12:48:28.000Z"
-  },
-  {
-    "id": "b3316563085c4076",
-    "title": "UNRWA chief says agency fired 70 Gaza workers over risk of Israeli attacks",
-    "summary": "UNRWA’s acting commissioner-general Christian Saunders says there was strong reason to believe they would be targeted.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/3/unrwa-chief-says-agency-fired-70-gaza-workers-over-risk-of-israeli-attacks?traffic_source=rss",
-    "publishedAt": "2026-12-03T12:47:07.000Z"
-  },
-  {
-    "id": "d4235d0fc1ff62cb",
-    "title": "Bolivian ex-army chief found guilty of armed uprising in 2024",
-    "summary": "Gen Juan José Zúñiga has been sentenced to 15 years in prison for what the court says was an uprising in June 2024.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmzxv1dq970ro",
-    "publishedAt": "2026-12-03T12:44:57.000Z"
-  },
-  {
-    "id": "cd8be668bbfca330",
-    "title": "'Christmas arrives' for Alstom with £1.7bn rail deal",
-    "summary": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o",
-    "publishedAt": "2026-12-03T12:36:41.000Z"
-  },
-  {
-    "id": "4074bf9aeec5d292",
-    "title": "Ice Love: 80-year-old ice dancers glide across Budapest's City Park rink as it marks 100 years",
-    "summary": "Two octogenarian ice dancers glide gracefully through the winter air at Budapest's City Park Ice Rink.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/ice-love-80-year-ice-dancers-glide-budapests-138625048",
-    "publishedAt": "2026-12-03T12:34:14.000Z"
   }
 ]
