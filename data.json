@@ -1,5 +1,14 @@
 [
   {
+    "id": "fc3313d058d1a512",
+    "title": "New York City chef dies after being beaten by teens in subway station",
+    "summary": "Three children aged 12 to 17 charged with attempted murder over attack on Jacky Jie Cai Liang in Brooklyn.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/04/new-york-city-chef-dies-subway-station-attack",
+    "publishedAt": "2026-12-04T22:02:42.000Z"
+  },
+  {
     "id": "3a1bb890c08480f2",
     "title": "Trump posthumously pardons jazz legend Billie Holiday",
     "summary": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
@@ -1125,6 +1134,15 @@
     "publishedAt": "2026-12-04T12:20:05.000Z"
   },
   {
+    "id": "8b5ae6a91baa262e",
+    "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+    "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo",
+    "publishedAt": "2026-12-04T12:17:21.000Z"
+  },
+  {
     "id": "a8ccd188d6b22828",
     "title": "Maresca calls for VAR audio after Pro Ref admits Arsenal review error",
     "summary": "Manchester City were not given a handball in the Premier League match against Arsenal, leading to a VAR debate.",
@@ -1330,23 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/media/2026/dec/04/bbc-jeopardy-without-secure-funding-director-general-licence-fee",
     "publishedAt": "2026-12-04T10:56:47.000Z"
-  },
-  {
-    "id": "ed775e6b9c5bc11b",
-    "title": "Ex-husband and in-laws guilty of killing Hong Kong influencer Abby Choi",
-    "summary": "A Hong Kong judge says it was not just a case of murder but \"butchery\", sentencing Abby Choi's ex-husband and in-laws to life in prison.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-04/abby-choi-killers-found-guilty/107464492",
-    "publishedAt": "2026-12-04T10:50:31.000Z"
-  },
-  {
-    "id": "7018a0071cd8ec38",
-    "title": "Ex-husband and former in-laws of Hong Kong socialite Abby Choi found guilty of murder",
-    "summary": "A Hong Kong jury has found the ex-husband and former in-laws of Hong Kong socialite Abby Choi guilty of murder.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/husband-former-laws-hong-kong-socialite-abby-choi-138655461",
-    "publishedAt": "2026-12-04T10:38:25.000Z"
   }
 ]
