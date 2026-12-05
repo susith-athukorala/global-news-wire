@@ -1,5 +1,50 @@
 [
   {
+    "id": "2e6b5c231642763e",
+    "title": "Bright purple fences in South Africa fuel a growing push against disability stigma",
+    "summary": "In Orange Farm, South Africa, families are painting their homes purple to challenge stigma against people with disabilities.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/bright-purple-fences-south-africa-fuel-growing-push-138681465",
+    "publishedAt": "2026-12-05T02:41:08.000Z"
+  },
+  {
+    "id": "4557da4aef1941d5",
+    "title": "Fire breaks out in Chinese traffic tunnel, killing 22",
+    "summary": "Chinese state media reports that a truck caught fire in a tunnel in southeastern China, trapping vehicles and causing a blaze that killed 22 people.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/fire-breaks-chinese-traffic-tunnel-killing-22-138682700",
+    "publishedAt": "2026-12-05T02:41:00.000Z"
+  },
+  {
+    "id": "77f288bda22ad7ec",
+    "title": "Trump strongly defends war with Iran even after midterms drubbing",
+    "summary": "President doubles down on decision to go to war despite voter anger that cost Republicans and spurred blue wave.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/04/trump-defends-iran-war",
+    "publishedAt": "2026-12-05T02:37:29.000Z"
+  },
+  {
+    "id": "0fc5ce94676e5f3c",
+    "title": "Children’s smartwatches with calorie counters spark eating disorder fears",
+    "summary": "Health experts say children should never be tracking calories and smart devices can lead to obsessive behaviour.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
+    "publishedAt": "2026-12-05T02:32:25.000Z"
+  },
+  {
+    "id": "e59c4b251468b334",
+    "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+    "summary": "Investigation under way to determine whether the aircraft went down due to enemy fire or a technical malfunction.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+    "publishedAt": "2026-12-05T02:14:48.000Z"
+  },
+  {
     "id": "02c6c4826afc7265",
     "title": "The biggest revelations of Jensen Huang's week in Washington",
     "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
@@ -7,6 +52,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo",
     "publishedAt": "2026-12-05T02:08:26.000Z"
+  },
+  {
+    "id": "9974e3fc486ba0c1",
+    "title": "Donald Trump posthumously pardons jazz great Billie Holiday",
+    "summary": "Singer, who in 1947 pleaded guilty to drugs charges, among dozens of people president has pardoned this week.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday",
+    "publishedAt": "2026-12-05T02:04:44.000Z"
   },
   {
     "id": "e4d49192f8a28f10",
@@ -178,6 +232,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/4/daughter-of-uzbekistans-president-elected-governing-party-leader?traffic_source=rss",
     "publishedAt": "2026-12-04T21:33:05.000Z"
+  },
+  {
+    "id": "997052347d7f35dc",
+    "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+    "summary": "There has been a backlash against extending the TV licence to cover streaming services.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o",
+    "publishedAt": "2026-12-04T21:32:30.000Z"
   },
   {
     "id": "29dde6be0ed6e0e3",
@@ -1285,68 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/04/first-thing-leading-democrats-threaten-more-action-over-nvidia-after-contentious-huang-hearing",
     "publishedAt": "2026-12-04T12:28:27.000Z"
-  },
-  {
-    "id": "1cfb06aa78fc75e9",
-    "title": "Sold out in six minutes: Endo, the London restaurant that is harder to book than Glastonbury",
-    "summary": "There was a scramble for tables at sushi chef Endo Kazutoshi’s new 10-seat venue and critics say the buzz is justified.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/food/2026/dec/04/london-restaurant-endo-sushi-bookings",
-    "publishedAt": "2026-12-04T12:24:08.000Z"
-  },
-  {
-    "id": "54e5866b655f13e1",
-    "title": "Man from West Yorkshire charged with 110 offences of online child sexual abuse",
-    "summary": "Alex Bean, 38, accused of crimes relating to young boys around the world after four-year investigation.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/04/man-west-yorkshire-charged-offences-online-child-sexual-abuse",
-    "publishedAt": "2026-12-04T12:20:05.000Z"
-  },
-  {
-    "id": "8b5ae6a91baa262e",
-    "title": "OECD upgrades UK growth outlook but says inflation risks remain",
-    "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo",
-    "publishedAt": "2026-12-04T12:17:21.000Z"
-  },
-  {
-    "id": "a8ccd188d6b22828",
-    "title": "Maresca calls for VAR audio after Pro Ref admits Arsenal review error",
-    "summary": "Manchester City were not given a handball in the Premier League match against Arsenal, leading to a VAR debate.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/4/maresca-calls-for-var-audio-after-pro-ref-admits-arsenal-review-error?traffic_source=rss",
-    "publishedAt": "2026-12-04T12:16:58.000Z"
-  },
-  {
-    "id": "a6802c0aa26fe389",
-    "title": "Dutch FA condemns 3 players for racist remarks on old social media posts",
-    "summary": "Posts by Caitlin Dijkstra, ⁠Janou Levels ⁠and Marisa Olislagers in 2017 have led to criticism from their football body.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/4/dutch-fa-condemns-three-players-for-racist-comments-on-old-social-media-pos?traffic_source=rss",
-    "publishedAt": "2026-12-04T12:15:52.000Z"
-  },
-  {
-    "id": "2f71eb53ce4ebf33",
-    "title": "Health board reintroduces mandatory face masks as flu cases rise",
-    "summary": "The measures come as flu numbers rose by nearly 40% in the last week of November, according to the latest data from Public Health Scotland.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/crjeq1x99l8eo",
-    "publishedAt": "2026-12-04T12:15:27.000Z"
-  },
-  {
-    "id": "f1dc61a35a996931",
-    "title": "Jensen Huang Senate hearing exposes Republicans’ growing rift with Trump",
-    "summary": "Lawmakers appear to be breaking with Trump’s reign after dozens of Republican candidates lost midterm races.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-hearing-republicans-trump",
-    "publishedAt": "2026-12-04T12:08:21.000Z"
   }
 ]
