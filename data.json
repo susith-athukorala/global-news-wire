@@ -1,5 +1,77 @@
 [
   {
+    "id": "8f14c9d2b8d320d5",
+    "title": "A video of a drone bombing offers a glimpse into modern criminal warfare in Mexico",
+    "summary": "A video recorded by a drone attacking a house in central Mexico is capturing the country's attention, providing a rare window into the ever more sophisticated tools used by the country's criminal cartels to war with rival groups and authorities.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/video-drone-bombing-offers-glimpse-modern-criminal-warfare-138683468",
+    "publishedAt": "2026-12-05T04:57:43.000Z"
+  },
+  {
+    "id": "67b0c64a72c88177",
+    "title": "Gambians are voting with marbles for the next president, with incumbent Barrow seeking a 3rd term",
+    "summary": "Gambians are voting, using marbles to choose a president.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/gambians-voting-marbles-president-incumbent-barrow-seeking-3rd-138684089",
+    "publishedAt": "2026-12-05T04:57:26.000Z"
+  },
+  {
+    "id": "a46c6c1ebc117673",
+    "title": "Trump picks Mike Waltz as next White House press secretary",
+    "summary": "The US ambassador to the UN ‘has been outstanding at every level’, says Donald Trump in announcing new role.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
+    "publishedAt": "2026-12-05T04:54:37.000Z"
+  },
+  {
+    "id": "4bab67a34ad7f988",
+    "title": "At least two Australians among miners taken hostage in Pakistan",
+    "summary": "Militants attack a camp at Barrick Mining’s Reko Diq copper-gold project and take a group of people hostage, including foreign nationals.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
+    "publishedAt": "2026-12-05T04:46:18.000Z"
+  },
+  {
+    "id": "ac87df363d4c97bc",
+    "title": "Fire breaks out in Chinese traffic tunnel, kills 26",
+    "summary": "Truck caught fire at about midnight in Fujian province and spread to other vehicles in tunnel, according to state media.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss",
+    "publishedAt": "2026-12-05T04:42:38.000Z"
+  },
+  {
+    "id": "6d10cbda48c84b08",
+    "title": "Man in hospital after being shot by ICE officer in Texas",
+    "summary": "Incident in San Antonio is latest in string of shootings across US as agents carry out Trump's mass deportation drive.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/5/man-in-hospital-after-being-shot-by-ice-officer-in-texas?traffic_source=rss",
+    "publishedAt": "2026-12-05T04:33:57.000Z"
+  },
+  {
+    "id": "0de220a6d757465c",
+    "title": "Anthony Albanese to visit Mar-a-Lago for first time as Donald Trump relocates G20 dinner",
+    "summary": "US president says he invited as many as 15 world leaders from ‘very important countries’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/05/anthony-albanese-visit-mar-a-lago-first-time-donald-trump-relocates-g20-dinner-ntwnfb",
+    "publishedAt": "2026-12-05T04:23:36.000Z"
+  },
+  {
+    "id": "3f9d7fb8df029ad6",
+    "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+    "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
+    "publishedAt": "2026-12-05T03:57:42.000Z"
+  },
+  {
     "id": "63a5f53530d620dc",
     "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
     "summary": "U.S. House lawmakers released a 253-page transcript from Jensen Huang's nearly 12 hours of closed-door testimony earlier this week before his blistering Senate hearing.",
@@ -16,6 +88,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss",
     "publishedAt": "2026-12-05T03:48:59.000Z"
+  },
+  {
+    "id": "649c86a4c4c82e4b",
+    "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+    "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno",
+    "publishedAt": "2026-12-05T03:44:06.000Z"
   },
   {
     "id": "42cea5f9150cbf6a",
@@ -97,6 +178,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday",
     "publishedAt": "2026-12-05T02:04:44.000Z"
+  },
+  {
+    "id": "6db5e4a68adf6b2d",
+    "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
+    "summary": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c893rn6153qdo",
+    "publishedAt": "2026-12-05T01:42:21.000Z"
   },
   {
     "id": "e4d49192f8a28f10",
@@ -1258,95 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo",
     "publishedAt": "2026-12-04T13:17:20.000Z"
-  },
-  {
-    "id": "16be707787b9f9a2",
-    "title": "What’s next for Nvidia and its beleaguered CEO Jensen Huang?",
-    "summary": "The scandal has brought about rare bipartisan unity and fury – this may only be the beginning of congressional action.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
-    "publishedAt": "2026-12-04T13:15:27.000Z"
-  },
-  {
-    "id": "46c796f098363dee",
-    "title": "As Trump fails to regulate AI, states are jumping in to lead the fight",
-    "summary": "Americans are calling for oversight as AI-empowered safety threats, hacking incidents and scamming accelerate. But legislation isn’t on the federal agenda.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
-    "publishedAt": "2026-12-04T13:06:12.000Z"
-  },
-  {
-    "id": "5fb6eb5d47947d13",
-    "title": "Huge crowd answers Shia scholar Sadr’s call to pray for reform in Baghdad",
-    "summary": "Influential religious leader offers support to PM al-Zaidi as his anticorruption push sows tension.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/4/huge-crowd-answers-leader-sadrs-call-to-pray-for-reform-in-baghdad?traffic_source=rss",
-    "publishedAt": "2026-12-04T13:05:17.000Z"
-  },
-  {
-    "id": "c2893823fc6cc62a",
-    "title": "Top US retailers abandon commitments to reduce plastic and toxic chemical use",
-    "summary": "Analysis finds percent of firms with plans to cut plastic and toxic chemical use dropped from 44% in 2024 to 10% in 2026.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/04/retailers-abandon-commitments-plastic-toxic-chemical-use",
-    "publishedAt": "2026-12-04T13:00:53.000Z"
-  },
-  {
-    "id": "6c9b42b6e9e33b92",
-    "title": "Bonhams withdraws ancient Greek object from London auction after looting claims",
-    "summary": "Exclusive: Auction house originally refused to cancel sale of marble grave stele, estimated to fetch between £25,000 and £30,000.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/science/2026/dec/04/bonhams-withdraws-ancient-greek-object-london-auction-looting-claims",
-    "publishedAt": "2026-12-04T12:48:12.000Z"
-  },
-  {
-    "id": "a2132e6528062d3d",
-    "title": "Emma Thompson becomes latest woman to join formerly all-male Garrick Club",
-    "summary": "Actor said to be causing a stir among members with her ‘dressed down’ choice of clothes and loud laughter.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/04/emma-thompson-latest-woman-to-join-formerly-all-male-garrick-club",
-    "publishedAt": "2026-12-04T12:45:49.000Z"
-  },
-  {
-    "id": "a38f24b566f4646c",
-    "title": "Swiss officials seek help identifying a heavily mummified alpinist found in a glacier",
-    "summary": "Officials in central Switzerland have issued an appeal for help identifying a mummified body found in a glacier.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/swiss-officials-seek-identifying-heavily-mummified-alpinist-found-138659946",
-    "publishedAt": "2026-12-04T12:43:24.000Z"
-  },
-  {
-    "id": "4d718b7a36196e9b",
-    "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
-    "summary": "The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrest.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
-    "publishedAt": "2026-12-04T12:43:24.000Z"
-  },
-  {
-    "id": "689746cd5a84e577",
-    "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-    "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
-    "publishedAt": "2026-12-04T12:41:08.000Z"
-  },
-  {
-    "id": "0005dd2782847c8b",
-    "title": "Grenade attack injures Lebanese soldiers amid Hezbollah protests",
-    "summary": "Incident is the latest in a series as confrontation grows between Iran-backed Hezbollah and Lebanese army.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests?traffic_source=rss",
-    "publishedAt": "2026-12-04T12:38:40.000Z"
   }
 ]
