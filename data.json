@@ -1,5 +1,86 @@
 [
   {
+    "id": "f1fa4275ffd8c466",
+    "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
+    "summary": "The strongest El Niño on record is helping to drive extremes of weather around the world as Ben Rich explains.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo",
+    "publishedAt": "2026-12-05T10:09:33.000Z"
+  },
+  {
+    "id": "736589623bd3cb8f",
+    "title": "City of broken glass: Kharkiv’s clear-up becomes daily toil amid Russian bombs",
+    "summary": "City ‘is called the capital of resilience in Ukraine’, says its mayor, though about 160,000 residents have lost their homes.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/05/ukraine-kharkiv-clears-up-russian-bombing-resilience",
+    "publishedAt": "2026-12-05T10:00:24.000Z"
+  },
+  {
+    "id": "3b4ec1a6be97b87e",
+    "title": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US",
+    "summary": "Men have long exploited women in Silicon Valley – but under Trump, they appear increasingly confident they can do so with no repercussions.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/05/jensen-huang-trump-men-consequences",
+    "publishedAt": "2026-12-05T10:00:24.000Z"
+  },
+  {
+    "id": "695adc32727a6b69",
+    "title": "Inheritance tax changes fuel boom in family holidays and pensions for grandchildren",
+    "summary": "From April pension savings will be within the scope of IHT – and could be as high as 69%.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/money/2026/dec/05/inheritance-tax-changes-fuel-boom-in-family-holidays-and-pensions-for-grandchildren",
+    "publishedAt": "2026-12-05T10:00:24.000Z"
+  },
+  {
+    "id": "f78a9125201f8040",
+    "title": "Fire chiefs in England call for funding to tackle floods amid big rise in callouts",
+    "summary": "Crews attending nearly 20% more floods than a decade ago, data shows, but water rescues are not a statutory duty.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/05/firefighters-england-floods-funding",
+    "publishedAt": "2026-12-05T10:00:23.000Z"
+  },
+  {
+    "id": "304a5f6a9c6b9e6f",
+    "title": "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans",
+    "summary": "\"Incident command\" protocols were first developed to deal with wildfires in the 1970s. Now, several cities are using them to help navigate the rollout of steep Medicaid cuts.",
+    "category": "Health",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
+    "publishedAt": "2026-12-05T10:00:00.000Z"
+  },
+  {
+    "id": "0d6594575a29e8d0",
+    "title": "For some patients, psychedelic treatment brings new troubles",
+    "summary": "Psychedelics could transform mental health care, but some advocates and researchers say there needs to be more focus on people with persistent troubles after using these drugs.",
+    "category": "Health",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects",
+    "publishedAt": "2026-12-05T10:00:00.000Z"
+  },
+  {
+    "id": "a35a1abe0105c725",
+    "title": "Sandpapergate did not sway Bancroft selection, says Australia’s McDonald",
+    "summary": "Cameron Bancroft, who was central in the Sandpapergate scandal, has a chance of a first Test for Australia since 2019.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/5/bancroft-sandpapergate-australia-first-test-new-zealand-perth-mcdonald?traffic_source=rss",
+    "publishedAt": "2026-12-05T09:47:03.000Z"
+  },
+  {
+    "id": "75bb07c2056d3a27",
+    "title": "‘Enough with the siege’: Gaza’s residents battle floodwaters and disease",
+    "summary": "Twelve displacement camps flood overnight as storms batter Gaza, and WHO warns flooding is driving meningitis outbreak.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease?traffic_source=rss",
+    "publishedAt": "2026-12-05T09:27:29.000Z"
+  },
+  {
     "id": "0f092b50211ccd68",
     "title": "Russia pummels Kyiv with ballistic missiles, killing 2 and wounding 17",
     "summary": "A Russian attack on Kyiv from late Friday into Saturday morning has killed two people and wounded at least 17 others, according to Ukrainian officials.",
@@ -7,6 +88,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/russia-pummels-kyiv-ballistic-missiles-killing-2-wounding-138686127",
     "publishedAt": "2026-12-05T09:01:01.000Z"
+  },
+  {
+    "id": "6957d78e91182745",
+    "title": "In Yemen’s besieged Taiz, war forces children to learn from home",
+    "summary": "More than half a million students face disruption to their education as war forces schools in Taiz to close.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss",
+    "publishedAt": "2026-12-05T08:57:59.000Z"
   },
   {
     "id": "28892201eed73eb4",
@@ -36,6 +126,15 @@
     "publishedAt": "2026-12-05T08:17:15.000Z"
   },
   {
+    "id": "ee055e2dd834a970",
+    "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+    "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
+    "publishedAt": "2026-12-05T08:10:36.000Z"
+  },
+  {
     "id": "3b29fa0c67abc368",
     "title": "The Gambia votes for new president with incumbent Barrow leading in polls",
     "summary": "President Barrow says he plans to revive push to introduce term limits should he win a third mandate.",
@@ -43,6 +142,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls?traffic_source=rss",
     "publishedAt": "2026-12-05T08:01:58.000Z"
+  },
+  {
+    "id": "5c8fc86885f8f871",
+    "title": "Tensions rise as council ruling looms on RFU’s Twickenham concert plan",
+    "summary": "The Rolling Stones, U2 and Rihanna have rocked venue but local residents are digging their heels in as decision nears on plan to lure back the bands.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/sport/2026/dec/05/rugby-union-twickenham-concerts-council-rfu-planning-application",
+    "publishedAt": "2026-12-05T08:00:21.000Z"
   },
   {
     "id": "008ee9dfbdd57dbc",
@@ -1240,113 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/4/benjamin-netanyahu-the-man-who-finally-may-be-leaving-power-in-israel?traffic_source=rss",
     "publishedAt": "2026-12-04T16:16:53.000Z"
-  },
-  {
-    "id": "6d9ed8f0d6f56e7f",
-    "title": "Woman accused of $100m Medicare fraud extradited to US from Vietnam",
-    "summary": "Emylee Thai had been on the run since 2022 and is now back in Houston to face federal healthcare fraud charges.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/4/woman-accused-of-100m-medicare-fraud-extradited-to-us-from-vietnam?traffic_source=rss",
-    "publishedAt": "2026-12-04T16:15:28.000Z"
-  },
-  {
-    "id": "dbf6bcd555f51392",
-    "title": "‘Nobody cared about him’: Trump hedges on signing new Epstein files bill",
-    "summary": "The US president says he has no ties to Epstein as he weighs signing a measure that would give victims more leverage.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/4/nobody-cared-about-him-trump-hedges-on-signing-new-epstein-files-bill?traffic_source=rss",
-    "publishedAt": "2026-12-04T16:13:27.000Z"
-  },
-  {
-    "id": "677163f7c6a75bf6",
-    "title": "Five killed in fire at Russian nuclear research centre",
-    "summary": "Facility in Nizhny Novgorod region says emergency incident poses no danger to the environment or public.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
-    "publishedAt": "2026-12-04T16:07:39.000Z"
-  },
-  {
-    "id": "57c073f22b98b4ce",
-    "title": "The holidays are here. Our 150 favorite holiday gifts",
-    "summary": "The holidays are here. Our team spent a year testing products, and the last few months obsessively testing gifts of all kinds.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/thefilter-us/2026/nov/14/best-holiday-gifts-ideas-guide",
-    "publishedAt": "2026-12-04T16:04:08.000Z"
-  },
-  {
-    "id": "67464d497a929dbb",
-    "title": "Céline Dion to perform in London for first time in eight years",
-    "summary": "Beloved singer will perform at British Summer Time festival in July after years struggling with neurological disorder.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/music/2026/dec/04/celine-dion-to-perform-british-summer-time-london",
-    "publishedAt": "2026-12-04T16:00:57.000Z"
-  },
-  {
-    "id": "dcdae40d1502db6f",
-    "title": "What has gone wrong at UK social housing specialist Vistry Group?",
-    "summary": "Housebuilder blames worsening housing market – but analysts say shift in focus in 2023 may have sowed seeds of financial woes.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/04/what-has-gone-wrong-at-uk-social-housing-specialist-vistry-group",
-    "publishedAt": "2026-12-04T16:00:00.000Z"
-  },
-  {
-    "id": "7cf6ead68476cb99",
-    "title": "Eisenkot’s party insists Netanyahu must go as Israeli PM offers concessions",
-    "summary": "Yashar leader Gadi Eisenkot hints he's close to forming a gov't without Netanyahu, says he'll have 'good news' in days.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions?traffic_source=rss",
-    "publishedAt": "2026-12-04T15:55:12.000Z"
-  },
-  {
-    "id": "b929f0733e07da51",
-    "title": "French police arrest climate academic Andreas Malm",
-    "summary": "Pro-Palestine activist and award-winning author was recently barred from entering the UK.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/04/french-police-arrest-climate-academic-andreas-malm",
-    "publishedAt": "2026-12-04T15:49:29.000Z"
-  },
-  {
-    "id": "04aea3bd1edaa70f",
-    "title": "Brazil Supreme Court reviews law that would reduce ex-president Bolsonaro's sentence",
-    "summary": "Brazil’s Supreme Court is examining the constitutionality of a law that would reduce former President Jair Bolsonaro's 27-year prison sentence for attempting a coup.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/brazils-supreme-court-reviews-law-reduce-president-bolsonaros-138666073",
-    "publishedAt": "2026-12-04T15:49:01.000Z"
-  },
-  {
-    "id": "06687ea43daae0c4",
-    "title": "Congo's rebel violence rages on a year after Trump said he ended it",
-    "summary": "Fighting rages on in eastern Congo despite a peace deal signed a year ago.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/congos-rebel-violence-rages-year-after-trump-ended-138666519",
-    "publishedAt": "2026-12-04T15:47:41.000Z"
-  },
-  {
-    "id": "febf2e05de8d8eaa",
-    "title": "Hungary’s prime minister says spying on critics was rife during Orbán’s tenure",
-    "summary": "Péter Magyar says intelligence agency must be rebuilt after review finds it illegally gathered information on public figures.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/04/peter-magyar-viktor-orban-hungary-intelligence-agency",
-    "publishedAt": "2026-12-04T15:44:22.000Z"
-  },
-  {
-    "id": "04b2e82b4f319f52",
-    "title": "Cable channel MS Now reaches last-minute labor deal, avoiding potential strike",
-    "summary": "Zohran Mamdani had joined with network’s biggest stars in pushing Versant Media management to come to agreement.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/media/2026/dec/04/ms-now-reaches-deal-avoiding-employee-strike-zohran-mamdani",
-    "publishedAt": "2026-12-04T15:37:27.000Z"
   }
 ]
