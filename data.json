@@ -1,5 +1,41 @@
 [
   {
+    "id": "00bf33190746e4e8",
+    "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
+    "summary": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo",
+    "publishedAt": "2026-12-05T06:05:01.000Z"
+  },
+  {
+    "id": "5be331ecdca19c78",
+    "title": "Anthropic investor calls for global AI regulations or risk extinction",
+    "summary": "Billionaire investor tells the BBC if governments do not act he expects \"human extinction in the next few years\".",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o",
+    "publishedAt": "2026-12-05T06:01:17.000Z"
+  },
+  {
+    "id": "e7e9e9570f51958d",
+    "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
+    "summary": "The latest Russian missile attack comes after days of deadly strikes on the Ukrainian capital.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
+    "publishedAt": "2026-12-05T05:28:55.000Z"
+  },
+  {
+    "id": "1f9036afad7dcdaa",
+    "title": "Rivalries, rifts and an electoral rout: the chaotic demise of Podemos",
+    "summary": "Pablo Iglesias and his anti-austerity party upended Spain’s bipartisan political system. Then everything fell apart.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/05/demise-podemos-spain-election",
+    "publishedAt": "2026-12-05T05:00:16.000Z"
+  },
+  {
     "id": "8f14c9d2b8d320d5",
     "title": "A video of a drone bombing offers a glimpse into modern criminal warfare in Mexico",
     "summary": "A video recorded by a drone attacking a house in central Mexico is capturing the country's attention, providing a rare window into the ever more sophisticated tools used by the country's criminal cartels to war with rival groups and authorities.",
@@ -234,6 +270,15 @@
     "publishedAt": "2026-12-05T00:11:40.000Z"
   },
   {
+    "id": "b4c8c4fb1cb0f520",
+    "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+    "summary": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/crgqxlq810glo",
+    "publishedAt": "2026-12-05T00:11:33.000Z"
+  },
+  {
     "id": "6bc2a766dee74041",
     "title": "Reform mayor Luke Campbell quits party citing ‘relentless press intrusion’",
     "summary": "Hull and East Yorkshire mayor says working as an independent is best way to serve region amid ‘constant’ efforts to undermine party.",
@@ -331,6 +376,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/04/texas-hostage-standoff-sheriffs-teen-shot",
     "publishedAt": "2026-12-04T22:29:15.000Z"
+  },
+  {
+    "id": "16be707787b9f9a2",
+    "title": "If Huang thought Senate grilling was bad, more pain is on way for him and Nvidia",
+    "summary": "The scandal has brought about rare bipartisan unity and fury – this may only be the beginning of congressional action.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+    "publishedAt": "2026-12-04T22:13:48.000Z"
   },
   {
     "id": "fc3313d058d1a512",
@@ -855,6 +909,15 @@
     "publishedAt": "2026-12-04T17:30:48.000Z"
   },
   {
+    "id": "3566943887a5fafd",
+    "title": "Chris Hemsworth charged at by man at Avengers event",
+    "summary": "Australian police have charged a 27-year-old with causing public nuisance.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ck9q8prpge2xo",
+    "publishedAt": "2026-12-04T17:17:58.000Z"
+  },
+  {
     "id": "d26e1ee116a631c2",
     "title": "Jet drops leaflets over Havana that call for free elections in Cuba",
     "summary": "President Miguel Diaz-Canal decried the incident as 'escalating aggression against Cuba'.",
@@ -1197,6 +1260,15 @@
     "publishedAt": "2026-12-04T14:15:13.000Z"
   },
   {
+    "id": "4d718b7a36196e9b",
+    "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+    "summary": "The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrest.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+    "publishedAt": "2026-12-04T14:14:50.000Z"
+  },
+  {
     "id": "3fa9712719eb430b",
     "title": "US unexpectedly sheds 6,000 jobs in November",
     "summary": "Economists had expected the economy to add 90,000 in the month.",
@@ -1276,77 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
     "publishedAt": "2026-12-04T13:41:07.000Z"
-  },
-  {
-    "id": "552232585d3ad8b4",
-    "title": "More infant remains recovered at former mother-and-babies home",
-    "summary": "A total of 130 children's bodies have now been found since the operation started in July 2025.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o",
-    "publishedAt": "2026-12-04T13:37:02.000Z"
-  },
-  {
-    "id": "911cd1844ad9d560",
-    "title": "Jackie Kennedy’s pink suit may have been real Chanel after all, letters reveal",
-    "summary": "Correspondence going up for auction suggests first lady secretly ordered Paris couture while publicly backing US designers.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/04/jackie-kennedy-pink-suit-chanel-letters-auction",
-    "publishedAt": "2026-12-04T13:33:01.000Z"
-  },
-  {
-    "id": "2d04ed322c847481",
-    "title": "Russia lost 68,000 soldiers in November to gain 20sq km of Ukraine",
-    "summary": "Ukraine has become more effective at intercepting infiltrations, but Starshield restrictions hamper its air defence.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/4/russia-lost-68000-soldiers-in-november-to-gain-20sq-km-of-ukraine?traffic_source=rss",
-    "publishedAt": "2026-12-04T13:32:28.000Z"
-  },
-  {
-    "id": "7cf5519e5b25700d",
-    "title": "Wall Street to launch all-night share trading",
-    "summary": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o",
-    "publishedAt": "2026-12-04T13:26:00.000Z"
-  },
-  {
-    "id": "90f18f72524dfad0",
-    "title": "Democrats will reach largest House majority since 1990 after flipping Minnesota seat",
-    "summary": "Victory declared for Jake Johnson in recount means Democrats will have at least 260 members in House.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/04/democrats-midterms-house-seats-flipping-minnesota",
-    "publishedAt": "2026-12-04T13:25:50.000Z"
-  },
-  {
-    "id": "4fae131e158fb55c",
-    "title": "Devils and grim reapers join St. Nicholas in a pre-Christmas tradition",
-    "summary": "In the Czech village of Lidečko, devils join St. Nicholas in a unique pre-Christmas tradition.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/devils-grim-reapers-join-st-nicholas-pre-christmas-138660538",
-    "publishedAt": "2026-12-04T13:25:25.000Z"
-  },
-  {
-    "id": "31de6f9891fbc14f",
-    "title": "Tech giants sound alarm over encryption tech: What you need to know",
-    "summary": "Tech companies warn organisations to adopt 'post-quantum cryptography' to protect against cyber threats.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know?traffic_source=rss",
-    "publishedAt": "2026-12-04T13:23:17.000Z"
-  },
-  {
-    "id": "80d22801f85a4ff4",
-    "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
-    "summary": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo",
-    "publishedAt": "2026-12-04T13:17:20.000Z"
   }
 ]
