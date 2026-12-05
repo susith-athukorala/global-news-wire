@@ -1,5 +1,23 @@
 [
   {
+    "id": "b65bff53ddba518f",
+    "title": "Corgis in their Christmas jumpers enjoy London stroll in honor of late Queen Elizabeth II",
+    "summary": "Around 150 corgis — and their human owners — have enjoyed a nice stroll through some of London’s parks to pay their annual Christmas homage to the late Queen Elizabeth II.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/corgis-christmas-jumpers-enjoy-london-stroll-honor-late-138691230",
+    "publishedAt": "2026-12-05T18:09:23.000Z"
+  },
+  {
+    "id": "2cff6fcc662d0084",
+    "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
+    "summary": "Naim Qassem criticises government after explosives case referred to Judicial Council, says protests will continue.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
+    "publishedAt": "2026-12-05T17:15:37.000Z"
+  },
+  {
     "id": "bfa5a24d1f13b678",
     "title": "Polls close in The Gambia as Adama Barrow seeks third term",
     "summary": "Economic hardship and stalled democratic reforms weigh on voters.",
@@ -79,6 +97,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/05/texas-democrat-declared-ineligible-state-house",
     "publishedAt": "2026-12-05T16:22:27.000Z"
+  },
+  {
+    "id": "21131512936751a2",
+    "title": "Nepal flood survivors seethe as aid lags 100 days after thousands killed",
+    "summary": "Survivors in Nepal are still waiting to rebuild their homes 100 days after devastating floods killed thousands.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/nepal-flood-survivors-seethe-aid-lags-100-days-138687093",
+    "publishedAt": "2026-12-05T16:15:48.000Z"
   },
   {
     "id": "0d18614f87bc88ec",
@@ -846,6 +873,15 @@
     "publishedAt": "2026-12-05T03:48:59.000Z"
   },
   {
+    "id": "0eaa37481e549f9d",
+    "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+    "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o",
+    "publishedAt": "2026-12-05T03:48:08.000Z"
+  },
+  {
     "id": "649c86a4c4c82e4b",
     "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
     "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
@@ -1312,41 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
     "publishedAt": "2026-12-04T20:05:19.000Z"
-  },
-  {
-    "id": "b651fca897b28dcd",
-    "title": "26.2 miles, 250 miles above Earth: Nasa astronaut to run marathon in space",
-    "summary": "Anil Menon, who flew to international space station in July, to run St Jude Memphis marathon on station’s treadmill.",
-    "category": "Science",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/science/2026/dec/04/nasa-astronaut-marathon-space",
-    "publishedAt": "2026-12-04T19:43:56.000Z"
-  },
-  {
-    "id": "034a4bbaea0c46cc",
-    "title": "Burnham delays water industry bill after demanding route to public ownership",
-    "summary": "Exclusive: PM said to want more radical overhaul of regulation and to have power to take control of failing firms.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership",
-    "publishedAt": "2026-12-04T19:37:56.000Z"
-  },
-  {
-    "id": "5e8c51685f0c9a00",
-    "title": "State pension and child maintenance sites back online after cyber-attack",
-    "summary": "Millions were affected by services being pulled offline, with officials slowly restoring systems.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o",
-    "publishedAt": "2026-12-04T19:29:18.000Z"
-  },
-  {
-    "id": "9268c6ce20797651",
-    "title": "Why is Jared Kushner suing over a book about his Middle East dealings?",
-    "summary": "Trump’s son-in-law is suing an author and his publisher over claims that Gulf leaders gave him access to at least $2bn.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/4/why-is-jared-kushner-suing-over-a-book-about-his-middle-east-dealings?traffic_source=rss",
-    "publishedAt": "2026-12-04T19:28:06.000Z"
   }
 ]
