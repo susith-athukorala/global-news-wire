@@ -1,5 +1,50 @@
 [
   {
+    "id": "0d18614f87bc88ec",
+    "title": "Copenhagen opens Water Culture House with 10 pools after public demand",
+    "summary": "Copenhagen has opened a new municipal swimming facility called the Water Culture House KAI.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/copenhagen-opens-water-culture-house-10-pools-after-138687362",
+    "publishedAt": "2026-12-05T16:15:21.000Z"
+  },
+  {
+    "id": "b94ba66c52003037",
+    "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
+    "summary": "‘Vile, brutal and completely cynical’ attack injures five, including two children, as they pose for photo.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
+    "publishedAt": "2026-12-05T15:56:01.000Z"
+  },
+  {
+    "id": "c24dd9d0be332682",
+    "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
+    "summary": "Campaign group Pull the Plug calls for ‘people-led’ legislation as others seek moratorium on new datacentres.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+    "publishedAt": "2026-12-05T15:20:27.000Z"
+  },
+  {
+    "id": "b6f1dab68a67ea71",
+    "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
+    "summary": "Foreign minister says Tehran has the right to defend itself by carrying out strikes on US targets in the region.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
+    "publishedAt": "2026-12-05T15:20:01.000Z"
+  },
+  {
+    "id": "52aa656ac771c68e",
+    "title": "Chelsea beat Liverpool 3-0 as Caicedo shines, but Barcola sent off for Reds",
+    "summary": "Moises Caicedo, Emmanuel Emegha and Estevao Willian net for Blues in Premier League, but Reds' Bradley Barcola sent off.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/5/chelsea-beat-liverpool-3-0-as-caicedo-shines-but-barcola-sent-off-for-reds?traffic_source=rss",
+    "publishedAt": "2026-12-05T15:19:25.000Z"
+  },
+  {
     "id": "58ad8d56108578d9",
     "title": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI",
     "summary": "Head of MI6, Blaise Metreweli, says that only a global effort can contain the dangers at stake.",
@@ -1303,50 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/04/john-bolton-sentence",
     "publishedAt": "2026-12-04T18:51:00.000Z"
-  },
-  {
-    "id": "a806831ea03d5e3c",
-    "title": "Burnham and Macron rebuke Russia for ‘crude disinformation’ over supposed Kaliningrad plot",
-    "summary": "British and French leaders vehemently deny the existence of purported leaked phone call seized upon by the Kremlin.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot",
-    "publishedAt": "2026-12-04T18:49:14.000Z"
-  },
-  {
-    "id": "46dcb58f1abcc3ad",
-    "title": "What is Sarov, and why is it central to Russia’s nuclear weapons programme?",
-    "summary": "Sarov, a closed Russian city, remains shrouded in secrecy following a deadly blast at its nuclear research facility.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/4/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme?traffic_source=rss",
-    "publishedAt": "2026-12-04T18:47:22.000Z"
-  },
-  {
-    "id": "44ca10d7dfde47c7",
-    "title": "Democrats secure 260 seats in US House – the most in more than 30 years",
-    "summary": "The win in a rural district in Minnesota will help set up a contentious final two years of Trump’s presidency.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/4/democrats-secure-260-seats-in-us-house-the-most-in-more-than-30-years?traffic_source=rss",
-    "publishedAt": "2026-12-04T18:46:21.000Z"
-  },
-  {
-    "id": "9cde0fad567d76a1",
-    "title": "Thousands flock to Cuban beach in search of shipwreck’s washed-up goods",
-    "summary": "Chocolate, beer, cigarettes and electrical goods were among items strewn along coast after cargo ship sank in storm.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima",
-    "publishedAt": "2026-12-04T18:38:47.000Z"
-  },
-  {
-    "id": "66caca8e3ca46c9b",
-    "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-    "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo",
-    "publishedAt": "2026-12-04T18:34:47.000Z"
   }
 ]
