@@ -1,5 +1,41 @@
 [
   {
+    "id": "798c83cdec971604",
+    "title": "Who is Mike Waltz, Donald Trump’s new White House press secretary?",
+    "summary": "The US ambassador to the UN takes on a new role as the public face of the Trump administration.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss",
+    "publishedAt": "2026-12-05T21:46:35.000Z"
+  },
+  {
+    "id": "2532a222cc399b3c",
+    "title": "Pro-Palestine marchers rally in Rome amid worries over anti-Semitism law",
+    "summary": "More than 1,000 demonstrators marched in Rome, waving Palestinian flags and opposing Italy's new anti-Semitism law.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/5/pro-palestine-marchers-rally-in-rome-amid-worries-over-anti-semitism-law?traffic_source=rss",
+    "publishedAt": "2026-12-05T21:44:31.000Z"
+  },
+  {
+    "id": "f71350d85ef66e8f",
+    "title": "One Australian hostage killed by militants in Pakistan mine attack",
+    "summary": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
+    "publishedAt": "2026-12-05T21:27:32.000Z"
+  },
+  {
+    "id": "f92b1f1ad18674dc",
+    "title": "US Embassy warns that violent gang planning attacks in Guatemala City",
+    "summary": "The U.S. Embassy says it has received “specific and credible” information that a violent gang is planning to attack bars and nightclubs in certain parts of Guatemala City.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/us-embassy-warns-violent-gang-planning-attacks-guatemala-138694108",
+    "publishedAt": "2026-12-05T21:17:30.000Z"
+  },
+  {
     "id": "f2053faebd90f81d",
     "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
     "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
@@ -1312,41 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/04/trump-john-wayne-airport-orange-county",
     "publishedAt": "2026-12-04T23:06:21.000Z"
-  },
-  {
-    "id": "e57b83996cab1462",
-    "title": "Four children among 23 migrants found dead after boat sinks off Tunisia",
-    "summary": "The accident is the latest deadly incident involving migrants attempting to cross the Mediterranean.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
-    "publishedAt": "2026-12-04T23:02:12.000Z"
-  },
-  {
-    "id": "6d7ea69ff398521c",
-    "title": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
-    "summary": "AI chipmaker’s shares fall 2% in extended trading following 8% decline during market hours.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
-    "publishedAt": "2026-12-04T22:58:14.000Z"
-  },
-  {
-    "id": "1b42c5611a653ec0",
-    "title": "Four Texas sheriff’s deputies and 18-year-old wounded by gunfire during hostage standoff",
-    "summary": "Authorities say teen and his family were being held inside their home by a man on parole from kidnapping conviction.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/04/texas-hostage-standoff-sheriffs-teen-shot",
-    "publishedAt": "2026-12-04T22:29:15.000Z"
-  },
-  {
-    "id": "16be707787b9f9a2",
-    "title": "If Huang thought Senate grilling was bad, more pain is on way for him and Nvidia",
-    "summary": "The scandal has brought about rare bipartisan unity and fury – this may only be the beginning of congressional action.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
-    "publishedAt": "2026-12-04T22:13:48.000Z"
   }
 ]
