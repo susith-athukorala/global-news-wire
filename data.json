@@ -1,5 +1,50 @@
 [
   {
+    "id": "59cd9f5046333326",
+    "title": "Young Nigerians going off campus and getting online as social media industry booms",
+    "summary": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
+    "publishedAt": "2026-12-05T22:48:43.000Z"
+  },
+  {
+    "id": "b10016a54f86f059",
+    "title": "Huang hearings, ai, and china",
+    "summary": "",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6062185/huang-hearings-ai-and-china",
+    "publishedAt": "2026-12-05T22:41:20.000Z"
+  },
+  {
+    "id": "4444744ee4863ead",
+    "title": "Meet the goats soft-launching Scottish-grown cashmere",
+    "summary": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o",
+    "publishedAt": "2026-12-05T22:37:56.000Z"
+  },
+  {
+    "id": "e446e6227364c1e4",
+    "title": "‘His life was not cheap’: New York City march honors chef slain in subway attack",
+    "summary": "Lawmakers and relatives cross Brooklyn Bridge to demand justice for Liang Jie Cai, who died after subway attack.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-chef-subway-attack-march",
+    "publishedAt": "2026-12-05T22:36:01.000Z"
+  },
+  {
+    "id": "d1b4e7cd22d9b8fa",
+    "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+    "summary": "At least 82 US aircraft have been lost or damaged since the US-Israel war on Iran began in February, mostly drones.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
+    "publishedAt": "2026-12-05T22:16:18.000Z"
+  },
+  {
     "id": "798c83cdec971604",
     "title": "Who is Mike Waltz, Donald Trump’s new White House press secretary?",
     "summary": "The US ambassador to the UN takes on a new role as the public face of the Trump administration.",
@@ -1107,6 +1152,15 @@
     "publishedAt": "2026-12-05T03:40:34.000Z"
   },
   {
+    "id": "e0bde30bdd61c131",
+    "title": "This Pacific country will now require certain travellers to provide a HIV test",
+    "summary": "People travelling via Fiji to the Pacific nation of Naoero (formerly Nauru) will need more than just a passport to gain entry upon arrival.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-05/naoero-imposes-compulsory-hiv-testing-for-fiji-travellers/107462340",
+    "publishedAt": "2026-12-05T03:15:02.000Z"
+  },
+  {
     "id": "5449b19cdc473157",
     "title": "Teenagers arrested over alleged brutal murder of Indonesian student",
     "summary": "The alleged killing of a student by her peers sparks an outpouring of grief and nights of unrest on the streets in the East Java city of Malang.",
@@ -1294,59 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/04/trump-jensen-huang-tech-ceos",
     "publishedAt": "2026-12-04T23:51:28.000Z"
-  },
-  {
-    "id": "a9b7ef72687a59ab",
-    "title": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
-    "summary": "Bassem Omeir is one of 93 Palestinians known to have died in Israeli custody since the start of Israel’s war on Gaza.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss",
-    "publishedAt": "2026-12-04T23:47:16.000Z"
-  },
-  {
-    "id": "b6d9b06a04c87292",
-    "title": "Chancellor unlocks £1.2bn miners’ pension pot after decades of campaigning",
-    "summary": "Pensions will increase for more than 100,000 former miners, marking the end of a ‘historic injustice’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/money/2026/dec/04/chancellor-unlocks-12bn-miners-pension-pot-after-decades-of-campaigning",
-    "publishedAt": "2026-12-04T23:38:44.000Z"
-  },
-  {
-    "id": "5eee640bd48cabb7",
-    "title": "Person shot by ICE officer in Texas amid scrutiny of immigration enforcement",
-    "summary": "Shooting is latest in series of incidents involving federal immigration officials since Trump returned to office.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/04/ice-shooting-texas",
-    "publishedAt": "2026-12-04T23:19:36.000Z"
-  },
-  {
-    "id": "f4b8a0581049d957",
-    "title": "UAE exits Sudan alliance amid hopes of securing UN secretary-general nomination",
-    "summary": "The United Arab Emirates has left a diplomatic group set up to solve the Sudan war. This, as the UAE promotes one of its diplomats to run the UN, is alarming human rights activists.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/04/nx-s1-6062504/uae-exits-sudan-alliance-amid-hopes-of-securing-un-secretary-general-nomination",
-    "publishedAt": "2026-12-04T23:12:45.000Z"
-  },
-  {
-    "id": "08e94a8e908628c5",
-    "title": "In Cuba, private trash pickups signal some fundamental changes",
-    "summary": "As U.S. sanctions deepen Cuba's economic crisis, the socialist government is opening once-forbidden sectors to private businesses — even trash collection — in a shift that could reshape the country.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/04/nx-s1-6052174/in-cuba-private-trash-pickups-signal-some-fundamental-changes",
-    "publishedAt": "2026-12-04T23:12:38.000Z"
-  },
-  {
-    "id": "de638784b68a0297",
-    "title": "Trump vows to intervene in removal of John Wayne’s name from Orange county airport",
-    "summary": "Actor’s brash politics and racist views clashed with a more diverse region, but removal has galvanized Republicans in resistance.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/04/trump-john-wayne-airport-orange-county",
-    "publishedAt": "2026-12-04T23:06:21.000Z"
   }
 ]
