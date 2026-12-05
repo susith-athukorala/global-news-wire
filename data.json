@@ -1,5 +1,41 @@
 [
   {
+    "id": "02c6c4826afc7265",
+    "title": "The biggest revelations of Jensen Huang's week in Washington",
+    "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo",
+    "publishedAt": "2026-12-05T02:08:26.000Z"
+  },
+  {
+    "id": "e4d49192f8a28f10",
+    "title": "Jensen Huang said ‘I don’t recall’ 138 times during closed-door testimony, transcript shows",
+    "summary": "Lawmakers release transcript of their questioning CEO on Nvidia’s business dealings and his affair with a woman suspected of being a Chinese spy.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released",
+    "publishedAt": "2026-12-05T01:35:10.000Z"
+  },
+  {
+    "id": "7c6e299596d450cb",
+    "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+    "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o",
+    "publishedAt": "2026-12-05T01:32:28.000Z"
+  },
+  {
+    "id": "071bd5633ad2a0e8",
+    "title": "Rights group urges probe into suspected Israeli looting of property in Gaza",
+    "summary": "Euro-Med Human Rights Monitor raises suspicions of Israel exporting metals from Gaza rubble to Europe.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss",
+    "publishedAt": "2026-12-05T01:21:19.000Z"
+  },
+  {
     "id": "0273fb5776232b9c",
     "title": "Tech Now",
     "summary": "The high-altitude balloons being deployed to power more accurate weather forecasts.",
@@ -1179,6 +1215,15 @@
     "publishedAt": "2026-12-04T12:45:49.000Z"
   },
   {
+    "id": "a38f24b566f4646c",
+    "title": "Swiss officials seek help identifying a heavily mummified alpinist found in a glacier",
+    "summary": "Officials in central Switzerland have issued an appeal for help identifying a mummified body found in a glacier.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/swiss-officials-seek-identifying-heavily-mummified-alpinist-found-138659946",
+    "publishedAt": "2026-12-04T12:43:24.000Z"
+  },
+  {
     "id": "4d718b7a36196e9b",
     "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
     "summary": "The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrest.",
@@ -1303,50 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-hearing-republicans-trump",
     "publishedAt": "2026-12-04T12:08:21.000Z"
-  },
-  {
-    "id": "d6a194ff758e1704",
-    "title": "Why are attacks intensifying in the Strait of Hormuz and what’s next?",
-    "summary": "The escalation in the Strait of Hormuz reflects Iran’s efforts to break the US blockade.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next?traffic_source=rss",
-    "publishedAt": "2026-12-04T12:02:10.000Z"
-  },
-  {
-    "id": "4f5bd0c1e5526ea4",
-    "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-    "summary": "ChatGPT maker, which has struggled to increase sales since September, under pressure before potential IPO.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-    "publishedAt": "2026-12-04T12:01:26.000Z"
-  },
-  {
-    "id": "997052347d7f35dc",
-    "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-    "summary": "There has been a backlash against extending the TV licence to cover streaming services.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o",
-    "publishedAt": "2026-12-04T12:00:42.000Z"
-  },
-  {
-    "id": "07aa577d6b5ac705",
-    "title": "Dolphin sightings off west coast of Scotland reach record levels",
-    "summary": "Sightings of common dolphins in Scotland are 80 times higher than when monitoring began in 2003.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o",
-    "publishedAt": "2026-12-04T11:56:19.000Z"
-  },
-  {
-    "id": "e4e12c909c862827",
-    "title": "Digested week: Lies, damned lies and Jilly Cooper v Jackie Collins",
-    "summary": "From the gripping verbatim drama of the Pelicot Trial to Nathan Fielder’s baffling lack of curiosity – plus Harry and Meghan’s continuing trials.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/04/digested-week-elizabeth-holmes-nathan-fielder-jilly-cooper-jackie-collins",
-    "publishedAt": "2026-12-04T11:50:35.000Z"
   }
 ]
