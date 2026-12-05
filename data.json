@@ -1,5 +1,23 @@
 [
   {
+    "id": "008ee9dfbdd57dbc",
+    "title": "Tory selections in chaos, activists say, with only 18 of 635 candidates in place",
+    "summary": "Exclusive: Kemi Badenoch looking into plan for CCHQ to impose shortlists after failed effort to bring in outside talent.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/05/tory-selections-chaos-conservative-parliamentary-candidates",
+    "publishedAt": "2026-12-05T08:00:21.000Z"
+  },
+  {
+    "id": "b1df5875a01bbfa5",
+    "title": "I planned to travel and run a marathon - then bowel disease left me fighting for my life",
+    "summary": "Megan Turnpenney was left needing the toilet up to 30 times a day as she battled the condition.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6205g33g5w7o",
+    "publishedAt": "2026-12-05T07:19:53.000Z"
+  },
+  {
     "id": "ee9c19a6389043a4",
     "title": "Thousands of toys on offer from £1 at charity sale",
     "summary": "Jacob's Well Appeal says it wants to help families who are struggling financially over Christmas.",
@@ -279,6 +297,15 @@
     "publishedAt": "2026-12-05T02:37:29.000Z"
   },
   {
+    "id": "796e04829e50daf4",
+    "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+    "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
+    "publishedAt": "2026-12-05T02:34:15.000Z"
+  },
+  {
     "id": "0fc5ce94676e5f3c",
     "title": "Children’s smartwatches with calorie counters spark eating disorder fears",
     "summary": "Health experts say children should never be tracking calories and smart devices can lead to obsessive behaviour.",
@@ -340,6 +367,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o",
     "publishedAt": "2026-12-05T01:32:28.000Z"
+  },
+  {
+    "id": "e8f488db86ba91a5",
+    "title": "Second US judge blocks Trump's plan to build giant arch",
+    "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do",
+    "publishedAt": "2026-12-05T01:32:05.000Z"
   },
   {
     "id": "071bd5633ad2a0e8",
@@ -1305,48 +1341,12 @@
     "publishedAt": "2026-12-04T15:04:53.000Z"
   },
   {
-    "id": "f3b1ceaa7874a198",
-    "title": "King Charles III and tech leaders unveil principles to head off 'existential risks' of AI",
-    "summary": "King Charles III is hosting tech leaders in Britain to discuss responsible AI development.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/king-charles-iii-tech-leaders-unveil-principles-head-138661349",
-    "publishedAt": "2026-12-04T14:57:21.000Z"
-  },
-  {
-    "id": "3236cf065048a67e",
-    "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
-    "summary": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.",
-    "category": "World",
+    "id": "3fa9712719eb430b",
+    "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+    "summary": "Economists had expected the economy to add 90,000 in the month.",
+    "category": "Economy",
     "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo",
-    "publishedAt": "2026-12-04T14:55:25.000Z"
-  },
-  {
-    "id": "f6f71d1a89245cdf",
-    "title": "From global regulation to ‘kill switch’: five ways the world could rein in AI",
-    "summary": "As protests against the technology grow around the globe, here are some of the options for curbing its development.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch",
-    "publishedAt": "2026-12-04T14:47:55.000Z"
-  },
-  {
-    "id": "436eed1e01cd5136",
-    "title": "Ethiopia scraps the prime minister’s post. 3 things to know as Abiy moves to the presidency",
-    "summary": "Ethiopian lawmakers have voted to scrap the prime minister’s post and make Abiy Ahmed an executive president.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/ethiopia-scraps-prime-ministers-post-3-things-abiy-138664389",
-    "publishedAt": "2026-12-04T14:47:38.000Z"
-  },
-  {
-    "id": "57c237589115f60e",
-    "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
-    "summary": "Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
-    "publishedAt": "2026-12-04T14:46:45.000Z"
+    "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo",
+    "publishedAt": "2026-12-04T14:59:42.000Z"
   }
 ]
