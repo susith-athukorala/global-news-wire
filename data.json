@@ -1,5 +1,32 @@
 [
   {
+    "id": "f2053faebd90f81d",
+    "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+    "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo",
+    "publishedAt": "2026-12-05T20:56:26.000Z"
+  },
+  {
+    "id": "b062016b24def361",
+    "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+    "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o",
+    "publishedAt": "2026-12-05T20:46:13.000Z"
+  },
+  {
+    "id": "63c7b83e86f7ab0f",
+    "title": "Greece tax site temporarily taken offline over cyber-attack",
+    "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko",
+    "publishedAt": "2026-12-05T20:16:36.000Z"
+  },
+  {
     "id": "9946518682b9c0f4",
     "title": "US military executes Fort Hood attacker by firing squad",
     "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
@@ -963,6 +990,15 @@
     "publishedAt": "2026-12-05T04:42:38.000Z"
   },
   {
+    "id": "ce5b6bf59ac9e76d",
+    "title": "At least two Australians among hostages taken in attack at Pakistan mine",
+    "summary": "At least two Australians are among the hostages taken by separatist militants in an attack on a mining camp in Pakistan's south-west, according to the Department of Foreign Affairs and Trade.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-05/at-least-two-australians-among-hostages-taken-at-pakistan-mine/107465848",
+    "publishedAt": "2026-12-05T04:37:47.000Z"
+  },
+  {
     "id": "6d10cbda48c84b08",
     "title": "Man in hospital after being shot by ICE officer in Texas",
     "summary": "Incident in San Antonio is latest in string of shootings across US as agents carry out Trump's mass deportation drive.",
@@ -1312,41 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
     "publishedAt": "2026-12-04T22:13:48.000Z"
-  },
-  {
-    "id": "fc3313d058d1a512",
-    "title": "New York City chef dies after being beaten by teens in subway station",
-    "summary": "Three children aged 12 to 17 charged with attempted murder over attack on Jacky Jie Cai Liang in Brooklyn.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/04/new-york-city-chef-dies-subway-station-attack",
-    "publishedAt": "2026-12-04T22:02:42.000Z"
-  },
-  {
-    "id": "3a1bb890c08480f2",
-    "title": "Trump posthumously pardons jazz legend Billie Holiday",
-    "summary": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo",
-    "publishedAt": "2026-12-04T21:55:57.000Z"
-  },
-  {
-    "id": "94a733dcfbc26f90",
-    "title": "Daughter of Uzbekistan’s president elected governing party leader",
-    "summary": "Party says Saida Mirziyoyeva 'unanimously' elected by delegates but does not mention if there were other candidates.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/4/daughter-of-uzbekistans-president-elected-governing-party-leader?traffic_source=rss",
-    "publishedAt": "2026-12-04T21:33:05.000Z"
-  },
-  {
-    "id": "997052347d7f35dc",
-    "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-    "summary": "There has been a backlash against extending the TV licence to cover streaming services.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o",
-    "publishedAt": "2026-12-04T21:32:30.000Z"
   }
 ]
