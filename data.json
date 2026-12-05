@@ -1,5 +1,50 @@
 [
   {
+    "id": "0f092b50211ccd68",
+    "title": "Russia pummels Kyiv with ballistic missiles, killing 2 and wounding 17",
+    "summary": "A Russian attack on Kyiv from late Friday into Saturday morning has killed two people and wounded at least 17 others, according to Ukrainian officials.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/russia-pummels-kyiv-ballistic-missiles-killing-2-wounding-138686127",
+    "publishedAt": "2026-12-05T09:01:01.000Z"
+  },
+  {
+    "id": "28892201eed73eb4",
+    "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+    "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po",
+    "publishedAt": "2026-12-05T08:54:40.000Z"
+  },
+  {
+    "id": "49c03c2d0e4e7600",
+    "title": "Olise fires Bayern back to Bundesliga summit with 1-0 win against Paderborn",
+    "summary": "Bayern Munich shrug off absence of Harry Kane at top of long injury list as Michael Olise nets in 1-0 home win.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/5/olise-fires-bayern-back-to-bundesliga-summit-with-1-0-win-against-paderborn?traffic_source=rss",
+    "publishedAt": "2026-12-05T08:31:15.000Z"
+  },
+  {
+    "id": "8059ee89369f31f1",
+    "title": "Ten-man PSG beat Toulouse to win 10th straight Ligue 1 game",
+    "summary": "Paris Saint-Germain shrug off Senny Mayulu red card to win 2-0 at Toulouse, extending their Ligue 1 lead to nine points.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/5/ten-man-psg-beat-toulouse-to-win-10th-straight-ligue-1-game?traffic_source=rss",
+    "publishedAt": "2026-12-05T08:17:15.000Z"
+  },
+  {
+    "id": "3b29fa0c67abc368",
+    "title": "The Gambia votes for new president with incumbent Barrow leading in polls",
+    "summary": "President Barrow says he plans to revive push to introduce term limits should he win a third mandate.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls?traffic_source=rss",
+    "publishedAt": "2026-12-05T08:01:58.000Z"
+  },
+  {
     "id": "008ee9dfbdd57dbc",
     "title": "Tory selections in chaos, activists say, with only 18 of 635 candidates in place",
     "summary": "Exclusive: Kemi Badenoch looking into plan for CCHQ to impose shortlists after failed effort to bring in outside talent.",
@@ -106,6 +151,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo",
     "publishedAt": "2026-12-05T06:05:01.000Z"
+  },
+  {
+    "id": "5e38eacbfc3fac8f",
+    "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+    "summary": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo",
+    "publishedAt": "2026-12-05T06:02:51.000Z"
   },
   {
     "id": "5be331ecdca19c78",
@@ -1294,59 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/media/2026/dec/04/ms-now-reaches-deal-avoiding-employee-strike-zohran-mamdani",
     "publishedAt": "2026-12-04T15:37:27.000Z"
-  },
-  {
-    "id": "e449ac2d67b7aaa2",
-    "title": "Parents of UK table football champion fear for his safety after ‘harrowing’ ICE arrest",
-    "summary": "Immigration lawyer says Callum Oakes’s detention in New Orleans, Louisiana ‘should not have happened’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/04/parents-uk-table-football-champion-fear-safety-harrowing-ice-arrest",
-    "publishedAt": "2026-12-04T15:34:25.000Z"
-  },
-  {
-    "id": "89f825f0a5c55e6e",
-    "title": "‘Human zoos’: How France took 134 years to return Indigenous people",
-    "summary": "Victims of Paris's 'human zoos' were displayed as 'savages', their remains later stored in museum vaults.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/4/human-zoos-how-france-took-134-years-to-return-indigenous-people?traffic_source=rss",
-    "publishedAt": "2026-12-04T15:30:58.000Z"
-  },
-  {
-    "id": "6ce166d93b1d06f3",
-    "title": "US job market shrinks as economy loses 6,000 jobs",
-    "summary": "Unemployment rate holds at 4 percent, but job market struggles with slower than expected growth.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs?traffic_source=rss",
-    "publishedAt": "2026-12-04T15:30:01.000Z"
-  },
-  {
-    "id": "e3a0f8347dc43e60",
-    "title": "Myanmar nationalists protest against ICJ’s Rohingya genocide ruling",
-    "summary": "Buddhist monks among nationalist activists leading marches in Yangon and Mandalay against the ICJ's Rohingya decision.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/4/nationalist-protesters-in-myanmar-rally-against-un-courts-genocide-ruling?traffic_source=rss",
-    "publishedAt": "2026-12-04T15:11:15.000Z"
-  },
-  {
-    "id": "cc221b860b0e9cb6",
-    "title": "Israel’s Eisenkot races to form government before Sunday deadline",
-    "summary": "Yashar leader has made deals with Arab and ultra-Orthodox parties for unlikely coalition needed to unseat Netanyahu.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline",
-    "publishedAt": "2026-12-04T15:04:53.000Z"
-  },
-  {
-    "id": "3fa9712719eb430b",
-    "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-    "summary": "Economists had expected the economy to add 90,000 in the month.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo",
-    "publishedAt": "2026-12-04T14:59:42.000Z"
   }
 ]
