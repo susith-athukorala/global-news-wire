@@ -1,5 +1,95 @@
 [
   {
+    "id": "f8e9d50e9b299144",
+    "title": "Wildlife charity launches winter bird appeal",
+    "summary": "Cornwall Wildlife Trust is aiming to raise £20,000 to help restore habitats.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqx2xyek507ko",
+    "publishedAt": "2026-12-05T11:13:59.000Z"
+  },
+  {
+    "id": "5adf9ac4d019173c",
+    "title": "Qatar PM calls for dialogue ‘to save lives’ in Middle East and beyond",
+    "summary": "Heads of government and ministers meet in Doha to discuss cooperation and reducing reliance on Washington in diplomacy.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond?traffic_source=rss",
+    "publishedAt": "2026-12-05T11:11:23.000Z"
+  },
+  {
+    "id": "9f077e38a1e05ff8",
+    "title": "Costs are high for Sudan’s voluntary food kitchens, but a lifeline for many",
+    "summary": "Food kitchens have kept millions of families in Sudan fed as humanitarian support dwindles.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/features/2026/12/5/costs-are-high-for-sudans-voluntary-food-kitchens-but-a-lifeline-for-many?traffic_source=rss",
+    "publishedAt": "2026-12-05T11:08:45.000Z"
+  },
+  {
+    "id": "42b1be9abe423336",
+    "title": "US to execute Fort Hood shooter by military firing squad",
+    "summary": "Nidal Hasan, convicted of killing 13 people in 2009 shooting spree, to be put to death after bid for stay rejected by courts.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
+    "publishedAt": "2026-12-05T11:00:25.000Z"
+  },
+  {
+    "id": "13f18c9c5201b500",
+    "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
+    "summary": "Chinese exporters see UK as attractive because it is one of wealthiest car markets and has not imposed steep tariffs.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
+    "publishedAt": "2026-12-05T11:00:24.000Z"
+  },
+  {
+    "id": "c3348c17da5d6709",
+    "title": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
+    "summary": "Exclusive: Dorset council tells ministers Unesco heritage site at risk amid storms and threat of retaliatory strike.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset",
+    "publishedAt": "2026-12-05T11:00:24.000Z"
+  },
+  {
+    "id": "42572ecb77afc8c1",
+    "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+    "summary": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+    "publishedAt": "2026-12-05T10:52:29.000Z"
+  },
+  {
+    "id": "2fec208c69302804",
+    "title": "South Africa’s Pretorius becomes youngest to sweep Test, T20, and ODI 100s",
+    "summary": "Lhuan-dre Pretorious of South Africa breaks record at 20 years of age to claim centuries in all cricket formats.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/5/lhuan-dre-pretorius-south-africa-youngest-player-century-all-formats?traffic_source=rss",
+    "publishedAt": "2026-12-05T10:44:10.000Z"
+  },
+  {
+    "id": "2dff3cc8cd24a280",
+    "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+    "summary": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, are still held hostage.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+    "publishedAt": "2026-12-05T10:43:08.000Z"
+  },
+  {
+    "id": "9c862e6354f4cce7",
+    "title": "What’s next for Lebanon; could Hezbollah clash with the government?",
+    "summary": "Protests continue to rage as government aims to disarm Iran-backed group - could it lead to a conflict?",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government?traffic_source=rss",
+    "publishedAt": "2026-12-05T10:42:21.000Z"
+  },
+  {
     "id": "f1fa4275ffd8c466",
     "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
     "summary": "The strongest El Niño on record is helping to drive extremes of weather around the world as Ben Rich explains.",
@@ -1258,95 +1348,5 @@
     "source": "ABC Australia",
     "link": "https://www.abc.net.au/news/2026-12-05/trump-defends-jensen-huang-as-nvidia-stocks-tumble/107464998",
     "publishedAt": "2026-12-04T17:11:59.000Z"
-  },
-  {
-    "id": "d23024669e8c5e44",
-    "title": "Gallery’s Gaza disclaimer ‘outrageous and unnecessary’, says Nan Goldin",
-    "summary": "Artist condemns decision to place notice beside her film at Hayward Gallery exhibition in London.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/artanddesign/2026/dec/04/disclaimer-about-gaza-film-hayward-gallery-nan-goldin-southbank-centre",
-    "publishedAt": "2026-12-04T17:11:00.000Z"
-  },
-  {
-    "id": "6dcd9f2b15894cae",
-    "title": "‘We need to be far more innovative’: Louise Haigh outlines plans to reshape British state",
-    "summary": "First secretary of state says with clear political direction, ‘we can make things happen’ to tackle biggest issues.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/04/louise-haigh-outlines-plans-to-reshape-british-state-interview",
-    "publishedAt": "2026-12-04T17:09:38.000Z"
-  },
-  {
-    "id": "ccc5a56007d8a0a8",
-    "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-    "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o",
-    "publishedAt": "2026-12-04T17:01:21.000Z"
-  },
-  {
-    "id": "b1814777d8ec75bd",
-    "title": "Vance faces scrutiny over role in Huang’s return as Nvidia CEO",
-    "summary": "US vice-president reached out to Huang to help quell Nvidia board’s fears about CEO being national security risk.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/04/vance-jensen-huang-nvidia-senate",
-    "publishedAt": "2026-12-04T16:57:13.000Z"
-  },
-  {
-    "id": "04bf45dac483e999",
-    "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
-    "summary": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo",
-    "publishedAt": "2026-12-04T16:52:39.000Z"
-  },
-  {
-    "id": "cce18f03b3ff471b",
-    "title": "A 2,000-year-old engineering marvel from ancient Rome opens to the public after major restoration",
-    "summary": "Visitors can now explore one of ancient Rome’s largest reservoirs after a major restoration.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/2000-year-engineering-marvel-ancient-rome-opens-public-138667548",
-    "publishedAt": "2026-12-04T16:42:05.000Z"
-  },
-  {
-    "id": "40031020a45a1950",
-    "title": "Met police agree to settle legal observers’ false imprisonment and assault claims",
-    "summary": "The four were arrested while monitoring police conduct at ‘kill the bill’ demonstrations in London in 2021.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/04/metropolitan-police-met-agree-settle-legal-observers",
-    "publishedAt": "2026-12-04T16:35:00.000Z"
-  },
-  {
-    "id": "f78935d1eda30e20",
-    "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
-    "summary": "\"If Washington does not immediately release our journalist ... the Russian side will be compelled to act in accordance with the principle of reciprocity,\" said a Foreign Ministry spokesperson.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
-    "publishedAt": "2026-12-04T16:21:45.000Z"
-  },
-  {
-    "id": "dedf446f6a173e4f",
-    "title": "Joshua Kerry pleads not guilty to murder of former minister Ann Widdecombe",
-    "summary": "Kerry, 28, denies killing Reform UK spokesperson who was found dead at her home in Devon in July.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/04/joshua-kerry-pleads-not-guilty-to-murder-of-former-minister-ann-widdecombe",
-    "publishedAt": "2026-12-04T16:17:45.000Z"
-  },
-  {
-    "id": "0025e1dfc3040170",
-    "title": "Benjamin Netanyahu, the man who finally may be leaving power in Israel",
-    "summary": "Haunted by October 7, the Gaza war and domestic division, Israel's longest-serving leader faces his toughest reckoning.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/4/benjamin-netanyahu-the-man-who-finally-may-be-leaving-power-in-israel?traffic_source=rss",
-    "publishedAt": "2026-12-04T16:16:53.000Z"
   }
 ]
