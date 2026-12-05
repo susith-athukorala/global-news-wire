@@ -1,5 +1,32 @@
 [
   {
+    "id": "0273fb5776232b9c",
+    "title": "Tech Now",
+    "summary": "The high-altitude balloons being deployed to power more accurate weather forecasts.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/iplayer/episode/m0035ckw",
+    "publishedAt": "2026-12-05T01:00:00.000Z"
+  },
+  {
+    "id": "85c67923d89e6177",
+    "title": "US F-16 fighter jet crashes near strait of Hormuz, US official says",
+    "summary": "Cause of crash unknown, after pilot rescued by US drone boat after flying near the waterway.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
+    "publishedAt": "2026-12-05T00:11:40.000Z"
+  },
+  {
+    "id": "6bc2a766dee74041",
+    "title": "Reform mayor Luke Campbell quits party citing ‘relentless press intrusion’",
+    "summary": "Hull and East Yorkshire mayor says working as an independent is best way to serve region amid ‘constant’ efforts to undermine party.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/05/reform-mayor-luke-campbell-quits-party-citing-relentless-press-intrusion",
+    "publishedAt": "2026-12-05T00:11:21.000Z"
+  },
+  {
     "id": "8909ced631365b56",
     "title": "Trump champions tech CEOs a day after Jensen Huang’s crushing Senate grilling",
     "summary": "US president makes remarks on ‘greatest legends’ at groundbreaking ceremony for Arizona semiconductor plant.",
@@ -1321,32 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/uk-news/2026/dec/04/digested-week-elizabeth-holmes-nathan-fielder-jilly-cooper-jackie-collins",
     "publishedAt": "2026-12-04T11:50:35.000Z"
-  },
-  {
-    "id": "a38f24b566f4646c",
-    "title": "Swiss officials seek help identifying a heavily mummified alpinist found in a glacier",
-    "summary": "Officials in central Switzerland have issued an appeal for help identifying a mummified body found in a glacier.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/swiss-officials-seek-identifying-heavily-mummified-alpinist-found-138659946",
-    "publishedAt": "2026-12-04T11:48:31.000Z"
-  },
-  {
-    "id": "7ca3810f1da88a9d",
-    "title": "New film I See Buildings Fall Like Lightning explores realities of life in your 20s",
-    "summary": "A new film set in Birmingham shows a group of friends realising that dreams and reality don't always match.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/crq5vywwg971o",
-    "publishedAt": "2026-12-04T11:44:26.000Z"
-  },
-  {
-    "id": "d6f4689c7df7b1aa",
-    "title": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
-    "summary": "Sen. Chris Van Hollen says Commerce Secretary Howard Lutnick knew about warnings of Nvidia chip smuggling to China and \"did nothing about it.\"",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
-    "publishedAt": "2026-12-04T11:42:37.000Z"
   }
 ]
