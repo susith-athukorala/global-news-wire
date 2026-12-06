@@ -1,5 +1,86 @@
 [
   {
+    "id": "019c20a7df70f13b",
+    "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+    "summary": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo",
+    "publishedAt": "2026-12-06T08:13:55.000Z"
+  },
+  {
+    "id": "0123339129903105",
+    "title": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
+    "summary": "Move just before Christmas means losing festive sales but small businesses are angry their content could be used to train AI models.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
+    "publishedAt": "2026-12-06T08:00:50.000Z"
+  },
+  {
+    "id": "d946ee80ca23a194",
+    "title": "‘It’s a money-making scheme’: campaigners welcome investigation into Birmingham supported housing",
+    "summary": "Housing secretary announced independent investigation into sector she said was exploiting city’s vulnerable people.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/06/campaigners-welcome-investigation-birmingham-supported-exempt-accommodation",
+    "publishedAt": "2026-12-06T08:00:50.000Z"
+  },
+  {
+    "id": "c89fab2eea18096e",
+    "title": "Two British men freed after 18 years in Dubai prison",
+    "summary": "Ryan Cornelius and Charles Ridley completed their original 10-year prison sentences in 2018, but UAE authorities extended their detention.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo",
+    "publishedAt": "2026-12-06T07:34:17.000Z"
+  },
+  {
+    "id": "d67e2d9b462ab080",
+    "title": "'Mixed emotions' as bed poverty charity makes 20,000th delivery",
+    "summary": "Zarach founder Bex Wilson says she's gutted there's still such a need for support.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqy0e56j442jo",
+    "publishedAt": "2026-12-06T07:30:21.000Z"
+  },
+  {
+    "id": "044f16f5bb6cad2f",
+    "title": "Marlyne Barrett, Chicago Med actor, dies at 48",
+    "summary": "Barrett announced in 2022 she had been diagnosed with uterine and ovarian cancer and later went into remission after treatment.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/tv-and-radio/2026/dec/06/marlyne-barrett-chicago-med-actor-dies-aged-48",
+    "publishedAt": "2026-12-06T07:28:54.000Z"
+  },
+  {
+    "id": "a2506c0ed019cf17",
+    "title": "Christmas with chronic illnesses - how we enjoy the festive period",
+    "summary": "Three people with long-term health conditions tell us how they cope with the demands of the festive period.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cj752vkykpexo",
+    "publishedAt": "2026-12-06T07:22:43.000Z"
+  },
+  {
+    "id": "725d56b332527c9e",
+    "title": "Women’s World Cup: England lead European qualifiers as Iceland seal debut",
+    "summary": "European champions England beat Ukraine 3-0 while Ireland defeat Poland in front of a packed home crowd to seal a spot.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/6/womens-world-cup-england-lead-european-qualifiers-as-iceland-seal-debut?traffic_source=rss",
+    "publishedAt": "2026-12-06T07:15:07.000Z"
+  },
+  {
+    "id": "050a90a91ba0764d",
+    "title": "Israeli settlers are targeting West Bank workers to cripple civilian life",
+    "summary": "Settler pogroms on utility workers are affecting power and water services in the occupied West Bank.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life?traffic_source=rss",
+    "publishedAt": "2026-12-06T07:14:50.000Z"
+  },
+  {
     "id": "dd6aaeb5e7127e96",
     "title": "UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling",
     "summary": "Ed Miliband urged to drop case against Kyaw Zwar Minn who refused to vacate London residence after backing Aung San Suu Kyi during 2021 military coup.",
@@ -484,6 +565,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/05/chicago-man-arrested-michigan-coast-guard-boat",
     "publishedAt": "2026-12-05T19:09:49.000Z"
+  },
+  {
+    "id": "3f9d7fb8df029ad6",
+    "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+    "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
+    "publishedAt": "2026-12-05T19:04:15.000Z"
   },
   {
     "id": "1b1e18feae50c4f3",
@@ -1258,95 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo",
     "publishedAt": "2026-12-05T06:05:01.000Z"
-  },
-  {
-    "id": "5e38eacbfc3fac8f",
-    "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
-    "summary": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo",
-    "publishedAt": "2026-12-05T06:02:51.000Z"
-  },
-  {
-    "id": "5be331ecdca19c78",
-    "title": "Anthropic investor calls for global AI regulations or risk extinction",
-    "summary": "Billionaire investor tells the BBC if governments do not act he expects \"human extinction in the next few years\".",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o",
-    "publishedAt": "2026-12-05T06:01:17.000Z"
-  },
-  {
-    "id": "4754983b6c41edb1",
-    "title": "Shabana Mahmood meets LGBTQ+ MPs and activists after comments on police at pride marches",
-    "summary": "Exclusive: home secretary tries to reassure critics after row over comments on officers marching in uniform.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/05/shabana-mahmood-meets-lgbt-mps-activists-police-pride-marches",
-    "publishedAt": "2026-12-05T06:00:19.000Z"
-  },
-  {
-    "id": "e7e9e9570f51958d",
-    "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
-    "summary": "The latest Russian missile attack comes after days of deadly strikes on the Ukrainian capital.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
-    "publishedAt": "2026-12-05T05:28:55.000Z"
-  },
-  {
-    "id": "d8cbfbbd7b271726",
-    "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
-    "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo",
-    "publishedAt": "2026-12-05T05:25:10.000Z"
-  },
-  {
-    "id": "1f9036afad7dcdaa",
-    "title": "Rivalries, rifts and an electoral rout: the chaotic demise of Podemos",
-    "summary": "Pablo Iglesias and his anti-austerity party upended Spain’s bipartisan political system. Then everything fell apart.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/05/demise-podemos-spain-election",
-    "publishedAt": "2026-12-05T05:00:16.000Z"
-  },
-  {
-    "id": "8f14c9d2b8d320d5",
-    "title": "A video of a drone bombing offers a glimpse into modern criminal warfare in Mexico",
-    "summary": "A video recorded by a drone attacking a house in central Mexico is capturing the country's attention, providing a rare window into the ever more sophisticated tools used by the country's criminal cartels to war with rival groups and authorities.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/video-drone-bombing-offers-glimpse-modern-criminal-warfare-138683468",
-    "publishedAt": "2026-12-05T04:57:43.000Z"
-  },
-  {
-    "id": "67b0c64a72c88177",
-    "title": "Gambians are voting with marbles for the next president, with incumbent Barrow seeking a 3rd term",
-    "summary": "Gambians are voting, using marbles to choose a president.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/gambians-voting-marbles-president-incumbent-barrow-seeking-3rd-138684089",
-    "publishedAt": "2026-12-05T04:57:26.000Z"
-  },
-  {
-    "id": "a46c6c1ebc117673",
-    "title": "Trump picks Mike Waltz as next White House press secretary",
-    "summary": "The US ambassador to the UN ‘has been outstanding at every level’, says Donald Trump in announcing new role.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
-    "publishedAt": "2026-12-05T04:54:37.000Z"
-  },
-  {
-    "id": "4bab67a34ad7f988",
-    "title": "At least two Australians among miners taken hostage in Pakistan",
-    "summary": "Militants attack a camp at Barrick Mining’s Reko Diq copper-gold project and take a group of people hostage, including foreign nationals.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
-    "publishedAt": "2026-12-05T04:46:18.000Z"
   }
 ]
