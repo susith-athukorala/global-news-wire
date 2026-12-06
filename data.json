@@ -1,5 +1,77 @@
 [
   {
+    "id": "b895975dc34494e5",
+    "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
+    "summary": "US official confirms that aircraft crashed near strait of Hormuz after being fired on by American forces.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
+    "publishedAt": "2026-12-06T23:12:36.000Z"
+  },
+  {
+    "id": "6a727eb96318361d",
+    "title": "I See Buildings Fall Like Lightning named best British independent film",
+    "summary": "Winning film takes home five prizes at British independent film awards as top contender Elsinore and its star, Andrew Scott, miss out.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/film/2026/dec/06/i-see-buildings-fall-like-lightning-named-best-british-independent-film",
+    "publishedAt": "2026-12-06T22:57:41.000Z"
+  },
+  {
+    "id": "bdfabd90c5c3547a",
+    "title": "Israel's Gadi Eisenkot announces formation of government",
+    "summary": "Israel's Gadi Eisenkot tells President Herzog he has formed a coalition and is ready to seek Knesset approval, paving the way to become Israel's 15th prime minister.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
+    "publishedAt": "2026-12-06T22:49:07.000Z"
+  },
+  {
+    "id": "72ebd7aa9f5e94cc",
+    "title": "Inside a tech rehab center",
+    "summary": "NPR's Felix Contreras speaks with Caitlin Talbot of The Economist , about a recent trip she took to a tech rehab center, where people who are addicted to their devices can go to unplug.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/06/nx-s1-6065228/inside-a-tech-rehab-center",
+    "publishedAt": "2026-12-06T22:49:04.000Z"
+  },
+  {
+    "id": "3a631a4b062aa455",
+    "title": "Two years after the fall of Assad regime, some Syrian minorities worry for the future",
+    "summary": "Two years after Assad's fall, Syria's minorities on the Mediterranean coast are mourning loved ones lost to violence and questioning whether there is a place for them in the new Syria.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/06/nx-s1-6054885/two-years-after-the-fall-of-assad-regime-some-syrian-minorities-worry-for-the-future",
+    "publishedAt": "2026-12-06T22:49:03.000Z"
+  },
+  {
+    "id": "a69cc68cb72c8060",
+    "title": "Worries swirl that encryption could be compromised. How urgent is the problem?",
+    "summary": "NPR's Felix Contreras speaks with renowned cryptography Bruce Schneier about widening concerns that standard methods of encryption could soon be undermined.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/06/nx-s1-6063651/worries-swirl-that-encryption-could-be-compromised-how-urgent-is-the-problem",
+    "publishedAt": "2026-12-06T22:49:02.000Z"
+  },
+  {
+    "id": "b86bf90a3bdb6a7f",
+    "title": "NHS’s worst corridor care offenders to be named and shamed in effort to tackle crisis",
+    "summary": "Exclusive: Practice to be key performance measure for first time in England and failing hospital bosses will face sack.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/dec/06/nhss-worst-corridor-care-offenders-to-be-named-and-shamed-in-effort-to-tackle-crisis",
+    "publishedAt": "2026-12-06T22:30:06.000Z"
+  },
+  {
+    "id": "69de655763bd9761",
+    "title": "Qatar PM says Middle East security must come from within the region",
+    "summary": "Sheikh Mohammed says restoring Palestinians' rights is key to regional stability and normalisation with Israel.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
+    "publishedAt": "2026-12-06T22:19:56.000Z"
+  },
+  {
     "id": "13058debcfb3c402",
     "title": "NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary",
     "summary": "Film features testimony from 24 Israeli officials involved in surveillance and remote killing of Palestinian civilians.",
@@ -178,6 +250,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo",
     "publishedAt": "2026-12-06T18:53:33.000Z"
+  },
+  {
+    "id": "f90480edd919177b",
+    "title": "The powerful figures and detail behind Man City deception - over 958 pages",
+    "summary": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o",
+    "publishedAt": "2026-12-06T18:46:09.000Z"
   },
   {
     "id": "83625adc4c2e0f76",
@@ -1267,86 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
     "publishedAt": "2026-12-06T01:04:55.000Z"
-  },
-  {
-    "id": "05a453154abc15de",
-    "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-    "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po",
-    "publishedAt": "2026-12-06T01:04:36.000Z"
-  },
-  {
-    "id": "0abb4c7d2d6ba6a8",
-    "title": "Do you need a back-up bank account? Why millions of people already have one",
-    "summary": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo",
-    "publishedAt": "2026-12-06T00:57:49.000Z"
-  },
-  {
-    "id": "ab42efa6880f91a8",
-    "title": "Five celestial events to look out for this winter",
-    "summary": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o",
-    "publishedAt": "2026-12-06T00:49:54.000Z"
-  },
-  {
-    "id": "e1b7d42063680c37",
-    "title": "New York City activists rally against plan to raze and rebuild public housing",
-    "summary": "Protesters include victims of deadly building collapse in Flatbush, who still need permanent housing.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-public-housing-rally",
-    "publishedAt": "2026-12-06T00:43:28.000Z"
-  },
-  {
-    "id": "60e8cb1e11f104cc",
-    "title": "Hits, misses and hidden gems - the games that made 2026",
-    "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro",
-    "publishedAt": "2026-12-06T00:37:46.000Z"
-  },
-  {
-    "id": "e8cf046a9d1aa9e4",
-    "title": "People going without heating due to 'diabolical' price of oil",
-    "summary": "The latest data from the consumer council suggests 500 litres of home heating oil this week costs £485.36.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo",
-    "publishedAt": "2026-12-06T00:04:01.000Z"
-  },
-  {
-    "id": "409a8672e0b0e57e",
-    "title": "Search under way for surfer after suspected shark attack on NSW south coast",
-    "summary": "State’s ambulance service responded to call about possible shark attack at Handkerchief beach, south of Narooma, on Sunday morning.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
-    "publishedAt": "2026-12-05T23:41:30.000Z"
-  },
-  {
-    "id": "1c007f48b52eb3d7",
-    "title": "British businessman released after 18 years’ imprisonment in Dubai",
-    "summary": "Ryan Cornelius, 72, freed after pressure from UK government and UN group over his ‘arbitrary’ detention.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib",
-    "publishedAt": "2026-12-05T23:34:30.000Z"
-  },
-  {
-    "id": "4699b269495871e1",
-    "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
-    "summary": "IRGC's naval forces say the vessels were transporting crude oil illicitly and using ‘unauthorised routes'.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
-    "publishedAt": "2026-12-05T23:34:18.000Z"
   }
 ]
