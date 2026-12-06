@@ -1,5 +1,131 @@
 [
   {
+    "id": "8fddb83a77c591a4",
+    "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+    "summary": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+    "publishedAt": "2026-12-06T17:13:38.000Z"
+  },
+  {
+    "id": "ad8c5e84fabe105a",
+    "title": "2 men arrested after 11-year-old girl dies crossing English Channel",
+    "summary": "Police have arrested two men on suspicion of manslaughter after an 11-year-old girl died during what's believed to be a migrant boat crossing in the English Channel.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/2-men-arrested-after-11-year-girl-dies-138705825",
+    "publishedAt": "2026-12-06T17:12:12.000Z"
+  },
+  {
+    "id": "547b5de66716bdeb",
+    "title": "A man dressed as Santa takes on a marathon piano playing challenge to break world record",
+    "summary": "British musician Alan Gregory is attempting to break a world record by playing the piano for 144 hours while dressed as Santa Claus.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/man-dressed-santa-takes-marathon-piano-playing-challenge-138703291",
+    "publishedAt": "2026-12-06T17:10:57.000Z"
+  },
+  {
+    "id": "11d8790470b66553",
+    "title": "Former Chilean police major arrested in Ecuador over 1973 dictatorship-era killings",
+    "summary": "A retired Chilean police major wanted for crimes against humanity has been arrested in Ecuador, Interior Minister John Reimberg announced on X late Saturday.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/former-chilean-police-major-arrested-ecuador-1973-dictatorship-138703564",
+    "publishedAt": "2026-12-06T17:10:50.000Z"
+  },
+  {
+    "id": "8d8a6a63422c5e7a",
+    "title": "Russian airstrikes in Ukraine's Zaporizhzhia wound at least 24 people",
+    "summary": "Russian airstrikes on Zaporizhzhia have wounded at least 24 people, including three children.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/russian-airstrikes-ukraines-zaporizhzhia-wound-24-people-138703830",
+    "publishedAt": "2026-12-06T17:10:13.000Z"
+  },
+  {
+    "id": "703c1c52123ccffd",
+    "title": "Ebola relief supply workers killed in Congo armed attack, WHO chief says",
+    "summary": "Two men carrying Ebola response supplies in Congo were killed in an armed attack, World Health Organization Director-General Tedros Adhanom Ghebreyesus said on Sunday, warning that insecurity is hampering efforts to halt the spread of the outbreak.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/ebola-relief-supply-workers-killed-congo-armed-attack-138704388",
+    "publishedAt": "2026-12-06T17:08:42.000Z"
+  },
+  {
+    "id": "e21cb632b6de4994",
+    "title": "US Senator Chuck Schumer announces his retirement in 2029",
+    "summary": "The Democrat from New York was elected as majority leader last week despite a challenge from the progressive wing.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss",
+    "publishedAt": "2026-12-06T16:49:47.000Z"
+  },
+  {
+    "id": "344228cf243b4e78",
+    "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+    "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo",
+    "publishedAt": "2026-12-06T16:45:42.000Z"
+  },
+  {
+    "id": "6abcf69450f54046",
+    "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+    "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o",
+    "publishedAt": "2026-12-06T16:45:33.000Z"
+  },
+  {
+    "id": "0869a682d1fd87a3",
+    "title": "Commission says Manchester City officials misled inquiry into club finances",
+    "summary": "Premier League releases commission's full decision weeks after club found guilty of 114 breaches of financial rules.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/6/commission-says-manchester-city-officials-misled-inquiry-into-club-finances?traffic_source=rss",
+    "publishedAt": "2026-12-06T16:43:23.000Z"
+  },
+  {
+    "id": "2a03c89f6977a310",
+    "title": "Nearly 5 million under tornado watch in US amid severe weather in south",
+    "summary": "Large tornado devastated Siloam Springs, Arkansas, as storms, power outages and strong winds hit southern US.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south",
+    "publishedAt": "2026-12-06T16:42:22.000Z"
+  },
+  {
+    "id": "3e1fa405cd52b98e",
+    "title": "One killed, 28 wounded in Somalia clashes",
+    "summary": "Government-backed forces confront fighters loyal to former state president Abdiaziz Hassan Mohamed Laftagareen.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss",
+    "publishedAt": "2026-12-06T16:31:45.000Z"
+  },
+  {
+    "id": "bcdf9e85dbfe549d",
+    "title": "Targeted ‘neighbourhood recovery teams’ in England would stop billions of pounds being wasted, says report",
+    "summary": "Intensive support tackling the intertwined challenges faced by 258 underserved communities would pay for itself, a commission backed by Labour MPs finds.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/dec/06/targeted-neighbourhood-recovery-teams-in-england-would-stop-billions-of-pounds-being-wasted-says-report",
+    "publishedAt": "2026-12-06T16:30:01.000Z"
+  },
+  {
+    "id": "730b76ab7696c309",
+    "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+    "summary": "Schumer first won election to public office in 1974, and will serve as the Senate's majority leader for his final two years in Congress.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o",
+    "publishedAt": "2026-12-06T16:08:49.000Z"
+  },
+  {
     "id": "98c10a8339ef7632",
     "title": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
     "summary": "There is anxiety that US divisions may reassure Tehran’s hardliners as blockade makes oil exports impossible.",
@@ -70,6 +196,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/sports/2026/12/6/which-teams-have-qualified-for-the-fifa-womens-world-cup-2027?traffic_source=rss",
     "publishedAt": "2026-12-06T14:22:41.000Z"
+  },
+  {
+    "id": "7b685689cd889c0c",
+    "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+    "summary": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o",
+    "publishedAt": "2026-12-06T14:08:35.000Z"
   },
   {
     "id": "a6fa6caef21ed07e",
@@ -403,6 +538,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/politics/2026/dec/06/banning-meghan-from-uk-is-not-reform-policy-says-robert-jenrick",
     "publishedAt": "2026-12-06T10:50:32.000Z"
+  },
+  {
+    "id": "a1a81f708af5d53d",
+    "title": "British runner 'stable' after Colombia crash",
+    "summary": "Humphreys' team say he is \"sedated and intubated\" and being \"well cared for in hospital\".",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o",
+    "publishedAt": "2026-12-06T10:48:06.000Z"
   },
   {
     "id": "a044a946303f637f",
@@ -1204,149 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb",
     "publishedAt": "2026-12-05T19:00:35.000Z"
-  },
-  {
-    "id": "ec9956f538dbadd2",
-    "title": "Bob’s insurance costs have risen by 533% since 2010. He’s not the only Australian worried about their premiums",
-    "summary": "Guardian readers say basic insurance is becoming completely unaffordable as the industry points to major payouts made in the face of extreme weather and the climate crisis.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/06/australia-home-insurance-premiums-rising-extreme-weather-climate-inflation",
-    "publishedAt": "2026-12-05T19:00:33.000Z"
-  },
-  {
-    "id": "09255cb206bdd266",
-    "title": "Indiana reports state’s first measles-related death amid ongoing outbreak",
-    "summary": "State health department says resident died from ‘congenital measles’, passed from mother to infant during pregnancy.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/05/indiana-first-measles-death-outbreak",
-    "publishedAt": "2026-12-05T18:58:52.000Z"
-  },
-  {
-    "id": "eabc2d3830d8dea5",
-    "title": "Hezbollah says it is launching political movement to defend its existence",
-    "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o",
-    "publishedAt": "2026-12-05T18:55:01.000Z"
-  },
-  {
-    "id": "adc65ff641cc7f42",
-    "title": "Ukrainian soldier lost eyes, hands and much of his face. His wife wants world to see",
-    "summary": "A Russian drone struck his vehicle while he was on active duty last fall.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/ukrainian-soldier-lost-eyes-hands-face-wife-world-138685125",
-    "publishedAt": "2026-12-05T18:39:44.000Z"
-  },
-  {
-    "id": "b65bff53ddba518f",
-    "title": "Corgis in their Christmas jumpers enjoy London stroll in honor of late Queen Elizabeth II",
-    "summary": "Around 150 corgis — and their human owners — have enjoyed a nice stroll through some of London’s parks to pay their annual Christmas homage to the late Queen Elizabeth II.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/corgis-christmas-jumpers-enjoy-london-stroll-honor-late-138691230",
-    "publishedAt": "2026-12-05T18:09:23.000Z"
-  },
-  {
-    "id": "2cff6fcc662d0084",
-    "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
-    "summary": "Naim Qassem criticises government after explosives case referred to Judicial Council, says protests will continue.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
-    "publishedAt": "2026-12-05T17:15:37.000Z"
-  },
-  {
-    "id": "bfa5a24d1f13b678",
-    "title": "Polls close in The Gambia as Adama Barrow seeks third term",
-    "summary": "Economic hardship and stalled democratic reforms weigh on voters.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss",
-    "publishedAt": "2026-12-05T17:04:52.000Z"
-  },
-  {
-    "id": "a7d6beb7ac094d23",
-    "title": "Stones thrown at Venezuelan opposition leader Machado’s convoy",
-    "summary": "The incident marks the first reported threat against the country's opposition since Machado's return in October.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy?traffic_source=rss",
-    "publishedAt": "2026-12-05T17:00:39.000Z"
-  },
-  {
-    "id": "4ab3f02ab5461187",
-    "title": "Fears of rural revolt as farmers paid to protect nature in England could see funding cut",
-    "summary": "Exclusive: Under proposed changes to SFI initiative, only farmers with ‘ambitious, joined-up plans’ would get payments.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding",
-    "publishedAt": "2026-12-05T17:00:31.000Z"
-  },
-  {
-    "id": "57474fbb6a45420d",
-    "title": "Trump renames California forest after John Wayne after airport removes actor's name",
-    "summary": "In an executive order, Trump announced that the San Bernardino National Forest will now be named after late actor John Wayne.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo",
-    "publishedAt": "2026-12-05T16:59:38.000Z"
-  },
-  {
-    "id": "48eb01f691acb1b7",
-    "title": "Armed men kill at least 30 in village attacks in central Nigeria",
-    "summary": "Thousands reportedly flee their homes as renewed violence in Plateau State raises security concerns ahead of elections.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
-    "publishedAt": "2026-12-05T16:51:11.000Z"
-  },
-  {
-    "id": "bcdca36a33d25ead",
-    "title": "Girl, 11, dies after incident on small boat trying to cross Channel",
-    "summary": "Police investigation has begun, officials say, into death of child who was Turkish national.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
-    "publishedAt": "2026-12-05T16:49:57.000Z"
-  },
-  {
-    "id": "f29152fd8e408189",
-    "title": "Ohio officials approve Democrat’s state house victory after discovery of uncounted ballots",
-    "summary": "David Fournier was trailing Republican incumbent before 2,567 ballots were discovered and counted.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/05/ohio-democrat-wins-uncounted-ballots",
-    "publishedAt": "2026-12-05T16:42:30.000Z"
-  },
-  {
-    "id": "097a57e087d3920f",
-    "title": "Luigi Mangione asks US judge for no more than 25-year sentence for healthcare CEO killing",
-    "summary": "Prosecutors are asking for life sentence for man who confessed to killing healthcare CEO Brian Thompson.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/05/luigi-mangione-unitedhealthcare-ceo-killing-sentence",
-    "publishedAt": "2026-12-05T16:39:24.000Z"
-  },
-  {
-    "id": "4d17df94b6fe0396",
-    "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
-    "summary": "António Guterres points to Tehran’s status under NPT treaty as he calls for his successor to defend UN charter.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
-    "publishedAt": "2026-12-05T16:23:16.000Z"
-  },
-  {
-    "id": "8862de47fa239a9d",
-    "title": "Texas Democrat elected to state house declared ineligible to serve over financial felonies",
-    "summary": "Secretary of state issued decision day after a ruling affirmed he could determine Ericka Lomick’s eligibility.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/05/texas-democrat-declared-ineligible-state-house",
-    "publishedAt": "2026-12-05T16:22:27.000Z"
   }
 ]
