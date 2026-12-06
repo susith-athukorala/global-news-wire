@@ -1,5 +1,50 @@
 [
   {
+    "id": "bf683a8fa4883748",
+    "title": "These scientists don’t want to see a US without salmon. ‘River hotels’ may be the key",
+    "summary": "After humans upended the flow of the Sacramento River, a new generation of ecologists are managing the fish’s return.",
+    "category": "Science",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/06/sacramento-river-salmon",
+    "publishedAt": "2026-12-06T15:00:57.000Z"
+  },
+  {
+    "id": "bb6928ba60b8b96e",
+    "title": "Israeli strike kills Hamas military chief in Gaza",
+    "summary": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+    "publishedAt": "2026-12-06T14:55:35.000Z"
+  },
+  {
+    "id": "bccaafd12fc7ef0f",
+    "title": "La Monte Young, US minimalist composer and conceptual artist, dies aged 91",
+    "summary": "Young was known for longform works such as the ever-evolving The Well-Tuned Piano and his permanent installation Dream House.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/music/2026/dec/06/la-monte-young-us-minimalist-composer-conceptual-artist-dies",
+    "publishedAt": "2026-12-06T14:46:02.000Z"
+  },
+  {
+    "id": "346ad1bacab2cb3c",
+    "title": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
+    "summary": "Move prompted by popularity of global retail trading apps and 24-hour dealing in assets such as crypto and FX.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
+    "publishedAt": "2026-12-06T14:39:33.000Z"
+  },
+  {
+    "id": "07326f914e390ec3",
+    "title": "Which teams have qualified for the FIFA Women’s World Cup 2027?",
+    "summary": "Full list of the 29 qualified teams, shock eliminations and final phase of playoffs for the 2027 World Cup in Brazil.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/6/which-teams-have-qualified-for-the-fifa-womens-world-cup-2027?traffic_source=rss",
+    "publishedAt": "2026-12-06T14:22:41.000Z"
+  },
+  {
     "id": "a6fa6caef21ed07e",
     "title": "Australia lags behind Asian trading partners in electrification, report finds",
     "summary": "WWF-Australia says structural shift across Asia towards electricity and domestic sources of energy leaves Australian economy exposed.",
@@ -1303,50 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/british-spy-chief-warns-ai-peril-cyber-disruption-138686880",
     "publishedAt": "2026-12-05T16:10:20.000Z"
-  },
-  {
-    "id": "b94ba66c52003037",
-    "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
-    "summary": "‘Vile, brutal and completely cynical’ attack injures five, including two children, as they pose for photo.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
-    "publishedAt": "2026-12-05T15:56:01.000Z"
-  },
-  {
-    "id": "8e1e4fe436d72500",
-    "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
-    "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o",
-    "publishedAt": "2026-12-05T15:55:50.000Z"
-  },
-  {
-    "id": "c24dd9d0be332682",
-    "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
-    "summary": "Campaign group Pull the Plug calls for ‘people-led’ legislation as others seek moratorium on new datacentres.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
-    "publishedAt": "2026-12-05T15:20:27.000Z"
-  },
-  {
-    "id": "b6f1dab68a67ea71",
-    "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
-    "summary": "Foreign minister says Tehran has the right to defend itself by carrying out strikes on US targets in the region.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
-    "publishedAt": "2026-12-05T15:20:01.000Z"
-  },
-  {
-    "id": "52aa656ac771c68e",
-    "title": "Chelsea beat Liverpool 3-0 as Caicedo shines, but Barcola sent off for Reds",
-    "summary": "Moises Caicedo, Emmanuel Emegha and Estevao Willian net for Blues in Premier League, but Reds' Bradley Barcola sent off.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/5/chelsea-beat-liverpool-3-0-as-caicedo-shines-but-barcola-sent-off-for-reds?traffic_source=rss",
-    "publishedAt": "2026-12-05T15:19:25.000Z"
   }
 ]
