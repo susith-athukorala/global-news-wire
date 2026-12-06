@@ -1,5 +1,23 @@
 [
   {
+    "id": "5c70056e5ce7b54d",
+    "title": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
+    "summary": "Talks over military service exemptions continue as Eisenkot faces a deadline to form a new government.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss",
+    "publishedAt": "2026-12-06T02:28:16.000Z"
+  },
+  {
+    "id": "eeed6ce1aa384e4e",
+    "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
+    "summary": "Renewed clashes force families from their homes with many fleeing to neighbouring Burundi.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
+    "publishedAt": "2026-12-06T02:02:16.000Z"
+  },
+  {
     "id": "a5a33e8f7589cc06",
     "title": "Albanese vows to contest 2028 federal election amid Labor disquiet over Victorian wipeout",
     "summary": "Prime minister says ‘best to ignore’ leadership commentary, while Jim Chalmers flags 100 ‘different savings’ in Friday’s mid-year economic update.",
@@ -1215,6 +1233,15 @@
     "publishedAt": "2026-12-05T03:57:42.000Z"
   },
   {
+    "id": "a2d22762ed23b630",
+    "title": "China tunnel fire kills 26 people after dozens trapped",
+    "summary": "A fire in a tunnel in southeastern China has killed 26 people, most of them on a bus trapped behind a burning truck, Chinese state media report.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-05/china-jikeng-tunnel-fire-fujian-dozens-trapped/107465778",
+    "publishedAt": "2026-12-05T03:56:37.000Z"
+  },
+  {
     "id": "63a5f53530d620dc",
     "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
     "summary": "U.S. House lawmakers released a 253-page transcript from Jensen Huang's nearly 12 hours of closed-door testimony earlier this week before his blistering Senate hearing.",
@@ -1321,32 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
     "publishedAt": "2026-12-05T02:34:15.000Z"
-  },
-  {
-    "id": "0fc5ce94676e5f3c",
-    "title": "Children’s smartwatches with calorie counters spark eating disorder fears",
-    "summary": "Health experts say children should never be tracking calories and smart devices can lead to obsessive behaviour.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
-    "publishedAt": "2026-12-05T02:32:25.000Z"
-  },
-  {
-    "id": "e59c4b251468b334",
-    "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-    "summary": "Investigation under way to determine whether the aircraft went down due to enemy fire or a technical malfunction.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-    "publishedAt": "2026-12-05T02:14:48.000Z"
-  },
-  {
-    "id": "02c6c4826afc7265",
-    "title": "The biggest revelations of Jensen Huang's week in Washington",
-    "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo",
-    "publishedAt": "2026-12-05T02:08:26.000Z"
   }
 ]
