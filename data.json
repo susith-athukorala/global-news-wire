@@ -1,5 +1,23 @@
 [
   {
+    "id": "96051f4f794491f2",
+    "title": "Flash floods injure at least five, displace dozens in Portugal’s Azores",
+    "summary": "Floodwaters sweep away cars and inundate homes on Sao Miguel, the archipelago's largest island.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores?traffic_source=rss",
+    "publishedAt": "2026-12-06T03:40:01.000Z"
+  },
+  {
+    "id": "cc69d0d5710330f1",
+    "title": "Tiger’s zoo escape in India prompts search using drones, commandos … and goats",
+    "summary": "Blood and live goats placed as bait to lure big cat named T37, which had been captured and kept in a zoo in Tamil Nadu after reports it had killed two people.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/06/india-tiger-zoo-escape-search-drones-commandos-goats-tamil-nadu-arignar-anna",
+    "publishedAt": "2026-12-06T03:26:31.000Z"
+  },
+  {
     "id": "5c70056e5ce7b54d",
     "title": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
     "summary": "Talks over military service exemptions continue as Eisenkot faces a deadline to form a new government.",
@@ -1330,23 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/fire-breaks-chinese-traffic-tunnel-killing-22-138682700",
     "publishedAt": "2026-12-05T02:41:00.000Z"
-  },
-  {
-    "id": "77f288bda22ad7ec",
-    "title": "Trump strongly defends war with Iran even after midterms drubbing",
-    "summary": "President doubles down on decision to go to war despite voter anger that cost Republicans and spurred blue wave.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/04/trump-defends-iran-war",
-    "publishedAt": "2026-12-05T02:37:29.000Z"
-  },
-  {
-    "id": "796e04829e50daf4",
-    "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-    "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
-    "publishedAt": "2026-12-05T02:34:15.000Z"
   }
 ]
