@@ -1,5 +1,41 @@
 [
   {
+    "id": "e8cf046a9d1aa9e4",
+    "title": "People going without heating due to 'diabolical' price of oil",
+    "summary": "The latest data from the consumer council suggests 500 litres of home heating oil this week costs £485.36.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo",
+    "publishedAt": "2026-12-06T00:04:01.000Z"
+  },
+  {
+    "id": "409a8672e0b0e57e",
+    "title": "Search under way for surfer after suspected shark attack on NSW south coast",
+    "summary": "State’s ambulance service responded to call about possible shark attack at Handkerchief beach, south of Narooma, on Sunday morning.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
+    "publishedAt": "2026-12-05T23:41:30.000Z"
+  },
+  {
+    "id": "1c007f48b52eb3d7",
+    "title": "British businessman released after 18 years’ imprisonment in Dubai",
+    "summary": "Ryan Cornelius, 72, freed after pressure from UK government and UN group over his ‘arbitrary’ detention.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib",
+    "publishedAt": "2026-12-05T23:34:30.000Z"
+  },
+  {
+    "id": "4699b269495871e1",
+    "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+    "summary": "IRGC's naval forces say the vessels were transporting crude oil illicitly and using ‘unauthorised routes'.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+    "publishedAt": "2026-12-05T23:34:18.000Z"
+  },
+  {
     "id": "59cd9f5046333326",
     "title": "Young Nigerians going off campus and getting online as social media industry booms",
     "summary": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
@@ -1260,6 +1296,15 @@
     "publishedAt": "2026-12-05T01:42:21.000Z"
   },
   {
+    "id": "de638784b68a0297",
+    "title": "Trump signs order to rename national forest for John Wayne after airport dispute",
+    "summary": "President calls actor ‘amazing man’ days after airport in southern California voted to drop name over racist remarks.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/04/trump-john-wayne-airport-orange-county",
+    "publishedAt": "2026-12-05T01:37:51.000Z"
+  },
+  {
     "id": "e4d49192f8a28f10",
     "title": "Jensen Huang said ‘I don’t recall’ 138 times during closed-door testimony, transcript shows",
     "summary": "Lawmakers release transcript of their questioning CEO on Nvidia’s business dealings and his affair with a woman suspected of being a Chinese spy.",
@@ -1303,50 +1348,5 @@
     "source": "ABC Australia",
     "link": "https://www.abc.net.au/news/2026-12-05/us-investigating-f16-crash-strait-of-hormuz-pilot-rescued/107465512",
     "publishedAt": "2026-12-05T01:10:05.000Z"
-  },
-  {
-    "id": "0273fb5776232b9c",
-    "title": "Tech Now",
-    "summary": "The high-altitude balloons being deployed to power more accurate weather forecasts.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/iplayer/episode/m0035ckw",
-    "publishedAt": "2026-12-05T01:00:00.000Z"
-  },
-  {
-    "id": "85c67923d89e6177",
-    "title": "US F-16 fighter jet crashes near strait of Hormuz, US official says",
-    "summary": "Cause of crash unknown, after pilot rescued by US drone boat after flying near the waterway.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
-    "publishedAt": "2026-12-05T00:11:40.000Z"
-  },
-  {
-    "id": "b4c8c4fb1cb0f520",
-    "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
-    "summary": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/crgqxlq810glo",
-    "publishedAt": "2026-12-05T00:11:33.000Z"
-  },
-  {
-    "id": "6bc2a766dee74041",
-    "title": "Reform mayor Luke Campbell quits party citing ‘relentless press intrusion’",
-    "summary": "Hull and East Yorkshire mayor says working as an independent is best way to serve region amid ‘constant’ efforts to undermine party.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/05/reform-mayor-luke-campbell-quits-party-citing-relentless-press-intrusion",
-    "publishedAt": "2026-12-05T00:11:21.000Z"
-  },
-  {
-    "id": "8909ced631365b56",
-    "title": "Trump champions tech CEOs a day after Jensen Huang’s crushing Senate grilling",
-    "summary": "US president makes remarks on ‘greatest legends’ at groundbreaking ceremony for Arizona semiconductor plant.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/04/trump-jensen-huang-tech-ceos",
-    "publishedAt": "2026-12-04T23:51:28.000Z"
   }
 ]
