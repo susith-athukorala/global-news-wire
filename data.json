@@ -1,5 +1,32 @@
 [
   {
+    "id": "677fbce762013def",
+    "title": "Gambian president wins third term in tight election",
+    "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo",
+    "publishedAt": "2026-12-06T18:53:33.000Z"
+  },
+  {
+    "id": "83625adc4c2e0f76",
+    "title": "Gabriel salvages point at Tottenham as Arsenal stumble again in title race",
+    "summary": "Mohammed Kudus's stunning volley gave Spurs the lead but Gabriel made it 1-1 with a 74th-minute header.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/6/gabriel-salvages-point-at-tottenham-as-arsenal-stumble-again-in-title-race?traffic_source=rss",
+    "publishedAt": "2026-12-06T18:38:57.000Z"
+  },
+  {
+    "id": "c638e6fc91131e23",
+    "title": "5 children killed as heavy rains in Ecuador unleash landslide and floods",
+    "summary": "Authorities say a landslide in northwest Ecuador has killed at least five children from the same family as heavy rains pelt the area.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/5-children-killed-heavy-rains-ecuador-unleash-landslide-138706425",
+    "publishedAt": "2026-12-06T18:10:52.000Z"
+  },
+  {
     "id": "1a2e61ec1207c8d8",
     "title": "Iran grants women motorcycle licences, requires hijab",
     "summary": "Female officers and instructors to train and test women for new licenses.",
@@ -79,6 +106,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/russian-airstrikes-ukraines-zaporizhzhia-wound-24-people-138703830",
     "publishedAt": "2026-12-06T17:10:13.000Z"
+  },
+  {
+    "id": "364716de4d420465",
+    "title": "Le Pen meets Meloni in Rome as Europe's conservatives and far-right weigh their next moves",
+    "summary": "Italian Prime Minister Giorgia Meloni and French presidential candidate Marine Le Pen have met in Rome as Europe’s emboldened conservative and far-right parties look to build their influence and explore possible alliances.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/le-pen-meets-meloni-rome-europes-conservatives-weigh-138703927",
+    "publishedAt": "2026-12-06T17:09:55.000Z"
   },
   {
     "id": "703c1c52123ccffd",
@@ -1312,41 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence?traffic_source=rss",
     "publishedAt": "2026-12-05T19:35:28.000Z"
-  },
-  {
-    "id": "550408bc1f147af8",
-    "title": "Hegseth’s brutal firing-squad spectacle echoes cold worldview of Nidal Hasan",
-    "summary": "In pursuing his own religious vendetta for a death by firing squad, the self-styled secretary of war has affirmed terror and made all Americans less safe.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/05/fort-hood-firing-squad-execution-hegseth",
-    "publishedAt": "2026-12-05T19:32:56.000Z"
-  },
-  {
-    "id": "9cbb7f1b9a268318",
-    "title": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
-    "summary": "Hasan’s execution was the US military’s first by firing squad since 1945.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
-    "publishedAt": "2026-12-05T19:24:53.000Z"
-  },
-  {
-    "id": "0f092b50211ccd68",
-    "title": "Over 600,000 Russian troops killed in Ukraine since invasion, UK spy agency says",
-    "summary": "MI6 chief says Russia has suffered more than 1.6 million casualties.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/russia-pummels-kyiv-ballistic-missiles-killing-2-wounding-138686127",
-    "publishedAt": "2026-12-05T19:20:20.000Z"
-  },
-  {
-    "id": "ed84570214287f93",
-    "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
-    "summary": "The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secure.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
-    "publishedAt": "2026-12-05T19:15:21.000Z"
   }
 ]
