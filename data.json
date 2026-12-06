@@ -1,5 +1,50 @@
 [
   {
+    "id": "4eb055c15f40c242",
+    "title": "I found out I had incurable bowel cancer at 21 - you're never 'too young'",
+    "summary": "Sophie is one of a rising number of younger people being diagnosed with bowel cancer.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqgklr4zzvklo",
+    "publishedAt": "2026-12-06T21:45:07.000Z"
+  },
+  {
+    "id": "a8340d88faf98259",
+    "title": "The Gambia’s incumbent Barrow re-elected for third presidential term",
+    "summary": "Results show Barrow won 39 percent of the vote, defeating main opposition candidate Ousainou Darboe.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss",
+    "publishedAt": "2026-12-06T21:19:03.000Z"
+  },
+  {
+    "id": "0eeb738710053329",
+    "title": "Five children killed as landslide buries family home in Ecuador",
+    "summary": "Heavy rains linked to El Nino also caused flooding on Ecuador’s coast, where at least three people died.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss",
+    "publishedAt": "2026-12-06T21:17:08.000Z"
+  },
+  {
+    "id": "c46cd5135aacca28",
+    "title": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
+    "summary": "The Dosimetry Law could reduce add-on sentences for crimes against Brazil's democracy, despite Lula's opposition.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence?traffic_source=rss",
+    "publishedAt": "2026-12-06T21:07:38.000Z"
+  },
+  {
+    "id": "0f79ea91cd47d273",
+    "title": "NSW resident isolating as possible first Ebola case in Australia",
+    "summary": "Traveller did not have symptoms on flight home from DR Congo and would not have been infectious at time, authorities say.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia",
+    "publishedAt": "2026-12-06T20:59:33.000Z"
+  },
+  {
     "id": "0d6cb3eadc1b9542",
     "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
     "summary": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.",
@@ -1303,50 +1348,5 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/05/nx-s1-6062185/understanding-the-stakes-of-jensen-huangs-heated-appearance-before-congress",
     "publishedAt": "2026-12-05T22:41:20.000Z"
-  },
-  {
-    "id": "b10016a54f86f059",
-    "title": "Huang hearings, ai, and china",
-    "summary": "",
-    "category": "Technology",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/05/nx-s1-6062185/huang-hearings-ai-and-china",
-    "publishedAt": "2026-12-05T22:41:20.000Z"
-  },
-  {
-    "id": "4444744ee4863ead",
-    "title": "Meet the goats soft-launching Scottish-grown cashmere",
-    "summary": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o",
-    "publishedAt": "2026-12-05T22:37:56.000Z"
-  },
-  {
-    "id": "e446e6227364c1e4",
-    "title": "‘His life was not cheap’: New York City march honors chef slain in subway attack",
-    "summary": "Lawmakers and relatives cross Brooklyn Bridge to demand justice for Liang Jie Cai, who died after subway attack.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-chef-subway-attack-march",
-    "publishedAt": "2026-12-05T22:36:01.000Z"
-  },
-  {
-    "id": "d1b4e7cd22d9b8fa",
-    "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
-    "summary": "At least 82 US aircraft have been lost or damaged since the US-Israel war on Iran began in February, mostly drones.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
-    "publishedAt": "2026-12-05T22:16:18.000Z"
-  },
-  {
-    "id": "9946518682b9c0f4",
-    "title": "US military executes Fort Hood attacker by firing squad",
-    "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo",
-    "publishedAt": "2026-12-05T21:48:29.000Z"
   }
 ]
