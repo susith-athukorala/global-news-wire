@@ -1,5 +1,68 @@
 [
   {
+    "id": "9485ba441e565603",
+    "title": "A surfer was killed in a suspected shark attack in southeastern Australia",
+    "summary": "A surfer has been killed in a suspected shark attack on a beach in southeastern Australia.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/surfer-killed-suspected-shark-attack-southeastern-australia-138700116",
+    "publishedAt": "2026-12-06T10:05:00.000Z"
+  },
+  {
+    "id": "ec220d13a2d3a911",
+    "title": "Unions urge MPs to back plan of up to £40bn for parliament – or put lives at risk",
+    "summary": "Members will get free vote on proposal to modernise Palace of Westminster, with final decision expected by 2030.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/06/unions-palace-of-westminster-modernise",
+    "publishedAt": "2026-12-06T10:00:53.000Z"
+  },
+  {
+    "id": "75a016122ea5a123",
+    "title": "JTX Sprint-9 Pro review: a powerful, easy-to-use treadmill – with punishing programmes",
+    "summary": "What this running machine lacks in entertainment and touchscreens, it makes up for in power.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/thefilter/2026/dec/06/jtx-sprint-9-pro-treadmill-review",
+    "publishedAt": "2026-12-06T10:00:52.000Z"
+  },
+  {
+    "id": "1d3e0ce2a7e2314e",
+    "title": "Israel Adesanya loses to Roman Kopylov on return to UFC Fight Night",
+    "summary": "Russia's Kopylov defeated Nigerian-New Zealander Adesanya 48-47, 49-46, 48-47 during the main event in Riyadh.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/6/israel-adesanya-loses-to-roman-kopylov-on-return-to-ufc-fight-night?traffic_source=rss",
+    "publishedAt": "2026-12-06T09:54:37.000Z"
+  },
+  {
+    "id": "53a7fc02b73d1e0e",
+    "title": "Canada women crowned CONCACAF champions with 3-1 win over Jamaica",
+    "summary": "Hosts USA deafeated Mexico 3-1 in their third-place match.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/6/canada-women-crowned-concacaf-champions-with-3-1-win-over-jamaica?traffic_source=rss",
+    "publishedAt": "2026-12-06T09:23:33.000Z"
+  },
+  {
+    "id": "ad0bea5dd336199d",
+    "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+    "summary": "Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a long distance bus.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+    "publishedAt": "2026-12-06T09:20:25.000Z"
+  },
+  {
+    "id": "f40dbea9cdbc9c10",
+    "title": "OpenAI, Anthropic say speeding up efforts to upgrade encryption systems",
+    "summary": "The announcement comes after the companies said they had discovered weaknesses in existing systems.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems?traffic_source=rss",
+    "publishedAt": "2026-12-06T09:16:37.000Z"
+  },
+  {
     "id": "b9b86d12ead73cb9",
     "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
     "summary": "Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
@@ -351,6 +414,15 @@
     "publishedAt": "2026-12-06T01:04:55.000Z"
   },
   {
+    "id": "05a453154abc15de",
+    "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+    "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po",
+    "publishedAt": "2026-12-06T01:04:36.000Z"
+  },
+  {
     "id": "0abb4c7d2d6ba6a8",
     "title": "Do you need a back-up bank account? Why millions of people already have one",
     "summary": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
@@ -421,6 +493,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
     "publishedAt": "2026-12-05T23:34:18.000Z"
+  },
+  {
+    "id": "521f9ba9cdf53463",
+    "title": "The Pakistani dramas winning fans in India – despite the divide",
+    "summary": "Indian viewers are embracing Pakistani dramas, drawn by relatable stories despite growing political tensions.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o",
+    "publishedAt": "2026-12-05T23:02:49.000Z"
   },
   {
     "id": "59cd9f5046333326",
@@ -673,6 +754,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o",
     "publishedAt": "2026-12-05T18:55:01.000Z"
+  },
+  {
+    "id": "adc65ff641cc7f42",
+    "title": "Ukrainian soldier lost eyes, hands and much of his face. His wife wants world to see",
+    "summary": "A Russian drone struck his vehicle while he was on active duty last fall.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/ukrainian-soldier-lost-eyes-hands-face-wife-world-138685125",
+    "publishedAt": "2026-12-05T18:39:44.000Z"
   },
   {
     "id": "b65bff53ddba518f",
@@ -1125,6 +1215,15 @@
     "publishedAt": "2026-12-05T10:52:29.000Z"
   },
   {
+    "id": "e7d2e15d4c1678e7",
+    "title": "Pakistani official says 5 killed in mine camp attack, hostages held",
+    "summary": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/gunmen-attack-copper-gold-mine-pakistan-foreign-hostages-138685455",
+    "publishedAt": "2026-12-05T10:49:14.000Z"
+  },
+  {
     "id": "2fec208c69302804",
     "title": "South Africa’s Pretorius becomes youngest to sweep Test, T20, and ODI 100s",
     "summary": "Lhuan-dre Pretorious of South Africa breaks record at 20 years of age to claim centuries in all cricket formats.",
@@ -1249,104 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/russia-pummels-kyiv-ballistic-missiles-killing-2-wounding-138686127",
     "publishedAt": "2026-12-05T09:01:01.000Z"
-  },
-  {
-    "id": "6957d78e91182745",
-    "title": "In Yemen’s besieged Taiz, war forces children to learn from home",
-    "summary": "More than half a million students face disruption to their education as war forces schools in Taiz to close.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss",
-    "publishedAt": "2026-12-05T08:57:59.000Z"
-  },
-  {
-    "id": "28892201eed73eb4",
-    "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-    "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po",
-    "publishedAt": "2026-12-05T08:54:40.000Z"
-  },
-  {
-    "id": "49c03c2d0e4e7600",
-    "title": "Olise fires Bayern back to Bundesliga summit with 1-0 win against Paderborn",
-    "summary": "Bayern Munich shrug off absence of Harry Kane at top of long injury list as Michael Olise nets in 1-0 home win.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/5/olise-fires-bayern-back-to-bundesliga-summit-with-1-0-win-against-paderborn?traffic_source=rss",
-    "publishedAt": "2026-12-05T08:31:15.000Z"
-  },
-  {
-    "id": "8059ee89369f31f1",
-    "title": "Ten-man PSG beat Toulouse to win 10th straight Ligue 1 game",
-    "summary": "Paris Saint-Germain shrug off Senny Mayulu red card to win 2-0 at Toulouse, extending their Ligue 1 lead to nine points.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/5/ten-man-psg-beat-toulouse-to-win-10th-straight-ligue-1-game?traffic_source=rss",
-    "publishedAt": "2026-12-05T08:17:15.000Z"
-  },
-  {
-    "id": "ee055e2dd834a970",
-    "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-    "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
-    "publishedAt": "2026-12-05T08:10:36.000Z"
-  },
-  {
-    "id": "3b29fa0c67abc368",
-    "title": "The Gambia votes for new president with incumbent Barrow leading in polls",
-    "summary": "President Barrow says he plans to revive push to introduce term limits should he win a third mandate.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls?traffic_source=rss",
-    "publishedAt": "2026-12-05T08:01:58.000Z"
-  },
-  {
-    "id": "5c8fc86885f8f871",
-    "title": "Tensions rise as council ruling looms on RFU’s Twickenham concert plan",
-    "summary": "The Rolling Stones, U2 and Rihanna have rocked venue but local residents are digging their heels in as decision nears on plan to lure back the bands.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/sport/2026/dec/05/rugby-union-twickenham-concerts-council-rfu-planning-application",
-    "publishedAt": "2026-12-05T08:00:21.000Z"
-  },
-  {
-    "id": "008ee9dfbdd57dbc",
-    "title": "Tory selections in chaos, activists say, with only 18 of 635 candidates in place",
-    "summary": "Exclusive: Kemi Badenoch looking into plan for CCHQ to impose shortlists after failed effort to bring in outside talent.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/05/tory-selections-chaos-conservative-parliamentary-candidates",
-    "publishedAt": "2026-12-05T08:00:21.000Z"
-  },
-  {
-    "id": "b1df5875a01bbfa5",
-    "title": "I planned to travel and run a marathon - then bowel disease left me fighting for my life",
-    "summary": "Megan Turnpenney was left needing the toilet up to 30 times a day as she battled the condition.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6205g33g5w7o",
-    "publishedAt": "2026-12-05T07:19:53.000Z"
-  },
-  {
-    "id": "ee9c19a6389043a4",
-    "title": "Thousands of toys on offer from £1 at charity sale",
-    "summary": "Jacob's Well Appeal says it wants to help families who are struggling financially over Christmas.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo",
-    "publishedAt": "2026-12-05T07:16:33.000Z"
-  },
-  {
-    "id": "90674327e38cb8ca",
-    "title": "Volunteers plant hundreds of wildflowers for bees",
-    "summary": "The aim is to create a wildflower meadow for pollinators like bees, alongside trees and hedges.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmzx93y7xkkyo",
-    "publishedAt": "2026-12-05T07:13:55.000Z"
   }
 ]
