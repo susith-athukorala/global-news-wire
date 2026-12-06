@@ -1,5 +1,32 @@
 [
   {
+    "id": "27f6a59fc8d23426",
+    "title": "Mortality gap between Black and white Americans has narrowed, research shows",
+    "summary": "NPR's Ayesha Rascoe speaks with Dr. Steven Woolf, who teaches health at Virginia Commonwealth University, about new research showing the mortality gap between Black and white Americans has narrowed.",
+    "category": "Health",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/06/nx-s1-6062450/mortality-gap-between-black-and-white-americans-has-narrowed-research-shows",
+    "publishedAt": "2026-12-06T13:35:47.000Z"
+  },
+  {
+    "id": "4b53d523bf2c737c",
+    "title": "‘Existential’ protests continue in Beirut over Hezbollah explosives case",
+    "summary": "Analysts say Hezbollah views the protests as existential but the security situation is not out of control.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case?traffic_source=rss",
+    "publishedAt": "2026-12-06T13:08:52.000Z"
+  },
+  {
+    "id": "881dc4629347ac59",
+    "title": "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’",
+    "summary": "Nafez Sabih's assassination exposes how Israel uses Gaza 'truce' to hunt Hamas leaders and sway domestic politics.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss",
+    "publishedAt": "2026-12-06T13:05:38.000Z"
+  },
+  {
     "id": "e17cdfd0ca867dd3",
     "title": "Australia remembers Bondi shooting victims, almost one year on",
     "summary": "Nearly a year after attackers killed 15 people, Australia's spy agency warns of risk of 'copycat' attacks.",
@@ -1125,6 +1152,15 @@
     "publishedAt": "2026-12-05T16:39:24.000Z"
   },
   {
+    "id": "4d17df94b6fe0396",
+    "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+    "summary": "António Guterres points to Tehran’s status under NPT treaty as he calls for his successor to defend UN charter.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+    "publishedAt": "2026-12-05T16:23:16.000Z"
+  },
+  {
     "id": "8862de47fa239a9d",
     "title": "Texas Democrat elected to state house declared ineligible to serve over financial felonies",
     "summary": "Secretary of state issued decision day after a ruling affirmed he could determine Ericka Lomick’s eligibility.",
@@ -1251,6 +1287,15 @@
     "publishedAt": "2026-12-05T14:00:27.000Z"
   },
   {
+    "id": "3e786faff5df5256",
+    "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+    "summary": "Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agency.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+    "publishedAt": "2026-12-05T13:49:14.000Z"
+  },
+  {
     "id": "bf32c323d244a02d",
     "title": "Why has Trump granted a posthumous pardon to Billie Holiday?",
     "summary": "Trump has issued a batch of more than 60 pardons, including posthumous ones for Billie Holiday and boxer Joe Louis.",
@@ -1303,50 +1348,5 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/05/nx-s1-6064065/bloomberg-news-david-pan-on-bitcoins-crash-and-ai-threats-to-crypto-security",
     "publishedAt": "2026-12-05T12:40:03.000Z"
-  },
-  {
-    "id": "6e2031cbf68365c9",
-    "title": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
-    "summary": "The Saudi-led coalition said it intercepted and destroyed several drones launched by the Houthis towards the kingdom.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
-    "publishedAt": "2026-12-05T12:31:31.000Z"
-  },
-  {
-    "id": "8e25c49521b636f0",
-    "title": "Saudi Arabia accuses Houthis of port attack, and other Mideast news",
-    "summary": "Saudi Arabia and Houthi rebels have traded strikes, escalating tensions in the region.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/saudi-arabia-accuses-houthis-port-attack-mideast-news-138686983",
-    "publishedAt": "2026-12-05T12:25:57.000Z"
-  },
-  {
-    "id": "788649a7557a4621",
-    "title": "Community cafe tackles food poverty and isolation",
-    "summary": "New community kitchen will help those struggling with the cost of living and loneliness.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo",
-    "publishedAt": "2026-12-05T12:20:06.000Z"
-  },
-  {
-    "id": "282d20158e30da72",
-    "title": "British spy chief warns of AI peril and cyber disruption ahead",
-    "summary": "Britain's spy chief warns that the dangers of artificial intelligence are real and could lead to widespread cyber disruption.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/british-spy-chief-warns-ai-peril-cyber-disruption-138686880",
-    "publishedAt": "2026-12-05T12:07:47.000Z"
-  },
-  {
-    "id": "1b32be3b009791b9",
-    "title": "Trust me, I’m a doctor … or am I? The AI medical influencers hawking you supplements you don’t need",
-    "summary": "That attractive and relatable nurse telling you about a must-have vitamin pill? She’s AI and I made her 20 minutes ago.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/05/ai-artificial-intelligence-doctors-medical-influencers-hawking-supplements-dont-need",
-    "publishedAt": "2026-12-05T12:00:27.000Z"
   }
 ]
