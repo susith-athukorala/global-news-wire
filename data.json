@@ -1,5 +1,50 @@
 [
   {
+    "id": "b50fcb2702aab4ba",
+    "title": "‘Black people are on the outskirts’: map project reveals racial segregation in Brazil",
+    "summary": "Online platform lays out in detail how white people tend to have better access to jobs and infrastructure.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil",
+    "publishedAt": "2026-12-07T11:00:24.000Z"
+  },
+  {
+    "id": "42555c950c377104",
+    "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+    "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero",
+    "publishedAt": "2026-12-07T10:47:52.000Z"
+  },
+  {
+    "id": "1369886550ccbe1a",
+    "title": "Crisis-hit grid operator Neso issues new power supply alert across Great Britain",
+    "summary": "Fifth alert in two weeks calls on generators to provide more backup electricity amid renewed focus on operator’s work after CEO’s abrupt exit.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/07/grid-operator-neso-issues-new-power-supply-alert-great-britain",
+    "publishedAt": "2026-12-07T10:33:27.000Z"
+  },
+  {
+    "id": "fbfd5485cf32345e",
+    "title": "Thailand PM Anutin Charnvirakul faces no-confidence debate in parliament",
+    "summary": "Thai parliament begins no-confidence debate against the government of Prime Minister Anutin Charnvirakul.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/7/thailand-pm-anutin-charnvirakul-faces-no-confidence-debate-in-parliament?traffic_source=rss",
+    "publishedAt": "2026-12-07T10:29:01.000Z"
+  },
+  {
+    "id": "11eec98bea390cfb",
+    "title": "Who are the figures behind Gadi Eisenkot’s potential new Israeli gov’t?",
+    "summary": "Rival generals, centrists and Arab and Haredi leaders could make up Gadi Eisenkot’s fragile Israeli coalition.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/7/who-are-the-figures-behind-gadi-eisenkots-potential-new-israeli-coalition?traffic_source=rss",
+    "publishedAt": "2026-12-07T10:19:08.000Z"
+  },
+  {
     "id": "8cb92b170360138f",
     "title": "Colombia races to counter a surge in drone bomb attacks by armed groups",
     "summary": "Colombia is racing to counter a surge in drone attacks as armed groups adopt new technologies faster than the military can build defenses.",
@@ -1303,50 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/sports/2026/12/6/commission-says-manchester-city-officials-misled-inquiry-into-club-finances?traffic_source=rss",
     "publishedAt": "2026-12-06T16:43:23.000Z"
-  },
-  {
-    "id": "2a03c89f6977a310",
-    "title": "Nearly 5 million under tornado watch in US amid severe weather in south",
-    "summary": "Large tornado devastated Siloam Springs, Arkansas, as storms, power outages and strong winds hit southern US.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south",
-    "publishedAt": "2026-12-06T16:42:22.000Z"
-  },
-  {
-    "id": "3e1fa405cd52b98e",
-    "title": "One killed, 28 wounded in Somalia clashes",
-    "summary": "Government-backed forces confront fighters loyal to former state president Abdiaziz Hassan Mohamed Laftagareen.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss",
-    "publishedAt": "2026-12-06T16:31:45.000Z"
-  },
-  {
-    "id": "bcdf9e85dbfe549d",
-    "title": "Targeted ‘neighbourhood recovery teams’ in England would stop billions of pounds being wasted, says report",
-    "summary": "Intensive support tackling the intertwined challenges faced by 258 underserved communities would pay for itself, a commission backed by Labour MPs finds.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/society/2026/dec/06/targeted-neighbourhood-recovery-teams-in-england-would-stop-billions-of-pounds-being-wasted-says-report",
-    "publishedAt": "2026-12-06T16:30:01.000Z"
-  },
-  {
-    "id": "730b76ab7696c309",
-    "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-    "summary": "Schumer first won election to public office in 1974, and will serve as the Senate's majority leader for his final two years in Congress.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o",
-    "publishedAt": "2026-12-06T16:08:49.000Z"
-  },
-  {
-    "id": "98c10a8339ef7632",
-    "title": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
-    "summary": "There is anxiety that US divisions may reassure Tehran’s hardliners as blockade makes oil exports impossible.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure",
-    "publishedAt": "2026-12-06T15:40:50.000Z"
   }
 ]
