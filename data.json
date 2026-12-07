@@ -1,5 +1,68 @@
 [
   {
+    "id": "473bb51f4b3adb75",
+    "title": "‘Hugely troubling’ decline in England’s health sadly comes as no surprise",
+    "summary": "Years of evidence offer ample incentive to use Marmot review’s recommendations to inform national policy.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/07/decline-england-health-marmot-report-analysis",
+    "publishedAt": "2026-12-07T05:00:17.000Z"
+  },
+  {
+    "id": "146f19cd24307fcf",
+    "title": "Growing health inequalities in England cost £100bn a year, Marmot review finds",
+    "summary": "Latest in-depth report reveals gap in healthy years between the richest and poorest continues to grow.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/dec/07/health-inequalities-england-cost-marmot-review",
+    "publishedAt": "2026-12-07T05:00:16.000Z"
+  },
+  {
+    "id": "b910ff7777860ea8",
+    "title": "Biggest UK employers warn of jobs market slowdown amid concerns over economy",
+    "summary": "Temporary recruitment fell at steepest rate in over a year last month, alongside a modest drop in permanent hiring.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/07/biggest-uk-employers-jobs-market-slowdown-concerns-economy",
+    "publishedAt": "2026-12-07T05:00:16.000Z"
+  },
+  {
+    "id": "6e1cf74771b82693",
+    "title": "Malaysia sends nearly 1,500 Myanmar nationals home in new wave of return",
+    "summary": "Malaysia is preparing to repatriate nearly 1,500 Myanmar nationals by sea.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/malaysia-sends-1500-myanmar-nationals-home-new-wave-138713908",
+    "publishedAt": "2026-12-07T04:58:44.000Z"
+  },
+  {
+    "id": "ffda3c70bca2c4e1",
+    "title": "OpenAI CEO Sam Altman says humanity ‘on the eve of the singularity’",
+    "summary": "Altman’s comments come after OpenAI and Anthropic disclosed weaknesses in some cryptography standards.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/7/openai-ceo-sam-altman-says-humanity-on-the-eve-of-the-singularity?traffic_source=rss",
+    "publishedAt": "2026-12-07T04:47:15.000Z"
+  },
+  {
+    "id": "5a3718e598224d2e",
+    "title": "US and Philippines condemn China's use of a water cannon against a Manila coast guard ship",
+    "summary": "The Philippines and its treaty ally the United States have protested the Chinese coast guard’s use of a water cannon and other dangerous maneuvers against a Philippine coast guard ship.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/us-philippines-condemn-chinas-water-cannon-manila-coast-138711861",
+    "publishedAt": "2026-12-07T04:16:06.000Z"
+  },
+  {
+    "id": "742bbcfb0a1e1030",
+    "title": "Alan Jones’s defence collapsed after five ‘honest, credible’ men gave sexual assault evidence, court told",
+    "summary": "Court hears closing arguments in trial of former 2GB host, who has pleaded not guilty to 19 counts of indecent assault and two counts of sexual touching.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/07/alan-jones-trial-case-collapsed-with-credible-evidence-closing-arguments-ntwnfb",
+    "publishedAt": "2026-12-07T04:16:05.000Z"
+  },
+  {
     "id": "713f081bbeb20a8d",
     "title": "Ecuador arrests former Chilean police major over dictatorship-era murders",
     "summary": "Ecuador’s interior minister says the retired Chilean police officer was wanted for murders committed 53 years ago.",
@@ -7,6 +70,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/7/ecuador-arrests-former-chilean-police-major-over-dictatorship-era-murders?traffic_source=rss",
     "publishedAt": "2026-12-07T04:02:28.000Z"
+  },
+  {
+    "id": "98bd8222e1576a0a",
+    "title": "Queensland businessman receives five-year ASIC ban over $4.1m debt",
+    "summary": "Benjamin Hennock runs a mobile truck washing business and related entities based out of the Gold Coast.",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-07/gold-coast-entrepreneur-benjamin-hennock-banned-by-asic/107470558",
+    "publishedAt": "2026-12-07T04:01:05.000Z"
   },
   {
     "id": "cf5f13b95be858a4",
@@ -342,6 +414,15 @@
     "publishedAt": "2026-12-06T22:19:56.000Z"
   },
   {
+    "id": "a44deda7586fb3fb",
+    "title": "Taps run dry in WA town as 'millions' of litres wasted from leaking pipeline",
+    "summary": "Midwest residents are not sure if they will have water on any given day due to leaking pipes and recurring faults on aging state government pipelines.",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-07/water-outages-wa-midwest-millions-litres-wasted/107456332",
+    "publishedAt": "2026-12-06T22:00:45.000Z"
+  },
+  {
     "id": "13058debcfb3c402",
     "title": "NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary",
     "summary": "Film features testimony from 24 Israeli officials involved in surveillance and remote killing of Palestinian civilians.",
@@ -376,6 +457,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cqgklr4zzvklo",
     "publishedAt": "2026-12-06T21:45:07.000Z"
+  },
+  {
+    "id": "8d5ea904b1c3df8d",
+    "title": "Further funding woes for waste incinerator in Victoria's east",
+    "summary": "A major partner of a planned rubbish incinerator in Victoria's east has pulled out of the project, as the industry keeps a close eye on developments.",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-07/waste-energy-funding-falters-again-for-maryvale-mill-project-/107454922",
+    "publishedAt": "2026-12-06T21:31:57.000Z"
   },
   {
     "id": "a8340d88faf98259",
@@ -1258,95 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/uk-news/2026/dec/06/unions-palace-of-westminster-modernise",
     "publishedAt": "2026-12-06T10:00:53.000Z"
-  },
-  {
-    "id": "75a016122ea5a123",
-    "title": "JTX Sprint-9 Pro review: a powerful, easy-to-use treadmill – with punishing programmes",
-    "summary": "What this running machine lacks in entertainment and touchscreens, it makes up for in power.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/thefilter/2026/dec/06/jtx-sprint-9-pro-treadmill-review",
-    "publishedAt": "2026-12-06T10:00:52.000Z"
-  },
-  {
-    "id": "1d3e0ce2a7e2314e",
-    "title": "Israel Adesanya loses to Roman Kopylov on return to UFC Fight Night",
-    "summary": "Russia's Kopylov defeated Nigerian-New Zealander Adesanya 48-47, 49-46, 48-47 during the main event in Riyadh.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/6/israel-adesanya-loses-to-roman-kopylov-on-return-to-ufc-fight-night?traffic_source=rss",
-    "publishedAt": "2026-12-06T09:54:37.000Z"
-  },
-  {
-    "id": "ab42efa6880f91a8",
-    "title": "Five celestial events to look out for this winter",
-    "summary": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o",
-    "publishedAt": "2026-12-06T09:49:06.000Z"
-  },
-  {
-    "id": "53a7fc02b73d1e0e",
-    "title": "Canada women crowned CONCACAF champions with 3-1 win over Jamaica",
-    "summary": "Hosts USA deafeated Mexico 3-1 in their third-place match.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/6/canada-women-crowned-concacaf-champions-with-3-1-win-over-jamaica?traffic_source=rss",
-    "publishedAt": "2026-12-06T09:23:33.000Z"
-  },
-  {
-    "id": "ad0bea5dd336199d",
-    "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
-    "summary": "Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a long distance bus.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
-    "publishedAt": "2026-12-06T09:20:25.000Z"
-  },
-  {
-    "id": "f40dbea9cdbc9c10",
-    "title": "OpenAI, Anthropic say speeding up efforts to upgrade encryption systems",
-    "summary": "The announcement comes after the companies said they had discovered weaknesses in existing systems.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems?traffic_source=rss",
-    "publishedAt": "2026-12-06T09:16:37.000Z"
-  },
-  {
-    "id": "b9b86d12ead73cb9",
-    "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-    "summary": "Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo",
-    "publishedAt": "2026-12-06T09:12:23.000Z"
-  },
-  {
-    "id": "76f9129bfd5396f6",
-    "title": "Madrid’s Palacio del Capricho opens to public for first time after rescue from ruin",
-    "summary": "Long-forgotten 18th-century palace was built for Duchess of Osuna, patron of Goya and ‘the biggest feminist of them all’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/06/palacio-del-capricho-madrid-opens-restoration-duchess-of-osuna",
-    "publishedAt": "2026-12-06T09:00:50.000Z"
-  },
-  {
-    "id": "634efb3801832d95",
-    "title": "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages",
-    "summary": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/canadian-company-suspends-operations-pakistan-mining-project-after-138700000",
-    "publishedAt": "2026-12-06T08:59:43.000Z"
-  },
-  {
-    "id": "18f9fd54b4942e7e",
-    "title": "'Cutting contact with my family was devastating, but I found peace'",
-    "summary": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o",
-    "publishedAt": "2026-12-06T08:58:29.000Z"
   }
 ]
