@@ -1,5 +1,41 @@
 [
   {
+    "id": "1095067440bb5304",
+    "title": "Artists boycott Brooklyn venue for hosting Palantir holiday party: ‘‘No ICE, no genocide’",
+    "summary": "The non-profit event space has cancelled its annual Press Play festival after over 30 exhibitors pulled out.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/artanddesign/2026/dec/07/palantir-pioneer-works-artists-boycott-brooklyn",
+    "publishedAt": "2026-12-07T15:57:22.000Z"
+  },
+  {
+    "id": "b380659ff84d2262",
+    "title": "Why are data centres such a big deal in Scotland?",
+    "summary": "At least 23 huge data centres are planned in Scotland, causing significant concern for campaigners.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o",
+    "publishedAt": "2026-12-07T15:56:02.000Z"
+  },
+  {
+    "id": "4f822814534067cf",
+    "title": "Tesla and SpaceX call off a merger — at least for now",
+    "summary": "A merger between the two companies would have consolidated Elon Musk's power over both.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
+    "publishedAt": "2026-12-07T15:38:23.000Z"
+  },
+  {
+    "id": "50ad4f59abb1a676",
+    "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+    "summary": "With the far-right Alternative for Germany's Ulrich Siegmund poised to become the first AfD state leader this week, immigrants, churches and others are mobilizing in opposition.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+    "publishedAt": "2026-12-07T15:38:13.000Z"
+  },
+  {
     "id": "91bb2ef32d491ded",
     "title": "Report calls for government spending transparency",
     "summary": "Report says it is more important than ever the government can demonstrate how public money is spent.",
@@ -7,6 +43,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cmewv781exqgo",
     "publishedAt": "2026-12-07T15:36:27.000Z"
+  },
+  {
+    "id": "ebfcb6072001eb83",
+    "title": "England chosen to host UEFA Nations League finals",
+    "summary": "Manchester United and Everton to host matches, if England qualify for final four in 2027.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/7/england-chosen-to-host-uefa-nations-league-finals?traffic_source=rss",
+    "publishedAt": "2026-12-07T15:30:29.000Z"
   },
   {
     "id": "c97ab3b4f37f4007",
@@ -1303,50 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/business/2026/dec/07/bt-engineers-face-surge-in-abuse-and-assault-cases-data-shows",
     "publishedAt": "2026-12-07T00:01:08.000Z"
-  },
-  {
-    "id": "cf95706154864eb6",
-    "title": "Traveller returning from DRC tested for possible Ebola in Australia",
-    "summary": "New South Wales health authorities say the person has 'non-specific symptoms of an infection' similar to those of Ebola.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/6/traveller-returning-from-drc-tested-for-possible-ebola-in-australia?traffic_source=rss",
-    "publishedAt": "2026-12-06T23:48:53.000Z"
-  },
-  {
-    "id": "129b8666194f141b",
-    "title": "Billion-dollar gas-fired power station to be built in Perth's south",
-    "summary": "The Western Australian government says a new 300-megawatt gas-fired power plant in Naval Base will come online in 2029, a year before the deadline for state-owned coal-fired generators to be switched off.",
-    "category": "Economy",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-07/billion-dollar-gas-fired-power-station-to-be-built-in-naval-base/107468998",
-    "publishedAt": "2026-12-06T23:45:35.000Z"
-  },
-  {
-    "id": "630b4ba0b6993eea",
-    "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
-    "summary": "Anthony Albanese tells crowd ‘you do not stand alone’ as thousands come to remember lives lost at Hanukah celebration on 14 December.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
-    "publishedAt": "2026-12-06T23:44:08.000Z"
-  },
-  {
-    "id": "fc81e36369e79739",
-    "title": "'Incorrect targeting' by US military caused F-16 jet's Middle East crash",
-    "summary": "An F-16 fighter jet that crashed near the Strait of Hormuz went down after incorrect targeting by another American aircraft, the US military has confirmed.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-07/f16-fighter-jet-crashed-after-incorrect-targeting-by-us-aircraft/107469146",
-    "publishedAt": "2026-12-06T23:38:51.000Z"
-  },
-  {
-    "id": "d8801d8d69d86c14",
-    "title": "US says F-16 likely downed by ‘incorrect targeting’ near Iran",
-    "summary": "A preliminary US assessment supports Iran's claim that another US aircraft targeted the fighter jet.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
-    "publishedAt": "2026-12-06T23:36:49.000Z"
   }
 ]
