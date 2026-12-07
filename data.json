@@ -1,5 +1,86 @@
 [
   {
+    "id": "e9bb1a82614ca2cd",
+    "title": "Why reading to kids can boost their life chances",
+    "summary": "Parents tell BBC News how a reading project is helping their children's chances of a healthy future.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq9vwj3ex9d0o",
+    "publishedAt": "2026-12-07T00:08:46.000Z"
+  },
+  {
+    "id": "fc095821d4b23988",
+    "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+    "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go",
+    "publishedAt": "2026-12-07T00:05:38.000Z"
+  },
+  {
+    "id": "2cdd5230168022be",
+    "title": "Dodging rounds and ditching impulse buys – three ways to save in December",
+    "summary": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo",
+    "publishedAt": "2026-12-07T00:05:33.000Z"
+  },
+  {
+    "id": "f8a39c5b58862462",
+    "title": "NI Children's Hospice to get £600,000 annual funding boost",
+    "summary": "Northern Ireland Children's Hospice is to receive an extra £603,000 a year in public funding, Health Minister Robbie Butler has announced.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqrkg10km3m6o",
+    "publishedAt": "2026-12-07T00:04:43.000Z"
+  },
+  {
+    "id": "e13d2fcfe38a90e6",
+    "title": "BT engineers face surge in abuse and assault cases, data shows",
+    "summary": "Openreach says incidents range from engineers threatened with knives, dogs and laser pens to verbal abuse of customer service workers.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/07/bt-engineers-face-surge-in-abuse-and-assault-cases-data-shows",
+    "publishedAt": "2026-12-07T00:01:08.000Z"
+  },
+  {
+    "id": "cf95706154864eb6",
+    "title": "Traveller returning from DRC tested for possible Ebola in Australia",
+    "summary": "New South Wales health authorities say the person has 'non-specific symptoms of an infection' similar to those of Ebola.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/6/traveller-returning-from-drc-tested-for-possible-ebola-in-australia?traffic_source=rss",
+    "publishedAt": "2026-12-06T23:48:53.000Z"
+  },
+  {
+    "id": "d8801d8d69d86c14",
+    "title": "US says F-16 likely downed by ‘incorrect targeting’ near Iran",
+    "summary": "A preliminary US assessment supports Iran's claim that another US aircraft targeted the fighter jet.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
+    "publishedAt": "2026-12-06T23:36:49.000Z"
+  },
+  {
+    "id": "4c57ae358346647e",
+    "title": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting",
+    "summary": "The US president argues lower borrowing costs would benefit businesses and consumers, despite inflation concerns.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss",
+    "publishedAt": "2026-12-06T23:28:36.000Z"
+  },
+  {
+    "id": "f93be9ce3f4f5136",
+    "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
+    "summary": "Latest attack brings the number of people killed in such boat strikes to at least 248 since September 2025.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean",
+    "publishedAt": "2026-12-06T23:24:58.000Z"
+  },
+  {
     "id": "b895975dc34494e5",
     "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
     "summary": "US official confirms that aircraft crashed near strait of Hormuz after being fired on by American forces.",
@@ -52,6 +133,15 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/06/nx-s1-6063651/worries-swirl-that-encryption-could-be-compromised-how-urgent-is-the-problem",
     "publishedAt": "2026-12-06T22:49:02.000Z"
+  },
+  {
+    "id": "c59296b5e11aac2c",
+    "title": "Eisenkot says he's ready to form Israeli government",
+    "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno",
+    "publishedAt": "2026-12-06T22:43:46.000Z"
   },
   {
     "id": "b86bf90a3bdb6a7f",
@@ -909,6 +999,15 @@
     "publishedAt": "2026-12-06T10:25:33.000Z"
   },
   {
+    "id": "60e8cb1e11f104cc",
+    "title": "Hits, misses and hidden gems - the games that made 2026",
+    "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro",
+    "publishedAt": "2026-12-06T10:17:43.000Z"
+  },
+  {
     "id": "9485ba441e565603",
     "title": "A surfer was killed in a suspected shark attack in southeastern Australia",
     "summary": "A surfer has been killed in a suspected shark attack on a beach in southeastern Australia.",
@@ -943,6 +1042,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/sports/2026/12/6/israel-adesanya-loses-to-roman-kopylov-on-return-to-ufc-fight-night?traffic_source=rss",
     "publishedAt": "2026-12-06T09:54:37.000Z"
+  },
+  {
+    "id": "ab42efa6880f91a8",
+    "title": "Five celestial events to look out for this winter",
+    "summary": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o",
+    "publishedAt": "2026-12-06T09:49:06.000Z"
   },
   {
     "id": "53a7fc02b73d1e0e",
@@ -1240,113 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/business/2026/dec/06/why-are-europes-carmakers-scrambling-to-scale-back-their-operations",
     "publishedAt": "2026-12-06T05:00:46.000Z"
-  },
-  {
-    "id": "dcc29d3db0dd2c0d",
-    "title": "Albanian prosecutors probe former defence minister for corruption",
-    "summary": "Prosecutors suspect that funds for a public event were channelled to Olta Xhacka's husband using fake invoices.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/6/albanian-prosecutors-probe-former-defence-minister-for-corruption?traffic_source=rss",
-    "publishedAt": "2026-12-06T04:11:53.000Z"
-  },
-  {
-    "id": "9493987c3373790e",
-    "title": "Wilson government weighs cancellation of Melbourne Suburban Rail Loop as review into project ordered",
-    "summary": "Sir Rod Eddington to lead review into controversial transport development as new premier Jess Wilson asks whether SRL is in Victoria’s best interests.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/06/wilson-government-weighs-cancellation-of-melbourne-suburban-rail-loop-as-review-into-project-ordered",
-    "publishedAt": "2026-12-06T03:55:29.000Z"
-  },
-  {
-    "id": "96051f4f794491f2",
-    "title": "Flash floods injure at least five, displace dozens in Portugal’s Azores",
-    "summary": "Floodwaters sweep away cars and inundate homes on Sao Miguel, the archipelago's largest island.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores?traffic_source=rss",
-    "publishedAt": "2026-12-06T03:40:01.000Z"
-  },
-  {
-    "id": "cc69d0d5710330f1",
-    "title": "Tiger’s zoo escape in India prompts search using drones, commandos … and goats",
-    "summary": "Blood and live goats placed as bait to lure big cat named T37, which had been captured and kept in a zoo in Tamil Nadu after reports it had killed two people.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/06/india-tiger-zoo-escape-search-drones-commandos-goats-tamil-nadu-arignar-anna",
-    "publishedAt": "2026-12-06T03:26:31.000Z"
-  },
-  {
-    "id": "ee055e2dd834a970",
-    "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-    "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
-    "publishedAt": "2026-12-06T03:21:21.000Z"
-  },
-  {
-    "id": "2693352422b02cdd",
-    "title": "Surfer dies in shark attack in eastern Australia",
-    "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo",
-    "publishedAt": "2026-12-06T03:04:45.000Z"
-  },
-  {
-    "id": "5c70056e5ce7b54d",
-    "title": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
-    "summary": "Talks over military service exemptions continue as Eisenkot faces a deadline to form a new government.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss",
-    "publishedAt": "2026-12-06T02:28:16.000Z"
-  },
-  {
-    "id": "eeed6ce1aa384e4e",
-    "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
-    "summary": "Renewed clashes force families from their homes with many fleeing to neighbouring Burundi.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
-    "publishedAt": "2026-12-06T02:02:16.000Z"
-  },
-  {
-    "id": "635f5fccde92ec56",
-    "title": "British spy chief warns AI could have 'catastrophic risks'",
-    "summary": "The chief of MI6 says the world must prepare for a period of \"broad, complex cyber disruption\", warning AI threatens to undermine global defences if development is left unchecked.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-06/british-spy-chief-blaise-metreweli-warns-of-ai-risks/107467186",
-    "publishedAt": "2026-12-06T01:46:41.000Z"
-  },
-  {
-    "id": "a5a33e8f7589cc06",
-    "title": "Albanese vows to contest 2028 federal election amid Labor disquiet over Victorian wipeout",
-    "summary": "Prime minister says ‘best to ignore’ leadership commentary, while Jim Chalmers flags 100 ‘different savings’ in Friday’s mid-year economic update.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/06/albanese-vows-to-contest-2028-federal-election-amid-labor-disquiet-over-victorian-wipeout",
-    "publishedAt": "2026-12-06T01:39:25.000Z"
-  },
-  {
-    "id": "ba1a61e9f47654b4",
-    "title": "France to slash Russian tourist visas by half in 2027",
-    "summary": "Russian diplomats will also have to obtain French approval to travel from France to other Schengen countries.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss",
-    "publishedAt": "2026-12-06T01:31:54.000Z"
-  },
-  {
-    "id": "f3a25d2bd12b7857",
-    "title": "New Yorkers march to honour Chinese chef killed in subway attack",
-    "summary": "The fatal beating of Jacky Liang Jiecai has prompted calls for justice and accountability in New York.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
-    "publishedAt": "2026-12-06T01:04:55.000Z"
   }
 ]
