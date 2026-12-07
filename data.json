@@ -1,5 +1,104 @@
 [
   {
+    "id": "d3ffce54da1b704e",
+    "title": "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
+    "summary": "Nvidia's top lawyer Tim Teter was questioned before Congress last week about the Jensen Huang affair.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
+    "publishedAt": "2026-12-07T23:09:48.000Z"
+  },
+  {
+    "id": "254f134d6704b734",
+    "title": "A Palestinian journalist started an online TV show with Gaza's children",
+    "summary": "From a basement in the ruins of Gaza, a group of children tell the world about their lives through an online TV show.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/07/nx-s1-6034586/a-palestinian-journalist-started-an-online-tv-show-with-gazas-children",
+    "publishedAt": "2026-12-07T23:02:51.000Z"
+  },
+  {
+    "id": "f1bd01c60035ebc8",
+    "title": "Federal court blocks Trump administration's posting of unredacted 'USAID files'",
+    "summary": "That's how the Trump administration refers to unredacted emails and other USAID communications posted, including the names of agency employees and partners. The court ruling came on Monday.",
+    "category": "Health",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid",
+    "publishedAt": "2026-12-07T22:59:54.000Z"
+  },
+  {
+    "id": "cff50148333d049c",
+    "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
+    "summary": "Democrats have suggested they will seek to withhold funding for the Iran war in upcoming budget negotiations.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
+    "publishedAt": "2026-12-07T22:59:50.000Z"
+  },
+  {
+    "id": "c2779c84a218d866",
+    "title": "AI told the BBC how to build and detonate a bomb",
+    "summary": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo",
+    "publishedAt": "2026-12-07T22:59:23.000Z"
+  },
+  {
+    "id": "b3d9864494c0c39b",
+    "title": "What does Chuck Schumer’s retirement in 2028 mean for Democrats?",
+    "summary": "The 76-year-old's announcement comes weeks after he helped lead a historic victory in congressional elections.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/7/what-does-chuck-schumers-retirement-in-2028-mean-for-democrats?traffic_source=rss",
+    "publishedAt": "2026-12-07T22:33:06.000Z"
+  },
+  {
+    "id": "11923a2d0850dfe3",
+    "title": "Ofsted to pause school inspections during Sats and in week before Christmas",
+    "summary": "Exclusive: Lucy Powell, the education secretary, is expected to set out reforms on Tuesday that will ease pressure on England’s headteachers and rebuild trust.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/education/2026/dec/07/ofsted-school-inspections-during-sats-week-before-christmas-lucy-powell-headteachers",
+    "publishedAt": "2026-12-07T22:30:42.000Z"
+  },
+  {
+    "id": "14449355601197ba",
+    "title": "UK under-16s social media ban could apply to 150 online services",
+    "summary": "Restriction is expected to affect platforms where users can view each other’s content and have either an infinite feed or recommendation algorithm.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/07/uk-under-16s-social-media-ban-could-apply-to-150-online-services",
+    "publishedAt": "2026-12-07T22:30:42.000Z"
+  },
+  {
+    "id": "7cefd60b06a1b1fe",
+    "title": "Seven key questions about the UK's social media ban for under-16s",
+    "summary": "When will the social media ban come in, what's included, how will age checks work and other questions answered.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo",
+    "publishedAt": "2026-12-07T22:30:14.000Z"
+  },
+  {
+    "id": "5b791b69acb654e6",
+    "title": "UK social media ban for under-16s to start on 26 May",
+    "summary": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po",
+    "publishedAt": "2026-12-07T22:30:03.000Z"
+  },
+  {
+    "id": "7d4038d40e2e1386",
+    "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+    "summary": "Iran-backed militia also killed nine people in a later series of attacks, shattering Gulf kingdom’s image of security.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+    "publishedAt": "2026-12-07T22:06:31.000Z"
+  },
+  {
     "id": "0725890f98b3708a",
     "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
     "summary": "NASA has released the first images from its Nancy Grace Roman Space Telescope during the American Geophysical Union annual meeting on Monday.",
@@ -7,6 +106,15 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
     "publishedAt": "2026-12-07T21:57:52.000Z"
+  },
+  {
+    "id": "f90aa1033cfe8216",
+    "title": "Nvidia investor sues board for damage caused by rehiring Huang",
+    "summary": "Lawsuit also alleges Huang breached his fiduciary duties by concealing his relationship with Alice Huang.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang?traffic_source=rss",
+    "publishedAt": "2026-12-07T21:56:22.000Z"
   },
   {
     "id": "52138a5a0da50469",
@@ -783,6 +891,15 @@
     "publishedAt": "2026-12-07T13:00:25.000Z"
   },
   {
+    "id": "35b6ef0a7246bf44",
+    "title": "Search for missing Malaysia Airlines flight MH370 resumes",
+    "summary": "More than 12 years after MH370 vanished with 239 people on board, a deep-sea search has resumed in the southern Indian Ocean, with a $106 million payment on offer if the wreckage is found.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-07/search-for-missing-mh370-plane-resumes-families-say/107472304",
+    "publishedAt": "2026-12-07T12:50:55.000Z"
+  },
+  {
     "id": "3373d20a86e88ac9",
     "title": "London girl, 16, allegedly killed by stepfather died from neck compression, inquest told",
     "summary": "Milon Matubber, 48, charged with murder of Wania Islam, who was pronounced dead at her home in Newham in November.",
@@ -1231,122 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo",
     "publishedAt": "2026-12-07T09:11:39.000Z"
-  },
-  {
-    "id": "fc095821d4b23988",
-    "title": "Warning ticket prices will rise if more budget airlines collapse",
-    "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go",
-    "publishedAt": "2026-12-07T09:09:20.000Z"
-  },
-  {
-    "id": "115dd77c05d4e6cd",
-    "title": "Spring-like warmth sweeps across central and eastern US",
-    "summary": "Temperatures approach 30C in southern states, while El Niño helps fuel one of the most active Pacific hurricane seasons on record.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/07/weather-tracker-spring-warmth-us-el-nino",
-    "publishedAt": "2026-12-07T09:04:34.000Z"
-  },
-  {
-    "id": "6752295ded3b33ec",
-    "title": "Australian prison deaths at 46-year high labelled a ‘national shame’ amid concerns over tough-on-crime policies",
-    "summary": "New data finds record 122 people died in prisons in 2025-26, surpassing last year’s number by 30%.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/07/deaths-in-custody-crisis-grows-as-australia-marks-grim-milestone-for-second-year-in-a-row-ntwnfb",
-    "publishedAt": "2026-12-07T09:00:19.000Z"
-  },
-  {
-    "id": "d148b36df1f6d5df",
-    "title": "HRW accuses UAE of training Colombian fighters in Sudan: What we know",
-    "summary": "Human Rights Watch Emirates in RSF crimes in Sudan war; Abu Dhabi has long denied involvement in the conflict.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/7/hrw-accuses-uae-of-training-colombian-fighters-in-sudan-what-we-know?traffic_source=rss",
-    "publishedAt": "2026-12-07T08:53:59.000Z"
-  },
-  {
-    "id": "a669a10e10550eb2",
-    "title": "Amerindians who died in Paris' 'human zoo' arrive home in French Guiana 134 years later",
-    "summary": "French Guiana is honoring the souls of six Amerindians who were exhibited in so-called “human zoos” in Paris and whose remains were laid to rest in their ancestral land 134 years later.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/amerindians-died-paris-human-zoo-arrive-home-french-138692331",
-    "publishedAt": "2026-12-07T08:46:26.000Z"
-  },
-  {
-    "id": "fd8661fd61902849",
-    "title": "South Africa's ports face fresh disruption after cyber threat",
-    "summary": "The threat has been contained but it will likely add more pressure to a struggling port network.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go",
-    "publishedAt": "2026-12-07T08:37:10.000Z"
-  },
-  {
-    "id": "d764fc9fcb597c91",
-    "title": "Aachen's famous gingerbread cookies bring a taste of Christmas to Germany and beyond",
-    "summary": "The German city of Aachen is famous for its gingerbread, especially the spiced printen cookies.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/aachens-famous-gingerbread-cookies-bring-taste-christmas-germany-138715151",
-    "publishedAt": "2026-12-07T08:32:39.000Z"
-  },
-  {
-    "id": "1cb362afdb96ac98",
-    "title": "UK house prices rise but market remains subdued, says Lloyds",
-    "summary": "First rise in prices since June belies fact prices are lower than a year ago with a sluggish market forecast into 2027.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/money/2026/dec/07/uk-housing-market-returns-to-growth-but-house-prices-remain-subdued-says-lloyds",
-    "publishedAt": "2026-12-07T08:10:28.000Z"
-  },
-  {
-    "id": "dc9926f7c8433e15",
-    "title": "Jacinta Nampijinpa Price ordered to pay $150,000 in damages for defamation against Indigenous leader",
-    "summary": "Liberal senator defamed Central Land Council chief executive Les Turner in a media release.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/07/jacinta-nampijinpa-price-to-pay-150000-in-damages-for-defamation-against-indigenous-leader-ntwnfb",
-    "publishedAt": "2026-12-07T08:02:43.000Z"
-  },
-  {
-    "id": "3e6a8fa16657ea3e",
-    "title": "Deep cuts to home battery program could affect 430,000 Australian households, modelling shows",
-    "summary": "Even 25% cut to rebate could reduce uptake by 123,000 homes over next 10 years, reducing their opportunity to lower energy bills, renewable groups warn.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/07/cheaper-home-batteries-program-cuts-energy-bills-australia-mid-year-budget",
-    "publishedAt": "2026-12-07T08:01:07.000Z"
-  },
-  {
-    "id": "0c556e0e63068997",
-    "title": "An Eisenkot-led Israeli gov’t offers little hope of change for Palestinians",
-    "summary": "Analysts say a new Eisenkot-led Israeli government offers a managed occupation, but little else for Palestinians.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/7/an-eisenkot-israeli-govt-offers-little-hope-of-change-for-palestinians?traffic_source=rss",
-    "publishedAt": "2026-12-07T07:47:59.000Z"
-  },
-  {
-    "id": "b64d0543c64c4ef2",
-    "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
-    "summary": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o",
-    "publishedAt": "2026-12-07T07:27:16.000Z"
-  },
-  {
-    "id": "d6e16e0c39d15ad9",
-    "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
-    "summary": "Protesters called on the Senegalese government to put pressure on the EU to make visa procedures transparent and accessible.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/crly59jz31y0o",
-    "publishedAt": "2026-12-07T07:11:13.000Z"
   }
 ]
