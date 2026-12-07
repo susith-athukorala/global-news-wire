@@ -1,5 +1,86 @@
 [
   {
+    "id": "b93d9b5e7371e0f1",
+    "title": "Ukraine’s Zelenskyy warns of Russian attacks on European financial systems",
+    "summary": "Russia 'hates' the UK, Ukraine's President Zelenskyy tells British Prime Minister Andy Burnham in London.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/7/ukraines-zelenskyy-warns-of-russian-attacks-on-european-financial-systems?traffic_source=rss",
+    "publishedAt": "2026-12-07T15:05:55.000Z"
+  },
+  {
+    "id": "816fc48610eeed44",
+    "title": "Salmon-farming firms in Scotland accused of using legal ‘bullyboy tactics’",
+    "summary": "Attempts by Mowi and Bakkafrost to ban two activists from their sites criticised as new low from ‘a shameless industry’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/07/salmon-fish-farming-multinationals-scotland-accused-using-legal-bullyboy-tactics",
+    "publishedAt": "2026-12-07T15:00:26.000Z"
+  },
+  {
+    "id": "38d98dab0680823b",
+    "title": "Israel extends detention of Palestinian Hebrew University student",
+    "summary": "Court decision prompts outcry from rights groups who say Mahdi Tounsi’s detention without trial is part of an anti-Arab crackdown.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/07/israel-extends-detention-of-palestinian-hebrew-university-student",
+    "publishedAt": "2026-12-07T14:50:17.000Z"
+  },
+  {
+    "id": "9331ab59bfa017f1",
+    "title": "Barcelona vs Man City: Champions League – Preview, team news, predictions",
+    "summary": "Barcelona take on Manchester City for only the seventh time in the Champions League, as Hansi Flick meets Enzo Maresca.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/7/barcelona-vs-man-city-champions-league-preview-team-news-predictions?traffic_source=rss",
+    "publishedAt": "2026-12-07T14:47:23.000Z"
+  },
+  {
+    "id": "6ebd92e3b4f9d0f6",
+    "title": "England goalkeeper Jordan Pickford fined £87,000 for careless driving",
+    "summary": "Everton player also receives five penalty points for failing to give way in his Lamborghini supercar.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/07/england-goalkeeper-jordan-pickford-fined-for-careless-driving",
+    "publishedAt": "2026-12-07T14:39:50.000Z"
+  },
+  {
+    "id": "a0cbbc6954b350e2",
+    "title": "New York Times agrees to acquire film platform Letterboxd for $330m",
+    "summary": "Times Company says platform to log and review films will remain free to access with paid subscription models.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition",
+    "publishedAt": "2026-12-07T14:36:36.000Z"
+  },
+  {
+    "id": "73d67df4fce5c537",
+    "title": "US supreme court to weigh challenge to trans youth protection law",
+    "summary": "Supreme court to hear arguments in case dealing with a Washington state law, trans youth and parental rights.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/07/supreme-court-trans-youth-washington",
+    "publishedAt": "2026-12-07T14:32:50.000Z"
+  },
+  {
+    "id": "3a9f021d3648c7f9",
+    "title": "Convicted murderer swaps places with daughter to escape Belgian prison",
+    "summary": "A convicted murderer has escaped from a prison near Brussels by swapping places with her underage daughter.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/convicted-murderer-swaps-places-daughter-escape-belgian-prison-138720851",
+    "publishedAt": "2026-12-07T14:23:00.000Z"
+  },
+  {
+    "id": "9cd02d8069d1c3ee",
+    "title": "Iran refutes UN chief’s claim that NPT caps enrichment: Who’s right?",
+    "summary": "The Nuclear Non-Proliferation Treaty (NPT) does not set a specific numerical percentage or limit on uranium enrichment.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/7/iran-refutes-un-chiefs-claim-that-npt-caps-enrichment-whos-right?traffic_source=rss",
+    "publishedAt": "2026-12-07T14:13:15.000Z"
+  },
+  {
     "id": "ba1946623ebcd8ca",
     "title": "Ex-LA sheriff’s deputy sentenced for smuggling heroin into jail in Pringles cans",
     "summary": "Michael Meiser sentenced to more than nine years in prison for smuggling drug to gang affiliates in potato chip cans.",
@@ -63,6 +144,15 @@
     "publishedAt": "2026-12-07T13:44:30.000Z"
   },
   {
+    "id": "308490babcd26f11",
+    "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+    "summary": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo",
+    "publishedAt": "2026-12-07T13:43:25.000Z"
+  },
+  {
     "id": "0c8a53feaa24fada",
     "title": "UK Treasury to scrap paper shares held by 1m investors",
     "summary": "Certificates will stop being legal tender in December 2027 as part of moves to modernise the financial markets.",
@@ -124,6 +214,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding",
     "publishedAt": "2026-12-07T13:16:42.000Z"
+  },
+  {
+    "id": "9426cd3ea3027d02",
+    "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+    "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o",
+    "publishedAt": "2026-12-07T13:10:26.000Z"
   },
   {
     "id": "4ace80c82056cc2c",
@@ -1249,104 +1348,5 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/06/nx-s1-6065228/inside-a-tech-rehab-center",
     "publishedAt": "2026-12-06T22:49:04.000Z"
-  },
-  {
-    "id": "3a631a4b062aa455",
-    "title": "Two years after the fall of Assad regime, some Syrian minorities worry for the future",
-    "summary": "Two years after Assad's fall, Syria's minorities on the Mediterranean coast are mourning loved ones lost to violence and questioning whether there is a place for them in the new Syria.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/06/nx-s1-6054885/two-years-after-the-fall-of-assad-regime-some-syrian-minorities-worry-for-the-future",
-    "publishedAt": "2026-12-06T22:49:03.000Z"
-  },
-  {
-    "id": "a69cc68cb72c8060",
-    "title": "Worries swirl that encryption could be compromised. How urgent is the problem?",
-    "summary": "NPR's Felix Contreras speaks with renowned cryptography Bruce Schneier about widening concerns that standard methods of encryption could soon be undermined.",
-    "category": "Technology",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/06/nx-s1-6063651/worries-swirl-that-encryption-could-be-compromised-how-urgent-is-the-problem",
-    "publishedAt": "2026-12-06T22:49:02.000Z"
-  },
-  {
-    "id": "c59296b5e11aac2c",
-    "title": "Eisenkot says he's ready to form Israeli government",
-    "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno",
-    "publishedAt": "2026-12-06T22:43:46.000Z"
-  },
-  {
-    "id": "b86bf90a3bdb6a7f",
-    "title": "NHS’s worst corridor care offenders to be named and shamed in effort to tackle crisis",
-    "summary": "Exclusive: Practice to be key performance measure for first time in England and failing hospital bosses will face sack.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/society/2026/dec/06/nhss-worst-corridor-care-offenders-to-be-named-and-shamed-in-effort-to-tackle-crisis",
-    "publishedAt": "2026-12-06T22:30:06.000Z"
-  },
-  {
-    "id": "69de655763bd9761",
-    "title": "Qatar PM says Middle East security must come from within the region",
-    "summary": "Sheikh Mohammed says restoring Palestinians' rights is key to regional stability and normalisation with Israel.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
-    "publishedAt": "2026-12-06T22:19:56.000Z"
-  },
-  {
-    "id": "a44deda7586fb3fb",
-    "title": "Taps run dry in WA town as 'millions' of litres wasted from leaking pipeline",
-    "summary": "Midwest residents are not sure if they will have water on any given day due to leaking pipes and recurring faults on aging state government pipelines.",
-    "category": "Economy",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-07/water-outages-wa-midwest-millions-litres-wasted/107456332",
-    "publishedAt": "2026-12-06T22:00:45.000Z"
-  },
-  {
-    "id": "13058debcfb3c402",
-    "title": "NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary",
-    "summary": "Film features testimony from 24 Israeli officials involved in surveillance and remote killing of Palestinian civilians.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/global/2026/nov/12/naza-how-where-to-watch-gaza-film-documentary",
-    "publishedAt": "2026-12-06T22:00:09.000Z"
-  },
-  {
-    "id": "d934d73c064b44a7",
-    "title": "Online creators risk losing audience trust by flouting ad rules, report warns",
-    "summary": "Exclusive: While 2026 was a bumper year for influencer profits, impact of AI and online harassment has taken a toll.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/media/2026/dec/06/online-creators-risk-losing-audience-trust-by-flouting-ad-rules-report-warns",
-    "publishedAt": "2026-12-06T22:00:07.000Z"
-  },
-  {
-    "id": "4a59adeafc19dddc",
-    "title": "Tories risk throwing grenade at UK-EU relations with plan to leave ECHR, says Labour",
-    "summary": "Exclusive: EU minister to say Badenoch’s plan could undermine Good Friday agreement as MPs vote on EU deal.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/06/tories-eu-european-convention-on-human-rights-labour",
-    "publishedAt": "2026-12-06T22:00:06.000Z"
-  },
-  {
-    "id": "4eb055c15f40c242",
-    "title": "I found out I had incurable bowel cancer at 21 - you're never 'too young'",
-    "summary": "Sophie is one of a rising number of younger people being diagnosed with bowel cancer.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqgklr4zzvklo",
-    "publishedAt": "2026-12-06T21:45:07.000Z"
-  },
-  {
-    "id": "8d5ea904b1c3df8d",
-    "title": "Further funding woes for waste incinerator in Victoria's east",
-    "summary": "A major partner of a planned rubbish incinerator in Victoria's east has pulled out of the project, as the industry keeps a close eye on developments.",
-    "category": "Economy",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-07/waste-energy-funding-falters-again-for-maryvale-mill-project-/107454922",
-    "publishedAt": "2026-12-06T21:31:57.000Z"
   }
 ]
