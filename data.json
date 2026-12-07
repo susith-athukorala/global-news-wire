@@ -1,5 +1,104 @@
 [
   {
+    "id": "a25da8be0cc43324",
+    "title": "Trump threatens to withdraw Ukraine aid and US troops if Congress doesn’t avert shutdown",
+    "summary": "President issues ultimatum as lawmakers scramble to extend government funding beyond end of the week.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/07/trump-ukraine-troops-government-funding",
+    "publishedAt": "2026-12-07T21:01:51.000Z"
+  },
+  {
+    "id": "17124ffe56ba95ea",
+    "title": "UK police probe packages sent to barracks, Ireland links suspected",
+    "summary": "Packages resemble explosive devices sent by post recently in Northern Ireland, spurring suspicion of Republican role.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/7/uk-police-probing-packages-sent-to-barracks-ireland-links-suspected?traffic_source=rss",
+    "publishedAt": "2026-12-07T20:57:40.000Z"
+  },
+  {
+    "id": "ec6294131d22b82d",
+    "title": "Nasa releases stunning first images from Nancy Grace Roman telescope",
+    "summary": "Pictures give glimpse of telescope’s extraordinary capability and mark start of mission to scan deep space.",
+    "category": "Science",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/science/2026/dec/07/nasa-first-images-nancy-grace-roman-telescope",
+    "publishedAt": "2026-12-07T20:49:31.000Z"
+  },
+  {
+    "id": "478324e8edc4934b",
+    "title": "Search on for Canadian pilot who crash-landed in Florida after Cuba stunt",
+    "summary": "Canadian pilot evades authorities after dropping leaflets over Cuba, crash-landing twice in US's Florida within days.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/7/search-on-for-canadian-pilot-who-crash-landed-in-florida-after-cuba-stunt?traffic_source=rss",
+    "publishedAt": "2026-12-07T20:47:43.000Z"
+  },
+  {
+    "id": "7a9d1b859a924e6c",
+    "title": "Nasa publishes first images of the Universe from new space telescope",
+    "summary": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o",
+    "publishedAt": "2026-12-07T20:47:19.000Z"
+  },
+  {
+    "id": "4453e4768ca2e624",
+    "title": "NSW man tests negative for Ebola after returning from trip to Democratic Republic of Congo with symptoms",
+    "summary": "Health authorities say the man tested positive for malaria and is receiving care.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/08/nsw-man-tests-negative-for-ebola-after-returning-from-trip-to-democratic-republic-of-congo-with-symptoms",
+    "publishedAt": "2026-12-07T20:41:34.000Z"
+  },
+  {
+    "id": "57c5ef7ef698e7ee",
+    "title": "Trump administration diverts $300m TikTok settlement to DC projects",
+    "summary": "US legislators and watchdog groups say the move to earmark settlement funds for construction projects is illegal.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss",
+    "publishedAt": "2026-12-07T20:37:28.000Z"
+  },
+  {
+    "id": "2aa0abbba54c4a97",
+    "title": "Mexico raises minimum wage by 10.5 percent for 2027",
+    "summary": "The increase continues a push to lift living standards despite concerns from businesses over rising labour costs.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/7/mexico-raises-minimum-wage-by-10-5-percent-for-2027?traffic_source=rss",
+    "publishedAt": "2026-12-07T20:28:30.000Z"
+  },
+  {
+    "id": "39062a13025a0eae",
+    "title": "New York sues to block ICE from opening upstate detention center",
+    "summary": "The state cites well-being and safety concerns over a new ‘tent-like’ immigration facility for women in Batavia.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/07/new-york-sues-ice-batavia-detenion-center",
+    "publishedAt": "2026-12-07T20:27:51.000Z"
+  },
+  {
+    "id": "18094f392e68c660",
+    "title": "Founders of Tennessee whiskey brand charged in $250m fraud scheme",
+    "summary": "Fawn and Keith Weaver of Uncle Nearest federally indicted over claims of defrauding investors and lenders.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/07/uncle-nearest-whisky-founders-fraud-charges",
+    "publishedAt": "2026-12-07T20:20:11.000Z"
+  },
+  {
+    "id": "a9808e31936eed9f",
+    "title": "What is the new ‘Perijove’ COVID variant and where has it spread?",
+    "summary": "The latest fast-growing COVID-19 variant has been detected in at least 18 countries and 30 US states.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/7/what-is-the-new-perijove-covid-variant-and-where-has-it-spread?traffic_source=rss",
+    "publishedAt": "2026-12-07T20:17:46.000Z"
+  },
+  {
     "id": "50561c1abb03058a",
     "title": "DC lawmakers call on new Democratic governors to withdraw US National Guard",
     "summary": "Trump relies on mostly Republican governors to support DC deployment, but midterms have brought shift in state leaders.",
@@ -322,6 +421,15 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
     "publishedAt": "2026-12-07T15:38:13.000Z"
+  },
+  {
+    "id": "3fc28196eee91282",
+    "title": "Blue Mountains crash: Boy dies and teenage girl critical as woman rescued after car plunges off cliff",
+    "summary": "A 14-year-old boy managed to climb up the cliff to call for help at Hawkesbury Heights, while woman airlifted to hospital.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/07/child-dead-after-car-plunges-over-blue-mountains-cliff-west-of-sydney",
+    "publishedAt": "2026-12-07T15:38:03.000Z"
   },
   {
     "id": "91bb2ef32d491ded",
@@ -972,6 +1080,15 @@
     "publishedAt": "2026-12-07T09:45:21.000Z"
   },
   {
+    "id": "708c2c0b842eced1",
+    "title": "Fortescue's plans for outback data centre move a step closer",
+    "summary": "Andrew Forrest's AI ambitions move closer to reality as Fortescue secures environmental approval for its first data centre in Western Australia's Pilbara.",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-07/fortescue-environmental-approval-for-solomon-data-centre/107471022",
+    "publishedAt": "2026-12-07T09:40:17.000Z"
+  },
+  {
     "id": "da24fbfc8ad1a711",
     "title": "Japan’s biggest IPO of 2026 suspended after cyberattack",
     "summary": "WHI Holdings postpones listing on Tokyo Stock Exchange following data breach.",
@@ -1231,122 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo",
     "publishedAt": "2026-12-07T06:30:24.000Z"
-  },
-  {
-    "id": "870c6e7e82664e13",
-    "title": "No ‘instant fix’ for Whyalla steelworks with more taxpayer support coming",
-    "summary": "A major surplus has been delivered by the South Australian government as it presses on with negotiations over the Whyalla steelworks.",
-    "category": "Economy",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-07/no-instant-fix-for-whyalla-steelworks-following-budget-update/107470618",
-    "publishedAt": "2026-12-07T06:22:25.000Z"
-  },
-  {
-    "id": "18c56b3363fb107d",
-    "title": "I save £10k a year in childcare by crossing the border",
-    "summary": "One parent from Northern Ireland says she saves £10,000 a year by sending her child to a nursery in the Republic.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ck0530r0j52go",
-    "publishedAt": "2026-12-07T06:19:22.000Z"
-  },
-  {
-    "id": "8b369b46d99b31e8",
-    "title": "Curlews have record year despite extreme weather",
-    "summary": "Numbers of curlew have declined due to decades of habitat loss and changes in farming practices.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/crjeq1wnwnj0o",
-    "publishedAt": "2026-12-07T06:16:18.000Z"
-  },
-  {
-    "id": "32e2fc663585940c",
-    "title": "Wilson government pledges law change after death of woman and unborn child in Melbourne car crash",
-    "summary": "Coalition promises to recognise deaths of unborn children after fatal crash involving Sayera Zaki on Friday.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/07/jess-wilson-pledge-unborn-children-killed-melbourne-car-crash-pregnant-woman-ntwnfb",
-    "publishedAt": "2026-12-07T06:05:10.000Z"
-  },
-  {
-    "id": "4eb055c15f40c242",
-    "title": "I found out I had incurable bowel cancer at 21 - you're never 'too young'",
-    "summary": "Sophie is one of a rising number of younger people being diagnosed with bowel cancer.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqgklr4zzvklo",
-    "publishedAt": "2026-12-07T06:03:35.000Z"
-  },
-  {
-    "id": "4c25603c7b8d4707",
-    "title": "Row over Hillsborough law amendment breaks out as bill enters final stages",
-    "summary": "Barrister who helped draft bill criticises last-minute amendment tabled when legislation is ‘almost over the line’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/07/row-hillsborough-law-amendment-lords-bill-final-stages",
-    "publishedAt": "2026-12-07T06:00:20.000Z"
-  },
-  {
-    "id": "d91dc6caf7bc3a25",
-    "title": "Australia’s unemployment rate to creep only slightly higher, Myefo predicts – despite ‘pretty soft’ economy",
-    "summary": "Jim Chalmers flags ‘focus on savings’ to fight inflation in mid-year budget update, as Chris Minns says NSW is ‘open to taking a haircut’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/07/jim-chalmers-mid-year-budget-australia-unemployment-rate-myefo-economy",
-    "publishedAt": "2026-12-07T06:00:19.000Z"
-  },
-  {
-    "id": "21a8a1323dcea62d",
-    "title": "‘Witness to French history’: Napoleon’s sword goes under the hammer in Paris",
-    "summary": "Worn during the pivotal battle of Marengo in 1800, it is only the second time the iconic blade will be auctioned.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/07/napoleon-bonaparte-sword-auction-sothebys-paris-france",
-    "publishedAt": "2026-12-07T06:00:19.000Z"
-  },
-  {
-    "id": "dc398a5e6ccf289b",
-    "title": "Shrinking tubs, higher prices: the climate crisis is the Grinch for Christmas chocolate",
-    "summary": "From Quality Street to Celebrations, Toblerone to Terry’s Chocolate Orange, cocoa price hikes have hit festive confectionery hard.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/07/shrinking-tubs-higher-prices-why-the-climate-crisis-is-the-grinch-for-christmas-chocolate",
-    "publishedAt": "2026-12-07T06:00:17.000Z"
-  },
-  {
-    "id": "5062478d6134ebad",
-    "title": "AI-generated music left unlabelled on major streaming platforms, industry report finds",
-    "summary": "Well-known AI artists such as Sienna Rose and Enlly Blue did not have releases labelled as such on some platforms.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report",
-    "publishedAt": "2026-12-07T06:00:17.000Z"
-  },
-  {
-    "id": "334f08c0f260bb24",
-    "title": "Starwatch: Prolific Geminids meteor shower to appear around celestial twins",
-    "summary": "Wrap up warm and spend an hour looking towards Gemini to see shooting stars on Sunday and Monday.",
-    "category": "Science",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/science/2026/dec/07/starwatch-geminids-meteor-shower-sunday-monday-celestial-twins",
-    "publishedAt": "2026-12-07T06:00:16.000Z"
-  },
-  {
-    "id": "17f40d734203a048",
-    "title": "Overseas prison officers in England and Wales facing anxious wait over right to work, union says",
-    "summary": "Exclusive: Staff yet to receive necessary documents from Prison Service under new immigration rules voice ‘mental and emotional toll’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/society/2026/dec/07/overseas-prison-officers-england-wales-sponsorship-right-to-work",
-    "publishedAt": "2026-12-07T06:00:16.000Z"
-  },
-  {
-    "id": "ff83ad182c5be908",
-    "title": "Athletic Bilbao vs Real Madrid ends in draw as Atletico lose 6-5 to Betis",
-    "summary": "Atletico Madrid lost an 11-goal thriller to Real Betis at home on the night their rivals dropped points at Bilbao.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/7/athletic-bilbao-vs-real-madrid-ends-in-draw-as-atletico-lose-6-5-to-betis?traffic_source=rss",
-    "publishedAt": "2026-12-07T06:00:01.000Z"
   }
 ]
