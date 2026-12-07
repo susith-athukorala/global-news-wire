@@ -1,5 +1,41 @@
 [
   {
+    "id": "91bb2ef32d491ded",
+    "title": "Report calls for government spending transparency",
+    "summary": "Report says it is more important than ever the government can demonstrate how public money is spent.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmewv781exqgo",
+    "publishedAt": "2026-12-07T15:36:27.000Z"
+  },
+  {
+    "id": "c97ab3b4f37f4007",
+    "title": "‘Senseless violence’: outrage builds after death of chef beaten in New York subway",
+    "summary": "Zohran Mamdani says he successfully asked Trump for travel visas for the family of slain Chinese chef Jie Cai Liang.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/07/jie-cai-liang-mamdani-family-visas",
+    "publishedAt": "2026-12-07T15:24:55.000Z"
+  },
+  {
+    "id": "5edb785161aa65cb",
+    "title": "English football regulator opens suitability probe into Man City officials",
+    "summary": "IFR to investigate people named in independent commission's verdict ⁠finding City guilty ⁠of financial rule breaches.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/7/english-football-regulator-opens-suitability-probe-into-man-city-officials?traffic_source=rss",
+    "publishedAt": "2026-12-07T15:19:54.000Z"
+  },
+  {
+    "id": "32bcda0ae464ed0e",
+    "title": "Full verdict on Man City financial rule breaches: All you need to know",
+    "summary": "Independent commission releases 958-page full report into Manchester City's breaches of Premier League rules.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/7/full-verdict-on-man-city-financial-rule-breaches-all-you-need-to-know?traffic_source=rss",
+    "publishedAt": "2026-12-07T15:17:09.000Z"
+  },
+  {
     "id": "b93d9b5e7371e0f1",
     "title": "Ukraine’s Zelenskyy warns of Russian attacks on European financial systems",
     "summary": "Russia 'hates' the UK, Ukraine's President Zelenskyy tells British Prime Minister Andy Burnham in London.",
@@ -819,6 +855,15 @@
     "publishedAt": "2026-12-07T06:05:10.000Z"
   },
   {
+    "id": "4eb055c15f40c242",
+    "title": "I found out I had incurable bowel cancer at 21 - you're never 'too young'",
+    "summary": "Sophie is one of a rising number of younger people being diagnosed with bowel cancer.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqgklr4zzvklo",
+    "publishedAt": "2026-12-07T06:03:35.000Z"
+  },
+  {
     "id": "4c25603c7b8d4707",
     "title": "Row over Hillsborough law amendment breaks out as bill enters final stages",
     "summary": "Barrister who helped draft bill criticises last-minute amendment tabled when legislation is ‘almost over the line’",
@@ -1134,6 +1179,15 @@
     "publishedAt": "2026-12-07T01:14:39.000Z"
   },
   {
+    "id": "0c602c7d965a7826",
+    "title": "Israeli opposition leader Eisenkot says he's formed new government",
+    "summary": "Eisenkot has been putting together coalition aimed at unseating Netanyahu.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/israeli-opposition-leader-gadi-eisenkot-formed-new-government-138700480",
+    "publishedAt": "2026-12-07T01:06:14.000Z"
+  },
+  {
     "id": "7d4038d40e2e1386",
     "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
     "summary": "Iran-backed militia have launched repeated attacks on the Gulf kingdom in recent weeks, shattering its image of security.",
@@ -1294,59 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
     "publishedAt": "2026-12-06T23:36:49.000Z"
-  },
-  {
-    "id": "4c57ae358346647e",
-    "title": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting",
-    "summary": "The US president argues lower borrowing costs would benefit businesses and consumers, despite inflation concerns.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss",
-    "publishedAt": "2026-12-06T23:28:36.000Z"
-  },
-  {
-    "id": "f93be9ce3f4f5136",
-    "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
-    "summary": "Latest attack brings the number of people killed in such boat strikes to at least 248 since September 2025.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean",
-    "publishedAt": "2026-12-06T23:24:58.000Z"
-  },
-  {
-    "id": "b895975dc34494e5",
-    "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
-    "summary": "US official confirms that aircraft crashed near strait of Hormuz after being fired on by American forces.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
-    "publishedAt": "2026-12-06T23:12:36.000Z"
-  },
-  {
-    "id": "6a727eb96318361d",
-    "title": "I See Buildings Fall Like Lightning named best British independent film",
-    "summary": "Winning film takes home five prizes at British independent film awards as top contender Elsinore and its star, Andrew Scott, miss out.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/film/2026/dec/06/i-see-buildings-fall-like-lightning-named-best-british-independent-film",
-    "publishedAt": "2026-12-06T22:57:41.000Z"
-  },
-  {
-    "id": "bdfabd90c5c3547a",
-    "title": "Israel's Gadi Eisenkot announces formation of government",
-    "summary": "Israel's Gadi Eisenkot tells President Herzog he has formed a coalition and is ready to seek Knesset approval, paving the way to become Israel's 15th prime minister.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
-    "publishedAt": "2026-12-06T22:49:07.000Z"
-  },
-  {
-    "id": "72ebd7aa9f5e94cc",
-    "title": "Inside a tech rehab center",
-    "summary": "NPR's Felix Contreras speaks with Caitlin Talbot of The Economist , about a recent trip she took to a tech rehab center, where people who are addicted to their devices can go to unplug.",
-    "category": "Technology",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/06/nx-s1-6065228/inside-a-tech-rehab-center",
-    "publishedAt": "2026-12-06T22:49:04.000Z"
   }
 ]
