@@ -1,5 +1,50 @@
 [
   {
+    "id": "4ace80c82056cc2c",
+    "title": "Study shows US population may take a dive for only second time since 1970",
+    "summary": "Researchers attribute the potential drop largely to Donald Trump’s policies toward legal and illegal immigration.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/07/us-population-decline",
+    "publishedAt": "2026-12-07T13:00:25.000Z"
+  },
+  {
+    "id": "3373d20a86e88ac9",
+    "title": "London girl, 16, allegedly killed by stepfather died from neck compression, inquest told",
+    "summary": "Milon Matubber, 48, charged with murder of Wania Islam, who was pronounced dead at her home in Newham in November.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/07/london-girl-allegedly-killed-by-stepfather-died-from-neck-compression-inquest",
+    "publishedAt": "2026-12-07T12:43:46.000Z"
+  },
+  {
+    "id": "80afde7e8612d3bc",
+    "title": "Gloom deepens in German car industry as orders slump",
+    "summary": "Fall of nearly 8% month on month in October, while Mercedes has just agreed deal to suspend 35-hour week.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/07/german-car-industry-orders-slump-mercedes-35-hour-week",
+    "publishedAt": "2026-12-07T12:41:43.000Z"
+  },
+  {
+    "id": "b600f03c6dc500fd",
+    "title": "Pakistan’s Balochistan dilemma shown up by mine bomb attack",
+    "summary": "Pakistan points to Indian interference, but analysts say the attack exposes a deeper crisis rooted in Balochistan.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news-analysis/2026/12/7/pakistans-balochistan-dilemma-shown-up-by-mine-bomb-attack?traffic_source=rss",
+    "publishedAt": "2026-12-07T12:33:25.000Z"
+  },
+  {
+    "id": "fcf1cb1ad227e0f6",
+    "title": "Eisenkot’s party says he is open to new Israeli-US attack on Iran",
+    "summary": "The Yashar party has denied accusations that its leader would oppose a continuation of the war against Iran.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/7/eisenkots-party-says-he-is-open-to-new-israeli-us-attack-on-iran?traffic_source=rss",
+    "publishedAt": "2026-12-07T12:15:33.000Z"
+  },
+  {
     "id": "2b670a08f7cc20f6",
     "title": "Elon Musk’s Tesla and SpaceX end merger talks",
     "summary": "Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’",
@@ -108,6 +153,15 @@
     "publishedAt": "2026-12-07T11:52:07.000Z"
   },
   {
+    "id": "7e3653d20f064617",
+    "title": "Pope Leo XIV will visit Croatia and Slovenia in May in first confirmed trips for 2027",
+    "summary": "Pope Leo XIV is going to Croatia and Slovenia in May.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/pope-leo-xiv-visit-croatia-slovenia-confirmed-trips-138717636",
+    "publishedAt": "2026-12-07T11:51:01.000Z"
+  },
+  {
     "id": "d64c0f5a2b27caee",
     "title": "One of last surviving second world war Navajo code talkers dies aged (about) 101",
     "summary": "Thomas Begay used his then-unwritten language to send secret battle messages that could not be deciphered by Japan.",
@@ -133,6 +187,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/7/does-the-us-have-an-exit-strategy-for-the-iran-war?traffic_source=rss",
     "publishedAt": "2026-12-07T11:29:04.000Z"
+  },
+  {
+    "id": "c13243a889dcf82e",
+    "title": "A fatal New York subway beating sparks a protest from China",
+    "summary": "China's government demands that U.S. authorities severely punish the attackers of a Chinese chef who died after being beaten on a New York subway train.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/fatal-new-york-subway-beating-sparks-protest-china-138717437",
+    "publishedAt": "2026-12-07T11:19:53.000Z"
   },
   {
     "id": "0a61285f1a942b44",
@@ -304,6 +367,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know?traffic_source=rss",
     "publishedAt": "2026-12-07T09:27:39.000Z"
+  },
+  {
+    "id": "6abcf69450f54046",
+    "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+    "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o",
+    "publishedAt": "2026-12-07T09:27:38.000Z"
   },
   {
     "id": "8027eb97f2bb6e82",
@@ -882,6 +954,15 @@
     "publishedAt": "2026-12-07T00:28:13.000Z"
   },
   {
+    "id": "8d8a6a63422c5e7a",
+    "title": "Ukraine army chief says battlefield losses fell 25% after reinforcement changes",
+    "summary": "Ukraine’s army head says battlefield losses have decreased and parts of the front have stabilized.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/russian-airstrikes-ukraines-zaporizhzhia-wound-24-people-138703830",
+    "publishedAt": "2026-12-07T00:10:14.000Z"
+  },
+  {
     "id": "e9bb1a82614ca2cd",
     "title": "Why reading to kids can boost their life chances",
     "summary": "Parents tell BBC News how a reading project is helping their children's chances of a healthy future.",
@@ -1267,86 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
     "publishedAt": "2026-12-06T19:28:45.000Z"
-  },
-  {
-    "id": "51262481d8534080",
-    "title": "Israel’s Eisenkot announces he can form government and oust Netanyahu",
-    "summary": "Confidence vote expected within days to determine whether opposition leader can unseat current PM.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
-    "publishedAt": "2026-12-06T19:22:11.000Z"
-  },
-  {
-    "id": "e2c1dbbdc72a430f",
-    "title": "President Adama Barrow secures controversial third term in Gambia’s election",
-    "summary": "Gambia’s President Adama Barrow has secured a third term in the West African country’s election, defeating the main opposition candidate Ousainou Darboe.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/president-adama-barrow-secures-controversial-term-gambias-election-138706623",
-    "publishedAt": "2026-12-06T19:13:54.000Z"
-  },
-  {
-    "id": "ed9df22367bc1761",
-    "title": "Police advise pro-Palestine protester in Cornwall to add full stop to sign to avoid arrest",
-    "summary": "Footage shows officer asking woman to amend ‘I support Palestine Action’ sign at demonstration against group’s proscription.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/06/police-cornwall-pro-palestine-protester-sign-full-stop",
-    "publishedAt": "2026-12-06T19:10:44.000Z"
-  },
-  {
-    "id": "da50aabb071c0740",
-    "title": "Pakistani government 'profoundly sad' after Australian man killed in terror attack",
-    "summary": "Army veteran Shane Hudson was killed by militants in a terror attack over the weekend, with the Pakistani prime minister's office vowing a full investigation into the incident.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-07/pakistan-government-shane-hudson-terror-attack-apology/107467832",
-    "publishedAt": "2026-12-06T18:55:31.000Z"
-  },
-  {
-    "id": "677fbce762013def",
-    "title": "Gambian president wins third term in tight election",
-    "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo",
-    "publishedAt": "2026-12-06T18:53:33.000Z"
-  },
-  {
-    "id": "34c7ca2e4855b7a3",
-    "title": "Concerns that mining is behind rare rhinos' proposed relocation",
-    "summary": "Only an estimated 50 Javan rhinos remain in the world, all living in a single national park in Indonesia. A proposal to relocate some of them has sparked a political controversy.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-07/rare-rhino-became-a-political-controversy-in-indonesia/107455426",
-    "publishedAt": "2026-12-06T18:48:56.000Z"
-  },
-  {
-    "id": "f90480edd919177b",
-    "title": "The powerful figures and detail behind Man City deception - over 958 pages",
-    "summary": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o",
-    "publishedAt": "2026-12-06T18:46:09.000Z"
-  },
-  {
-    "id": "83625adc4c2e0f76",
-    "title": "Gabriel salvages point at Tottenham as Arsenal stumble again in title race",
-    "summary": "Mohammed Kudus's stunning volley gave Spurs the lead but Gabriel made it 1-1 with a 74th-minute header.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/6/gabriel-salvages-point-at-tottenham-as-arsenal-stumble-again-in-title-race?traffic_source=rss",
-    "publishedAt": "2026-12-06T18:38:57.000Z"
-  },
-  {
-    "id": "c638e6fc91131e23",
-    "title": "5 children killed as heavy rains in Ecuador unleash landslide and floods",
-    "summary": "Authorities say a landslide in northwest Ecuador has killed at least five children from the same family as heavy rains pelt the area.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/5-children-killed-heavy-rains-ecuador-unleash-landslide-138706425",
-    "publishedAt": "2026-12-06T18:10:52.000Z"
   }
 ]
