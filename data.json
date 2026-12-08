@@ -1,5 +1,41 @@
 [
   {
+    "id": "3f54db6d9fc415b0",
+    "title": "Texas district attorney to launch separate investigation into ICE agent’s shooting of man",
+    "summary": "The Bexar county will work with San Antonio police to investigate whether the agent was justified in shooting José Marcos Izaguirre.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/07/separate-investigation-texas-ice-shooting",
+    "publishedAt": "2026-12-08T03:01:54.000Z"
+  },
+  {
+    "id": "069c5c1f62734775",
+    "title": "Man charged with domestic violence murder of partner, 23, in Brisbane CBD to remain behind bars",
+    "summary": "Queensland police allege Lim Pedro Molita, 22, fled scene before crashing car and injuring a second woman on Sunday morning.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/07/23-year-old-woman-allegedly-beaten-to-death-by-partner-brisbane-cbd-ntwnfb",
+    "publishedAt": "2026-12-08T02:47:30.000Z"
+  },
+  {
+    "id": "49497c23bd716c93",
+    "title": "Australian police arrest citizen accused of spying for China",
+    "summary": "Police allege a Sydney man collected details on a pro-Hong Kong democracy activist for China's state security.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
+    "publishedAt": "2026-12-08T02:29:42.000Z"
+  },
+  {
+    "id": "5100bb61f8da3a44",
+    "title": "Dezi Freeman suspected of trying to create child abuse material before killing two police officers during raid, coroner hears",
+    "summary": "Victoria police suspected sovereign citizen sexually abused child when 10 officers sent to execute search warrant in Porepunkah in 2025.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/08/dezi-freeman-coronial-inquest-suspected-child-abuse-ntwnfb",
+    "publishedAt": "2026-12-08T02:25:18.000Z"
+  },
+  {
     "id": "fe5eb9506d1b57b5",
     "title": "The Nigerian girls filming their way back to school",
     "summary": "Teenage filmmakers in northern Nigeria challenge child marriage and advocate for education of girls.",
@@ -448,6 +484,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/politics/2026/dec/07/wes-streeting-andy-burnham-g20-trump-zelenskyy",
     "publishedAt": "2026-12-07T19:16:38.000Z"
+  },
+  {
+    "id": "6862a2e868370d10",
+    "title": "Malaysia resumes search for MH370 airliner missing for 12 years",
+    "summary": "Malaysia is resuming the search for Malaysia Airlines Flight MH370, the transport ministry said Monday.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/malaysia-resumes-search-missing-mh370-airliner-138716145",
+    "publishedAt": "2026-12-07T19:15:59.000Z"
   },
   {
     "id": "1cd1de8e34d1caf6",
@@ -1303,50 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero",
     "publishedAt": "2026-12-07T10:47:52.000Z"
-  },
-  {
-    "id": "1369886550ccbe1a",
-    "title": "Crisis-hit grid operator Neso issues new power supply alert across Great Britain",
-    "summary": "Fifth alert in two weeks calls on generators to provide more backup electricity amid renewed focus on operator’s work after CEO’s abrupt exit.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/07/grid-operator-neso-issues-new-power-supply-alert-great-britain",
-    "publishedAt": "2026-12-07T10:33:27.000Z"
-  },
-  {
-    "id": "fbfd5485cf32345e",
-    "title": "Thailand PM Anutin Charnvirakul faces no-confidence debate in parliament",
-    "summary": "Thai parliament begins no-confidence debate against the government of Prime Minister Anutin Charnvirakul.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/7/thailand-pm-anutin-charnvirakul-faces-no-confidence-debate-in-parliament?traffic_source=rss",
-    "publishedAt": "2026-12-07T10:29:01.000Z"
-  },
-  {
-    "id": "11eec98bea390cfb",
-    "title": "Who are the figures behind Gadi Eisenkot’s potential new Israeli gov’t?",
-    "summary": "Rival generals, centrists and Arab and Haredi leaders could make up Gadi Eisenkot’s fragile Israeli coalition.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/7/who-are-the-figures-behind-gadi-eisenkots-potential-new-israeli-coalition?traffic_source=rss",
-    "publishedAt": "2026-12-07T10:19:08.000Z"
-  },
-  {
-    "id": "8cb92b170360138f",
-    "title": "Colombia races to counter a surge in drone bomb attacks by armed groups",
-    "summary": "Colombia is racing to counter a surge in drone attacks as armed groups adopt new technologies faster than the military can build defenses.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/colombia-races-counter-surge-drone-bomb-attacks-armed-138716684",
-    "publishedAt": "2026-12-07T10:11:09.000Z"
-  },
-  {
-    "id": "56db87f77003aacf",
-    "title": "Russia plans to increase hybrid attacks against Europe, Zelenskyy says on UK visit",
-    "summary": "Ukraine’s President Volodymyr Zelenskyy says Russia considers the U.K. an enemy and plans to increase hybrid attacks on financial systems in London and other European centers.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/russia-plans-increase-hybrid-attacks-europe-zelenskyy-uk-138716574",
-    "publishedAt": "2026-12-07T10:10:21.000Z"
   }
 ]
