@@ -1,5 +1,77 @@
 [
   {
+    "id": "1c1a02c85e23f8de",
+    "title": "Frank Miller, comic book legend behind Daredevil, Batman and Sin City, dies aged 69",
+    "summary": "The artist and author died Sunday at a New York hospital of atherosclerotic cardiovascular disease.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/culture/2026/dec/08/frank-miller-comic-books-daredevil-batman-sin-city-dies",
+    "publishedAt": "2026-12-08T18:05:44.000Z"
+  },
+  {
+    "id": "273bc3aa3ff634d5",
+    "title": "BBC licence fee cut alongside ‘Netflix tax’ would leave it worse off, insiders say",
+    "summary": "Combining extending the fee to streaming services with price reduction could be a disaster, staff and analysts warn.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/media/2026/dec/08/bbc-licence-fee-cut-netflix-tax-worse-off-insiders-burnham-uk",
+    "publishedAt": "2026-12-08T17:52:08.000Z"
+  },
+  {
+    "id": "342185bb24ebb1df",
+    "title": "Eisenkot drafts deal with ultra-orthodox party in bid for ‘Jewish majority’ in Israeli parliament",
+    "summary": "Support of long-term Netanyahu ally United Torah Judaism should allow opposition coalition to take power.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel",
+    "publishedAt": "2026-12-08T17:51:35.000Z"
+  },
+  {
+    "id": "fb75e1930de88e9e",
+    "title": "Nick Clegg calls on ministers to protect children from AI chatbots that ‘dupe’ users",
+    "summary": "Former PM cites Meta’s new AI assistant Muse, currently not covered by the under-16 social media ban, as among tools needing ‘urgent’ guardrails.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/08/nick-clegg-muse-children-ministers-urgent-ai-chatbots-dupe-users",
+    "publishedAt": "2026-12-08T17:50:08.000Z"
+  },
+  {
+    "id": "d8e11efedb5934d9",
+    "title": "Two arrested for suspected neglect after four-year-old boy’s body found in Guildford pond",
+    "summary": "Surrey police arrest man and woman after death of child who had been reported missing.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/08/two-arrested-suspected-neglect-four-year-old-boy-body-found-guildford-pond",
+    "publishedAt": "2026-12-08T17:46:45.000Z"
+  },
+  {
+    "id": "5cc0dbab8f765304",
+    "title": "Lawyer says there’s no evidence New York chef’s subway killing was a hate crime",
+    "summary": "‘I don’t think we could ever truly know what was in the minds’ of teens charged in fatal beating, says lawyer for family of Jacky Jie Cai Liang.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/08/new-york-chef-subway-killing-no-hate-crime-evidence",
+    "publishedAt": "2026-12-08T17:32:27.000Z"
+  },
+  {
+    "id": "20783552a599ab25",
+    "title": "Trump administration told Congress it does not track people it deports to third countries",
+    "summary": "Senate Democrats release report suggesting third country deportation policy is operating with little oversight.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/08/trump-administration-congress-deportation-tracking",
+    "publishedAt": "2026-12-08T17:26:26.000Z"
+  },
+  {
+    "id": "9f5757784bf0744d",
+    "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+    "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po",
+    "publishedAt": "2026-12-08T17:18:43.000Z"
+  },
+  {
     "id": "a804024bf042b77f",
     "title": "Social media ban will be 'emergency brake' for online harms, government says",
     "summary": "The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube.",
@@ -25,6 +97,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/education/2026/dec/08/london-private-school-fined-taking-fees-children-putin-ally",
     "publishedAt": "2026-12-08T17:06:17.000Z"
+  },
+  {
+    "id": "c95c9b9ab4fbb52e",
+    "title": "China and Russia pledge closer security ties at Beijing talks",
+    "summary": "China says both sides oppose Japan’s military build-up, while Russia seeks closer coordination at the United Nations.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks?traffic_source=rss",
+    "publishedAt": "2026-12-08T17:06:10.000Z"
   },
   {
     "id": "02c157e4aba0e86d",
@@ -594,6 +675,15 @@
     "publishedAt": "2026-12-08T12:23:18.000Z"
   },
   {
+    "id": "aaf7eebdd83a2a80",
+    "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+    "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
+    "publishedAt": "2026-12-08T12:18:11.000Z"
+  },
+  {
     "id": "e312bdb342b2d9d2",
     "title": "Qatar condemns Iran’s attacks on gas carrier ‘Umm Slal’",
     "summary": "Attacks on tankers in the Gulf have escalated as efforts to end the war continue.",
@@ -936,6 +1026,15 @@
     "publishedAt": "2026-12-08T09:36:17.000Z"
   },
   {
+    "id": "11fd761510c8509a",
+    "title": "RBA interest rates: Reserve Bank governor says ‘difficult year’ ahead despite board decision to keep cash rate on hold",
+    "summary": "At final meeting of 2026, Reserve Bank of Australia board held its official cash rate at 4.85%, avoiding a sixth rate hike in a year.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+    "publishedAt": "2026-12-08T09:26:48.000Z"
+  },
+  {
     "id": "e6c4b7f18f0e5f39",
     "title": "Could AI unlock your digital secrets? What’s at stake",
     "summary": "Recent AI-assisted discoveries have raised questions about how secure your data could be in the future.",
@@ -1249,104 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
     "publishedAt": "2026-12-08T05:00:51.000Z"
-  },
-  {
-    "id": "4aab3671abd3a6ae",
-    "title": "More than half of asylum seekers in UK said to have been targeted by far right",
-    "summary": "Two-fifths of asylum seekers now too scared to access services, with frontline NGOs also targeted, report finds.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/08/more-than-half-of-asylum-seekers-uk-targeted-by-far-right-refugee-network-report",
-    "publishedAt": "2026-12-08T05:00:51.000Z"
-  },
-  {
-    "id": "eb21f053c7f14db7",
-    "title": "What are OnlyFans creators really selling?",
-    "summary": "The highest earners on the adult-content site are not the most sexually explicit, but the ones who offer the illusion of a real relationship. And this is playing havoc with their personal lives.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling",
-    "publishedAt": "2026-12-08T05:00:50.000Z"
-  },
-  {
-    "id": "08c85012f8228a8f",
-    "title": "More than half of EU residents now face curbs on speech and protest, report finds",
-    "summary": "France, Italy and Germany among countries rated ‘obstructed’ by Civicus Monitor after year of crackdowns in bloc.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/08/more-than-half-of-eu-residents-now-face-curbs-on-speech-and-protest-report-finds",
-    "publishedAt": "2026-12-08T05:00:50.000Z"
-  },
-  {
-    "id": "343b43b5ba15e5d4",
-    "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
-    "summary": "Global and Ethiopian athletics bodies mourned her \"tragic death\", the cause and circumstances of which have not been confirmed.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o",
-    "publishedAt": "2026-12-08T05:00:20.000Z"
-  },
-  {
-    "id": "e9aa6497e4177e18",
-    "title": "Alan Jones introduced young athlete he allegedly assaulted to high-profile people including John Howard, court hears",
-    "summary": "Judge hears closing arguments in trial of former 2GB host, who has pleaded not guilty to 19 counts of indecent assault and two counts of sexual touching.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/08/alan-jones-introduced-young-athlete-he-allegedly-assaulted-to-high-profile-people-such-as-john-howard-court-hears-ntwnfb",
-    "publishedAt": "2026-12-08T04:59:41.000Z"
-  },
-  {
-    "id": "8a93653b887d145d",
-    "title": "‘Please don’t get angry’: South Korea’s banks struggle to keep up with demand for free calendars",
-    "summary": "Cherished as a symbol of good fortune, the freebie is being seized from the walls of bank branches and even resold online.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/08/south-korea-banks-free-calendars",
-    "publishedAt": "2026-12-08T04:47:01.000Z"
-  },
-  {
-    "id": "83fe4bdf04b81e2f",
-    "title": "Pakistani air strike kills three Afghan soldiers in Nimroz, official says",
-    "summary": "The attack heightens Afghan-Pakistani border tensions, which have stayed strained since deadly February clashes.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss",
-    "publishedAt": "2026-12-08T04:43:57.000Z"
-  },
-  {
-    "id": "821e5f748604bcc7",
-    "title": "CFMEU ‘made a sport of’ disruptions at Victorian worksites, Big Build inquiry hears",
-    "summary": "Matthew Phelan, a former staffer to Jacinta Allan, tells royal commission the union ‘would try to cause havoc’ if it was ‘annoyed’ with contractors.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/08/big-build-royal-commission-cfmeu-victoria-worksite-disruptions-ntwnfb",
-    "publishedAt": "2026-12-08T04:32:39.000Z"
-  },
-  {
-    "id": "81021cdc11f028d5",
-    "title": "Australia’s business conditions plummet amid recession fears, survey finds",
-    "summary": "Conditions weakest since global financial crisis, excluding COVID-19 pandemic, National Australia Bank survey shows.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss",
-    "publishedAt": "2026-12-08T04:32:37.000Z"
-  },
-  {
-    "id": "ea827ddca3075fff",
-    "title": "Woolworths online shopping shut down across Australia and New Zealand after second cyber-attack",
-    "summary": "Another potential breach days after the first prompts supermarket chain to temporarily shut down online shopping and Everyday Rewards.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
-    "publishedAt": "2026-12-08T04:27:25.000Z"
-  },
-  {
-    "id": "a2e35bd1950a2df7",
-    "title": "North Koreans told to use app to donate for warships",
-    "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko",
-    "publishedAt": "2026-12-08T04:19:33.000Z"
   }
 ]
