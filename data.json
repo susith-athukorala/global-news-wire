@@ -1,5 +1,86 @@
 [
   {
+    "id": "6199a2357748dcf2",
+    "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
+    "summary": "Just 2,227 properties have had repair works completed since the government launched a remediation programme last year.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo",
+    "publishedAt": "2026-12-08T15:16:28.000Z"
+  },
+  {
+    "id": "be3cc0ce3a497868",
+    "title": "UN Security Council demands end to attacks on hospitals in war",
+    "summary": "The US and Russia abstain as 13 council members back a resolution condemning attacks on medical workers.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/8/un-security-council-demands-end-to-attacks-on-hospitals-in-war?traffic_source=rss",
+    "publishedAt": "2026-12-08T15:00:12.000Z"
+  },
+  {
+    "id": "c89eed5bee3a2c0c",
+    "title": "Zimbabwe hails return of ancestral human remains from UK as an 'important milestone'",
+    "summary": "Zimbabwe has received the ancestral remains of 12 people from the United Kingdom, marking a significant step in Africa's efforts to reclaim cultural heritage taken during colonial rule.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/zimbabwe-hails-return-ancestral-human-remains-uk-important-138754289",
+    "publishedAt": "2026-12-08T14:52:03.000Z"
+  },
+  {
+    "id": "f0a99852f4492a58",
+    "title": "In Syria, joyful crowds mark 2 years since Assad's fall amid a stubborn economic reality",
+    "summary": "Revelers filled Umayyad Square in Damascus Tuesday to mark two years since the overthrow of the Assad dynasty.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/syria-joyful-crowds-mark-2-years-assads-fall-138754379",
+    "publishedAt": "2026-12-08T14:51:55.000Z"
+  },
+  {
+    "id": "90ba6ad9681acf22",
+    "title": "Catalan writers up in arms over Barcelona bursary for authors using Spanish",
+    "summary": "Literary union accuses council leaders of ‘excluding authors who write in the city’s own language’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/08/catalan-writers-up-in-arms-over-barcelona-bursary-for-authors-using-spanish",
+    "publishedAt": "2026-12-08T14:39:37.000Z"
+  },
+  {
+    "id": "70dc787f97aa0624",
+    "title": "California man sentenced to more than 30 years in prison for starting one of state’s largest wildfires",
+    "summary": "Ronnie Dean Stout, reportedly frustrated with his broken down vehicle, pushed it over a ridge in flames.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/08/california-man-park-fire-sentenced-arson",
+    "publishedAt": "2026-12-08T14:35:01.000Z"
+  },
+  {
+    "id": "286210a9011534bd",
+    "title": "Iran reaffirms nuclear red lines amid calls for diplomacy",
+    "summary": "Iran says it is still committed to its civilian nuclear programme while reiterating openness to diplomacy.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/8/iran-reaffirms-nuclear-red-lines-amid-calls-for-diplomacy?traffic_source=rss",
+    "publishedAt": "2026-12-08T14:33:38.000Z"
+  },
+  {
+    "id": "9bdffa8aa6db0c6a",
+    "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
+    "summary": "Tech company wants US Congress to pass sweeping laws by July 2027, saying ‘bold action’ needed to protect public.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+    "publishedAt": "2026-12-08T14:22:39.000Z"
+  },
+  {
+    "id": "1bec1b52224405d7",
+    "title": "RSF raids in South Kordofan kill 14 civilians, force thousands to flee",
+    "summary": "Thousands displaced as Sudanese forces advance towards Darfur and Kordofan regions.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee?traffic_source=rss",
+    "publishedAt": "2026-12-08T14:11:31.000Z"
+  },
+  {
     "id": "ae3d1c9631e106ab",
     "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
     "summary": "The announcement comes after Senate Minority Leader Chuck Schumer announced he will retire.",
@@ -34,6 +115,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/ethiopian-athletics-mourns-steeplechase-medalist-frehiwot-gesese-found-138751360",
     "publishedAt": "2026-12-08T14:02:27.000Z"
+  },
+  {
+    "id": "8f7f8a8427d58023",
+    "title": "‘Build a preteen’: how innocent photos of children are being turned into explicit sexual abuse material",
+    "summary": "Exclusive: Guardian investigation reveals that offenders are increasingly using artificial intelligence tools, easily available online, to ‘nudify’ photos of minors.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb",
+    "publishedAt": "2026-12-08T14:00:42.000Z"
   },
   {
     "id": "146937541112c246",
@@ -1258,95 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
     "publishedAt": "2026-12-07T22:59:50.000Z"
-  },
-  {
-    "id": "c2779c84a218d866",
-    "title": "AI told the BBC how to build and detonate a bomb",
-    "summary": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo",
-    "publishedAt": "2026-12-07T22:59:23.000Z"
-  },
-  {
-    "id": "b3d9864494c0c39b",
-    "title": "What does Chuck Schumer’s retirement in 2028 mean for Democrats?",
-    "summary": "The 76-year-old's announcement comes weeks after he helped lead a historic victory in congressional elections.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/7/what-does-chuck-schumers-retirement-in-2028-mean-for-democrats?traffic_source=rss",
-    "publishedAt": "2026-12-07T22:33:06.000Z"
-  },
-  {
-    "id": "11923a2d0850dfe3",
-    "title": "Ofsted to pause school inspections during Sats and in week before Christmas",
-    "summary": "Exclusive: Lucy Powell, the education secretary, is expected to set out reforms on Tuesday that will ease pressure on England’s headteachers and rebuild trust.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/education/2026/dec/07/ofsted-school-inspections-during-sats-week-before-christmas-lucy-powell-headteachers",
-    "publishedAt": "2026-12-07T22:30:42.000Z"
-  },
-  {
-    "id": "14449355601197ba",
-    "title": "UK under-16s social media ban could apply to 150 online services",
-    "summary": "Restriction is expected to affect platforms where users can view each other’s content and have either an infinite feed or recommendation algorithm.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/07/uk-under-16s-social-media-ban-could-apply-to-150-online-services",
-    "publishedAt": "2026-12-07T22:30:42.000Z"
-  },
-  {
-    "id": "ed4fc78905d31cfb",
-    "title": "What does the UK’s social media ban target and how will it work?",
-    "summary": "Limits for under-16s will begin on 26 May and may include up to 150 services.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/07/what-does-the-uks-social-media-ban-target-and-how-will-it-work",
-    "publishedAt": "2026-12-07T22:30:28.000Z"
-  },
-  {
-    "id": "7cefd60b06a1b1fe",
-    "title": "Seven key questions about the UK's social media ban for under-16s",
-    "summary": "When will the social media ban come in, what's included, how will age checks work and other questions answered.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo",
-    "publishedAt": "2026-12-07T22:30:14.000Z"
-  },
-  {
-    "id": "5b791b69acb654e6",
-    "title": "UK social media ban for under-16s to start on 26 May",
-    "summary": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po",
-    "publishedAt": "2026-12-07T22:30:03.000Z"
-  },
-  {
-    "id": "7d4038d40e2e1386",
-    "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
-    "summary": "Iran-backed militia also killed nine people in a later series of attacks, shattering Gulf kingdom’s image of security.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-    "publishedAt": "2026-12-07T22:06:31.000Z"
-  },
-  {
-    "id": "0725890f98b3708a",
-    "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
-    "summary": "NASA has released the first images from its Nancy Grace Roman Space Telescope during the American Geophysical Union annual meeting on Monday.",
-    "category": "Science",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
-    "publishedAt": "2026-12-07T21:57:52.000Z"
-  },
-  {
-    "id": "f90aa1033cfe8216",
-    "title": "Nvidia investor sues board for damage caused by rehiring Huang",
-    "summary": "Lawsuit also alleges Huang breached his fiduciary duties by concealing his relationship with Alice Huang.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang?traffic_source=rss",
-    "publishedAt": "2026-12-07T21:56:22.000Z"
   }
 ]
