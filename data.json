@@ -1,5 +1,41 @@
 [
   {
+    "id": "f05ce61dbcdafd2e",
+    "title": "Scotland’s biggest music festival TRNSMT axed, organisers announce",
+    "summary": "Doof in the Park festival in Dundee and Womad in Glasgow also cancelled over low ticket sales.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/08/scotland-biggest-music-festival-trnsmt-axed-organisers-announce",
+    "publishedAt": "2026-12-08T16:34:41.000Z"
+  },
+  {
+    "id": "bb6206415cf2eef8",
+    "title": "Yet another press conference for bored Kemi – the politician who can’t say ‘sorry’ | John Crace",
+    "summary": "Every day is day zero for the Tory party leader because for her the past no longer counts.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/08/yet-another-press-conference-for-bored-kemi-the-politician-who-cant-say-sorry",
+    "publishedAt": "2026-12-08T16:29:31.000Z"
+  },
+  {
+    "id": "3c9c9d5eaff9653f",
+    "title": "Inside one family’s fight against the US’s third-country deportations",
+    "summary": "Eric Gonzalez Pena fled persecution in Cuba. Now, he fears for his safety after the US deported him to Central Africa.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/features/longform/2026/12/8/inside-one-familys-fight-against-the-uss-third-country-deportations?traffic_source=rss",
+    "publishedAt": "2026-12-08T16:27:52.000Z"
+  },
+  {
+    "id": "964b1e811f386a7a",
+    "title": "German migrant organisations call for protection as far-right premier elected",
+    "summary": "AfD, which has taken leadership in Saxony-Anhalt, promised to educate refugees separately in schools and wants funds for integration to be redirected to ‘remigration’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/08/german-migrant-organisations-call-for-protection-as-far-right-premier-elected-saxony-anhalt",
+    "publishedAt": "2026-12-08T16:25:30.000Z"
+  },
+  {
     "id": "0cd37ddf4d6b2c2d",
     "title": "Huge clouds of river foam 'occurred naturally'",
     "summary": "It comes after concerns were previously raised about pennywort in the same stretch of water.",
@@ -7,6 +43,33 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cqx2x1ng03zlo",
     "publishedAt": "2026-12-08T16:16:32.000Z"
+  },
+  {
+    "id": "7e64d1494aae85f6",
+    "title": "‘Drowning in debt’: Two British sisters see little hope after university",
+    "summary": "Many recent graduates leave university with high repayments and are struggling to find sustainable work.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/8/drowning-in-debt-two-british-sisters-see-little-hope-after-university?traffic_source=rss",
+    "publishedAt": "2026-12-08T16:12:51.000Z"
+  },
+  {
+    "id": "7599c234e59d2f8b",
+    "title": "France’s Macron announces major nuclear energy expansion",
+    "summary": "The plans to build up to 20 new nuclear reactors are a \"real revolution\" in France's energy system, Macron said.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/8/frances-macron-announces-major-nuclear-energy-expansion?traffic_source=rss",
+    "publishedAt": "2026-12-08T16:08:45.000Z"
+  },
+  {
+    "id": "00486250fa7366dd",
+    "title": "Genetic quirk allows horses to harness fart chemical for stamina, study finds",
+    "summary": "Horsepower partly rests on ability to use substance better associated with noxious flatulence to make energy.",
+    "category": "Science",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/lifeandstyle/2026/dec/08/horses-energy-from-sulphur-study",
+    "publishedAt": "2026-12-08T16:00:43.000Z"
   },
   {
     "id": "b80b46354e720570",
@@ -414,6 +477,15 @@
     "publishedAt": "2026-12-08T12:40:14.000Z"
   },
   {
+    "id": "02e55be1c66f0117",
+    "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+    "summary": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o",
+    "publishedAt": "2026-12-08T12:34:08.000Z"
+  },
+  {
     "id": "8edb41b4ccdc1952",
     "title": "A far-right party will lead a German state for the first time since the Nazi era",
     "summary": "A far-right government will lead a German state for the first time since World War II. Regional lawmakers voted the Alternative for Germany party's candidate to be the governor of Saxony-Anhalt.",
@@ -675,6 +747,15 @@
     "publishedAt": "2026-12-08T10:24:55.000Z"
   },
   {
+    "id": "d3ffce54da1b704e",
+    "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+    "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
+    "publishedAt": "2026-12-08T10:17:17.000Z"
+  },
+  {
     "id": "e1027731b0f50977",
     "title": "Testimony begins in Thailand trial of Australian accused of killing 17-year-old girl",
     "summary": "Testimony has begun in the trial of an Australian man accused of killing a 17-year-old girl in Thailand.",
@@ -817,6 +898,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/society/2026/dec/08/adults-sex-children-under-16s-rape-charge-consent",
     "publishedAt": "2026-12-08T08:57:24.000Z"
+  },
+  {
+    "id": "cc1025a125776c24",
+    "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
+    "summary": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo",
+    "publishedAt": "2026-12-08T08:53:27.000Z"
   },
   {
     "id": "60b85eee20dc0f15",
@@ -1258,95 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/australia-news/2026/dec/07/23-year-old-woman-allegedly-beaten-to-death-by-partner-brisbane-cbd-ntwnfb",
     "publishedAt": "2026-12-08T02:47:30.000Z"
-  },
-  {
-    "id": "49497c23bd716c93",
-    "title": "Australian police arrest citizen accused of spying for China",
-    "summary": "Police allege a Sydney man collected details on a pro-Hong Kong democracy activist for China's state security.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
-    "publishedAt": "2026-12-08T02:29:42.000Z"
-  },
-  {
-    "id": "874d57c2cbc361ff",
-    "title": "Indigenous deaths in custody jump to record level in Australia",
-    "summary": "Overall deaths in custody jumped by 30 per cent to 147, the highest number since records began in 1979-80.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo",
-    "publishedAt": "2026-12-08T02:28:45.000Z"
-  },
-  {
-    "id": "5100bb61f8da3a44",
-    "title": "Dezi Freeman suspected of trying to create child abuse material before killing two police officers during raid, coroner hears",
-    "summary": "Victoria police suspected sovereign citizen sexually abused child when 10 officers sent to execute search warrant in Porepunkah in 2025.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/08/dezi-freeman-coronial-inquest-suspected-child-abuse-ntwnfb",
-    "publishedAt": "2026-12-08T02:25:18.000Z"
-  },
-  {
-    "id": "fe5eb9506d1b57b5",
-    "title": "The Nigerian girls filming their way back to school",
-    "summary": "Teenage filmmakers in northern Nigeria challenge child marriage and advocate for education of girls.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/8/the-nigerian-girls-filming-their-way-back-to-school?traffic_source=rss",
-    "publishedAt": "2026-12-08T01:52:11.000Z"
-  },
-  {
-    "id": "c91527761385d7aa",
-    "title": "US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter",
-    "summary": "Teter's testimony to members of the US House included information about how Nvidia vetted the computing firm Megaspeed.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter?traffic_source=rss",
-    "publishedAt": "2026-12-08T01:44:35.000Z"
-  },
-  {
-    "id": "34dab93657bd23bc",
-    "title": "More than 10,000 homes built on flood-risk land this year",
-    "summary": "Thousands of new homes have been built on flood zones this year, analysis by Ordnance Survey finds.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo",
-    "publishedAt": "2026-12-08T01:30:12.000Z"
-  },
-  {
-    "id": "70b50fe72d63e518",
-    "title": "German parties back unified candidate in state vote to block far-right AfD",
-    "summary": "Germany's mainstream parties have long maintained a political 'firewall' to keep the far right out of power.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd?traffic_source=rss",
-    "publishedAt": "2026-12-08T01:27:35.000Z"
-  },
-  {
-    "id": "82cd82dd2243b5db",
-    "title": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
-    "summary": "At 360 metres, the 86-storey skyscraper was announced as the country attempts to secure a new trade deal with the US to avoid latest round of tariffs.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper",
-    "publishedAt": "2026-12-08T01:19:54.000Z"
-  },
-  {
-    "id": "176d34d7ba713eeb",
-    "title": "Japanese residents suing over data centre built 11m from their home",
-    "summary": "Residents in Japan are pushing back against a wave of new data centres, with one citizens' group writing to an Australian company to request a halt to its construction.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-08/japanese-residents-suing-over-data-centre/107470722",
-    "publishedAt": "2026-12-08T00:36:33.000Z"
-  },
-  {
-    "id": "1116e329272ecbf9",
-    "title": "Australian suspected of spying for China arrested in Sydney",
-    "summary": "Man, 40, expected to face foreign interference offences after being arrested in joint operation on Tuesday.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
-    "publishedAt": "2026-12-08T00:33:51.000Z"
   }
 ]
