@@ -1,5 +1,95 @@
 [
   {
+    "id": "e1027731b0f50977",
+    "title": "Testimony begins in Thailand trial of Australian accused of killing 17-year-old girl",
+    "summary": "Testimony has begun in the trial of an Australian man accused of killing a 17-year-old girl in Thailand.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/testimony-begins-thailand-trial-australian-accused-killing-17-138747590",
+    "publishedAt": "2026-12-08T10:08:05.000Z"
+  },
+  {
+    "id": "d6daf24644b1e946",
+    "title": "Inside one company's plans to mass-produce nuclear power",
+    "summary": "Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump",
+    "publishedAt": "2026-12-08T10:00:00.000Z"
+  },
+  {
+    "id": "f6df2714db0ae095",
+    "title": "Congo schools conduct Ebola checks and awareness programs to keep children safe",
+    "summary": "Daily checks at Congo's schools are meant to prevent fear from disrupting lessons during the country's Ebola outbreak.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/congo-schools-conduct-ebola-checks-awareness-programs-children-138747068",
+    "publishedAt": "2026-12-08T09:54:30.000Z"
+  },
+  {
+    "id": "57a981086140b86a",
+    "title": "Public health group releases new definition for measles-related death",
+    "summary": "A group of state epidemiologists voted Monday on a definition of measles-related deaths. It's a significant move in the disagreement states and CDC have had over defining what is a measles death.",
+    "category": "Health",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/08/nx-s1-6068167/public-health-group-releases-new-definition-for-measles-related-death",
+    "publishedAt": "2026-12-08T09:45:39.000Z"
+  },
+  {
+    "id": "943296f496ecf215",
+    "title": "Scientists install sensors in Lake Superior to spot and study 'ghost particles'",
+    "summary": "Scientists are hunting for neutrinos deep in Lake Superior. The tiny packets of energy are sometimes called \"ghost particles\" because they're so difficult to spot and study.",
+    "category": "Science",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/08/nx-s1-6052466/scientists-install-sensors-in-lake-superior-to-spot-and-study-ghost-particles",
+    "publishedAt": "2026-12-08T09:45:14.000Z"
+  },
+  {
+    "id": "2a60a906427b2feb",
+    "title": "UAE trained Colombian mercenaries to fight Sudan's RSF militia, report finds",
+    "summary": "A new report finds the United Arab Emirates armed and trained Colombian mercenaries to fight with Sudan's RSF militia, putting its bid for the UN's top job back under scrutiny.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/08/nx-s1-6068163/uae-trained-colombian-mercenaries-to-fight-sudans-rsf-militia-report-finds",
+    "publishedAt": "2026-12-08T09:43:55.000Z"
+  },
+  {
+    "id": "9cffe4db4dc2d2b1",
+    "title": "Bangladesh and India face a Ganges dilemma as water treaty nears expiry",
+    "summary": "The 30-year pact lapses this week, even as the neighbours have failed to talk about the future amid rising tensions.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/8/bangladesh-and-india-face-a-ganges-dilemma-as-water-treaty-nears-expiry?traffic_source=rss",
+    "publishedAt": "2026-12-08T09:43:52.000Z"
+  },
+  {
+    "id": "c37b2fed0a582b12",
+    "title": "Girl injured in Southport attack while protecting others awarded George Cross",
+    "summary": "Child A, one of three children recognised for outstanding bravery, is thought to be youngest ever to receive award.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/08/girl-injured-southport-attack-george-cross-bravery",
+    "publishedAt": "2026-12-08T09:36:17.000Z"
+  },
+  {
+    "id": "e6c4b7f18f0e5f39",
+    "title": "Could AI unlock your digital secrets? What’s at stake",
+    "summary": "Recent AI-assisted discoveries have raised questions about how secure your data could be in the future.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/features/2026/12/8/could-ai-unlock-your-digital-secrets-whats-at-stake?traffic_source=rss",
+    "publishedAt": "2026-12-08T09:23:03.000Z"
+  },
+  {
+    "id": "31847e2fc23ab8c3",
+    "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+    "summary": "The court found the Kenyan government in breach of public participation and data protection rules.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko",
+    "publishedAt": "2026-12-08T09:21:13.000Z"
+  },
+  {
     "id": "6c556385479807b6",
     "title": "Pakistan airstrike on Afghanistan security post kills 3 and wounds 4, official says",
     "summary": "An overnight airstrike by Pakistan has killed three personnel and wounded four others at a security post in Afghanistan’s southwestern Nimroz province.",
@@ -61,6 +151,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/8/brazil-proposes-tax-on-big-tech-companies?traffic_source=rss",
     "publishedAt": "2026-12-08T08:30:43.000Z"
+  },
+  {
+    "id": "ebbebe8c9f254c2f",
+    "title": "Zimbabwe brings home remains of 12 ancestors from UK",
+    "summary": "Officials are examining historic records and consulting traditional leaders to identify the remains.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo",
+    "publishedAt": "2026-12-08T08:09:19.000Z"
   },
   {
     "id": "cb4531b614a65565",
@@ -1249,104 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/russia-plans-increase-hybrid-attacks-europe-zelenskyy-uk-138716574",
     "publishedAt": "2026-12-07T16:23:05.000Z"
-  },
-  {
-    "id": "f3b1c70dcff5bc32",
-    "title": "Government declares Nigeria Ebola-free after 42 days without infection",
-    "summary": "Nigeria recorded its only case of the virus, which continues to rage in DR Congo, in October.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection?traffic_source=rss",
-    "publishedAt": "2026-12-07T16:22:49.000Z"
-  },
-  {
-    "id": "2dd5bdd45db90cae",
-    "title": "Eisenkot hopes parties will put aside grievances to oust Netanyahu. It’s a historic gamble",
-    "summary": "Israeli opposition leader’s coalition will face confidence vote in Knesset next week, and it could go down to the wire.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/07/eisenkot-bid-oust-netanyahu-historic-gamble-coalition-israel",
-    "publishedAt": "2026-12-07T16:17:37.000Z"
-  },
-  {
-    "id": "1095067440bb5304",
-    "title": "Artists boycott Brooklyn venue for hosting Palantir holiday party: ‘‘No ICE, no genocide’",
-    "summary": "The non-profit event space has cancelled its annual Press Play festival after over 30 exhibitors pulled out.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/artanddesign/2026/dec/07/palantir-pioneer-works-artists-boycott-brooklyn",
-    "publishedAt": "2026-12-07T15:57:22.000Z"
-  },
-  {
-    "id": "b380659ff84d2262",
-    "title": "Why are data centres such a big deal in Scotland?",
-    "summary": "At least 23 huge data centres are planned in Scotland, causing significant concern for campaigners.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o",
-    "publishedAt": "2026-12-07T15:56:02.000Z"
-  },
-  {
-    "id": "3b7379e020b0a688",
-    "title": "Militant group blames Pakistani army for death of Australian man",
-    "summary": "The bodies of an Australian man and two South Africans killed in the attack have begun the repatriation process, Pakistan authorities say.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-08/australian-man-body-begins-repatriation-from-pakistan/107472278",
-    "publishedAt": "2026-12-07T15:50:23.000Z"
-  },
-  {
-    "id": "4f822814534067cf",
-    "title": "Tesla and SpaceX call off a merger — at least for now",
-    "summary": "A merger between the two companies would have consolidated Elon Musk's power over both.",
-    "category": "Technology",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
-    "publishedAt": "2026-12-07T15:38:23.000Z"
-  },
-  {
-    "id": "50ad4f59abb1a676",
-    "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
-    "summary": "With the far-right Alternative for Germany's Ulrich Siegmund poised to become the first AfD state leader this week, immigrants, churches and others are mobilizing in opposition.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
-    "publishedAt": "2026-12-07T15:38:13.000Z"
-  },
-  {
-    "id": "3fc28196eee91282",
-    "title": "Blue Mountains crash: Boy dies and teenage girl critical as woman rescued after car plunges off cliff",
-    "summary": "A 14-year-old boy managed to climb up the cliff to call for help at Hawkesbury Heights, while woman airlifted to hospital.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/07/child-dead-after-car-plunges-over-blue-mountains-cliff-west-of-sydney",
-    "publishedAt": "2026-12-07T15:38:03.000Z"
-  },
-  {
-    "id": "91bb2ef32d491ded",
-    "title": "Report calls for government spending transparency",
-    "summary": "Report says it is more important than ever the government can demonstrate how public money is spent.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmewv781exqgo",
-    "publishedAt": "2026-12-07T15:36:27.000Z"
-  },
-  {
-    "id": "ebfcb6072001eb83",
-    "title": "England chosen to host UEFA Nations League finals",
-    "summary": "Manchester United and Everton to host matches, if England qualify for final four in 2027.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/7/england-chosen-to-host-uefa-nations-league-finals?traffic_source=rss",
-    "publishedAt": "2026-12-07T15:30:29.000Z"
-  },
-  {
-    "id": "ef9752a487ce650a",
-    "title": "Nearly 80 soldiers killed in Somalia as clashes enter second day",
-    "summary": "Somalia's government forces have lost nearly 80 soldiers in clashes with fighters loyal to a former regional leader in Baidoa, according to an army officer.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/80-soldiers-killed-somalia-clashes-enter-day-138721030",
-    "publishedAt": "2026-12-07T15:29:26.000Z"
   }
 ]
