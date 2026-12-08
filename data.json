@@ -1,5 +1,68 @@
 [
   {
+    "id": "db76267bf55263d4",
+    "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+    "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o",
+    "publishedAt": "2026-12-08T23:12:20.000Z"
+  },
+  {
+    "id": "e8ec00b93492536a",
+    "title": "Three teenage boys arrested on suspicion of murder after woman hit by brick thrown at Teesside bus",
+    "summary": "Sheila Pickering, 69, died in hospital after incident on Saturday night in Thornaby.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/08/three-teenage-boys-arrested-on-suspicion-of-after-woman-hit-by-brick-thrown-at-teesside-bus",
+    "publishedAt": "2026-12-08T23:03:39.000Z"
+  },
+  {
+    "id": "32836a5c706f7703",
+    "title": "Raphinha hands Barcelona 2-1 Champions League win over Manchester City",
+    "summary": "Barcelona beat Manchester City 2-1 in the league phase of the Champions League as Raphinha nets winner.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/8/raphinha-hands-barcelona-champions-league-win-over-man-city?traffic_source=rss",
+    "publishedAt": "2026-12-08T22:58:28.000Z"
+  },
+  {
+    "id": "41e1b3e3ad283d9c",
+    "title": "'If you have children you'll be too busy to be in pain', endometriosis patient told",
+    "summary": "Bee Lidstone has been told an NHS hysterectomy is not an option to help treat their pain.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmn0lynkqvj1o",
+    "publishedAt": "2026-12-08T22:53:27.000Z"
+  },
+  {
+    "id": "b34b62b69f37262b",
+    "title": "National Guard patrols added to NYC subway after Chinese man fatally beaten",
+    "summary": "Two teens face murder charges in killing of Liang Jie Cai as National Guard patrols expand across the transit system.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/8/national-guard-patrols-added-to-nyc-subway-after-chinese-man-fatally-beaten?traffic_source=rss",
+    "publishedAt": "2026-12-08T22:38:48.000Z"
+  },
+  {
+    "id": "b9dbf73b50567a05",
+    "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+    "summary": "Concerns within governments worldwide and tech industry are growing after worrying security breakthroughs.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+    "publishedAt": "2026-12-08T22:37:46.000Z"
+  },
+  {
+    "id": "90c52665da1961e0",
+    "title": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
+    "summary": "The indictment alleges that Megaspeed, a company formerly led by Alice Huang, helped divert Nvidia technology to China.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss",
+    "publishedAt": "2026-12-08T22:18:21.000Z"
+  },
+  {
     "id": "7e4341a2494fb2ec",
     "title": "Woolworths customers refunded for online orders amid second cyber-attack this month",
     "summary": "Home delivery and direct to boot services suspended as grocer giant ‘rapidly’ investigates hack.",
@@ -603,6 +666,15 @@
     "publishedAt": "2026-12-08T16:08:45.000Z"
   },
   {
+    "id": "7afee6e8eb48cc7b",
+    "title": "Trump's envoy to Israel hits out at settler violence in West Bank",
+    "summary": "US Ambassador Mike Huckabee says it is difficult to understand how Israel could pursue Palestinian criminals while taking months to prosecute offences allegedly committed by Israelis in the West Bank.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-09/mike-huckabee-envoy-criticises-israel-settlers/107477684",
+    "publishedAt": "2026-12-08T16:05:16.000Z"
+  },
+  {
     "id": "00486250fa7366dd",
     "title": "Genetic quirk allows horses to harness fart chemical for stamina, study finds",
     "summary": "Horsepower partly rests on ability to use substance better associated with noxious flatulence to make energy.",
@@ -691,6 +763,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/business/2026/dec/08/audi-unions-carmaker-job-cuts-china-rivals",
     "publishedAt": "2026-12-08T15:27:35.000Z"
+  },
+  {
+    "id": "612a778d74e29e1e",
+    "title": "Zelenskyy urges US-Europe unity as Trump threatens troop pullout and Kyiv aid cuts",
+    "summary": "A looming budget fight in US Congress could shut down the federal government, with Defense Secretary Pete Hegseth indicating he could withdraw troops from Europe and end aid to Ukraine.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-09/us-threatens-to-withdraw-ukraine-aid-russia-government-shutdown/107477618",
+    "publishedAt": "2026-12-08T15:25:32.000Z"
   },
   {
     "id": "dfd690dd51a7c298",
@@ -961,6 +1042,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/features/2026/12/8/gazas-people-with-disabilities-fight-israels-genocide-through-art?traffic_source=rss",
     "publishedAt": "2026-12-08T13:28:26.000Z"
+  },
+  {
+    "id": "5012a1f0429ad854",
+    "title": "AfD to lead Germany's first far-right state government since World War II",
+    "summary": "The Alternative for Germany (AfD) party will form the country's first far-right state government since World War II, marking another setback for Chancellor Friedrich Merz and prompting protests.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-09/germany-afd-far-right-state-government-first-since-wwii/107477448",
+    "publishedAt": "2026-12-08T13:26:58.000Z"
   },
   {
     "id": "9b371c7a12c00fb8",
@@ -1258,95 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cq4gnd4p5vnzo",
     "publishedAt": "2026-12-08T11:07:32.000Z"
-  },
-  {
-    "id": "2f0c380bc4aa4b90",
-    "title": "OpenAI claims breakthrough on century-old mathematics question",
-    "summary": "The tech company claimed to have disproven the smooth four-dimensional Poincaré conjecture, the latest in a series of advances in theoretical math via AI’s assistance.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/08/openai-claims-century-old-mathematics-question-breakthrough",
-    "publishedAt": "2026-12-08T11:00:48.000Z"
-  },
-  {
-    "id": "646a140862726a38",
-    "title": "Americans across party lines hope new Congress will address affordability – poll",
-    "summary": "Exclusive: People also want healthcare access, affordability and corruption addressed by new Congress, poll conducted for Guardian found.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/08/americans-congress-poll-quality-of-life",
-    "publishedAt": "2026-12-08T11:00:48.000Z"
-  },
-  {
-    "id": "ef704f36781845b2",
-    "title": "US supreme court to weigh last-minute voter purges of suspected non-citizens",
-    "summary": "If court allows Arizona law to go into effect, it would pave way for states to conduct error-prone purges of voters.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/08/supreme-court-arizona-laws-voter-purges",
-    "publishedAt": "2026-12-08T11:00:47.000Z"
-  },
-  {
-    "id": "ca46710c04822ed9",
-    "title": "Baby, it’s warm outside: El Niño brings weird weather to the US east coast",
-    "summary": "Experts say the climate crisis is fueling an unexpectedly strong weather pattern – and there’s little chance of a white Christmas.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/08/el-nino-brings-warm-weather-us-east-coast",
-    "publishedAt": "2026-12-08T11:00:46.000Z"
-  },
-  {
-    "id": "330d95d48b20533a",
-    "title": "AfD loses first vote to put far-right party in control of German state",
-    "summary": "Ulrich Siegmund, the AfD's 36-year-old candidate, got 41 votes, only one short of a majority in the 83-seat assembly.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/8/afd-loses-first-vote-to-put-far-right-party-in-control-of-german-state?traffic_source=rss",
-    "publishedAt": "2026-12-08T11:00:24.000Z"
-  },
-  {
-    "id": "2e7a141c8f4791e0",
-    "title": "World Bank downgrades forecast as war and inflation drag on Myanmar's fragile economy",
-    "summary": "The World Bank has downgraded its growth forecast for Myanmar, citing pressures on its fragile economy from inflation and civil conflict.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/world-bank-downgrades-forecast-war-inflation-drag-myanmars-138748053",
-    "publishedAt": "2026-12-08T10:59:43.000Z"
-  },
-  {
-    "id": "7e3dfca149060fc4",
-    "title": "A Kenyan court nullifies a $2.5bn 'America First' health deal",
-    "summary": "Kenya’s High Court on Tuesday nullified a multimillion-dollar health agreement between the governments of the United States and Kenya, ruling that the deal violated the Kenyan Constitution.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/kenyan-court-nullifies-25bn-america-health-deal-138747785",
-    "publishedAt": "2026-12-08T10:58:29.000Z"
-  },
-  {
-    "id": "6c556385479807b6",
-    "title": "Pakistan airstrike on Afghanistan security post kills 3 and wounds 4, official says",
-    "summary": "Pakistan says that it carried out an overnight airstrike in Afghanistan’s southwestern Nimroz province that killed more than three dozen militants at a compound it linked to the deadly attack on the Reko Diq mining project in southwest Pakistan.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/pakistan-airstrike-afghanistan-security-post-kills-3-wounds-138746405",
-    "publishedAt": "2026-12-08T10:58:19.000Z"
-  },
-  {
-    "id": "11331ffa6dab9f4e",
-    "title": "Farmer developed gangrene and died after 'unacceptable' treatment delay",
-    "summary": "\"Unacceptable\" delays meant it took days for Richard Japheth to be transferred to a specialist centre.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c699e5j19k55o",
-    "publishedAt": "2026-12-08T10:56:09.000Z"
-  },
-  {
-    "id": "12a72cf79418708d",
-    "title": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
-    "summary": "Prime minister strengthens grip on power by gaining two federal districts despite surprise loss in Montreal.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
-    "publishedAt": "2026-12-08T10:24:55.000Z"
   }
 ]
