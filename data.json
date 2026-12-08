@@ -1,5 +1,41 @@
 [
   {
+    "id": "5263b1aade398c14",
+    "title": "Retail giant Woolworths' websites down in Australia after new suspected cyberattack",
+    "summary": "It comes days after the firm said a database with the information of 14 million customers was breached.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo",
+    "publishedAt": "2026-12-08T06:08:34.000Z"
+  },
+  {
+    "id": "8c45fa92f489be34",
+    "title": "‘Like a giant sponge’: restoring UK temperate rainforests may reduce downstream flood risk",
+    "summary": "Study highlights role of mosses and lichens in slowly releasing rainwater, potentially lowering flood peaks by up to 40%.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/08/restoring-uk-temperate-rainforests-reduce-downstream-flood-risk",
+    "publishedAt": "2026-12-08T06:00:51.000Z"
+  },
+  {
+    "id": "f6a10cbcae14ef5d",
+    "title": "‘It’s hard to accept’: UK tenants despair as rising rents push buying a home further away",
+    "summary": "High rental costs – and the prospect of further hikes in 2027 – dash hopes of imminently getting on the property ladder despite sluggish market.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/money/2026/dec/08/uk-tenants-rising-rents-difficulty-buying-home",
+    "publishedAt": "2026-12-08T06:00:51.000Z"
+  },
+  {
+    "id": "99d40bca8f421414",
+    "title": "Two years after Assad, optimism gives way to realism in Syria",
+    "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo",
+    "publishedAt": "2026-12-08T05:53:15.000Z"
+  },
+  {
     "id": "c8b9217f05d352a5",
     "title": "Australia's federal police arrest a man they accuse of compiling spy dossiers for China",
     "summary": "Australian authorities have arrested a man in Sydney for allegedly collecting information for China's Ministry of State Security.",
@@ -90,6 +126,15 @@
     "publishedAt": "2026-12-08T04:27:25.000Z"
   },
   {
+    "id": "a2e35bd1950a2df7",
+    "title": "North Koreans told to use app to donate for warships",
+    "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko",
+    "publishedAt": "2026-12-08T04:19:33.000Z"
+  },
+  {
     "id": "2ed5320865d811be",
     "title": "Brazilian scientists discover world’s largest tropical marine forest",
     "summary": "Scientists say they have mapped the world's largest tropical marine forest off Brazil's coast.",
@@ -133,6 +178,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss",
     "publishedAt": "2026-12-08T03:26:32.000Z"
+  },
+  {
+    "id": "aaf7eebdd83a2a80",
+    "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+    "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
+    "publishedAt": "2026-12-08T03:23:34.000Z"
   },
   {
     "id": "3f54db6d9fc415b0",
@@ -1107,6 +1161,15 @@
     "publishedAt": "2026-12-07T14:13:15.000Z"
   },
   {
+    "id": "7367562562f03fa6",
+    "title": "Residents evacuated after a suspicious package was sent to a UK military barracks",
+    "summary": "Counterterrorism police are investigating a suspicious package sent to a military barracks in England.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/residents-evacuated-after-suspicious-package-uk-military-barracks-138717535",
+    "publishedAt": "2026-12-07T14:10:26.000Z"
+  },
+  {
     "id": "ba1946623ebcd8ca",
     "title": "Ex-LA sheriff’s deputy sentenced for smuggling heroin into jail in Pringles cans",
     "summary": "Michael Meiser sentenced to more than nine years in prison for smuggling drug to gang affiliates in potato chip cans.",
@@ -1285,68 +1348,5 @@
     "source": "ABC Australia",
     "link": "https://www.abc.net.au/news/2026-12-07/search-for-missing-mh370-plane-resumes-families-say/107472304",
     "publishedAt": "2026-12-07T12:50:55.000Z"
-  },
-  {
-    "id": "3373d20a86e88ac9",
-    "title": "London girl, 16, allegedly killed by stepfather died from neck compression, inquest told",
-    "summary": "Milon Matubber, 48, charged with murder of Wania Islam, who was pronounced dead at her home in Newham in November.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/07/london-girl-allegedly-killed-by-stepfather-died-from-neck-compression-inquest",
-    "publishedAt": "2026-12-07T12:43:46.000Z"
-  },
-  {
-    "id": "80afde7e8612d3bc",
-    "title": "Gloom deepens in German car industry as orders slump",
-    "summary": "Fall of nearly 8% month on month in October, while Mercedes has just agreed deal to suspend 35-hour week.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/07/german-car-industry-orders-slump-mercedes-35-hour-week",
-    "publishedAt": "2026-12-07T12:41:43.000Z"
-  },
-  {
-    "id": "b600f03c6dc500fd",
-    "title": "Pakistan’s Balochistan dilemma shown up by mine bomb attack",
-    "summary": "Pakistan points to Indian interference, but analysts say the attack exposes a deeper crisis rooted in Balochistan.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news-analysis/2026/12/7/pakistans-balochistan-dilemma-shown-up-by-mine-bomb-attack?traffic_source=rss",
-    "publishedAt": "2026-12-07T12:33:25.000Z"
-  },
-  {
-    "id": "fcf1cb1ad227e0f6",
-    "title": "Eisenkot’s party says he is open to new Israeli-US attack on Iran",
-    "summary": "The Yashar party has denied accusations that its leader would oppose a continuation of the war against Iran.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/7/eisenkots-party-says-he-is-open-to-new-israeli-us-attack-on-iran?traffic_source=rss",
-    "publishedAt": "2026-12-07T12:15:33.000Z"
-  },
-  {
-    "id": "2b670a08f7cc20f6",
-    "title": "Elon Musk’s Tesla and SpaceX end merger talks",
-    "summary": "Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
-    "publishedAt": "2026-12-07T12:14:14.000Z"
-  },
-  {
-    "id": "000843a25a5e410e",
-    "title": "Notre Dame unveils vivid, modern stained-glass windows after a heritage fight",
-    "summary": "Notre Dame Cathedral has inaugurated six new stained-glass windows, adding to its stunning collection.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/notre-dame-unveils-vivid-modern-stained-glass-windows-138717880",
-    "publishedAt": "2026-12-07T12:13:00.000Z"
-  },
-  {
-    "id": "9399465d671d537d",
-    "title": "Elon Musk's Tesla and SpaceX call off merger talks",
-    "summary": "The companies, both led by Elon Musk, said they were unable to reach an agreement over valuation.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o",
-    "publishedAt": "2026-12-07T12:11:54.000Z"
   }
 ]
