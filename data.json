@@ -1,5 +1,41 @@
 [
   {
+    "id": "2ed5320865d811be",
+    "title": "Brazilian scientists discover world’s largest tropical marine forest",
+    "summary": "Scientists say they have mapped the world's largest tropical marine forest off Brazil's coast.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest?traffic_source=rss",
+    "publishedAt": "2026-12-08T04:00:16.000Z"
+  },
+  {
+    "id": "86ec0ec981420598",
+    "title": "RBA board leaves cash rate on hold in unanimous decision",
+    "summary": "The RBA has held interest rates steady as expected at 4.85 per cent, bringing reprieve from further mortgage pain to Australian households. The central bank board next meets in February.",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-08/reserve-bank-december-interest-rates-on-hold/107474602",
+    "publishedAt": "2026-12-08T03:36:14.000Z"
+  },
+  {
+    "id": "d93af28be9047428",
+    "title": "Anti-Islam onslaught by bacon-wearing Sky News guest breached TV code, Australian media regulator finds",
+    "summary": "Acma finds September 2025 episode of Freya Fires Up included offensive statements about Muslims by Scottish guest Ryan Williams.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/media/2026/dec/08/islam-rant-by-bacon-wearing-sky-news-guest-ryan-williams-breached-tv-code-acma-ntwnfb",
+    "publishedAt": "2026-12-08T03:29:31.000Z"
+  },
+  {
+    "id": "a99fcd20948eaa46",
+    "title": "UK to enforce under-16 social media ban from May 2027",
+    "summary": "Government says non-compliant platforms face fines of up to 10 percent of qualifying global revenue.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss",
+    "publishedAt": "2026-12-08T03:26:32.000Z"
+  },
+  {
     "id": "3f54db6d9fc415b0",
     "title": "Texas district attorney to launch separate investigation into ICE agent’s shooting of man",
     "summary": "The Bexar county will work with San Antonio police to investigate whether the agent was justified in shooting José Marcos Izaguirre.",
@@ -133,6 +169,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo",
     "publishedAt": "2026-12-08T00:00:20.000Z"
+  },
+  {
+    "id": "f7cdaeb432ab5c9d",
+    "title": "New Banksy graffiti pays tribute to Michael Caine",
+    "summary": "The simple caricature features a U-shaped nose spray-painted on a brick wall below surveillance cameras and a horizontal line rising slightly in Caine's signature smirk.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-08/bansky-unveils-michael-caine-tribute/107473418",
+    "publishedAt": "2026-12-07T23:57:49.000Z"
   },
   {
     "id": "edf490a74c677897",
@@ -585,6 +630,15 @@
     "publishedAt": "2026-12-07T18:01:11.000Z"
   },
   {
+    "id": "a7f25cb2b9be1030",
+    "title": "Prepare for pain if Trump's man pulls trigger on interest rates",
+    "summary": "Those with mortgages will watch the Reserve Bank closely today but it's an upcoming decision by the US Federal Reserve that will affect whether Australians have a happy economic new year.",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-08/verrender-column/107470308",
+    "publishedAt": "2026-12-07T18:00:00.000Z"
+  },
+  {
     "id": "90d6c543e14c22d6",
     "title": "White House uses $300m in settlement funds for Trump's DC projects, reports say",
     "summary": "The White House says the funding strategy was 'thoroughly vetted' by the justice department but some experts are questioning it.",
@@ -700,6 +754,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/07/hochul-new-york-taxes-wealthy-childcare",
     "publishedAt": "2026-12-07T16:29:38.000Z"
+  },
+  {
+    "id": "56db87f77003aacf",
+    "title": "Britain to supply Ukraine with more long-range missiles, Burnham says",
+    "summary": "Britain says it will supply Kyiv with a “significant package” of long-range cruise missiles starting next month as visiting Ukrainian President Volodymyr Zelenskyy called for tougher sanctions on Russia and help with air defense.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/russia-plans-increase-hybrid-attacks-europe-zelenskyy-uk-138716574",
+    "publishedAt": "2026-12-07T16:23:05.000Z"
   },
   {
     "id": "f3b1c70dcff5bc32",
@@ -1285,68 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo",
     "publishedAt": "2026-12-07T11:28:46.000Z"
-  },
-  {
-    "id": "c13243a889dcf82e",
-    "title": "A fatal New York subway beating sparks a protest from China",
-    "summary": "China's government demands that U.S. authorities severely punish the attackers of a Chinese chef who died after being beaten on a New York subway train.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/fatal-new-york-subway-beating-sparks-protest-china-138717437",
-    "publishedAt": "2026-12-07T11:19:53.000Z"
-  },
-  {
-    "id": "0a61285f1a942b44",
-    "title": "One of last WW2 Navajo Code Talkers dies",
-    "summary": "Thomas Begay was one of hundreds of Navajo men who used their language to create and deploy a code the Japanese could not crack.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o",
-    "publishedAt": "2026-12-07T11:16:10.000Z"
-  },
-  {
-    "id": "b64d0543c64c4ef2",
-    "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
-    "summary": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o",
-    "publishedAt": "2026-12-07T11:11:22.000Z"
-  },
-  {
-    "id": "4a8ea52293427d85",
-    "title": "European arms firms grow faster than US peers after Trump’s Ukraine shift",
-    "summary": "A report from SIPRI suggests Europe is becoming more weapons-autonomous, but not necessarily more capable militarily.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/7/european-arms-firms-grow-faster-than-us-peers-amid-trumps-ukraine-shift?traffic_source=rss",
-    "publishedAt": "2026-12-07T11:02:46.000Z"
-  },
-  {
-    "id": "b50fcb2702aab4ba",
-    "title": "‘Black people are on the outskirts’: map project reveals racial segregation in Brazil",
-    "summary": "Online platform lays out in detail how white people tend to have better access to jobs and infrastructure.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil",
-    "publishedAt": "2026-12-07T11:00:24.000Z"
-  },
-  {
-    "id": "e61bfa96787f663e",
-    "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-    "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
-    "publishedAt": "2026-12-07T10:49:32.000Z"
-  },
-  {
-    "id": "42555c950c377104",
-    "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-    "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero",
-    "publishedAt": "2026-12-07T10:47:52.000Z"
   }
 ]
