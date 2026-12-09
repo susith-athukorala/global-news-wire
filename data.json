@@ -1,5 +1,41 @@
 [
   {
+    "id": "bf7375eb56a42058",
+    "title": "Canada unveils new foreign policy to cut US reliance",
+    "summary": "Canada unveiled a foreign policy aimed at reducing its reliance on the United States and resisting pressure from major powers, formalizing the approach Prime Minister Mark Carney laid out at the World Economic Forum in Davos in January.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/canada-unveils-new-foreign-policy-cut-us-reliance-138790384",
+    "publishedAt": "2026-12-09T16:53:40.000Z"
+  },
+  {
+    "id": "685cf097a87cd07b",
+    "title": "NI numbers stolen in Hargreaves Lansdown cyber attack",
+    "summary": "Other personal information including names and dates of birth have been compromised in the incident.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo",
+    "publishedAt": "2026-12-09T16:43:43.000Z"
+  },
+  {
+    "id": "ae4e48a0694a7152",
+    "title": "Lawmakers strip US-Israel integration section from Pentagon funding package",
+    "summary": "Advocates say new bill removes measure to integrate US-Israel military industries, in major victory.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/9/lawmakers-strip-us-israel-integration-section-from-pentagon-funding-package?traffic_source=rss",
+    "publishedAt": "2026-12-09T16:30:45.000Z"
+  },
+  {
+    "id": "8c850a47f974be7c",
+    "title": "Storms tear through Paraguay's capital, killing at least 8 and cutting power",
+    "summary": "Violent storms fueled by El Ni&ntilde;o have killed at least eight people in central Paraguay.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/storms-tear-paraguays-capital-killing-8-cutting-power-138789499",
+    "publishedAt": "2026-12-09T16:25:05.000Z"
+  },
+  {
     "id": "4e6e83ce76156bf4",
     "title": "Elephant grave offers rare glimpse into life of early humans",
     "summary": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
@@ -367,6 +403,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o",
     "publishedAt": "2026-12-09T13:09:45.000Z"
+  },
+  {
+    "id": "e52107b51d3f3a0c",
+    "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+    "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
+    "publishedAt": "2026-12-09T13:08:04.000Z"
   },
   {
     "id": "0e84555e7e4e1811",
@@ -808,6 +853,15 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/09/nx-s1-6068292/high-drug-prices",
     "publishedAt": "2026-12-09T10:00:00.000Z"
+  },
+  {
+    "id": "70ceee07030895ab",
+    "title": "Ferrari boss says controversial EV was launched in wrong colour",
+    "summary": "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o",
+    "publishedAt": "2026-12-09T09:57:07.000Z"
   },
   {
     "id": "f98c5c36c9a327cc",
@@ -1294,59 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
     "publishedAt": "2026-12-09T05:46:52.000Z"
-  },
-  {
-    "id": "9d0239d247b257e8",
-    "title": "Australia’s top Google searches of 2026 laid bare: Fifa, the Epstein files, negative gearing and GTA VI",
-    "summary": "Tech giant’s annual round-up paints a picture of a sports-mad nation with a thing for news – and rooftop restaurants with a view.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/09/australia-top-google-search-year-in-searches-2026",
-    "publishedAt": "2026-12-09T05:37:43.000Z"
-  },
-  {
-    "id": "18b7a753bc95790f",
-    "title": "CIA downplayed Havana syndrome medical findings, House committee report finds",
-    "summary": "House committee’s declassified report found spy agency told medical experts to avoid using the term ‘brain injury’ but leaves unanswered the questions of the condition’s cause.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia",
-    "publishedAt": "2026-12-09T05:03:03.000Z"
-  },
-  {
-    "id": "54ecd3285b8a5aa2",
-    "title": "UK climate adviser says she has ‘real worry’ ministers will weaken pledges",
-    "summary": "Julia King says Britain must show global leadership, as CCC says Scottish government failing to act quickly enough on extreme weather.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/09/uk-climate-adviser-says-she-has-real-worry-ministers-will-weaken-pledges",
-    "publishedAt": "2026-12-09T05:00:04.000Z"
-  },
-  {
-    "id": "867a41f06b1b4556",
-    "title": "Nine influencer ads on TikTok promoting AI study tools banned over exam claims",
-    "summary": "ASA says promotions did not make clear they were advertising and made misleading claims about exam results.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/09/nine-influencer-ads-on-tiktok-promoting-ai-study-tools-banned-over-exam-claims",
-    "publishedAt": "2026-12-09T05:00:04.000Z"
-  },
-  {
-    "id": "4e5330bcc3483ca1",
-    "title": "EU set to unveil ‘kill switch’ in case of trade war with China",
-    "summary": "Brussels readies faster import bans and supply chain rules to cut reliance on China.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss",
-    "publishedAt": "2026-12-09T04:45:03.000Z"
-  },
-  {
-    "id": "bfa2427645879410",
-    "title": "Burnham to hold cross-party talks on social care ahead of review",
-    "summary": "It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo",
-    "publishedAt": "2026-12-09T04:38:34.000Z"
   }
 ]
