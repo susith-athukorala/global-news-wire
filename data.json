@@ -1,5 +1,59 @@
 [
   {
+    "id": "04ca06285952b2de",
+    "title": "Commercial fishers struggling after marine park changes",
+    "summary": "Scores of licences have been surrendered in the wake of WA's fishing zone changes, but fishers who have opted to stay in the industry are still waiting for compensation.",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-10/kimberley-commercial-fishers-exit-industry-marine-park/107479112",
+    "publishedAt": "2026-12-09T22:01:30.000Z"
+  },
+  {
+    "id": "7bd103c0a79f2b28",
+    "title": "Kenya court strikes down $2.45 Billion U.S. health deal over patient privacy concerns",
+    "summary": "A Kenyan court has struck down Trump's $2.45 billion health deal over unconstitutional data-sharing provisions.",
+    "category": "Health",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/09/nx-s1-6069731/kenya-court-strikes-down-2-45-billion-u-s-health-deal-over-patient-privacy-concerns",
+    "publishedAt": "2026-12-09T21:42:51.000Z"
+  },
+  {
+    "id": "89bbebc1104f3556",
+    "title": "Study finds retraining the brain could help those with chronic pain",
+    "summary": "A study in Science Advances suggests that those with chronic back pain may gravitate toward a \"punishment-learning\" state, and that treatments encouraging brain flexibility may help.",
+    "category": "Health",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/09/nx-s1-6065245-e1/study-finds-retraining-the-brain-could-help-those-with-chronic-pain",
+    "publishedAt": "2026-12-09T21:40:10.000Z"
+  },
+  {
+    "id": "839b50e246812a3a",
+    "title": "A week of uncertainty in tech after NSA and AI companies warn about internet encryption",
+    "summary": "Machine Gods hosts Kevin Roose and Casey Newton recap a week of uncertainty in tech after the NSA and leading AI companies issued warnings that conventional internet encryption may soon be vulnerable.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/09/nx-s1-6069845/a-week-of-uncertainty-in-tech-after-nsa-and-ai-companies-warn-about-internet-encryption",
+    "publishedAt": "2026-12-09T21:38:31.000Z"
+  },
+  {
+    "id": "442fa9f3827bdb76",
+    "title": "Tony Burke warns of ‘new era’ of cyber-attacks as Woolworths online shopping outage enters third day",
+    "summary": "Cybersecurity minister says businesses need to provide ‘security over service’ as ‘pretty much everybody’ has had data compromised over past decade.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+    "publishedAt": "2026-12-09T21:27:24.000Z"
+  },
+  {
+    "id": "0cbb3cff36880822",
+    "title": "Elizabeth Warren suggests jail time for AI executives who ‘put people at risk’",
+    "summary": "Democratic senator for Massachusetts issues warning against allowing tech companies to regulate themselves.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time",
+    "publishedAt": "2026-12-09T21:20:38.000Z"
+  },
+  {
     "id": "b48b30c101d93b70",
     "title": "China executes former official in rare capital punishment case involving bribery",
     "summary": "China has executed a former official for accepting $325 million in bribes over three decades.",
@@ -549,6 +603,15 @@
     "publishedAt": "2026-12-09T16:08:16.000Z"
   },
   {
+    "id": "2efd27cb090b1ebf",
+    "title": "Houthi drones repeatedly target Saudi skyscrapers in Riyadh",
+    "summary": "Video shows smoke and damage at the 300-metre tall Kingdom Tower in Riyadh, with 13 injuries reported.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-10/saudi-tower-faisaliah-tower-riyadh/107468388",
+    "publishedAt": "2026-12-09T16:07:49.000Z"
+  },
+  {
     "id": "3e2bf8e11a53d9b5",
     "title": "Oldest known case of elephant butchery 2.6m years ago discovered in Ethiopia",
     "summary": "Carved-up remains found with tooth marks from wild carnivores, suggesting humans competed for the carcass.",
@@ -799,6 +862,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/afghanistan-struck-pakistan-retaliation-deadly-airstrikes-138778494",
     "publishedAt": "2026-12-09T14:28:23.000Z"
+  },
+  {
+    "id": "6d5c3306bfd1cef1",
+    "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+    "summary": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o",
+    "publishedAt": "2026-12-09T14:14:29.000Z"
   },
   {
     "id": "4d9cc511036b3df5",
@@ -1276,77 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/business/2026/dec/09/selling-price-builder-berkeley-london-homes-slumps",
     "publishedAt": "2026-12-09T11:04:40.000Z"
-  },
-  {
-    "id": "31b8d1212630eb40",
-    "title": "TikTok first company to be fined under Australia's social media ban",
-    "summary": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o",
-    "publishedAt": "2026-12-09T11:01:36.000Z"
-  },
-  {
-    "id": "7e423f351a8077da",
-    "title": "Tiny footprints lead to new nests of the elusive dormouse",
-    "summary": "More than 30 volunteers spent six months on the Gower Peninsula looking for signs of the fluffy creature.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmz742w13v29o",
-    "publishedAt": "2026-12-09T11:01:23.000Z"
-  },
-  {
-    "id": "752eb0b78ffd01f2",
-    "title": "Harvard says manager accused of producing ‘propaganda’ for rebel group no longer at university",
-    "summary": "Human rights experts raised alarms over Bojana Coulibaly’s activities championing Rwanda-backed M23, which is accused of war crimes in the Democratic Republic of the Congo.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
-    "publishedAt": "2026-12-09T11:00:38.000Z"
-  },
-  {
-    "id": "b856f65b4820d1d9",
-    "title": "Advocates push to delay Snap cuts as states brace for billions in costs",
-    "summary": "Trump’s One Big Beautiful Bill Act shifted the food assistance program’s costs to the states, while new rules could further restrict eligibility for millions of recipients.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/09/snap-food-assistance-cuts",
-    "publishedAt": "2026-12-09T11:00:38.000Z"
-  },
-  {
-    "id": "5ce8697c09ea131a",
-    "title": "Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’",
-    "summary": "Abdalla Hamdok, ousted in 2021 coup, highlights risk of a state collapse, warning ‘all the world has experienced from terrorists before would be a drop in the ocean’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees",
-    "publishedAt": "2026-12-09T11:00:37.000Z"
-  },
-  {
-    "id": "04815c286d103611",
-    "title": "South Korea says North Korea launched an unidentified projectile toward the sea",
-    "summary": "North Korea has launched multiple short-range ballistic missiles toward the sea, according to South Korea's military.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/south-korea-north-korea-launched-unidentified-projectile-sea-138778136",
-    "publishedAt": "2026-12-09T10:58:33.000Z"
-  },
-  {
-    "id": "6c3a419faab720c8",
-    "title": "RSF warns 20-year low in journalist deaths hides growing global risks",
-    "summary": "Press freedom NGO says decline highlights 'staggering' number of journalists killed in Gaza in previous years.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/9/number-of-journalists-killed-worldwide-falls-but-progress-deceptive-rsf?traffic_source=rss",
-    "publishedAt": "2026-12-09T10:49:38.000Z"
-  },
-  {
-    "id": "b18baa7566738240",
-    "title": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
-    "summary": "Washington has identified a shipping network it says smuggled Iranian oil past its blockade.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss",
-    "publishedAt": "2026-12-09T10:46:41.000Z"
   }
 ]
