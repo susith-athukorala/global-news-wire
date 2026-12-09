@@ -1,5 +1,140 @@
 [
   {
+    "id": "4d9cc511036b3df5",
+    "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+    "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to replace Prime Minister Benjamin Netanyahu.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo",
+    "publishedAt": "2026-12-09T14:04:52.000Z"
+  },
+  {
+    "id": "e3af41030125d7ad",
+    "title": "My Brilliant Career and Tenzing lead 2027 Aacta award nominations",
+    "summary": "Netflix miniseries based on Miles Franklin classic lands 16 nominations, while Tom Hiddleston drama and horror movie Leviticus dominate film categories.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/tv-and-radio/2026/dec/10/aacta-award-nominations-my-brilliant-career-tenzing-2027",
+    "publishedAt": "2026-12-09T14:01:40.000Z"
+  },
+  {
+    "id": "4be35c63bfd91af4",
+    "title": "Healey pledges to strip ‘unnecessary cost’ from multibillion-pound repair bill for parliament",
+    "summary": "Chancellor says he is ‘hugely conscious of cost pressures on government’ as MPs commit £3bn for preliminary work.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/09/john-healey-pledges-cut-cost-multibillion-houses-of-parliament-repairs",
+    "publishedAt": "2026-12-09T14:00:40.000Z"
+  },
+  {
+    "id": "f5afb628f20a0667",
+    "title": "Italy strikes deal with Nasa to build first home for humans on the moon",
+    "summary": "Giorgia Meloni calls agreement to develop pressurised habitat for astronauts ‘significant achievement’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal",
+    "publishedAt": "2026-12-09T13:56:16.000Z"
+  },
+  {
+    "id": "a9eea9ce882578b3",
+    "title": "Tyson Fury vs Anthony Joshua – Start time, prize money, predictions",
+    "summary": "Former world champions Fury and Joshua meet in a blockbuster heavyweight bout in Cardiff, Wales. Here's what to know.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/9/tyson-fury-anthony-joshua-fight-start-time-predictions-netflix-boxing?traffic_source=rss",
+    "publishedAt": "2026-12-09T13:51:48.000Z"
+  },
+  {
+    "id": "89bdb603d78a5498",
+    "title": "Ohio mother allegedly shoots dead two girls in altercation with her daughter",
+    "summary": "Woman allegedly admits firing gun at girls aged 12 and 14 involved in fistfight outside elementary school in Columbus.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/09/ohio-mother-shoots-dead-two-girls",
+    "publishedAt": "2026-12-09T13:51:44.000Z"
+  },
+  {
+    "id": "204c03e4b3280b41",
+    "title": "Open-source Chinese AI matches most advanced US models for cyber-attacks, says AI Security Institute",
+    "summary": "Moonshot’s ‘open-weight’ Kimi K3.1 Pro model performs just as well at hacking simulated business networks as Anthropic’s restricted Mythos model.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
+    "publishedAt": "2026-12-09T13:41:29.000Z"
+  },
+  {
+    "id": "eb9f3f97fd41abae",
+    "title": "Defending the Amazon: Indigenous guardians fighting for world’s ‘lungs’",
+    "summary": "Olimpio Guajajara leads Indigenous fighters against illegal loggers in Brazil's Amazon. Al Jazeera follows them.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/features/2026/12/9/defending-the-amazon-indigenous-guardians-fighting-for-worlds-lungs?traffic_source=rss",
+    "publishedAt": "2026-12-09T13:40:11.000Z"
+  },
+  {
+    "id": "893fdfcb6f4568b2",
+    "title": "Denmark’s Eriksen, who collapsed on the pitch twice, retires from football",
+    "summary": "Christian Eriksen quits months after collapsing for the second time in five years, saying it is 'time to move on'.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/9/denmarks-eriksen-who-collapsed-on-pitch-twice-retires-from-football?traffic_source=rss",
+    "publishedAt": "2026-12-09T13:35:08.000Z"
+  },
+  {
+    "id": "f692d36e31dd550f",
+    "title": "EU’s trade ‘kill switch’: A deterrent or a step towards a trade war?",
+    "summary": "Analysts warn that protectionism alone cannot restore Europe's competitiveness.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/9/eus-trade-kill-switch-a-deterrent-or-a-step-towards-a-trade-war?traffic_source=rss",
+    "publishedAt": "2026-12-09T13:31:14.000Z"
+  },
+  {
+    "id": "69b124343d5684e0",
+    "title": "Utah supreme court to weigh reviving Gabby Petito wrongful death lawsuit",
+    "summary": "Petito’s parents allege officers could’ve prevented her death and failed to see she was in a life-threatening situation.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/09/gabby-petito-utah-court-death",
+    "publishedAt": "2026-12-09T13:19:03.000Z"
+  },
+  {
+    "id": "0e84555e7e4e1811",
+    "title": "Iran ‘highly likely’ behind cyberattack hitting industrial devices, UK says",
+    "summary": "Security minister warns states 'increasingly willing' to wield cyberattacks outside conflict.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says?traffic_source=rss",
+    "publishedAt": "2026-12-09T13:05:41.000Z"
+  },
+  {
+    "id": "2a28ece906f03188",
+    "title": "Indian drones or birds: What’s ruffling Bangladesh’s feathers now?",
+    "summary": "New Delhi and Dhaka are locked in a new confrontation, this time about alleged drone incursion in Bangladesh.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/9/a-drone-or-bird-whats-latest-india-bangladesh-spat-about?traffic_source=rss",
+    "publishedAt": "2026-12-09T13:04:14.000Z"
+  },
+  {
+    "id": "3bc3d2d8c46fa1bd",
+    "title": "Air pollution kills 3,300 a year in Bosnia as winter smog rivals New Delhi",
+    "summary": "Toxic air costs over a fifth of GDP and stunts children’s lung growth, warn Bosnia’s Human Rights Ombudsman and UNDP.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/9/air-pollution-kills-3300-a-year-in-bosnia-as-winter-smog-rivals-new-delhi?traffic_source=rss",
+    "publishedAt": "2026-12-09T13:02:49.000Z"
+  },
+  {
+    "id": "f8de7504a405dd32",
+    "title": "Supreme court to hear challenge to Trump’s ‘third country’ deportation policy | First Thing",
+    "summary": "Advocates claim the policy of deporting people from the US to places where they have no ties puts people at risk. Plus the search for a deadly tiger in India – using elephants.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/09/first-thing-supreme-court-challenge-trump-deportation",
+    "publishedAt": "2026-12-09T13:02:07.000Z"
+  },
+  {
     "id": "f6b93fd08f452b23",
     "title": "System failures delay or cancel more than 100 domestic flights across Japan",
     "summary": "System failures have caused over 100 domestic flight cancellations or delays at airports across Japan, affecting thousands of passengers.",
@@ -7,6 +142,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/system-failures-delay-cancel-100-domestic-flights-japan-138782848",
     "publishedAt": "2026-12-09T13:01:56.000Z"
+  },
+  {
+    "id": "fc6f7cf2e956b208",
+    "title": "Instagram launches algorithm offensive in push to maintain control of Australian feeds",
+    "summary": "After failing to persuade the government not to proceed with ‘my feed, my way’ reforms, Instagram is pitching the advantages of its algorithm to users.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/10/instagram-launches-algorithm-offensive-in-push-to-maintain-control-of-australian-feeds",
+    "publishedAt": "2026-12-09T13:01:39.000Z"
   },
   {
     "id": "029705409cc2ebe1",
@@ -738,6 +882,15 @@
     "publishedAt": "2026-12-09T06:37:56.000Z"
   },
   {
+    "id": "7e4341a2494fb2ec",
+    "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
+    "summary": "Cybersecurity minister Tony Burke warns hackers can now find and exploit online vulnerabilities in just 31 minutes.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
+    "publishedAt": "2026-12-09T06:27:21.000Z"
+  },
+  {
     "id": "b04aca7c46ab0bc9",
     "title": "Fears over climate change impact on sugar prices",
     "summary": "Slough sugar factory warns climate change could drive up prices.",
@@ -1195,158 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
     "publishedAt": "2026-12-09T00:07:34.000Z"
-  },
-  {
-    "id": "b70937ff5196fb83",
-    "title": "Ports, gold and power: Inside the UAE’s expanding role in Africa",
-    "summary": "Emirati investments and security partnerships are reshaping alliances and raising questions over national sovereignty.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/9/ports-gold-and-power-inside-the-uaes-expanding-role-in-africa?traffic_source=rss",
-    "publishedAt": "2026-12-09T00:02:21.000Z"
-  },
-  {
-    "id": "42a94e3136076fb2",
-    "title": "Watertight paper coating could replace plastic lining in takeaway cups",
-    "summary": "Scientists create a bottle with the biodegradable coating that can hold liquid for almost a month without leaking.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/09/paper-coating-could-replace-plastic-lining-takeaway-cups",
-    "publishedAt": "2026-12-09T00:01:52.000Z"
-  },
-  {
-    "id": "aa2e559d4ebdf702",
-    "title": "Christmas retail jobs in UK ‘could be at risk from employment reforms’",
-    "summary": "British Retail Consortium says seasonal roles under threat from Labour’s Employment Rights Act.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/09/uk-christmas-retail-jobs-at-risk-employment-reforms",
-    "publishedAt": "2026-12-09T00:01:52.000Z"
-  },
-  {
-    "id": "9451fc9a1f8745d1",
-    "title": "Up to 44,000 students are at universities facing closure, spending watchdog warns",
-    "summary": "National Audit Office says ‘acute financial concerns’ have left 15 institutions in danger of collapse within a year.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/education/2026/dec/09/thousands-of-students-at-universities-at-risk-of-closure-says-watchdog",
-    "publishedAt": "2026-12-09T00:01:52.000Z"
-  },
-  {
-    "id": "9726ee217f99d971",
-    "title": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
-    "summary": "After numerous studies projected the possible impact of aid cuts, these researchers gathered actual numbers. Here's what they found.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
-    "publishedAt": "2026-12-09T00:00:54.000Z"
-  },
-  {
-    "id": "c6e7e2a8bbe08cba",
-    "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
-    "summary": "Nearly 19 million people will receive a small amount of free money from the government in the run-up Christmas.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo",
-    "publishedAt": "2026-12-09T00:00:11.000Z"
-  },
-  {
-    "id": "c7a7e5ea46b5283f",
-    "title": "A resurgence for the soap that grows on trees",
-    "summary": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro",
-    "publishedAt": "2026-12-09T00:00:08.000Z"
-  },
-  {
-    "id": "7b21cd4b1456c012",
-    "title": "Slavia Prague stun Bayern Munich in 5-3 Champions League win in Germany",
-    "summary": "Slavia inflicted a first league or group stage defeat on the Bavarian giants' home soil since 2013.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/8/slavia-prague-stun-bayern-munich-in-5-3-champions-league-win-in-germany?traffic_source=rss",
-    "publishedAt": "2026-12-08T23:57:03.000Z"
-  },
-  {
-    "id": "2cb6ca43253a7763",
-    "title": "What happens next as Senate votes not to block US-Saudi nuclear deal?",
-    "summary": "Experts say questions about the US-Saudi nuclear agreement remain unanswered, leading to proliferation fears.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal?traffic_source=rss",
-    "publishedAt": "2026-12-08T23:49:34.000Z"
-  },
-  {
-    "id": "b86c292ffeff7e3f",
-    "title": "New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv",
-    "summary": "Before this year, Russians attacked at night with drones that were easier to intercept. Now, they are using fast-moving, jet-powered drones and missiles, hitting Kyiv day and night.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv",
-    "publishedAt": "2026-12-08T23:15:44.000Z"
-  },
-  {
-    "id": "db76267bf55263d4",
-    "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-    "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o",
-    "publishedAt": "2026-12-08T23:12:20.000Z"
-  },
-  {
-    "id": "e8ec00b93492536a",
-    "title": "Three teenage boys arrested on suspicion of murder after woman hit by brick thrown at Teesside bus",
-    "summary": "Sheila Pickering, 69, died in hospital after incident on Saturday night in Thornaby.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/08/three-teenage-boys-arrested-on-suspicion-of-after-woman-hit-by-brick-thrown-at-teesside-bus",
-    "publishedAt": "2026-12-08T23:03:39.000Z"
-  },
-  {
-    "id": "32836a5c706f7703",
-    "title": "Raphinha hands Barcelona 2-1 Champions League win over Manchester City",
-    "summary": "Barcelona beat Manchester City 2-1 in the league phase of the Champions League as Raphinha nets winner.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/8/raphinha-hands-barcelona-champions-league-win-over-man-city?traffic_source=rss",
-    "publishedAt": "2026-12-08T22:58:28.000Z"
-  },
-  {
-    "id": "41e1b3e3ad283d9c",
-    "title": "'If you have children you'll be too busy to be in pain', endometriosis patient told",
-    "summary": "Bee Lidstone has been told an NHS hysterectomy is not an option to help treat their pain.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmn0lynkqvj1o",
-    "publishedAt": "2026-12-08T22:53:27.000Z"
-  },
-  {
-    "id": "b34b62b69f37262b",
-    "title": "National Guard patrols added to NYC subway after Chinese man fatally beaten",
-    "summary": "Two teens face murder charges in killing of Liang Jie Cai as National Guard patrols expand across the transit system.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/8/national-guard-patrols-added-to-nyc-subway-after-chinese-man-fatally-beaten?traffic_source=rss",
-    "publishedAt": "2026-12-08T22:38:48.000Z"
-  },
-  {
-    "id": "b9dbf73b50567a05",
-    "title": "Anthropic bans using Claude chatbot to crack encryption systems",
-    "summary": "Concerns within governments worldwide and tech industry are growing after worrying security breakthroughs.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
-    "publishedAt": "2026-12-08T22:37:46.000Z"
-  },
-  {
-    "id": "90c52665da1961e0",
-    "title": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
-    "summary": "The indictment alleges that Megaspeed, a company formerly led by Alice Huang, helped divert Nvidia technology to China.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss",
-    "publishedAt": "2026-12-08T22:18:21.000Z"
   }
 ]
