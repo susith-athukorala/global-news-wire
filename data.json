@@ -1,5 +1,68 @@
 [
   {
+    "id": "18b7a753bc95790f",
+    "title": "CIA downplayed Havana syndrome medical findings, House committee report finds",
+    "summary": "House committee’s declassified report found spy agency told medical experts to avoid using the term ‘brain injury’ but leaves unanswered the questions of the condition’s cause.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia",
+    "publishedAt": "2026-12-09T05:03:03.000Z"
+  },
+  {
+    "id": "54ecd3285b8a5aa2",
+    "title": "UK climate adviser says she has ‘real worry’ ministers will weaken pledges",
+    "summary": "Julia King says Britain must show global leadership, as CCC says Scottish government failing to act quickly enough on extreme weather.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/09/uk-climate-adviser-says-she-has-real-worry-ministers-will-weaken-pledges",
+    "publishedAt": "2026-12-09T05:00:04.000Z"
+  },
+  {
+    "id": "867a41f06b1b4556",
+    "title": "Nine influencer ads on TikTok promoting AI study tools banned over exam claims",
+    "summary": "ASA says promotions did not make clear they were advertising and made misleading claims about exam results.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/09/nine-influencer-ads-on-tiktok-promoting-ai-study-tools-banned-over-exam-claims",
+    "publishedAt": "2026-12-09T05:00:04.000Z"
+  },
+  {
+    "id": "4e5330bcc3483ca1",
+    "title": "EU set to unveil ‘kill switch’ in case of trade war with China",
+    "summary": "Brussels readies faster import bans and supply chain rules to cut reliance on China.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss",
+    "publishedAt": "2026-12-09T04:45:03.000Z"
+  },
+  {
+    "id": "bfa2427645879410",
+    "title": "Burnham to hold cross-party talks on social care ahead of review",
+    "summary": "It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo",
+    "publishedAt": "2026-12-09T04:38:34.000Z"
+  },
+  {
+    "id": "a7d9f0415b9edc4a",
+    "title": "New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules",
+    "summary": "High court says current emissions reduction plan is ‘insufficient’ while lashing government for ‘vague promises’ on climate action.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz",
+    "publishedAt": "2026-12-09T04:31:29.000Z"
+  },
+  {
+    "id": "8a3a065efc8f5319",
+    "title": "Protests hit Canada over bill to speed major projects",
+    "summary": "Prime Minister Carney says legislation is essential to improve Canada's economic sovereignty against US tariffs.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects?traffic_source=rss",
+    "publishedAt": "2026-12-09T04:25:18.000Z"
+  },
+  {
     "id": "70ceee07030895ab",
     "title": "Ferrari boss says controversial EV was launched in wrong colour",
     "summary": "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.",
@@ -621,6 +684,15 @@
     "publishedAt": "2026-12-08T19:46:16.000Z"
   },
   {
+    "id": "ef29c15186728d1c",
+    "title": "How China's spy agency turns everyday people into overseas informants",
+    "summary": "One of the world's largest spy networks has been thrust into the spotlight after being linked to several high-profile incidents. So what is China's Ministry of State Security?",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-09/china-spy-agency-ministry-of-state-security/107475034",
+    "publishedAt": "2026-12-08T19:44:14.000Z"
+  },
+  {
     "id": "7ee6f57bf2af14d2",
     "title": "What are Trump’s third-country deportations, and are they legal?",
     "summary": "In a class action lawsuit, the Supreme Court will hear arguments Wednesday on the process of third-country deportations.",
@@ -763,6 +835,24 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/culture/2026/dec/08/frank-miller-comic-books-daredevil-batman-sin-city-dies",
     "publishedAt": "2026-12-08T18:05:44.000Z"
+  },
+  {
+    "id": "1c66f985667bfeae",
+    "title": "China's politics and AI sector shaken as new links emerge in Nvidia probe",
+    "summary": "The shock purging of a top Chinese official shows how quickly things can go wrong in the race to capitalise on AI technology.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-09/china-shanghai-chen-jining-purge-nvidia-ai-chips-megaspeed/107470104",
+    "publishedAt": "2026-12-08T18:00:00.000Z"
+  },
+  {
+    "id": "e0a032d75c3357b0",
+    "title": "Mortgage stress rising as research reveals huge daily cost of rate rises",
+    "summary": "Australian mortgage holders are paying a staggering $68 million a day in interest charges because of this year's five rate hikes, new research reveals.",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-09/rate-rises-cost-68m-a-day/107476382",
+    "publishedAt": "2026-12-08T18:00:00.000Z"
   },
   {
     "id": "273bc3aa3ff634d5",
@@ -1258,95 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
     "publishedAt": "2026-12-08T14:22:39.000Z"
-  },
-  {
-    "id": "931afef4dc51a404",
-    "title": "Alexandria Ocasio-Cortez announces run for Senate, forgoing presidential bid",
-    "summary": "The 37-year-old will run in New York senator Chuck Schumer's seat after he announced he would not seek re-election.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-09/alexandria-ocasio-cortez-announces-run-for-senate/107477566",
-    "publishedAt": "2026-12-08T14:14:11.000Z"
-  },
-  {
-    "id": "1bec1b52224405d7",
-    "title": "RSF raids in South Kordofan kill 14 civilians, force thousands to flee",
-    "summary": "Thousands displaced as Sudanese forces advance towards Darfur and Kordofan regions.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee?traffic_source=rss",
-    "publishedAt": "2026-12-08T14:11:31.000Z"
-  },
-  {
-    "id": "ae3d1c9631e106ab",
-    "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-    "summary": "The announcement comes after Senate Minority Leader Chuck Schumer announced he will retire.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo",
-    "publishedAt": "2026-12-08T14:10:15.000Z"
-  },
-  {
-    "id": "741301640d06495b",
-    "title": "‘Renting is impossible’: retirees feel the squeeze as super lags behind rent hikes",
-    "summary": "Retired renters need almost four times as much superannuation as homeowners, with the problem likely to worsen as home ownership falls.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/09/renting-superannuation-super-rent-hikes-retirement-housing",
-    "publishedAt": "2026-12-08T14:07:36.000Z"
-  },
-  {
-    "id": "4d04c5a0c8a09916",
-    "title": "Buffalo shooter faces possible death penalty in alleged New York hate crime",
-    "summary": "The attack is considered the worst hate-motivated shooting against Black people by a lone US gunman in 100 years.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/08/buffalo-shooter-new-york-hate-crime",
-    "publishedAt": "2026-12-08T14:05:28.000Z"
-  },
-  {
-    "id": "00d930108b2e4ea3",
-    "title": "Ethiopian athletics mourns steeplechase medalist Frehiwot Gesese, found dead at home",
-    "summary": "Ethiopia’s athletics federation says police told it that 20-year-old steeplechase medalist Frehiwot Gesese was killed Saturday and that officers found her body at her home late Sunday.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/ethiopian-athletics-mourns-steeplechase-medalist-frehiwot-gesese-found-138751360",
-    "publishedAt": "2026-12-08T14:02:27.000Z"
-  },
-  {
-    "id": "8f7f8a8427d58023",
-    "title": "‘Build a preteen’: how innocent photos of children are being turned into explicit sexual abuse material",
-    "summary": "Exclusive: Guardian investigation reveals that offenders are increasingly using artificial intelligence tools, easily available online, to ‘nudify’ photos of minors.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb",
-    "publishedAt": "2026-12-08T14:00:42.000Z"
-  },
-  {
-    "id": "146937541112c246",
-    "title": "Labor unions representing 200 million workers issue report calling for AI regulation and policymaking",
-    "summary": "AI increases productivity, but its adoption to manage workers harms them and their employers, report says.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/08/labor-union-issue-ai-regulation-report",
-    "publishedAt": "2026-12-08T14:00:41.000Z"
-  },
-  {
-    "id": "3e7e8fd098221548",
-    "title": "Disabled girl seeking asylum left sleeping on hostel floor after Home Office hotel ban",
-    "summary": "Internal documents reveal shortage of accessible properties for asylum seekers as 12-year-old remains in hostel after five months.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/08/disabled-girl-seeking-asylum-left-sleeping-on-hostel-floor-after-home-office-hotel-ban",
-    "publishedAt": "2026-12-08T14:00:40.000Z"
-  },
-  {
-    "id": "667b7f9d574c3e3c",
-    "title": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
-    "summary": "Many expressed concerns about racial discrimination and security in the U.S. Yeoh shared her condolences on Instagram, calling Liang a devoted father.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
-    "publishedAt": "2026-12-08T13:59:29.000Z"
   }
 ]
