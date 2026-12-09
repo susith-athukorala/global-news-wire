@@ -1,5 +1,113 @@
 [
   {
+    "id": "0b1af7c9db96c8f9",
+    "title": "Who’s who in the all-male AfD cabinet appointed by Ulrich Siegmund in Saxony-Anhalt?",
+    "summary": "Here are some of the most prominent figures who’ll be running things for the far-right party in the German state.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/09/whos-who-in-the-all-male-afd-cabinet-appointed-by-ulrich-siegmund-in-saxony-anhalt",
+    "publishedAt": "2026-12-09T18:08:38.000Z"
+  },
+  {
+    "id": "26fafb0f1a652d8a",
+    "title": "At least 11 arrested at anti-datacenter protest outside New York AI summit",
+    "summary": "Dozens of protesters call on governor Kathy Hochul to sign broader legislation to block construction of AI datacenters.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/09/new-york-ai-datacenter-protest-arrests",
+    "publishedAt": "2026-12-09T18:04:35.000Z"
+  },
+  {
+    "id": "104383fd84feeeb2",
+    "title": "‘Disturbing’ debt collection tactics see Australians pursued at work and threatened with homelessness, report says",
+    "summary": "One debt collector even threatened to sell someone’s car despite them living in it, Asic finds.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/10/debt-collection-practices-australia-asic-report-lenders",
+    "publishedAt": "2026-12-09T18:00:05.000Z"
+  },
+  {
+    "id": "85b0245bd4f312f6",
+    "title": "John Healey promises to put ‘cheap energy first’ in 10-year plan",
+    "summary": "Chancellor declines to commit to further help for households with soaring bills, as he visits India on trade trip.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/money/2026/dec/09/john-healey-promises-to-put-cheap-energy-first-in-10-year-plan",
+    "publishedAt": "2026-12-09T18:00:04.000Z"
+  },
+  {
+    "id": "b132dc02aa7219a7",
+    "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+    "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go",
+    "publishedAt": "2026-12-09T17:57:17.000Z"
+  },
+  {
+    "id": "b42ceaabb09046ba",
+    "title": "Four men arrested near RAF Fairford cleared of criminal wrongdoing",
+    "summary": "Police to take no further action against four of the five men they detained close Gloucestershire base in September.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/09/four-men-arrested-near-raf-fairford-cleared-of-criminal-wrongdoing",
+    "publishedAt": "2026-12-09T17:52:31.000Z"
+  },
+  {
+    "id": "3f9d768362f0856c",
+    "title": "Meta faces a UK investigation into restrictions for third-party AI agents on WhatsApp",
+    "summary": "Britain’s competition regulator has launched an investigation into Meta for potentially breaking U.K. competition law by blocking rival AI agents on WhatsApp.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/meta-faces-uk-investigation-restrictions-party-ai-agents-138792549",
+    "publishedAt": "2026-12-09T17:48:33.000Z"
+  },
+  {
+    "id": "fc0084299c0772e1",
+    "title": "Hackers access Hargreaves Lansdown client data after cyber-attack",
+    "summary": "Balance information and NI numbers of customers visible during security breach for online investment platform.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/09/hackers-hargreaves-lansdown-client-data-cyber-attack",
+    "publishedAt": "2026-12-09T17:48:31.000Z"
+  },
+  {
+    "id": "91675547cbaf95ab",
+    "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
+    "summary": "Air strikes reportedly hit Sanaa, Taiz, Saada as Yemeni government forces intensify attacks on Houthis.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss",
+    "publishedAt": "2026-12-09T17:40:01.000Z"
+  },
+  {
+    "id": "60ea5fc2f315a04b",
+    "title": "New dwarf planet identified beyond Neptune – with a little help from AI",
+    "summary": "Tess TNO-2, one-third the diameter of Pluto, was discovered independently by researchers in the US and Canada.",
+    "category": "Science",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/science/2026/dec/09/dwarf-planet-discovered-tess-tno-2-ai",
+    "publishedAt": "2026-12-09T17:31:40.000Z"
+  },
+  {
+    "id": "dbf2df17d6b64800",
+    "title": "Child among two killed in Israeli drone attack on northern Gaza",
+    "summary": "Local authorities say all displacement camps are disaster zones as more than 120,000 tents are flooded or damaged.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps?traffic_source=rss",
+    "publishedAt": "2026-12-09T17:28:18.000Z"
+  },
+  {
+    "id": "e1f5a4822eee24f3",
+    "title": "Knesset to vote on installing new Israeli government on Thursday",
+    "summary": "Opposition tables vote as it repeals key parts of Benjamin Netanyahu’s policies undermining independent judiciary.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
+    "publishedAt": "2026-12-09T17:28:04.000Z"
+  },
+  {
     "id": "bfa2427645879410",
     "title": "Burnham holds cross-party talks on social care ahead of review",
     "summary": "It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week.",
@@ -349,6 +457,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/tv-and-radio/2026/dec/10/aacta-award-nominations-my-brilliant-career-tenzing-2027",
     "publishedAt": "2026-12-09T14:01:40.000Z"
+  },
+  {
+    "id": "1db8ea321cad7f85",
+    "title": "One year into Australia’s ‘world-leading’ social media ban, what has changed? It depends who you ask",
+    "summary": "Communications minister Anika Wells says ban having ‘real impact’, but for some teenagers the change has barely registered.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/10/one-year-into-australias-world-leading-social-media-ban-what-has-changed-it-depends-who-you-ask",
+    "publishedAt": "2026-12-09T14:00:42.000Z"
   },
   {
     "id": "e47f2fbf6633cf97",
@@ -819,6 +936,15 @@
     "publishedAt": "2026-12-09T10:46:41.000Z"
   },
   {
+    "id": "4b3d9303c844f4d3",
+    "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+    "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
+    "publishedAt": "2026-12-09T10:33:42.000Z"
+  },
+  {
     "id": "beec016b7179f897",
     "title": "Cricket Australia will consider apologising for Sandpapergate punishments",
     "summary": "Cricket Australia chief admits Smith, Warner and Bancroft 'paid an enormous price' in the aftermath of the scandal.",
@@ -1222,131 +1348,5 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
     "publishedAt": "2026-12-09T06:49:16.000Z"
-  },
-  {
-    "id": "fbbc329f961407d1",
-    "title": "South Korea’s governing party files motion to impeach chief justice",
-    "summary": "Democratic Party has accused Supreme Court Chief Justice Jo Hee-de of constitutional violations.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/9/south-koreas-governing-party-files-motion-to-impeach-chief-justice?traffic_source=rss",
-    "publishedAt": "2026-12-09T06:46:52.000Z"
-  },
-  {
-    "id": "96cadd81577b0466",
-    "title": "Ex-footballer Robinho granted day release from prison during rape sentence",
-    "summary": "The former AC Milan, Real Madrid and Manchester City striker has been serving a nine-year sentence since 2024.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/9/ex-footballer-robinho-granted-day-release-from-prison-during-rape-sentence?traffic_source=rss",
-    "publishedAt": "2026-12-09T06:41:09.000Z"
-  },
-  {
-    "id": "807dd9728296b38e",
-    "title": "'Oil costs are so high I boil a kettle to wash up'",
-    "summary": "With oil prices high, resident and businesses are having to find new ways to save money.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo",
-    "publishedAt": "2026-12-09T06:38:04.000Z"
-  },
-  {
-    "id": "ed47c6c6c7e21962",
-    "title": "Elephants deployed as part of massive hunt for man-eating tiger that escaped zoo in India",
-    "summary": "The Bengal tiger known as T37, but widely renamed on social media as ‘Tiger Kumar’, slipped out of his enclosure at a Tamil Nadu zoo on Saturday.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/09/elephants-deployed-as-part-of-massive-hunt-for-man-eating-tiger-that-escaped-zoo-in-india",
-    "publishedAt": "2026-12-09T06:37:56.000Z"
-  },
-  {
-    "id": "7e4341a2494fb2ec",
-    "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
-    "summary": "Cybersecurity minister Tony Burke warns hackers can now find and exploit online vulnerabilities in just 31 minutes.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
-    "publishedAt": "2026-12-09T06:27:21.000Z"
-  },
-  {
-    "id": "b04aca7c46ab0bc9",
-    "title": "Fears over climate change impact on sugar prices",
-    "summary": "Slough sugar factory warns climate change could drive up prices.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cj4gndlx5e7wo",
-    "publishedAt": "2026-12-09T06:25:53.000Z"
-  },
-  {
-    "id": "a4a65568f217613e",
-    "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
-    "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o",
-    "publishedAt": "2026-12-09T06:25:30.000Z"
-  },
-  {
-    "id": "fb3abbcbc05e1086",
-    "title": "Toy swap event cuts Christmas costs and waste",
-    "summary": "Organisers described the event as \"heaving\" and a \"win-win\" for families.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cwvg2z40dzllo",
-    "publishedAt": "2026-12-09T06:23:37.000Z"
-  },
-  {
-    "id": "41e1b3e3ad283d9c",
-    "title": "Doctors say I'm 'too young' for a hysterectomy to treat endometriosis - but I don't want kids",
-    "summary": "Bee Lidstone has been told an NHS hysterectomy is not an option to help treat their pain.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmn0lynkqvj1o",
-    "publishedAt": "2026-12-09T06:10:37.000Z"
-  },
-  {
-    "id": "32b3272cd92e1a41",
-    "title": "'Sikh temple helped my mum at Christmas'",
-    "summary": "Families in one of the most deprived areas of Warwickshire are benefiting from local goodwill.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cwdr105045xno",
-    "publishedAt": "2026-12-09T06:08:25.000Z"
-  },
-  {
-    "id": "ad82b0754395ea3b",
-    "title": "Scotland's climate risk outpacing preparedness, advisors warn",
-    "summary": "The Climate Change Committee says progress is being made but not quickly enough to meet the growing threat.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o",
-    "publishedAt": "2026-12-09T06:04:41.000Z"
-  },
-  {
-    "id": "b750b90157f6add7",
-    "title": "Hacked in 31 minutes: why cyber-attacks are Australia’s new ‘norm’ – and what to do now to protect yourself",
-    "summary": "The frequency of data breaches is increasing, with Woolworths, Australia Post and Monash IVF all hacked in quick succession.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/09/australia-cyber-attacks-how-protect-personal-data-woolworths-auspost",
-    "publishedAt": "2026-12-09T06:01:24.000Z"
-  },
-  {
-    "id": "53922b003b306edc",
-    "title": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
-    "summary": "Figures from Scottish Enterprise report estimate £43.8bn of investment would create just 3,240 full-time jobs by 2040.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
-    "publishedAt": "2026-12-09T06:00:05.000Z"
-  },
-  {
-    "id": "f06e4bf1237cad0d",
-    "title": "Reform UK plans to scrap renewable energy subsidies ‘could cause bills to rise by up to £400 a year’",
-    "summary": "Policy change would also undermine investor confidence in UK at an ‘unprecedented’ scale, report finds.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/09/reform-uk-plans-to-scrap-renewable-energy-subsidies-could-cause-bills-to-rise-by-up-to-400-a-year",
-    "publishedAt": "2026-12-09T06:00:03.000Z"
   }
 ]
