@@ -1,5 +1,41 @@
 [
   {
+    "id": "bfa2427645879410",
+    "title": "Burnham holds cross-party talks on social care ahead of review",
+    "summary": "It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo",
+    "publishedAt": "2026-12-09T17:07:47.000Z"
+  },
+  {
+    "id": "7284945f11496175",
+    "title": "Andrew Tate charged with further four sex offences",
+    "summary": "Influencer faces extradition from US at request of UK authorities after arrest in Miami last July.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/news/2026/dec/09/andrew-tate-charged-with-further-four-sex-offences",
+    "publishedAt": "2026-12-09T17:05:28.000Z"
+  },
+  {
+    "id": "5064447a271a835e",
+    "title": "Merz furiously denies own party helped AfD seize power in Saxony-Anhalt",
+    "summary": "Chancellor threatens to expel any party members found to have helped Ulrich Siegmund become premier in German state.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt",
+    "publishedAt": "2026-12-09T17:01:12.000Z"
+  },
+  {
+    "id": "989914a9c124ddc6",
+    "title": "Keira Knightley, Connor Storrie and Amanda Seyfried lead 2027 Sundance lineup",
+    "summary": "Festival moves to Boulder, Colorado, featuring 107 films including actors such as Melissa McCarthy and Daniel Radcliffe.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/film/2026/dec/09/sundance-2027-lineup",
+    "publishedAt": "2026-12-09T17:00:04.000Z"
+  },
+  {
     "id": "bf7375eb56a42058",
     "title": "Canada unveils new foreign policy to cut US reliance",
     "summary": "Canada unveiled a foreign policy aimed at reducing its reliance on the United States and resisting pressure from major powers, formalizing the approach Prime Minister Mark Carney laid out at the World Economic Forum in Davos in January.",
@@ -25,6 +61,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/9/lawmakers-strip-us-israel-integration-section-from-pentagon-funding-package?traffic_source=rss",
     "publishedAt": "2026-12-09T16:30:45.000Z"
+  },
+  {
+    "id": "228840ec78205a12",
+    "title": "Dow will pay for Louisiana tap water tests for likely toxin after investigation",
+    "summary": "Move comes after Floodlight/Guardian investigation revealed facility near New Orleans released 40 tons of chemical in 2024.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/09/dow-louisiana-test-tap-water-toxin",
+    "publishedAt": "2026-12-09T16:30:03.000Z"
   },
   {
     "id": "8c850a47f974be7c",
@@ -1303,50 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/environment/2026/dec/09/reform-uk-plans-to-scrap-renewable-energy-subsidies-could-cause-bills-to-rise-by-up-to-400-a-year",
     "publishedAt": "2026-12-09T06:00:03.000Z"
-  },
-  {
-    "id": "7ee0d5f3fd6d3db4",
-    "title": "‘Extremist’ Polish group accused of ‘witch-hunt’ against abortion and LGBTQ rights groups in Africa",
-    "summary": "As it opens an office in Tanzania, Ordo Iuris has issued a ‘hitlist’ survey asking for names of rights organisations across 32 African countries.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/global-development/2026/dec/09/polish-religious-conservative-africa-tanzania-ordo-iuris-lgbtq-abortion-sexual-reproductive-rights",
-    "publishedAt": "2026-12-09T06:00:03.000Z"
-  },
-  {
-    "id": "17a146790a3af132",
-    "title": "Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister",
-    "summary": "Other governments urged to take risk of weakening Amoc seriously as it would ‘hit almost everything we depend on’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate",
-    "publishedAt": "2026-12-09T06:00:02.000Z"
-  },
-  {
-    "id": "7aa74d3c49894f58",
-    "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
-    "summary": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o",
-    "publishedAt": "2026-12-09T05:54:58.000Z"
-  },
-  {
-    "id": "bce381bd8786735d",
-    "title": "Woolworths CEO says cyber investigation in 'very early stages'",
-    "summary": "Amanda Bardwell has fronted the media over the latest cyber incidents causing massive disruption to its operations.",
-    "category": "Economy",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-09/woolworths-ceo-amanda-bardwell-fronts-media-on-cyber-incidents/107480740",
-    "publishedAt": "2026-12-09T05:49:51.000Z"
-  },
-  {
-    "id": "4b3d9303c844f4d3",
-    "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-    "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
-    "publishedAt": "2026-12-09T05:46:52.000Z"
   }
 ]
