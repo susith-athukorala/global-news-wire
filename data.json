@@ -1,5 +1,50 @@
 [
   {
+    "id": "a8234ba884f26eb0",
+    "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
+    "summary": "Despite internal warnings, the company failed to alert the authorities to the shooter's plans, according to new court filings that quote chats between the chatbot and the alleged shooter.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
+    "publishedAt": "2026-12-09T01:05:27.000Z"
+  },
+  {
+    "id": "ed46febef2531081",
+    "title": "Batman and Sin City comic book writer Frank Miller dies at 69",
+    "summary": "Miller is known for Sin City, 300 and Batman: The Dark Knight Returns, blending noir and manga.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/9/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69?traffic_source=rss",
+    "publishedAt": "2026-12-09T00:54:28.000Z"
+  },
+  {
+    "id": "e3b6b888bd20a734",
+    "title": "Nigeria decentralises police in bid to counter armed violence",
+    "summary": "The reform establishes national policing standards and independent state police service commissions.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/9/nigeria-decentralises-police-in-bid-to-counter-armed-violence?traffic_source=rss",
+    "publishedAt": "2026-12-09T00:51:56.000Z"
+  },
+  {
+    "id": "065383748996327c",
+    "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+    "summary": "The court filing details more than a year of conversations in which the AI bot engaged with Jesse Van Rootselaar’s fantasies of mass violence and school shootings.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+    "publishedAt": "2026-12-09T00:37:21.000Z"
+  },
+  {
+    "id": "a4a65568f217613e",
+    "title": "Australian retail giant suffers second day of chaos after suspected cyber-attack",
+    "summary": "Days earlier, Woolworths' database containing customer details had also been breached.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o",
+    "publishedAt": "2026-12-09T00:33:11.000Z"
+  },
+  {
     "id": "8dfe47631e6f0240",
     "title": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
     "summary": "Vote all but clears the way for deal with Mohammed bin Salman, who has said kingdom would match any Iranian bomb.",
@@ -1125,6 +1170,15 @@
     "publishedAt": "2026-12-08T13:41:23.000Z"
   },
   {
+    "id": "78e4231fa8966142",
+    "title": "'Knock louder' - Parcel delivery firms may face stricter rules",
+    "summary": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo",
+    "publishedAt": "2026-12-08T13:37:16.000Z"
+  },
+  {
     "id": "e80515832d6f3887",
     "title": "UK parcel couriers don’t knock loudly enough on customers’ doors, Ofcom says",
     "summary": "Regulator considers stricter rules to protect customers after concerns ‘too many still experience issues’ with deliveries.",
@@ -1215,6 +1269,15 @@
     "publishedAt": "2026-12-08T12:41:00.000Z"
   },
   {
+    "id": "18928e5f9f520cd5",
+    "title": "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese",
+    "summary": "Firehiwot, 20, found dead at home in Addis Ababa is latest in string of murders involving east African female runners.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese",
+    "publishedAt": "2026-12-08T12:40:52.000Z"
+  },
+  {
     "id": "179134b1b839805e",
     "title": "Tories pledge to scrap stamp duty on shares for most companies",
     "summary": "The plan received backing from the London Stock Exchange but would not initially cover the biggest companies.",
@@ -1285,68 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/08/first-thing-ice-agent-captured-feigning-outrage-over-alex-pretti-death-to-spy-on-activists",
     "publishedAt": "2026-12-08T12:13:45.000Z"
-  },
-  {
-    "id": "1116e329272ecbf9",
-    "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
-    "summary": "Yixin Shen, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in Australia.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
-    "publishedAt": "2026-12-08T12:06:25.000Z"
-  },
-  {
-    "id": "941400f29f8dd30c",
-    "title": "Grid operator issues power supply alert in Great Britain for second day in a row",
-    "summary": "Crisis-hit Neso calls on generators to make more capacity available on Tuesday, in sixth warning in a fortnight.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/08/grid-operator-neso-power-supply-alert-great-britain",
-    "publishedAt": "2026-12-08T12:05:12.000Z"
-  },
-  {
-    "id": "170f52441e5eaf8a",
-    "title": "AI is helping people break up - and also driving couples apart: ‘Chat said, don’t cheat on your girlfriend’",
-    "summary": "As people increasingly ask chatbots for relationship advice, LLMs are also becoming the impetus for couples rupturing.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/08/ai-chatgpt-relationships-break-up-advice",
-    "publishedAt": "2026-12-08T12:00:38.000Z"
-  },
-  {
-    "id": "1c60904fda9e6ab4",
-    "title": "‘It felt like magic, a glimpse of the future’: the Nintendo Wii at 20",
-    "summary": "Jazzy jingles, kinetic controls, chaos for French-speakers … as Nintendo’s most playful console turns 20, its competitors, marketers and appreciators reflect on what made it special.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/games/2026/dec/08/it-felt-like-magic-a-glimpse-of-the-future-the-nintendo-wii-at-20",
-    "publishedAt": "2026-12-08T12:00:38.000Z"
-  },
-  {
-    "id": "60ab407820687245",
-    "title": "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’",
-    "summary": "Criminals reportedly tell world’s biggest food maker it must pay ransom or face release of confidential files.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m",
-    "publishedAt": "2026-12-08T12:00:31.000Z"
-  },
-  {
-    "id": "c0ec77401105f9ed",
-    "title": "Far-right politician elected as German state premier for first time since 1945",
-    "summary": "AfD’s Ulrich Siegmund wins 44 votes in second round in Saxony-Anhalt, meaning several MPs from other parties backed him.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
-    "publishedAt": "2026-12-08T11:58:56.000Z"
-  },
-  {
-    "id": "d7f4b2f83102e9da",
-    "title": "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch",
-    "summary": "The Supreme Court will hear a case focused on two provisions of Arizona's voting law. And, the White House said Trump's arch is expected to be funded with $300 million from a TikTok settlement.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
-    "publishedAt": "2026-12-08T11:57:52.000Z"
   }
 ]
