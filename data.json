@@ -1,5 +1,86 @@
 [
   {
+    "id": "b48b30c101d93b70",
+    "title": "China executes former official in rare capital punishment case involving bribery",
+    "summary": "China has executed a former official for accepting $325 million in bribes over three decades.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/china-executes-former-official-rare-capital-punishment-case-138797260",
+    "publishedAt": "2026-12-09T21:12:47.000Z"
+  },
+  {
+    "id": "48ec04c2b1dbe58a",
+    "title": "Canadian Prime Minister Mark Carney will skip Toronto rally for Indian Prime Minister Narendra Modi",
+    "summary": "A senior Canadian official says Prime Minister Mark Carney will skip Indian Prime Minister Narendra Modi’s rally in Toronto, a senior official in Carney’s office said Wednesday.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/canadian-prime-minister-mark-carney-skip-toronto-rally-138797880",
+    "publishedAt": "2026-12-09T21:12:46.000Z"
+  },
+  {
+    "id": "4bd20707aba0600f",
+    "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say",
+    "summary": "Armed assailants have abducted at least 25 students and killed a teacher in north-central Nigeria, according to police.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/gunmen-kill-teacher-kidnap-25-students-north-central-138798254",
+    "publishedAt": "2026-12-09T21:12:41.000Z"
+  },
+  {
+    "id": "355ef0500c33c864",
+    "title": "Dutch police say Rotterdam hydrogen pipeline fire may have been started deliberately",
+    "summary": "Dutch police say they are investigating the possibility that a fire in a hydrogen pipeline in Rotterdam's port area may have been started deliberately.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/dutch-police-rotterdam-hydrogen-pipeline-fire-started-deliberately-138799708",
+    "publishedAt": "2026-12-09T21:12:32.000Z"
+  },
+  {
+    "id": "34f4db9cfab2325f",
+    "title": "Australian on trial for murder in Thailand says teen victim died during struggle and ‘fell’ into suitcase",
+    "summary": "Simon Peter Carman, 46, denied he murdered Tunchanok Donhomla at his trial on Wednesday.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/10/australian-simon-carman-thailand-suitcase-murder-trial-tunchanok-donhomla-ntwnfb",
+    "publishedAt": "2026-12-09T21:04:15.000Z"
+  },
+  {
+    "id": "83677bd9f462f7fd",
+    "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+    "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
+    "publishedAt": "2026-12-09T21:02:37.000Z"
+  },
+  {
+    "id": "8be440295809baeb",
+    "title": "Driver reverses into town's only petrol bowser",
+    "summary": "A crash at a service station in in SA's south-east leaves drivers unable to fill up with unleaded ahead of the summer holidays.",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-10/meningie-service-station-crash/107474196",
+    "publishedAt": "2026-12-09T20:59:21.000Z"
+  },
+  {
+    "id": "c93358944cf74577",
+    "title": "Twin Peaks video game being developed in partnership with David Lynch estate",
+    "summary": "A retro-inspired detective game based on Lynch’s cult TV show will let players step into the shoes of Agent Dale Cooper.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/tv-and-radio/2026/dec/09/twin-peaks-video-game-david-lynch",
+    "publishedAt": "2026-12-09T20:41:06.000Z"
+  },
+  {
+    "id": "392643fba3318727",
+    "title": "What a US soldier’s Maduro betting trial could mean for prediction markets",
+    "summary": "US soldier faces insider trading charges allegedly pocketing more than $400,000 on Maduro's abduction via Polymarket.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/9/what-a-us-soldiers-maduro-betting-trial-could-mean-for-prediction-markets?traffic_source=rss",
+    "publishedAt": "2026-12-09T20:37:18.000Z"
+  },
+  {
     "id": "dfa32f502039d442",
     "title": "US House passes stopgap funding bill as government shutdown looms",
     "summary": "Unclear if measure, which does not include limits on Iran war funding, will proceed in Senate before Friday deadline.",
@@ -70,6 +151,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o",
     "publishedAt": "2026-12-09T19:25:51.000Z"
+  },
+  {
+    "id": "3149b39b04d17360",
+    "title": "US Federal Reserve raises rates by a quarter of a percentage point",
+    "summary": "An interest rate rise by the US central bank had been widely anticipated amid stubbornly high inflation.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-10/federal-reserve-raises-us-interest-rates/107482066",
+    "publishedAt": "2026-12-09T19:16:10.000Z"
   },
   {
     "id": "0e3383a81305592e",
@@ -810,6 +900,15 @@
     "publishedAt": "2026-12-09T13:35:08.000Z"
   },
   {
+    "id": "4043f7384138e74b",
+    "title": "Israeli ultra-Orthodox party gives support to Netanyahu rival Eisenkot",
+    "summary": "The support of the United Torah Judaism faction lends extra support to Gadi Eisenkot in his bid to oust Benjamin Netanyahu from the prime ministership.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-10/gadi-eisenkot-united-torah-party/107452056",
+    "publishedAt": "2026-12-09T13:32:11.000Z"
+  },
+  {
     "id": "f692d36e31dd550f",
     "title": "EU’s trade ‘kill switch’: A deterrent or a step towards a trade war?",
     "summary": "Analysts warn that protectionism alone cannot restore Europe's competitiveness.",
@@ -943,6 +1042,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/features/2026/12/9/hezbollah-and-amal-divided-on-anti-government-protests-but-alliance-remains?traffic_source=rss",
     "publishedAt": "2026-12-09T12:43:49.000Z"
+  },
+  {
+    "id": "7b9833ba1f2841a5",
+    "title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
+    "summary": "President ridiculed for sleeping in his clothes to set an example as one-day shutdown exposes lack of refining capability.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
+    "publishedAt": "2026-12-09T12:32:30.000Z"
   },
   {
     "id": "403c65e76556c3ba",
@@ -1152,6 +1260,15 @@
     "publishedAt": "2026-12-09T11:13:53.000Z"
   },
   {
+    "id": "f1c3b134c7caf0d0",
+    "title": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
+    "summary": "Reports say Harp contacted members of central bank’s board days before vote that is expected to raise rates.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+    "publishedAt": "2026-12-09T11:06:49.000Z"
+  },
+  {
     "id": "3c73dcbc8a5cc18f",
     "title": "Selling price of builder Berkeley’s London homes slumps by almost £100,000",
     "summary": "Firm’s average price in capital and south-east was £473,000 in six months to 31 October as market slowdown continues.",
@@ -1206,6 +1323,15 @@
     "publishedAt": "2026-12-09T11:00:37.000Z"
   },
   {
+    "id": "04815c286d103611",
+    "title": "South Korea says North Korea launched an unidentified projectile toward the sea",
+    "summary": "North Korea has launched multiple short-range ballistic missiles toward the sea, according to South Korea's military.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/south-korea-north-korea-launched-unidentified-projectile-sea-138778136",
+    "publishedAt": "2026-12-09T10:58:33.000Z"
+  },
+  {
     "id": "6c3a419faab720c8",
     "title": "RSF warns 20-year low in journalist deaths hides growing global risks",
     "summary": "Press freedom NGO says decline highlights 'staggering' number of journalists killed in Gaza in previous years.",
@@ -1222,131 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss",
     "publishedAt": "2026-12-09T10:46:41.000Z"
-  },
-  {
-    "id": "2a16595182f0e116",
-    "title": "Hacking suspects face online curbs in UK cyber-crime action plan",
-    "summary": "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c962prvj77pmo",
-    "publishedAt": "2026-12-09T10:44:41.000Z"
-  },
-  {
-    "id": "4b3d9303c844f4d3",
-    "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-    "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
-    "publishedAt": "2026-12-09T10:33:42.000Z"
-  },
-  {
-    "id": "beec016b7179f897",
-    "title": "Cricket Australia will consider apologising for Sandpapergate punishments",
-    "summary": "Cricket Australia chief admits Smith, Warner and Bancroft 'paid an enormous price' in the aftermath of the scandal.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/9/cricket-australia-will-consider-apologising-for-sandpapergate-punishments?traffic_source=rss",
-    "publishedAt": "2026-12-09T10:31:46.000Z"
-  },
-  {
-    "id": "6d5c3306bfd1cef1",
-    "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
-    "summary": "Some 14,000 travellers in Japan's airports were affected by the outages linked to the aviation services provider.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o",
-    "publishedAt": "2026-12-09T10:23:58.000Z"
-  },
-  {
-    "id": "aabf539e8e589e52",
-    "title": "Why Pakistan is battling a wheat crisis despite being a major producer",
-    "summary": "Despite a bigger harvest, Pakistan faces rising flour prices, depleted reserves and a growing reliance on imports.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/9/why-pakistan-is-battling-a-wheat-crisis-despite-being-a-major-producer?traffic_source=rss",
-    "publishedAt": "2026-12-09T10:03:46.000Z"
-  },
-  {
-    "id": "3b76123bbb3f2038",
-    "title": "Carbon emissions hit record high last year, new data shows",
-    "summary": "Thinktank finds emissions from burning and producing gas rose by more than a tenth and coal use also increased.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/09/carbon-emissions-hit-record-high-2025-coal-gas",
-    "publishedAt": "2026-12-09T10:00:38.000Z"
-  },
-  {
-    "id": "9d1f7dbe4e40264f",
-    "title": "Supreme court to hear case over Trump’s policy of deporting migrants to third countries",
-    "summary": "More than 29,000 immigrants have been sent to at least 31 countries that are not their home, according to advocates.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/09/supreme-court-trump-third-country-deportations",
-    "publishedAt": "2026-12-09T10:00:06.000Z"
-  },
-  {
-    "id": "987b939eb7e40c41",
-    "title": "Syrians celebrate the anniversary of the fall of a dictator",
-    "summary": "Two years, Syrian dictator Bashar al-Assad jumped on a plane to Moscow as rebels stormed the capital Damascus after a lighting campaign across the country. Today, Syrians celebrated the anniversary.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
-    "publishedAt": "2026-12-09T10:00:00.000Z"
-  },
-  {
-    "id": "6fda54d63fceed5e",
-    "title": "The best games of 2026, picked by NPR's staff",
-    "summary": "NPR staff round up their favorite games from a year defined by Grand Theft Auto 6's titanic release.",
-    "category": "Technology",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/09/nx-s1-6047514/best-games-2026-npr-gta-zelda",
-    "publishedAt": "2026-12-09T10:00:00.000Z"
-  },
-  {
-    "id": "5c489b79401d751f",
-    "title": "Are you shopping for ACA health insurance? Tell us about your experience",
-    "summary": "If you buy your own health insurance through the ACA or Obamacare marketplaces, tell us how you're managing your costs and options this year.",
-    "category": "Health",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/09/g-s1-157512/aca-health-insurance-callout-27",
-    "publishedAt": "2026-12-09T10:00:00.000Z"
-  },
-  {
-    "id": "cb0ea2d2012e7fbd",
-    "title": "As prices for new drugs soar, patients face tough choices",
-    "summary": "A pancreatic cancer pill that extends patients' lives costs nearly half a million dollars a year. And that's just the latest example.",
-    "category": "Health",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/09/nx-s1-6068292/high-drug-prices",
-    "publishedAt": "2026-12-09T10:00:00.000Z"
-  },
-  {
-    "id": "70ceee07030895ab",
-    "title": "Ferrari boss says controversial EV was launched in wrong colour",
-    "summary": "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o",
-    "publishedAt": "2026-12-09T09:57:07.000Z"
-  },
-  {
-    "id": "f98c5c36c9a327cc",
-    "title": "Israel’s Knesset to hold confidence vote on new Eisenkot government",
-    "summary": "Thursday's vote could come down to a single member amid days of tense negotiations across parties.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government?traffic_source=rss",
-    "publishedAt": "2026-12-09T09:51:31.000Z"
-  },
-  {
-    "id": "2ab8eb5ec3532bf4",
-    "title": "Study finds retraining the brain could help those with chronic pain",
-    "summary": "A study in Science Advances suggests that those with chronic back pain may gravitate towards a \"punishment-learning\" brain state, and that treatments that encourage the brain to be more flexible may help.",
-    "category": "Health",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/09/nx-s1-6065245/study-finds-retraining-the-brain-could-help-those-with-chronic-pain",
-    "publishedAt": "2026-12-09T09:43:01.000Z"
   }
 ]
