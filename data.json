@@ -1,5 +1,77 @@
 [
   {
+    "id": "dfa32f502039d442",
+    "title": "US House passes stopgap funding bill as government shutdown looms",
+    "summary": "Unclear if measure, which does not include limits on Iran war funding, will proceed in Senate before Friday deadline.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
+    "publishedAt": "2026-12-09T20:02:41.000Z"
+  },
+  {
+    "id": "6d6355fb378f4754",
+    "title": "Nipah virus outbreak kills five people in southern India",
+    "summary": "Authorities believe the outbreak may have been caused by people consuming a contaminated alcoholic drink at a gathering.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss",
+    "publishedAt": "2026-12-09T19:48:54.000Z"
+  },
+  {
+    "id": "c61286beeae75996",
+    "title": "‘We haven’t lost our compass’: A Palestinian remembers the first Intifada",
+    "summary": "Manal al-Tamimi reflects on her role in the first Intifada and its enduring impact on Palestinian resistance today.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/features/2026/12/9/we-havent-lost-our-compass-yet-a-palestinian-remembers-the-first-intifada?traffic_source=rss",
+    "publishedAt": "2026-12-09T19:40:20.000Z"
+  },
+  {
+    "id": "41a845bb9a5d1a0b",
+    "title": "Leading pediatric group recommends early dose of measles vaccines for infants",
+    "summary": "The guidance comes weeks after measles outbreaks spread across the US and ahead of holiday gatherings.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/dec/09/infant-measles-vaccine-recommendation",
+    "publishedAt": "2026-12-09T19:38:42.000Z"
+  },
+  {
+    "id": "5f40a44e3a3722c7",
+    "title": "Florida man killed in car crash by 18-year-old driver fleeing from ICE agents",
+    "summary": "The 49-year-old victim was struck in his vehicle by an SUV at an intersection close to the I-95 in Jacksonville.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/09/jacksonville-florida-ice-deadly-car-crash",
+    "publishedAt": "2026-12-09T19:31:19.000Z"
+  },
+  {
+    "id": "cd9f11a686bdc6af",
+    "title": "Israel may strip Smotrich’s West Bank settlement powers; what’s next?",
+    "summary": "If Smotrich's 'settlement administration' is abolished, authority of the occupied West Bank goes to Defence Ministry.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/9/israel-may-strip-smotrichs-west-bank-settlement-powers-whats-next?traffic_source=rss",
+    "publishedAt": "2026-12-09T19:28:05.000Z"
+  },
+  {
+    "id": "6f3055f1ac4163e4",
+    "title": "Lawmakers urge Congress to ‘cut off all funding’ to Israel at NAZA screening",
+    "summary": "Progressives in Senate and House call for Congress to use its leverage to dramatically alter US’s relationship with Israel.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/09/congress-naza-screening-israel-funding",
+    "publishedAt": "2026-12-09T19:26:48.000Z"
+  },
+  {
+    "id": "b1424b8659a6329a",
+    "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+    "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o",
+    "publishedAt": "2026-12-09T19:25:51.000Z"
+  },
+  {
     "id": "0e3383a81305592e",
     "title": "Hundreds flee critical crossroads as forces intensify attack on gangs",
     "summary": "Hundreds of people are fleeing the community of Carrefour on the outskirts of Haiti’s capital as local and foreign forces step up their attack against gangs that have long controlled the area.",
@@ -378,6 +450,15 @@
     "publishedAt": "2026-12-09T16:15:16.000Z"
   },
   {
+    "id": "e52a76a8f1c841ea",
+    "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+    "summary": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo",
+    "publishedAt": "2026-12-09T16:08:16.000Z"
+  },
+  {
     "id": "3e2bf8e11a53d9b5",
     "title": "Oldest known case of elephant butchery 2.6m years ago discovered in Ethiopia",
     "summary": "Carved-up remains found with tooth marks from wild carnivores, suggesting humans competed for the carcass.",
@@ -448,6 +529,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo",
     "publishedAt": "2026-12-09T15:45:58.000Z"
+  },
+  {
+    "id": "cc6362d5eb07687c",
+    "title": "Living wage campaign sets higher rate for 2027",
+    "summary": "The Jersey Living Wage Campaign has decided what minimum income is needed to meet basic needs.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ck79248w3077o",
+    "publishedAt": "2026-12-09T15:40:05.000Z"
   },
   {
     "id": "59cb96114da341d6",
@@ -819,6 +909,15 @@
     "publishedAt": "2026-12-09T12:56:02.000Z"
   },
   {
+    "id": "cad42bf1f30a9d4c",
+    "title": "Iran in public shutdown over flu outbreak and gas shortages",
+    "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
+    "publishedAt": "2026-12-09T12:49:43.000Z"
+  },
+  {
     "id": "f85646ba2d50f43a",
     "title": "North Korea turns to crowdfunding for warship construction program",
     "summary": "North Korea’s state media has reported that it's running a smartphone-based donation program to raise various state funds, though it’s supposed to be a tax-free socialist nation.",
@@ -952,6 +1051,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/9/beirut-roads-reopen-after-ninth-and-largest-day-of-hezbollah-protests?traffic_source=rss",
     "publishedAt": "2026-12-09T11:41:07.000Z"
+  },
+  {
+    "id": "523af68147e0790a",
+    "title": "Military joins search for escaped tiger that has closed Indian villages",
+    "summary": "The 12-year-old male tiger, which has previously killed two people, escaped from a wildlife rescue centre.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-09/tiger-at-large-in-indian-city-forest/107481790",
+    "publishedAt": "2026-12-09T11:39:59.000Z"
   },
   {
     "id": "7465da22485fc726",
@@ -1116,6 +1224,15 @@
     "publishedAt": "2026-12-09T10:46:41.000Z"
   },
   {
+    "id": "2a16595182f0e116",
+    "title": "Hacking suspects face online curbs in UK cyber-crime action plan",
+    "summary": "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c962prvj77pmo",
+    "publishedAt": "2026-12-09T10:44:41.000Z"
+  },
+  {
     "id": "4b3d9303c844f4d3",
     "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
     "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
@@ -1231,122 +1348,5 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/09/nx-s1-6065245/study-finds-retraining-the-brain-could-help-those-with-chronic-pain",
     "publishedAt": "2026-12-09T09:43:01.000Z"
-  },
-  {
-    "id": "f1c3b134c7caf0d0",
-    "title": "Trump aide ‘emailed Fed officials urging them to cut interest rates’",
-    "summary": "Reports say Natalie Harp contacted members of central bank’s board days before vote when rise is expected.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
-    "publishedAt": "2026-12-09T09:38:34.000Z"
-  },
-  {
-    "id": "3ab7742fd596e5e5",
-    "title": "Louise Minchin had toes amputated after suffering frostbite in Arctic",
-    "summary": "Ex-BBC Breakfast presenter says tops of toes were removed after charity bike race in temperatures as low as -40C.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/tv-and-radio/2026/dec/09/louise-minchin-toes-amputated-frostbite-arctic-charity-bike-race",
-    "publishedAt": "2026-12-09T09:38:22.000Z"
-  },
-  {
-    "id": "9edf8e80261e7465",
-    "title": "What is neuralese, the AI ‘language’ Microsoft is warning about?",
-    "summary": "The mathematical, machine-only language is beyond human understanding, making oversight extremely tricky.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about?traffic_source=rss",
-    "publishedAt": "2026-12-09T09:33:43.000Z"
-  },
-  {
-    "id": "172a79f22bcd5800",
-    "title": "Manchester City financial rule breaches: The 10 most interesting findings",
-    "summary": "Man City were found guilty on all but one of 115 charges of breaching the Premier League’s financial rules.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/9/manchester-city-financial-breaches-scandal-top-10-interesting-findings?traffic_source=rss",
-    "publishedAt": "2026-12-09T09:31:37.000Z"
-  },
-  {
-    "id": "a9003e563d59b557",
-    "title": "Novak Djokovic won’t break all-time tennis Grand Slam record: Rafael Nadal",
-    "summary": "'He's taken care of his body at the highest level but he has been a privileged guy,' Nadal said of his longtime rival.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/9/novak-djokovic-wont-break-all-time-tennis-grand-slam-record-rafael-nadal?traffic_source=rss",
-    "publishedAt": "2026-12-09T09:23:38.000Z"
-  },
-  {
-    "id": "9648f3af9a7d8049",
-    "title": "Lebanon in crisis: Do escalating protests mark a point of no return?",
-    "summary": "Hezbollah has shut down the capital in its latest show of force against the political leadership.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/features/2026/12/9/lebanon-in-crisis-do-escalating-protests-mark-a-point-of-no-return?traffic_source=rss",
-    "publishedAt": "2026-12-09T09:23:10.000Z"
-  },
-  {
-    "id": "b7e109f39b0ad19a",
-    "title": "Iran’s Araghchi visits Iraq amid US war: Why it matters",
-    "summary": "Araghchi in Baghdad seeks to push back against US pressure on Iraq over border trade and armed groups.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/9/irans-araghchi-visits-iraq-amid-us-war-why-it-matters?traffic_source=rss",
-    "publishedAt": "2026-12-09T09:15:54.000Z"
-  },
-  {
-    "id": "9d06cc34147c0efc",
-    "title": "Three teenagers charged with murder of woman killed by brick thrown at bus",
-    "summary": "Boys to appear in court after Sheila Pickering fatally injured while travelling on bus in Teesside.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/09/teenagers-charged-murder-sheila-pickering-brick-thrown-bus",
-    "publishedAt": "2026-12-09T09:05:35.000Z"
-  },
-  {
-    "id": "f8d14498bb6936d9",
-    "title": "British-Iranian charged with carrying out surveillance on UK Foreign Office staff",
-    "summary": "British prosecutors say a British-Iranian dual national is set t oappear in a London court.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/british-iranian-national-charged-carrying-surveillance-uk-foreign-138778320",
-    "publishedAt": "2026-12-09T09:03:55.000Z"
-  },
-  {
-    "id": "04815c286d103611",
-    "title": "South Korea says North Korea launched an unidentified projectile toward the sea",
-    "summary": "North Korea has launched an unidentified projectile toward the sea, according to South Korea's military.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/south-korea-north-korea-launched-unidentified-projectile-sea-138778136",
-    "publishedAt": "2026-12-09T09:02:08.000Z"
-  },
-  {
-    "id": "7b9833ba1f2841a5",
-    "title": "Iran shuts government offices and businesses to conserve fuel as war strains energy supplies",
-    "summary": "Despite being a main gas producer officials have warned of natural gas shortfalls in sanctions-hit Iran.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
-    "publishedAt": "2026-12-09T08:59:19.000Z"
-  },
-  {
-    "id": "a778e33b941347c2",
-    "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
-    "summary": "An aerial attack struck one of the Saudi capital's most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building's owner.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
-    "publishedAt": "2026-12-09T08:40:12.000Z"
-  },
-  {
-    "id": "e963458094c1cdc9",
-    "title": "India quarantines over 400 people after Nipah outbreak deaths",
-    "summary": "Health officials in southern India have stepped up testing and sanitation drives after the virus killed four people.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/9/india-quarantines-over-400-people-after-nipah-outbreak-deaths?traffic_source=rss",
-    "publishedAt": "2026-12-09T08:35:14.000Z"
   }
 ]
