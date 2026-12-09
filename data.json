@@ -1,5 +1,95 @@
 [
   {
+    "id": "c005a719e53c5d7f",
+    "title": "For Jewish teens in Singapore, Hanukkah is time to connect and keep traditions alive",
+    "summary": "Jewish teenagers across Asia are helping keep their religious and cultural traditions alive by organizing Hanukkah celebrations for their peers.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/jewish-teens-singapore-hanukkah-time-connect-traditions-alive-138771206",
+    "publishedAt": "2026-12-09T02:09:11.000Z"
+  },
+  {
+    "id": "747a84377dbc137a",
+    "title": "As climate change causes problems for cricket, players are batting for a safer game",
+    "summary": "The impacts of climate change are disrupting cricket worldwide, putting players at risk and damaging venues.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/climate-change-causes-problems-cricket-players-batting-safer-138772194",
+    "publishedAt": "2026-12-09T02:08:51.000Z"
+  },
+  {
+    "id": "9abd3a4aef3d1312",
+    "title": "US Supreme Court weighs Arizona’s proof-of-citizenship voter requirements",
+    "summary": "Republicans have largely backed the requirements, while advocacy groups warn they could disenfranchise eligible voters.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss",
+    "publishedAt": "2026-12-09T02:08:01.000Z"
+  },
+  {
+    "id": "3f923aced736d244",
+    "title": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
+    "summary": "The Treasury Department targets shipping companies, individuals and two tankers as part of Operation Economic Outcast.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
+    "publishedAt": "2026-12-09T02:02:52.000Z"
+  },
+  {
+    "id": "369c5de7936d274f",
+    "title": "Houthi strike on Riyadh’s Kingdom Tower injures 13, damages site",
+    "summary": "The Houthis warned people to evacuate Kingdom Tower, calling it a 'legitimate target' ahead of Riyadh strike.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
+    "publishedAt": "2026-12-09T02:02:32.000Z"
+  },
+  {
+    "id": "e52107b51d3f3a0c",
+    "title": "Anthropic restricts new Claude AI models over hacking fears",
+    "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
+    "publishedAt": "2026-12-09T01:52:49.000Z"
+  },
+  {
+    "id": "c1fd33ac27031254",
+    "title": "PSG endure one of their ‘worst matches’ says Luis Enrique after Villa draw",
+    "summary": "Holders Paris Saint-Germain rescue last 1-1 draw with Aston Villa in league phase of the UEFA Champions League.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/9/psg-endure-one-of-their-worst-matches-says-luis-enrique-after-villa-draw?traffic_source=rss",
+    "publishedAt": "2026-12-09T01:36:16.000Z"
+  },
+  {
+    "id": "ead00757a309b78d",
+    "title": "Manchester United survive Leipzig onslaught to earn Champions League point",
+    "summary": "Manchester United and RB Leipzig draw 1-1 in league phase of UEFA Champions League at Old Trafford.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/9/manchester-united-survive-leipzig-onslaught-to-earn-champions-league-point?traffic_source=rss",
+    "publishedAt": "2026-12-09T01:35:44.000Z"
+  },
+  {
+    "id": "479b6c01fcea1241",
+    "title": "Rights groups slam US strikes on alleged drug boats as ‘mass murder’",
+    "summary": "Advocates have called for accountability as the death toll from US attacks off Latin America surpasses 250 people.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/9/rights-groups-slam-us-strikes-on-alleged-drug-boats-as-mass-murder?traffic_source=rss",
+    "publishedAt": "2026-12-09T01:23:42.000Z"
+  },
+  {
+    "id": "f93b678dbae6c3d2",
+    "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
+    "summary": "Water pollution tests carried out along the Thames show E.coli spikes over the last year.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo",
+    "publishedAt": "2026-12-09T01:21:51.000Z"
+  },
+  {
     "id": "a8234ba884f26eb0",
     "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
     "summary": "Despite internal warnings, the company failed to alert the authorities to the shooter's plans, according to new court filings that quote chats between the chatbot and the alleged shooter.",
@@ -864,6 +954,15 @@
     "publishedAt": "2026-12-08T15:48:09.000Z"
   },
   {
+    "id": "c0ec77401105f9ed",
+    "title": "Far-right politician elected as German state premier for first time since 1945",
+    "summary": "Chancellor Friedrich Merz calls election of AfD’s Ulrich Siegmund in Saxony-Anhalt a ‘profound turning point’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
+    "publishedAt": "2026-12-08T15:45:55.000Z"
+  },
+  {
     "id": "18fa20967b1ff0ec",
     "title": "Nvidia investor sues board for damage caused by rehiring Jensen Huang",
     "summary": "Lawsuit also alleges Huang breached fiduciary duties by concealing relationship with Alice Huang.",
@@ -1249,104 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/sports/2026/12/8/chess-racist-commentary-allegations-overshadow-gukeshs-game-11-win?traffic_source=rss",
     "publishedAt": "2026-12-08T13:04:43.000Z"
-  },
-  {
-    "id": "62ab2ecb56295309",
-    "title": "Bleeding from heavy periods responsible for nearly 35,000 hospitalisations in Australia in a single year, new report reveals",
-    "summary": "Landmark report on sexual and reproductive health shows half of Australian women aged 18 to 54 struggle with daily tasks during painful menstruation.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/society/2026/dec/09/heavy-periods-responsible-for-nearly-35000-hospitalisations-in-australia-in-a-single-year-new-report-reveals",
-    "publishedAt": "2026-12-08T13:01:39.000Z"
-  },
-  {
-    "id": "12d304ce0b67ec1c",
-    "title": "Black New Orleans students 50 times more likely to face public school closures, lawsuit claims",
-    "summary": "Plaintiff argued that closing schools with Black and Hispanic students violates Brown v Board of Education, which banned racial segregation in public schools.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/education/2026/dec/08/black-new-orleans-public-school-students-likely-face-closures",
-    "publishedAt": "2026-12-08T12:41:00.000Z"
-  },
-  {
-    "id": "18928e5f9f520cd5",
-    "title": "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese",
-    "summary": "Firehiwot, 20, found dead at home in Addis Ababa is latest in string of murders involving east African female runners.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese",
-    "publishedAt": "2026-12-08T12:40:52.000Z"
-  },
-  {
-    "id": "179134b1b839805e",
-    "title": "Tories pledge to scrap stamp duty on shares for most companies",
-    "summary": "The plan received backing from the London Stock Exchange but would not initially cover the biggest companies.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo",
-    "publishedAt": "2026-12-08T12:40:14.000Z"
-  },
-  {
-    "id": "02e55be1c66f0117",
-    "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
-    "summary": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o",
-    "publishedAt": "2026-12-08T12:34:08.000Z"
-  },
-  {
-    "id": "8edb41b4ccdc1952",
-    "title": "A far-right party will lead a German state for the first time since the Nazi era",
-    "summary": "A far-right government will lead a German state for the first time since World War II. Regional lawmakers voted the Alternative for Germany party's candidate to be the governor of Saxony-Anhalt.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
-    "publishedAt": "2026-12-08T12:29:28.000Z"
-  },
-  {
-    "id": "5f19a6707f3a5c56",
-    "title": "Fury vs Joshua: Boxers heat up fight talk before historic Cardiff bout",
-    "summary": "Fury says he does not value 'sausage' Joshua, who is aiming for a knockout victory in the all-British heavyweight fight.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/8/fury-vs-joshua-boxers-heat-up-fight-talk-before-historic-cardiff-bout?traffic_source=rss",
-    "publishedAt": "2026-12-08T12:25:44.000Z"
-  },
-  {
-    "id": "1a57c7b291520607",
-    "title": "Mapped like never before: Gaia finds 2.8 billion stars, giant black holes",
-    "summary": "The European Space Agency uncovers 23 new dormant black holes, some 37 times the mass of the sun.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/8/mapped-like-never-before-gaia-finds-2-8-billion-stars-giant-black-holes?traffic_source=rss",
-    "publishedAt": "2026-12-08T12:23:18.000Z"
-  },
-  {
-    "id": "aaf7eebdd83a2a80",
-    "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-    "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
-    "publishedAt": "2026-12-08T12:18:11.000Z"
-  },
-  {
-    "id": "e312bdb342b2d9d2",
-    "title": "Qatar condemns Iran’s attacks on gas carrier ‘Umm Slal’",
-    "summary": "Attacks on tankers in the Gulf have escalated as efforts to end the war continue.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm?traffic_source=rss",
-    "publishedAt": "2026-12-08T12:16:23.000Z"
-  },
-  {
-    "id": "6e02f25f66383617",
-    "title": "First Thing: ICE agent captured feigning outrage over Alex Pretti death to spy on activists",
-    "summary": "Newly released audio sheds light on tactics used by Trump administration to infiltrate protests. Plus, stunning images of our universe from Nasa latest telescope.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/08/first-thing-ice-agent-captured-feigning-outrage-over-alex-pretti-death-to-spy-on-activists",
-    "publishedAt": "2026-12-08T12:13:45.000Z"
   }
 ]
