@@ -1,5 +1,104 @@
 [
   {
+    "id": "3a1a5401338e95df",
+    "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+    "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o",
+    "publishedAt": "2026-12-09T15:05:02.000Z"
+  },
+  {
+    "id": "235e3f13c29bc2bb",
+    "title": "‘Why am I doing your job for you?’ How the music industry is exploiting unpaid fans for their expertise",
+    "summary": "Pop stars know they’ve made it when fans start unofficial social media accounts about them. Now labels are seizing on these valuable assets, leaving the fans wondering if they’re being used.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/music/2026/dec/09/pop-fans-online-promotion-marketing-pages-accounts-unpaid-labour",
+    "publishedAt": "2026-12-09T15:00:42.000Z"
+  },
+  {
+    "id": "a9b21c0eb0637ee4",
+    "title": "Megaspeed denies ties to Chinese businessman accused in Nvidia scandal",
+    "summary": "Singapore-based Megaspeed refutes claims linking Shao to its operations, reserving its rights for legal action against him.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal?traffic_source=rss",
+    "publishedAt": "2026-12-09T14:54:41.000Z"
+  },
+  {
+    "id": "18603868e74db6c5",
+    "title": "Man who spent 41 years on death row in Utah has murder conviction thrown out",
+    "summary": "Douglas Stewart Carter, 71, a Black man imprisoned for 1985 killing of a white woman, was freed on bail in September.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/09/douglas-carter-utah-murder-conviction-overturned",
+    "publishedAt": "2026-12-09T14:44:41.000Z"
+  },
+  {
+    "id": "2e80cff689827095",
+    "title": "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
+    "summary": "The scandal hasn't done Abu Dhabi's reputation in the UK any good, but whether that applies more broadly is up for debate.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo",
+    "publishedAt": "2026-12-09T14:44:10.000Z"
+  },
+  {
+    "id": "5fddb9ac5cf8d05e",
+    "title": "Burnham vows to set out BBC funding plan insisting its future is in national interest",
+    "summary": "PM says broadcaster is ‘vital asset’ as government considers charge through council tax or on streaming service users.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/media/2026/dec/09/bbc-future-funding-licence-andy-burnham",
+    "publishedAt": "2026-12-09T14:43:19.000Z"
+  },
+  {
+    "id": "c3184c86bff881ea",
+    "title": "Datacentre in east London will be financed using crypto firm linked to Donald Trump",
+    "summary": "The storage sheds will be the size of 56 football pitches, while the development has been called a ‘massacre’ of green belt land by locals in Havering.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/09/datacentre-in-east-london-will-be-financed-using-crypto-firm-linked-to-donald-trump",
+    "publishedAt": "2026-12-09T14:32:40.000Z"
+  },
+  {
+    "id": "67029538d07c6e88",
+    "title": "European Commission reveals rapid-action trade war tools including ‘kill switch’",
+    "summary": "Diversify EU proposals will restrict access to markets if necessary and ‘act in advance’ to stop trade dependencies.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/09/european-commission-reveals-rapid-action-trade-war-tools-including-kill-switch",
+    "publishedAt": "2026-12-09T14:30:21.000Z"
+  },
+  {
+    "id": "c019b2654075fa03",
+    "title": "Spotify cuts hundreds of jobs as it reshapes operations amid AI push",
+    "summary": "Music streaming company says it is trimming 5% of its workforce, or about 400 ⁠employees, in a restructuring.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/09/spotify-layoffs-ai-piracy",
+    "publishedAt": "2026-12-09T14:30:17.000Z"
+  },
+  {
+    "id": "0a53d533eeed48a4",
+    "title": "Why Indonesia's treason probe shakes the country's political establishment",
+    "summary": "Indonesia’s widening treason investigation has become one of the biggest political crises of President Prabowo Subianto’s administration.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/indonesias-treason-probe-shakes-countrys-political-establishment-138773589",
+    "publishedAt": "2026-12-09T14:30:11.000Z"
+  },
+  {
+    "id": "83fd2c5d8ab9c8a3",
+    "title": "Seaside city near Rome divided over plans for a $650-million cruise ship port",
+    "summary": "The seaside city of Fiumicino outside Rome has sought for over a decade to develop its abandoned waterfront into a fancy big marina.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/seaside-city-rome-divided-plans-650-million-cruise-138776247",
+    "publishedAt": "2026-12-09T14:28:47.000Z"
+  },
+  {
     "id": "4d9cc511036b3df5",
     "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
     "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to replace Prime Minister Benjamin Netanyahu.",
@@ -16,6 +115,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/tv-and-radio/2026/dec/10/aacta-award-nominations-my-brilliant-career-tenzing-2027",
     "publishedAt": "2026-12-09T14:01:40.000Z"
+  },
+  {
+    "id": "e47f2fbf6633cf97",
+    "title": "‘I can’t believe you fell for that’: how to protect a vulnerable loved one from scams",
+    "summary": "Scammers are everywhere and targeting everyone, experts say – and thinking ‘it won’t happen to me’ is a major risk factor.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/lifeandstyle/2026/dec/10/how-to-protect-a-vulnerable-loved-one-from-scams",
+    "publishedAt": "2026-12-09T14:00:40.000Z"
   },
   {
     "id": "4be35c63bfd91af4",
@@ -97,6 +205,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/09/gabby-petito-utah-court-death",
     "publishedAt": "2026-12-09T13:19:03.000Z"
+  },
+  {
+    "id": "db76267bf55263d4",
+    "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+    "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o",
+    "publishedAt": "2026-12-09T13:09:45.000Z"
   },
   {
     "id": "0e84555e7e4e1811",
@@ -259,6 +376,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/business/2026/dec/09/volkswagen-sprint-bonus-redundancy-job-losses-germany-china",
     "publishedAt": "2026-12-09T12:08:06.000Z"
+  },
+  {
+    "id": "aa2e559d4ebdf702",
+    "title": "Christmas retail jobs in UK ‘could be at risk from employment reforms’",
+    "summary": "British Retail Consortium says seasonal roles under threat from Labour’s Employment Rights Act.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/09/uk-christmas-retail-jobs-at-risk-employment-reforms",
+    "publishedAt": "2026-12-09T12:07:03.000Z"
   },
   {
     "id": "a9263d5b63b4512c",
@@ -909,6 +1035,15 @@
     "publishedAt": "2026-12-09T06:23:37.000Z"
   },
   {
+    "id": "41e1b3e3ad283d9c",
+    "title": "Doctors say I'm 'too young' for a hysterectomy to treat endometriosis - but I don't want kids",
+    "summary": "Bee Lidstone has been told an NHS hysterectomy is not an option to help treat their pain.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmn0lynkqvj1o",
+    "publishedAt": "2026-12-09T06:10:37.000Z"
+  },
+  {
     "id": "32b3272cd92e1a41",
     "title": "'Sikh temple helped my mum at Christmas'",
     "summary": "Families in one of the most deprived areas of Warwickshire are benefiting from local goodwill.",
@@ -1213,140 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
     "publishedAt": "2026-12-09T01:52:49.000Z"
-  },
-  {
-    "id": "c1fd33ac27031254",
-    "title": "PSG endure one of their ‘worst matches’ says Luis Enrique after Villa draw",
-    "summary": "Holders Paris Saint-Germain rescue last 1-1 draw with Aston Villa in league phase of the UEFA Champions League.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/9/psg-endure-one-of-their-worst-matches-says-luis-enrique-after-villa-draw?traffic_source=rss",
-    "publishedAt": "2026-12-09T01:36:16.000Z"
-  },
-  {
-    "id": "ead00757a309b78d",
-    "title": "Manchester United survive Leipzig onslaught to earn Champions League point",
-    "summary": "Manchester United and RB Leipzig draw 1-1 in league phase of UEFA Champions League at Old Trafford.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/9/manchester-united-survive-leipzig-onslaught-to-earn-champions-league-point?traffic_source=rss",
-    "publishedAt": "2026-12-09T01:35:44.000Z"
-  },
-  {
-    "id": "32e8e3a19e47394e",
-    "title": "What we know about AI's role in growing number of cyber incidents",
-    "summary": "Australia has just had its worst-ever month for cyber attacks, according to data compiled by third-party service CyberSecurity Hunter.",
-    "category": "Economy",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-09/woolworths-hack-worst-month-cyber-attacks/107478150",
-    "publishedAt": "2026-12-09T01:25:26.000Z"
-  },
-  {
-    "id": "479b6c01fcea1241",
-    "title": "Rights groups slam US strikes on alleged drug boats as ‘mass murder’",
-    "summary": "Advocates have called for accountability as the death toll from US attacks off Latin America surpasses 250 people.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/9/rights-groups-slam-us-strikes-on-alleged-drug-boats-as-mass-murder?traffic_source=rss",
-    "publishedAt": "2026-12-09T01:23:42.000Z"
-  },
-  {
-    "id": "f93b678dbae6c3d2",
-    "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
-    "summary": "Water pollution tests carried out along the Thames show E.coli spikes over the last year.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo",
-    "publishedAt": "2026-12-09T01:21:51.000Z"
-  },
-  {
-    "id": "a8234ba884f26eb0",
-    "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
-    "summary": "Despite internal warnings, the company failed to alert the authorities to the shooter's plans, according to new court filings that quote chats between the chatbot and the alleged shooter.",
-    "category": "Technology",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
-    "publishedAt": "2026-12-09T01:05:27.000Z"
-  },
-  {
-    "id": "ed46febef2531081",
-    "title": "Batman and Sin City comic book writer Frank Miller dies at 69",
-    "summary": "Miller is known for Sin City, 300 and Batman: The Dark Knight Returns, blending noir and manga.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/9/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69?traffic_source=rss",
-    "publishedAt": "2026-12-09T00:54:28.000Z"
-  },
-  {
-    "id": "e3b6b888bd20a734",
-    "title": "Nigeria decentralises police in bid to counter armed violence",
-    "summary": "The reform establishes national policing standards and independent state police service commissions.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/9/nigeria-decentralises-police-in-bid-to-counter-armed-violence?traffic_source=rss",
-    "publishedAt": "2026-12-09T00:51:56.000Z"
-  },
-  {
-    "id": "3223c65eeb9a4a4f",
-    "title": "Cafe worker who asked for her correct pay got fired instead",
-    "summary": "The cafe has previously been investigated by the regulator over the alleged underpayment of another former staff member.",
-    "category": "Economy",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-09/sydney-bare-witness-migrant-cafe-worker-fired-after-querying-pay/107454792",
-    "publishedAt": "2026-12-09T00:41:02.000Z"
-  },
-  {
-    "id": "065383748996327c",
-    "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
-    "summary": "The court filing details more than a year of conversations in which the AI bot engaged with Jesse Van Rootselaar’s fantasies of mass violence and school shootings.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
-    "publishedAt": "2026-12-09T00:37:21.000Z"
-  },
-  {
-    "id": "a4a65568f217613e",
-    "title": "Australian retail giant suffers second day of chaos after suspected cyber-attack",
-    "summary": "Days earlier, Woolworths' database containing customer details had also been breached.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o",
-    "publishedAt": "2026-12-09T00:33:11.000Z"
-  },
-  {
-    "id": "62ab2ecb56295309",
-    "title": "Bleeding from heavy periods responsible for nearly 35,000 hospitalisations in Australia in a single year, new report reveals",
-    "summary": "Landmark report on sexual and reproductive health shows half of Australian women aged 18 to 54 struggle with daily tasks during painful menstruation.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/society/2026/dec/09/heavy-periods-responsible-for-nearly-35000-hospitalisations-in-australia-in-a-single-year-new-report-reveals",
-    "publishedAt": "2026-12-09T00:32:15.000Z"
-  },
-  {
-    "id": "082106275cd3e42f",
-    "title": "Woolworths distribution centres move to manual systems in wake of hack",
-    "summary": "The Transport Workers' Union says the Woolworths system shutdown has led to distribution centres moving to manual systems, potentially affecting the stocking of shelves.",
-    "category": "Economy",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-09/woolworths-hack-distribution-centres-manual-system-stock-shelves/107478474",
-    "publishedAt": "2026-12-09T00:27:47.000Z"
-  },
-  {
-    "id": "ab0c81d393cd8187",
-    "title": "In South Korea, one family turns a field of cabbages into a year of kimchi",
-    "summary": "The annual gathering to prepare a year’s worth of kimchi by hand is an increasingly rare ritual – which is why Kim Ok-nam’s family take such pride in it.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/09/in-south-korea-one-family-turns-a-field-of-cabbages-into-a-year-of-kimchi",
-    "publishedAt": "2026-12-09T00:11:54.000Z"
-  },
-  {
-    "id": "8dfe47631e6f0240",
-    "title": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
-    "summary": "Vote all but clears the way for deal with Mohammed bin Salman, who has said kingdom would match any Iranian bomb.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
-    "publishedAt": "2026-12-09T00:07:34.000Z"
   }
 ]
