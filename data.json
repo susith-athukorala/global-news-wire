@@ -1,5 +1,86 @@
 [
   {
+    "id": "9d06cc34147c0efc",
+    "title": "Three teenagers charged with murder of woman killed by brick thrown at bus",
+    "summary": "Boys to appear in court after Sheila Pickering fatally injured while travelling on bus in Teesside.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/09/teenagers-charged-murder-sheila-pickering-brick-thrown-bus",
+    "publishedAt": "2026-12-09T09:05:35.000Z"
+  },
+  {
+    "id": "f8d14498bb6936d9",
+    "title": "British-Iranian charged with carrying out surveillance on UK Foreign Office staff",
+    "summary": "British prosecutors say a British-Iranian dual national is set t oappear in a London court.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/british-iranian-national-charged-carrying-surveillance-uk-foreign-138778320",
+    "publishedAt": "2026-12-09T09:03:55.000Z"
+  },
+  {
+    "id": "04815c286d103611",
+    "title": "South Korea says North Korea launched an unidentified projectile toward the sea",
+    "summary": "North Korea has launched an unidentified projectile toward the sea, according to South Korea's military.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/south-korea-north-korea-launched-unidentified-projectile-sea-138778136",
+    "publishedAt": "2026-12-09T09:02:08.000Z"
+  },
+  {
+    "id": "7b9833ba1f2841a5",
+    "title": "Iran shuts government offices and businesses to conserve fuel as war strains energy supplies",
+    "summary": "Despite being a main gas producer officials have warned of natural gas shortfalls in sanctions-hit Iran.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
+    "publishedAt": "2026-12-09T08:59:19.000Z"
+  },
+  {
+    "id": "a778e33b941347c2",
+    "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
+    "summary": "An aerial attack struck one of the Saudi capital's most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building's owner.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
+    "publishedAt": "2026-12-09T08:40:12.000Z"
+  },
+  {
+    "id": "e963458094c1cdc9",
+    "title": "India quarantines over 400 people after Nipah outbreak deaths",
+    "summary": "Health officials in southern India have stepped up testing and sanitation drives after the virus killed four people.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/9/india-quarantines-over-400-people-after-nipah-outbreak-deaths?traffic_source=rss",
+    "publishedAt": "2026-12-09T08:35:14.000Z"
+  },
+  {
+    "id": "2a16595182f0e116",
+    "title": "Hacking suspects face online curbs in UK cyber crime action plan",
+    "summary": "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c962prvj77pmo",
+    "publishedAt": "2026-12-09T08:31:36.000Z"
+  },
+  {
+    "id": "5ad7abeb7fd174fe",
+    "title": "Netanyahu’s toxic legacy will haunt Israel for years to come",
+    "summary": "From the rise of the far right to the genocide inflicted on Gaza, Netanyahu leaves behind a country profoundly changed.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/9/netanyahus-toxic-legacy-will-haunt-israel-for-years-to-come?traffic_source=rss",
+    "publishedAt": "2026-12-09T08:26:31.000Z"
+  },
+  {
+    "id": "603884058f35ab6e",
+    "title": "Man charged with spying on UK Foreign Office staff for Iran",
+    "summary": "Dual British-Iranian national Siavash Rastinifard to appear in court charged with offences under National Security Act.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/09/siavash-rastinifard-spying-uk-foreign-office-iran",
+    "publishedAt": "2026-12-09T08:16:52.000Z"
+  },
+  {
     "id": "d7e5ec97c8abf6f2",
     "title": "Cuts to energy efficiency rules in Australia’s building code will leave renters worse off, housing groups warn",
     "summary": "Proposed changes to energy and accessibility rules could hit renters hardest, pushing up utilities bills and delivering hotter homes.",
@@ -7,6 +88,24 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/australia-news/2026/dec/09/building-code-ncc-changes-energy-efficiency-disability-access-australia",
     "publishedAt": "2026-12-09T08:08:24.000Z"
+  },
+  {
+    "id": "661480e4cb71da77",
+    "title": "‘Rent on steroids’: the YouTubers teaching landlords how to cash in on homelessness crisis",
+    "summary": "Private brokers promise their online proteges profits of £40,000 a month from renting emergency rooms to councils.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/dec/09/homelessness-tycoons-temporary-accomodation-councils",
+    "publishedAt": "2026-12-09T08:00:02.000Z"
+  },
+  {
+    "id": "505fd00ef660886a",
+    "title": "Cyberattacks hit Australia’s top grocer as AI-enabled hacks mount",
+    "summary": "Woolworths shuts online shopping after hackers breached a customer database with 14 million customer records.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount?traffic_source=rss",
+    "publishedAt": "2026-12-09T07:58:31.000Z"
   },
   {
     "id": "cad42bf1f30a9d4c",
@@ -205,6 +304,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o",
     "publishedAt": "2026-12-09T06:04:41.000Z"
+  },
+  {
+    "id": "b750b90157f6add7",
+    "title": "Hacked in 31 minutes: why cyber-attacks are Australia’s new ‘norm’ – and what to do now to protect yourself",
+    "summary": "The frequency of data breaches is increasing, with Woolworths, Australia Post and Monash IVF all hacked in quick succession.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/09/australia-cyber-attacks-how-protect-personal-data-woolworths-auspost",
+    "publishedAt": "2026-12-09T06:01:24.000Z"
   },
   {
     "id": "53922b003b306edc",
@@ -1240,113 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po",
     "publishedAt": "2026-12-08T17:18:43.000Z"
-  },
-  {
-    "id": "a804024bf042b77f",
-    "title": "Social media ban will be 'emergency brake' for online harms, government says",
-    "summary": "The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c620521px5xzo",
-    "publishedAt": "2026-12-08T17:14:28.000Z"
-  },
-  {
-    "id": "4b096162c5b8d557",
-    "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
-    "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
-    "publishedAt": "2026-12-08T17:10:12.000Z"
-  },
-  {
-    "id": "68e2e23a37aa76e6",
-    "title": "London private school fined £140,000 for taking fees for children of jailed Putin ally",
-    "summary": "Royal Russell school in Croydon accepted tuition costs from relative of Dmitrii Ovsiannikov, who was guilty of breach of UK sanctions.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/education/2026/dec/08/london-private-school-fined-taking-fees-children-putin-ally",
-    "publishedAt": "2026-12-08T17:06:17.000Z"
-  },
-  {
-    "id": "c95c9b9ab4fbb52e",
-    "title": "China and Russia pledge closer security ties at Beijing talks",
-    "summary": "China says both sides oppose Japan’s military build-up, while Russia seeks closer coordination at the United Nations.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks?traffic_source=rss",
-    "publishedAt": "2026-12-08T17:06:10.000Z"
-  },
-  {
-    "id": "aebc36787344f83a",
-    "title": "Far right takes power in German state for first time since World War Two",
-    "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
-    "publishedAt": "2026-12-08T16:56:50.000Z"
-  },
-  {
-    "id": "02c157e4aba0e86d",
-    "title": "Rome opens ruins of gladiator training school to the public after €3.5m restoration",
-    "summary": "Visitors can explore ruins of Ludus Magnus, where fighters trained before entering nearby Colosseum.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/08/rome-opens-ancient-gladiator-training-school-public-restoration-ludus-magnus",
-    "publishedAt": "2026-12-08T16:56:29.000Z"
-  },
-  {
-    "id": "7dbd49c306c39349",
-    "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
-    "summary": "Miller, best known for his works like Sin City and 300, died from atherosclerotic cardiovascular disease, his family said in a statement.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo",
-    "publishedAt": "2026-12-08T16:55:13.000Z"
-  },
-  {
-    "id": "a3996264ae520338",
-    "title": "Boy, 14, found guilty of murdering Lilly Jones in south Wales",
-    "summary": "Schoolgirl’s body found in woodland near her home in Blaina two days after she went missing in June.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/08/boy-14-guilty-murdering-lilly-jones-blaina-south-wales",
-    "publishedAt": "2026-12-08T16:54:39.000Z"
-  },
-  {
-    "id": "594f0e3b226176b0",
-    "title": "Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns",
-    "summary": "Medical supplies halted for weeks in conflict zones, while fighting exacerbates displacement of healthcare workers.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns?traffic_source=rss",
-    "publishedAt": "2026-12-08T16:53:12.000Z"
-  },
-  {
-    "id": "12a72cf79418708d",
-    "title": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
-    "summary": "Prime minister strengthens grip on power by gaining two federal districts despite surprise loss in Montreal.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
-    "publishedAt": "2026-12-08T16:52:36.000Z"
-  },
-  {
-    "id": "f914bf3918cd1e0e",
-    "title": "World on borrowed time with AI safety, Microsoft warns",
-    "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o",
-    "publishedAt": "2026-12-08T16:51:37.000Z"
-  },
-  {
-    "id": "343b43b5ba15e5d4",
-    "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
-    "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o",
-    "publishedAt": "2026-12-08T16:42:33.000Z"
   }
 ]
