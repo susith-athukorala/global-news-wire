@@ -1,5 +1,32 @@
 [
   {
+    "id": "06edbde5e47dc2ae",
+    "title": "North Korea performs ballistic missile tests for 2nd consecutive day",
+    "summary": "North Korea has fired several short-range ballistic missiles toward the sea for a second straight day, according to South Korea's military.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/north-korea-performs-ballistic-missile-tests-2nd-consecutive-138809505",
+    "publishedAt": "2026-12-10T09:11:33.000Z"
+  },
+  {
+    "id": "a72564c534155e6f",
+    "title": "Women footballers want better tournament pay, conditions: FIFPRO",
+    "summary": "Players demand equal prize money at FIFA World Cups and greater financial compensation at regional tournaments.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/10/women-footballers-want-better-tournament-pay-conditions-fifpro?traffic_source=rss",
+    "publishedAt": "2026-12-10T08:22:24.000Z"
+  },
+  {
+    "id": "85d2304eb2e9639a",
+    "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+    "summary": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo",
+    "publishedAt": "2026-12-10T08:18:07.000Z"
+  },
+  {
     "id": "90edf2a2ee458f0f",
     "title": "Why won’t the Bank of England give back $4bn of Venezuelan gold?",
     "summary": "The legal dispute revolves around who has the legitimate authority to represent the Venezuelan state.",
@@ -196,6 +223,24 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cq7027gzp0rpo",
     "publishedAt": "2026-12-10T06:15:45.000Z"
+  },
+  {
+    "id": "8e328afc20f6a06e",
+    "title": "Colombian president says his helicopter was targeted in fatal drone attack",
+    "summary": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo",
+    "publishedAt": "2026-12-10T06:07:39.000Z"
+  },
+  {
+    "id": "d06ed33b79410018",
+    "title": "As Australia is hit by a wave of cyber-attacks, how are they doing it? And why now?",
+    "summary": "Businesses from Woolworths to Australia Post are battling hacks. Here’s everything we know about how and why this is happening.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/10/australia-cyber-attack-woolworths-auspost-explained",
+    "publishedAt": "2026-12-10T06:07:25.000Z"
   },
   {
     "id": "68a7a1d905b7f67f",
@@ -909,6 +954,15 @@
     "publishedAt": "2026-12-09T20:37:18.000Z"
   },
   {
+    "id": "e52a76a8f1c841ea",
+    "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+    "summary": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo",
+    "publishedAt": "2026-12-09T20:30:14.000Z"
+  },
+  {
     "id": "dfa32f502039d442",
     "title": "US House passes stopgap funding bill as government shutdown looms",
     "summary": "Unclear if measure, which does not include limits on Iran war funding, will proceed in Senate before Friday deadline.",
@@ -988,6 +1042,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o",
     "publishedAt": "2026-12-09T19:25:51.000Z"
+  },
+  {
+    "id": "685cf097a87cd07b",
+    "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+    "summary": "Other personal information including names and dates of birth was compromised in the incident.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo",
+    "publishedAt": "2026-12-09T19:19:54.000Z"
   },
   {
     "id": "3149b39b04d17360",
@@ -1285,68 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/science/2026/dec/09/dwarf-planet-discovered-tess-tno-2-ai",
     "publishedAt": "2026-12-09T17:31:40.000Z"
-  },
-  {
-    "id": "dbf2df17d6b64800",
-    "title": "Child among two killed in Israeli drone attack on northern Gaza",
-    "summary": "Local authorities say all displacement camps are disaster zones as more than 120,000 tents are flooded or damaged.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps?traffic_source=rss",
-    "publishedAt": "2026-12-09T17:28:18.000Z"
-  },
-  {
-    "id": "e1f5a4822eee24f3",
-    "title": "Knesset to vote on installing new Israeli government on Thursday",
-    "summary": "Opposition tables vote as it repeals key parts of Benjamin Netanyahu’s policies undermining independent judiciary.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
-    "publishedAt": "2026-12-09T17:28:04.000Z"
-  },
-  {
-    "id": "204c03e4b3280b41",
-    "title": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
-    "summary": "Moonshot’s Kimi K3.1 Pro can equal Anthropic’s Mythos at hacking simulated business networks, AI Security Institute says.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
-    "publishedAt": "2026-12-09T17:11:36.000Z"
-  },
-  {
-    "id": "bfa2427645879410",
-    "title": "Burnham holds cross-party talks on social care ahead of review",
-    "summary": "It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo",
-    "publishedAt": "2026-12-09T17:07:47.000Z"
-  },
-  {
-    "id": "f5afb628f20a0667",
-    "title": "Italy strikes deal with Nasa to build first home for humans on the moon",
-    "summary": "Giorgia Meloni calls agreement to develop pressurised habitat for astronauts ‘significant achievement’",
-    "category": "Science",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal",
-    "publishedAt": "2026-12-09T17:07:20.000Z"
-  },
-  {
-    "id": "7284945f11496175",
-    "title": "Andrew Tate charged with further four sex offences",
-    "summary": "Influencer faces extradition from US at request of UK authorities after arrest in Miami last July.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/news/2026/dec/09/andrew-tate-charged-with-further-four-sex-offences",
-    "publishedAt": "2026-12-09T17:05:28.000Z"
-  },
-  {
-    "id": "5064447a271a835e",
-    "title": "Merz furiously denies own party helped AfD seize power in Saxony-Anhalt",
-    "summary": "Chancellor threatens to expel any party members found to have helped Ulrich Siegmund become premier in German state.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt",
-    "publishedAt": "2026-12-09T17:01:12.000Z"
   }
 ]
