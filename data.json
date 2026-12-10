@@ -1,5 +1,95 @@
 [
   {
+    "id": "6ed573c85ce69fcd",
+    "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+    "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
+    "publishedAt": "2026-12-10T21:17:19.000Z"
+  },
+  {
+    "id": "ffb485a0bcbef485",
+    "title": "Finniss River fishing access dispute could test Aboriginal land council powers",
+    "summary": "A bitter dispute develops over tourism access to Aboriginal waters on one of the NT's premier barramundi fishing rivers, after a traditional owners' body signed its own agreement with tour operators in a challenge to land council powers.",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-11/nt-finniss-river-fishing-access-dispute-nlc-corporation/107486618",
+    "publishedAt": "2026-12-10T21:02:51.000Z"
+  },
+  {
+    "id": "c24c413170d42320",
+    "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+    "summary": "New leader tells Knesset he will heal ‘national rupture and division’ after years of far-right government.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+    "publishedAt": "2026-12-10T20:28:53.000Z"
+  },
+  {
+    "id": "097a5311b226096b",
+    "title": "Kangaroo Island's new ferries are finally up and running",
+    "summary": "Farmers on Kangaroo Island, which has a sheep-to-person ratio that makes New Zealand's look \"pathetic\", are celebrating the long-awaited arrival of bigger, faster ferries to get their produce to the mainland.",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-11/kangaroo-island-ferries-finally-operating/107478220",
+    "publishedAt": "2026-12-10T20:26:47.000Z"
+  },
+  {
+    "id": "e2b9ce6aedd80429",
+    "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
+    "summary": "The former Israeli PM faces a corruption trial and is wanted by the ICC, but he will be poised to return if the new government fails.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
+    "publishedAt": "2026-12-10T20:24:24.000Z"
+  },
+  {
+    "id": "489ae4dec8129572",
+    "title": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
+    "summary": "A total of 58 voting lawmakers in the Knesset back Eisenkot in a confidence vote, while 50 vote against him.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
+    "publishedAt": "2026-12-10T20:21:38.000Z"
+  },
+  {
+    "id": "41d212d64ee02adc",
+    "title": "Jensen Huang tells lawmakers Nvidia will overhaul chip sales outside the U.S.",
+    "summary": "The chipmaking giant said it was making a \"significant change\" in how it does business overseas, amid mounting scrutiny of its security and compliance with U.S. export laws.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
+    "publishedAt": "2026-12-10T20:19:00.000Z"
+  },
+  {
+    "id": "2b6f4601b4f30996",
+    "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
+    "summary": "‘I know what I’m buying,’ says owner of Museo de la Moda, a fashion museum in Santiago, Chile, that acquired garment.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
+    "publishedAt": "2026-12-10T20:13:00.000Z"
+  },
+  {
+    "id": "43b4a115da380491",
+    "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
+    "summary": "Carney says agency, equivalent to UK’s MI6, will mean ‘greater strategic autonomy’ after decades relying on US.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+    "publishedAt": "2026-12-10T20:12:34.000Z"
+  },
+  {
+    "id": "447be14fe9b1bb88",
+    "title": "Putin’s year-end news conference: What are the key takeaways?",
+    "summary": "Putin claims Moscow advancing in Ukraine's Donetsk, with spring set as a target for full control.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways?traffic_source=rss",
+    "publishedAt": "2026-12-10T20:00:35.000Z"
+  },
+  {
     "id": "7c33db2d536f0a77",
     "title": "US ends temporary protected status for eligible Lebanese people",
     "summary": "Announcement comes as US state department warns American citizens: ‘Do not travel to Lebanon for any reason’",
@@ -1258,95 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/sports/2026/12/10/women-footballers-want-better-tournament-pay-conditions-fifpro?traffic_source=rss",
     "publishedAt": "2026-12-10T08:22:24.000Z"
-  },
-  {
-    "id": "85d2304eb2e9639a",
-    "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
-    "summary": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo",
-    "publishedAt": "2026-12-10T08:18:07.000Z"
-  },
-  {
-    "id": "90edf2a2ee458f0f",
-    "title": "Why won’t the Bank of England give back $4bn of Venezuelan gold?",
-    "summary": "The legal dispute revolves around who has the legitimate authority to represent the Venezuelan state.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/10/why-wont-the-bank-of-england-give-back-4bn-of-venezuelan-gold?traffic_source=rss",
-    "publishedAt": "2026-12-10T08:05:01.000Z"
-  },
-  {
-    "id": "1656705b04f78577",
-    "title": "Fifa peace prize will not be awarded this year with future uncertain after Trump backlash",
-    "summary": "The Fifa peace prize will not be awarded this year with a decision on the long-term future of Gianni Infantino’s controversial award delayed until 2027.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/football/2026/dec/10/fifa-peace-prize-will-not-be-awarded-this-year-with-future-uncertain-after-trump-backlash",
-    "publishedAt": "2026-12-10T08:00:23.000Z"
-  },
-  {
-    "id": "d3d5fd3802128193",
-    "title": "More than 2,600 jobs will be created in UK by Indian firms after trade trip, Healey says",
-    "summary": "Chancellor announces £500m of trade and investment during visit to Delhi as delegation seeks more deals in India.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/10/2600-uk-jobs-india-firms-john-healey-trade-investment-trip",
-    "publishedAt": "2026-12-10T07:58:30.000Z"
-  },
-  {
-    "id": "3a28aa506f641d6a",
-    "title": "Nigeria demands justice after citizen is shot dead by South African police",
-    "summary": "Xenophobic attacks targeting foreign nationals, including Nigerians, have risen in South Africa.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c60evy415n7eo",
-    "publishedAt": "2026-12-10T07:52:24.000Z"
-  },
-  {
-    "id": "d69ecc99c3a99e92",
-    "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
-    "summary": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go",
-    "publishedAt": "2026-12-10T07:27:46.000Z"
-  },
-  {
-    "id": "271bb38becad3896",
-    "title": "Storms claim more victims as they batter Gaza’s displaced population",
-    "summary": "At least 15 people have died as a result of the winds and rain lashing the enclave.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population?traffic_source=rss",
-    "publishedAt": "2026-12-10T07:25:54.000Z"
-  },
-  {
-    "id": "ffbbdea9e6673f8c",
-    "title": "How and why fake news sparked deadly unrest in Indonesia’s Papua region",
-    "summary": "Thousands have fled their homes after deadly riots swept across Indonesia’s restive Papua region in early December, killing at least 62 people and displacing more than 11,100.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/fake-news-sparked-deadly-unrest-indonesias-papua-region-138808108",
-    "publishedAt": "2026-12-10T07:18:15.000Z"
-  },
-  {
-    "id": "58606f4882d0d96f",
-    "title": "Israel will have a new prime minister if parliament backs Eisenkot's government",
-    "summary": "Israel will get a new prime minister if parliament votes to approve opposition leader Gadi Eisenkot’s government and unseat Benjamin Netanyahu, the country’s longest-serving premier.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/israel-new-prime-minister-parliament-backs-eisenkots-government-138807166",
-    "publishedAt": "2026-12-10T07:14:52.000Z"
-  },
-  {
-    "id": "c1753e57869635b7",
-    "title": "Japanese police believe an 85-year-old man killed a dentist then himself with a revolver",
-    "summary": "Police in the western Japanese city of Hiroshima are investigating a shooting in which an 85-year-old South Korean man is believed to have killed a dentist then himself with a revolver of unknown origin.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/japanese-police-85-year-man-killed-dentist-revolver-138808769",
-    "publishedAt": "2026-12-10T07:14:36.000Z"
   }
 ]
