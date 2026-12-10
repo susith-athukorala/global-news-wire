@@ -1,5 +1,104 @@
 [
   {
+    "id": "e45e23c85900f8bc",
+    "title": "UK suffers worst ever harvest after record heat and drought devastate crops",
+    "summary": "Extreme heat killed plants and made some farms economically unviable, with total losses of up to £322m according to the ECIU.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/10/uk-worst-ever-harvest-record-heat-drought-devastate-crops",
+    "publishedAt": "2026-12-10T13:53:57.000Z"
+  },
+  {
+    "id": "4c87d88682370250",
+    "title": "US inflation steady at 3.7% - here's what is happening with prices",
+    "summary": "US inflation eased slightly in November due to lower petrol prices.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o",
+    "publishedAt": "2026-12-10T13:49:52.000Z"
+  },
+  {
+    "id": "d0764ec9fefcb3b7",
+    "title": "US inflation remains stubbornly high as consumer prices rise",
+    "summary": "Economy saw annual inflation increase to 3.7% as war on Iran has caused energy prices to spike.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+    "publishedAt": "2026-12-10T13:47:09.000Z"
+  },
+  {
+    "id": "fb84a389ea1c1841",
+    "title": "What’s behind growing US-Ukraine tensions?",
+    "summary": "President Zelenskyy believes Trump has no 'will' to end the war as the US leader cosies up to Russia.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/10/whats-behind-growing-us-ukraine-tensions?traffic_source=rss",
+    "publishedAt": "2026-12-10T13:47:01.000Z"
+  },
+  {
+    "id": "46325da170310929",
+    "title": "Man who stabbed Salman Rushdie faces sentencing on federal terrorism charge",
+    "summary": "Hadi Matar is already serving a 25-year term on state charges for attacking the novelist in 2022.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/10/salman-rushdie-stabbing-attacker-sentencing",
+    "publishedAt": "2026-12-10T13:45:22.000Z"
+  },
+  {
+    "id": "83fcad35c3e7dfe9",
+    "title": "Qatar targets expanded budget deficit in 2027 as Iran war hits revenue",
+    "summary": "Minister of finance says the past year has been the hardest period for public finances in decades.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/10/qatar-targets-expanded-budget-deficit-in-2027-as-iran-war-hits-revenue?traffic_source=rss",
+    "publishedAt": "2026-12-10T13:43:41.000Z"
+  },
+  {
+    "id": "7d89b05d7fac99e0",
+    "title": "FIA confirms Formula One return of V8 engines for 2030",
+    "summary": "The engines, much louder ⁠⁠and simpler than current V6 turbo hybrids, will still feature ​hybrid technology.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/10/fia-confirms-formula-one-return-of-v8-engines-for-2030?traffic_source=rss",
+    "publishedAt": "2026-12-10T13:41:51.000Z"
+  },
+  {
+    "id": "67e17ea047ba2709",
+    "title": "Summer train delays were worst on record in England and Wales",
+    "summary": "Rail regulator says punctuality could get worse after figures show almost fifth of services arrived more than three minutes late.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/10/summer-train-delays-were-worst-on-record-england-wales-rail-punctuality",
+    "publishedAt": "2026-12-10T13:33:04.000Z"
+  },
+  {
+    "id": "20396cf3b7a42ad7",
+    "title": "Trump administration suspends funding to California coastal commission amid SpaceX dispute",
+    "summary": "The federal government has clashed with the agency, accusing them of obstructing offshore oil drilling and SpaceX development along the state’s coast.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/10/trump-california-coastal-commission-funding",
+    "publishedAt": "2026-12-10T13:30:28.000Z"
+  },
+  {
+    "id": "4f4de3e2a89c6382",
+    "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+    "summary": "Putin boasted that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the conflict takes an increasing toll on the Russian economy.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
+    "publishedAt": "2026-12-10T13:18:59.000Z"
+  },
+  {
+    "id": "ed9d3b526763031c",
+    "title": "Places of worship, clubs and charities referred to Prevent counter-terror scheme, FoI shows",
+    "summary": "Institutions referred to Prevent programme 151 times since 2021, with about half linked to suspected Islamist extremism.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/10/places-worship-clubs-charities-monitored-police-counter-terror-scheme-prevent-foi",
+    "publishedAt": "2026-12-10T13:14:05.000Z"
+  },
+  {
     "id": "8c01cdd8af4f9586",
     "title": "Politicians approve budget 'to steady ship'",
     "summary": "The States Assembly votes for the budget but several politicians say it does not go far enough.",
@@ -7,6 +106,33 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/crx271lppyeqo",
     "publishedAt": "2026-12-10T13:11:28.000Z"
+  },
+  {
+    "id": "e38196e79934c4c0",
+    "title": "Several areas of South Sudan face risk of famine in 2027: Hunger monitor",
+    "summary": "Four counties in South Sudan were at risk of famine last year, but conflict has raised the number threatened to eight.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/10/several-areas-of-south-sudan-face-risk-of-famine-in-2027-hunger-monitor?traffic_source=rss",
+    "publishedAt": "2026-12-10T13:01:21.000Z"
+  },
+  {
+    "id": "a09f35e4fdf20dee",
+    "title": "The future of weed killing features AI, lasers and maybe a huge reduction in pesticides",
+    "summary": "Plants are simply not expecting to be laser-blasted, researchers say, one of many reasons the latest tools can sharply cut toxic chemicals and costs for farmers.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/10/ai-lasers-robots-weed-killing-pesticides",
+    "publishedAt": "2026-12-10T13:00:28.000Z"
+  },
+  {
+    "id": "f48833e1d896d64c",
+    "title": "FIFA Peace Prize won’t be awarded this year amid uncertain future: Reports",
+    "summary": "US President Donald Trump could remain the first and only recipient of the prize as FIFA mulls its future.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/10/fifa-peace-prize-wont-be-awarded-this-year-amid-uncertain-future-reports?traffic_source=rss",
+    "publishedAt": "2026-12-10T12:59:15.000Z"
   },
   {
     "id": "fe35553cd0d66664",
@@ -493,6 +619,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset?traffic_source=rss",
     "publishedAt": "2026-12-10T09:40:43.000Z"
+  },
+  {
+    "id": "442fa9f3827bdb76",
+    "title": "Australia cyber-attacks: Bunnings hit as Chemist Warehouse briefly offline and Woolworths faces class action threat",
+    "summary": "At least 15 companies report data breaches as cybersecurity minister says businesses need to provide ‘security over service’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+    "publishedAt": "2026-12-10T09:28:31.000Z"
   },
   {
     "id": "bb45aab649f6f593",
@@ -1213,140 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/09/delaware-joe-biden-presidential-library",
     "publishedAt": "2026-12-09T23:31:24.000Z"
-  },
-  {
-    "id": "65fd1d8969bdf52d",
-    "title": "Porto rally to stun Liverpool in 2-1 Champions League comeback win",
-    "summary": "Porto's Pepe and Borja Sainz turn the Champions League game at Anfield after Florian Wirtz gave Liverpool the lead.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/9/porto-rally-to-stun-liverpool-in-2-1-champions-league-comeback-win?traffic_source=rss",
-    "publishedAt": "2026-12-09T23:29:19.000Z"
-  },
-  {
-    "id": "bdf560f0bc9a7961",
-    "title": "Colombia president says his helicopter targeted in drone attack",
-    "summary": "One woman killed in incident that Abelardo de la Espriella called a ‘terrorist attack’ in the city of Pasto.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
-    "publishedAt": "2026-12-09T23:29:12.000Z"
-  },
-  {
-    "id": "3e3d1c160e7f9836",
-    "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
-    "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
-    "publishedAt": "2026-12-09T23:14:14.000Z"
-  },
-  {
-    "id": "e5e5cdaaafecfbef",
-    "title": "Can $34,000 buy you a decent job in China? This family thought so",
-    "summary": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o",
-    "publishedAt": "2026-12-09T23:05:22.000Z"
-  },
-  {
-    "id": "b78ce52acc7b15b9",
-    "title": "One year on, has Australia’s social media ban for under-16s worked?",
-    "summary": "In a world-first social media ban, countries globally pattern after Australia's move.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked?traffic_source=rss",
-    "publishedAt": "2026-12-09T22:59:20.000Z"
-  },
-  {
-    "id": "7cba6f19e403e14c",
-    "title": "Ginette Kolinka, France's most prominent remaining survivor of Auschwitz, dies at 101",
-    "summary": "",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/ginette-kolinka-frances-prominent-remaining-survivor-auschwitz-dies-138801066",
-    "publishedAt": "2026-12-09T22:57:35.000Z"
-  },
-  {
-    "id": "5827e3b7e750f6af",
-    "title": "Sexual strangulation targeted in $5.4m plan as Plibersek says people ‘don’t know how dangerous this is’",
-    "summary": "Social services minister launches campaign against practice, which is being ‘fed to young people through violent pornography’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/10/sexual-strangulation-targeted-in-54m-plan-as-plibersek-says-people-dont-know-how-dangerous-this-is-ntwnfb",
-    "publishedAt": "2026-12-09T22:55:49.000Z"
-  },
-  {
-    "id": "db7979430c8ab7e8",
-    "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
-    "summary": "Board hikes rates by quarter-percentage point despite pressure from Trump and signals more hikes next year.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
-    "publishedAt": "2026-12-09T22:49:18.000Z"
-  },
-  {
-    "id": "1db8ea321cad7f85",
-    "title": "One year into Australia’s ‘world-leading’ social media ban, what has changed? It depends who you ask",
-    "summary": "Communications minister Anika Wells says ban is having ‘real impact’, but for some teenagers the change has barely registered.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/10/one-year-into-australias-world-leading-social-media-ban-what-has-changed-it-depends-who-you-ask",
-    "publishedAt": "2026-12-09T22:43:14.000Z"
-  },
-  {
-    "id": "0dfeae552718287d",
-    "title": "Amazon trials step-climbing robot delivery dog in Texas",
-    "summary": "Company says the new system is ‘collaborative’ and joins fleet of unmanned warehouse robots and aerial drones.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/09/amazon-trials-step-climbing-robot-delivery-dog-in-texas",
-    "publishedAt": "2026-12-09T22:39:12.000Z"
-  },
-  {
-    "id": "79289710792e2940",
-    "title": "Kash Patel makes unannounced Moscow trip, first by an FBI director since 2013",
-    "summary": "Axios reported Patel met with Russia’s Federal Security Service director Alexander Bortnikov, according to sources.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow",
-    "publishedAt": "2026-12-09T22:38:09.000Z"
-  },
-  {
-    "id": "98ebfb1a38079ad6",
-    "title": "US attorney general claims New York City needs ‘surge’ of federal officers",
-    "summary": "Todd Blanche sends letter to Zohran Mamdani echoing offer from Trump and citing string of ‘major crime incidents’ on the subway.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/09/todd-blanche-new-york-police-mamdani-trump",
-    "publishedAt": "2026-12-09T22:37:01.000Z"
-  },
-  {
-    "id": "e3289d9771fd1e04",
-    "title": "Named midwife for every woman in maternity overhaul",
-    "summary": "After a series of scandals, a £70m investment in maternity care has been announced but campaigners say nothing in the proposals will make maternity care safer.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo",
-    "publishedAt": "2026-12-09T22:30:33.000Z"
-  },
-  {
-    "id": "3017ab73a4370766",
-    "title": "Family of murdered teen drops civil suit against singer D4vd",
-    "summary": "The parents of Celeste Rivas Hernandez say they will focus on the criminal trial of D4vd, the former rising star accused of her murder.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/09/family-of-murdered-teen-drops-d4vd-civil-suit",
-    "publishedAt": "2026-12-09T22:27:24.000Z"
-  },
-  {
-    "id": "95c6691b96034f7b",
-    "title": "One killed in drone attack that Colombian president says targeted him",
-    "summary": "Abelardo de la Espriella claimed that a drone intended for his helicopter crashed, leaving a woman dead.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
-    "publishedAt": "2026-12-09T22:26:58.000Z"
   }
 ]
