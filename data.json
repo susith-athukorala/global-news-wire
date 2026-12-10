@@ -1,5 +1,68 @@
 [
   {
+    "id": "7846b23e5bcc84b6",
+    "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+    "summary": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno",
+    "publishedAt": "2026-12-10T00:00:10.000Z"
+  },
+  {
+    "id": "a0b29d4ccef541fe",
+    "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+    "summary": "In a regulatory filing, the company said Huang also forfeited $189 million in shares and that multiple federal and state investigations are underway as a national security scandal grows.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
+    "publishedAt": "2026-12-09T23:47:39.000Z"
+  },
+  {
+    "id": "b1a08ec1503f9f29",
+    "title": "Andy Burnham expected to publish dossier of Man City links on Thursday",
+    "summary": "Report is expected to disclose meetings and events the PM attended while mayor of Greater Manchester.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/09/andy-burnham-expected-to-publish-dossier-into-man-city-links-on-thursday",
+    "publishedAt": "2026-12-09T23:41:22.000Z"
+  },
+  {
+    "id": "11aa50837527b2a3",
+    "title": "Jensen Huang to be paid $1 a year, Nvidia says in delayed filing",
+    "summary": "Quarterly report reveals new pay structure for CEO and retention bonuses for executives handling the scandal.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/09/jensen-huang-paid-1-a-year-nvidia-delayed-filing",
+    "publishedAt": "2026-12-09T23:38:18.000Z"
+  },
+  {
+    "id": "acd4139f8a739a17",
+    "title": "Delaware library shushes Biden foundation’s proposal to house presidential collection",
+    "summary": "After mayor of Wilmington and Joe and Jill Biden Foundation announce plans, library says it wasn’t consulted.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/09/delaware-joe-biden-presidential-library",
+    "publishedAt": "2026-12-09T23:31:24.000Z"
+  },
+  {
+    "id": "65fd1d8969bdf52d",
+    "title": "Porto rally to stun Liverpool in 2-1 Champions League comeback win",
+    "summary": "Porto's Pepe and Borja Sainz turn the Champions League game at Anfield after Florian Wirtz gave Liverpool the lead.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/9/porto-rally-to-stun-liverpool-in-2-1-champions-league-comeback-win?traffic_source=rss",
+    "publishedAt": "2026-12-09T23:29:19.000Z"
+  },
+  {
+    "id": "bdf560f0bc9a7961",
+    "title": "Colombia president says his helicopter targeted in drone attack",
+    "summary": "One woman killed in incident that Abelardo de la Espriella called a ‘terrorist attack’ in the city of Pasto.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
+    "publishedAt": "2026-12-09T23:29:12.000Z"
+  },
+  {
     "id": "3e3d1c160e7f9836",
     "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
     "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
@@ -7,6 +70,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
     "publishedAt": "2026-12-09T23:14:14.000Z"
+  },
+  {
+    "id": "e5e5cdaaafecfbef",
+    "title": "Can $34,000 buy you a decent job in China? This family thought so",
+    "summary": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o",
+    "publishedAt": "2026-12-09T23:05:22.000Z"
   },
   {
     "id": "b78ce52acc7b15b9",
@@ -1233,6 +1305,15 @@
     "publishedAt": "2026-12-09T12:43:49.000Z"
   },
   {
+    "id": "3c73dcbc8a5cc18f",
+    "title": "Selling price of builder Berkeley’s London homes falls by almost £100,000",
+    "summary": "Firm’s average price in capital and south-east was £473,000 in six months to 31 October as market slowdown continues.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/09/selling-price-builder-berkeley-london-homes-slumps",
+    "publishedAt": "2026-12-09T12:41:18.000Z"
+  },
+  {
     "id": "7b9833ba1f2841a5",
     "title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
     "summary": "President ridiculed for sleeping in his clothes to set an example as one-day shutdown exposes lack of refining capability.",
@@ -1267,86 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/economy/2026/12/9/iran-orders-one-day-shutdown-to-curb-flu-surge-and-fuel-shortages?traffic_source=rss",
     "publishedAt": "2026-12-09T12:22:26.000Z"
-  },
-  {
-    "id": "7f005def6afeb318",
-    "title": "Girl who wrote to Trump from ICE detention center released with her mother",
-    "summary": "The story of the family living in suburban New Orleans caused supporters to rally behind them, attorneys say.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/09/ice-trump-release-new-orleans-girl",
-    "publishedAt": "2026-12-09T12:19:12.000Z"
-  },
-  {
-    "id": "37746cd66567c036",
-    "title": "They exposed alleged corruption, now two Nigerian journalists face prison",
-    "summary": "The two journalists initially faced 12 charges, including criminal defamation and conspiracy but prosecutors dropped seven after the defence challenged them.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6grepy1xyxxo",
-    "publishedAt": "2026-12-09T12:16:54.000Z"
-  },
-  {
-    "id": "b57b33c2363d3393",
-    "title": "JCB boss faces questioning by MPs over Russian war equipment claims",
-    "summary": "Chief executive called to give evidence after allegations Moscow distributor continued to receive products.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/09/jcb-boss-faces-questioning-mps-russian-war-equipment-claims",
-    "publishedAt": "2026-12-09T12:13:40.000Z"
-  },
-  {
-    "id": "16f52cdf8ca2e436",
-    "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
-    "summary": "The White House says judges shouldn't have a role in where to send migrants. And, the U.S. has indicted a Chinese executive, alleging he helped Megaspeed divert Nvidia tech to China.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
-    "publishedAt": "2026-12-09T12:10:33.000Z"
-  },
-  {
-    "id": "22b134a5f80d4143",
-    "title": "Volkswagen offers employees ‘sprint bonus’ to leave as carmaker struggles to compete with China",
-    "summary": "Workers to be given €50,000 in redundancy agreement as Europe’s largest carmaker undergoes radical change.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/09/volkswagen-sprint-bonus-redundancy-job-losses-germany-china",
-    "publishedAt": "2026-12-09T12:08:06.000Z"
-  },
-  {
-    "id": "aa2e559d4ebdf702",
-    "title": "Christmas retail jobs in UK ‘could be at risk from employment reforms’",
-    "summary": "British Retail Consortium says seasonal roles under threat from Labour’s Employment Rights Act.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/09/uk-christmas-retail-jobs-at-risk-employment-reforms",
-    "publishedAt": "2026-12-09T12:07:03.000Z"
-  },
-  {
-    "id": "a9263d5b63b4512c",
-    "title": "Israel’s Knesset overturns Netanyahu’s judicial reforms",
-    "summary": "This is a breaking news story.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-overturns-netanyahus-judicial-reforms?traffic_source=rss",
-    "publishedAt": "2026-12-09T11:49:56.000Z"
-  },
-  {
-    "id": "3d4156ee1e8df0a5",
-    "title": "Iran ‘highly likely’ behind cyber-attack on UK company, says security minister",
-    "summary": "Dan Jarvis says state actors probably carried out global campaign in July that reportedly hit British power plant.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister",
-    "publishedAt": "2026-12-09T11:45:11.000Z"
-  },
-  {
-    "id": "623637353011e8ba",
-    "title": "Beirut roads reopen after ninth and largest day of Hezbollah protests",
-    "summary": "Wednesday marks the largest day of action since the start of demonstrations by Hezbollah supporters last week.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/9/beirut-roads-reopen-after-ninth-and-largest-day-of-hezbollah-protests?traffic_source=rss",
-    "publishedAt": "2026-12-09T11:41:07.000Z"
   }
 ]
