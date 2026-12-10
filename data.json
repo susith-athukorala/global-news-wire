@@ -1,5 +1,50 @@
 [
   {
+    "id": "72b7aa946993e8f3",
+    "title": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",
+    "summary": "Showcase of military prowess suggests Beijing is making significant technological advances despite spending much less than the US.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might",
+    "publishedAt": "2026-12-10T01:56:53.000Z"
+  },
+  {
+    "id": "961042b4e6e68a9b",
+    "title": "Coal billionaire announced as preferred buyer of embattled Whyalla steelworks",
+    "summary": "Anthony Albanese says he hopes Matt Latimore’s resource firm can help the South Australian plant, and ‘nothing is more important than making steel’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/10/whyalla-steelworks-south-australia-buyer-matt-latimore",
+    "publishedAt": "2026-12-10T01:43:39.000Z"
+  },
+  {
+    "id": "0aa6fb3494aecc62",
+    "title": "Is it safe for teens to lift weights? What the evidence says",
+    "summary": "A look at why gyms impose restrictions on under 16s - and whether the rules are justified.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c9772jz3rr1lo",
+    "publishedAt": "2026-12-10T01:27:35.000Z"
+  },
+  {
+    "id": "459d28678789192f",
+    "title": "Cases of dengue increase by 40 percent in Andean countries, including Peru",
+    "summary": "Pan American Health Organization says dengue cases are down across the region but up in countries like Peru and Ecuador.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/10/cases-of-dengue-increase-by-40-percent-in-andean-countries-including-peru?traffic_source=rss",
+    "publishedAt": "2026-12-10T01:15:44.000Z"
+  },
+  {
+    "id": "f9807530e89321d2",
+    "title": "Labour investigating after ‘cyber incident’ hits party systems",
+    "summary": "Spokesperson says some member systems and campaigning tools taken offline while party finds out if personal information affected.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/10/labour-party-cyber-security-attack-internal-systems",
+    "publishedAt": "2026-12-10T01:10:36.000Z"
+  },
+  {
     "id": "b693ac84407f7a62",
     "title": "US seismologist was put on ‘secret’ trial in China because he is American, wife says",
     "summary": "Trump and Xi have discussed Youlin Chen, who has studied underground nuclear tests, twice this year with the US leader expected to raise his case again at the G20.",
@@ -7,6 +52,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/world/2026/dec/10/american-citizen-youlin-chen-secret-trial-china-nuclear-research-trump-xi-jinping-meeting",
     "publishedAt": "2026-12-10T01:08:08.000Z"
+  },
+  {
+    "id": "bec987457df3081d",
+    "title": "Fifth round of US-backed talks begin in Venezuela but no elections in sight",
+    "summary": "Critics have questioned why certain opposition figures have been excluded and the power the US has over the talks.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/10/fifth-round-of-us-backed-talks-begin-in-venezuela-but-no-elections-in-sight?traffic_source=rss",
+    "publishedAt": "2026-12-10T01:01:13.000Z"
   },
   {
     "id": "f39e46a830b8b3ea",
@@ -1089,6 +1143,15 @@
     "publishedAt": "2026-12-09T14:43:19.000Z"
   },
   {
+    "id": "f6b93fd08f452b23",
+    "title": "System failures delay or cancel more than 100 domestic flights across Japan",
+    "summary": "System failures have caused over 100 domestic flight cancellations or delays at airports across Japan, affecting thousands of passengers.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/system-failures-delay-cancel-100-domestic-flights-japan-138782848",
+    "publishedAt": "2026-12-09T14:36:23.000Z"
+  },
+  {
     "id": "c3184c86bff881ea",
     "title": "Datacentre in east London will be financed using crypto firm linked to Donald Trump",
     "summary": "The storage sheds will be the size of 56 football pitches, while the development has been called a ‘massacre’ of green belt land by locals in Havering.",
@@ -1224,6 +1287,15 @@
     "publishedAt": "2026-12-09T13:51:44.000Z"
   },
   {
+    "id": "aa8523feb1976351",
+    "title": "UK ‘robber baron’ takeover firm Melrose receives its own £8.8bn buyout bid",
+    "summary": "Advent and Bain make proposed offer for company behind GKN Aerospace that could lead to another loss for FTSE 100.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/09/uk-takeover-firm-melrose-receives-buyout-bid",
+    "publishedAt": "2026-12-09T13:50:44.000Z"
+  },
+  {
     "id": "22b134a5f80d4143",
     "title": "VW offers staff €50,000 ‘sprint bonus’ to leave as it struggles to compete with China",
     "summary": "Redundancy plan part of drive to save more than €3bn as Europe’s largest carmaker undergoes radical change.",
@@ -1276,77 +1348,5 @@
     "source": "ABC Australia",
     "link": "https://www.abc.net.au/news/2026-12-10/gadi-eisenkot-united-torah-party/107452056",
     "publishedAt": "2026-12-09T13:32:11.000Z"
-  },
-  {
-    "id": "f692d36e31dd550f",
-    "title": "EU’s trade ‘kill switch’: A deterrent or a step towards a trade war?",
-    "summary": "Analysts warn that protectionism alone cannot restore Europe's competitiveness.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/9/eus-trade-kill-switch-a-deterrent-or-a-step-towards-a-trade-war?traffic_source=rss",
-    "publishedAt": "2026-12-09T13:31:14.000Z"
-  },
-  {
-    "id": "69b124343d5684e0",
-    "title": "Utah supreme court to weigh reviving Gabby Petito wrongful death lawsuit",
-    "summary": "Petito’s parents allege officers could’ve prevented her death and failed to see she was in a life-threatening situation.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/09/gabby-petito-utah-court-death",
-    "publishedAt": "2026-12-09T13:19:03.000Z"
-  },
-  {
-    "id": "db76267bf55263d4",
-    "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-    "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o",
-    "publishedAt": "2026-12-09T13:09:45.000Z"
-  },
-  {
-    "id": "e52107b51d3f3a0c",
-    "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-    "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
-    "publishedAt": "2026-12-09T13:08:04.000Z"
-  },
-  {
-    "id": "0e84555e7e4e1811",
-    "title": "Iran ‘highly likely’ behind cyberattack hitting industrial devices, UK says",
-    "summary": "Security minister warns states 'increasingly willing' to wield cyberattacks outside conflict.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says?traffic_source=rss",
-    "publishedAt": "2026-12-09T13:05:41.000Z"
-  },
-  {
-    "id": "2a28ece906f03188",
-    "title": "Indian drones or birds: What’s ruffling Bangladesh’s feathers now?",
-    "summary": "New Delhi and Dhaka are locked in a new confrontation, this time about alleged drone incursion in Bangladesh.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/9/a-drone-or-bird-whats-latest-india-bangladesh-spat-about?traffic_source=rss",
-    "publishedAt": "2026-12-09T13:04:14.000Z"
-  },
-  {
-    "id": "3bc3d2d8c46fa1bd",
-    "title": "Air pollution kills 3,300 a year in Bosnia as winter smog rivals New Delhi",
-    "summary": "Toxic air costs over a fifth of GDP and stunts children’s lung growth, warn Bosnia’s Human Rights Ombudsman and UNDP.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/9/air-pollution-kills-3300-a-year-in-bosnia-as-winter-smog-rivals-new-delhi?traffic_source=rss",
-    "publishedAt": "2026-12-09T13:02:49.000Z"
-  },
-  {
-    "id": "f8de7504a405dd32",
-    "title": "Supreme court to hear challenge to Trump’s ‘third country’ deportation policy | First Thing",
-    "summary": "Advocates claim the policy of deporting people from the US to places where they have no ties puts people at risk. Plus the search for a deadly tiger in India – using elephants.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/09/first-thing-supreme-court-challenge-trump-deportation",
-    "publishedAt": "2026-12-09T13:02:07.000Z"
   }
 ]
