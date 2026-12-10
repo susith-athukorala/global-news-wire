@@ -1,5 +1,68 @@
 [
   {
+    "id": "6c981989d548caf2",
+    "title": "AI finds a dwarf planet",
+    "summary": "Astronomers have used AI to find a large dwarf planet circling the outer reaches of our solar system.",
+    "category": "Science",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/10/nx-s1-6070738/ai-finds-a-dwarf-planet",
+    "publishedAt": "2026-12-10T22:08:49.000Z"
+  },
+  {
+    "id": "8645e67c76eabd71",
+    "title": "'I think I will know exactly how much I'm ready': Diane Rehm on choosing physician-assisted death",
+    "summary": "Legendary journalist Diane Rehm has been an advocate for physician-assisted death for years. Now, she is choosing it for herself.",
+    "category": "Health",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/10/nx-s1-6065742/diane-rehm-cancer-diagnosis-npr-interview-assisted-death-conversation-advocacy",
+    "publishedAt": "2026-12-10T22:00:00.000Z"
+  },
+  {
+    "id": "1cef4d712047e8ec",
+    "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+    "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
+    "publishedAt": "2026-12-10T21:51:00.000Z"
+  },
+  {
+    "id": "44389d99643f3f53",
+    "title": "Jim Chalmers announces cuts to infrastructure, NDIS and home battery programs as part of $13bn in Myefo savings",
+    "summary": "Slowing economy and rising unemployment leave the deficit a combined $13.4bn worse off over four years despite cuts, midyear economic and fiscal outlook says.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings",
+    "publishedAt": "2026-12-10T21:39:26.000Z"
+  },
+  {
+    "id": "53252c608cc6c738",
+    "title": "US Muslim group demands federal probe after emailed threats sent to mosques",
+    "summary": "More than a dozen Islamic centres are on high alert after synchronised threats were logged across multiple states.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/10/us-muslim-group-demands-federal-probe-after-emailed-threats-sent-to-mosques?traffic_source=rss",
+    "publishedAt": "2026-12-10T21:36:58.000Z"
+  },
+  {
+    "id": "1bbd4eb2c4e4203e",
+    "title": "Don McLean, American Pie and Vincent singer-songwriter, dies aged 81",
+    "summary": "The musician, whose hit American Pie became one of the most debated songs of the 1970s, died of cardiac arrest.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/music/2026/dec/10/don-mclean-dies-american-pie",
+    "publishedAt": "2026-12-10T21:33:07.000Z"
+  },
+  {
+    "id": "1ca49d9a9b24a14a",
+    "title": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
+    "summary": "Trump administration ends Temporary Protected Status that allowed Lebanese citizens to remain in US amid war.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss",
+    "publishedAt": "2026-12-10T21:23:28.000Z"
+  },
+  {
     "id": "6ed573c85ce69fcd",
     "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
     "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
@@ -7,6 +70,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
     "publishedAt": "2026-12-10T21:17:19.000Z"
+  },
+  {
+    "id": "2422d9f1aba975af",
+    "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+    "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo",
+    "publishedAt": "2026-12-10T21:05:53.000Z"
   },
   {
     "id": "ffb485a0bcbef485",
@@ -52,6 +124,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
     "publishedAt": "2026-12-10T20:21:38.000Z"
+  },
+  {
+    "id": "d69ecc99c3a99e92",
+    "title": "Gunmen kill teacher and abduct students in Nigeria school raid",
+    "summary": "Three students have been rescued since Tuesday's attack, police say, while at least 23 remain in captivity.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go",
+    "publishedAt": "2026-12-10T20:21:05.000Z"
   },
   {
     "id": "41d212d64ee02adc",
@@ -882,6 +963,15 @@
     "publishedAt": "2026-12-10T12:17:45.000Z"
   },
   {
+    "id": "3a28aa506f641d6a",
+    "title": "Nigeria demands justice after citizen is shot dead by South African police",
+    "summary": "Xenophobic attacks targeting foreign nationals, including Nigerians, have risen in South Africa.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c60evy415n7eo",
+    "publishedAt": "2026-12-10T12:14:04.000Z"
+  },
+  {
     "id": "7a51350e40634b5b",
     "title": "Second terminal to reopen at Holyhead Port in the new year",
     "summary": "The UK's second largest port has faced disruption for more than two years, partly due to weather damage.",
@@ -1258,95 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/society/2026/dec/10/overseas-prison-officers-england-wales-keep-jobs",
     "publishedAt": "2026-12-10T09:59:02.000Z"
-  },
-  {
-    "id": "d0b1486ef0b9f7d0",
-    "title": "What you need to know about the Women’s World Cup draw in Brazil",
-    "summary": "Which teams can be drawn together? When is the draw?",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/10/fifa-womens-world-cup-brazil-2027-draw-pots-teams-format-livestreaming?traffic_source=rss",
-    "publishedAt": "2026-12-10T09:58:38.000Z"
-  },
-  {
-    "id": "2536a515ddceb3d3",
-    "title": "Elephants join search for Indian tiger on the loose for six days",
-    "summary": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo",
-    "publishedAt": "2026-12-10T09:53:36.000Z"
-  },
-  {
-    "id": "751f442d78353bdf",
-    "title": "What to know about Israel's new government",
-    "summary": "Israel's parliament is expected to vote Thursday to approve a new government led by Gadi Eisenkot. Israel's 38th government is expected to be sworn in Thursday afternoon local time, following the historic elections in October.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government",
-    "publishedAt": "2026-12-10T09:44:44.000Z"
-  },
-  {
-    "id": "7157e66a31c592b5",
-    "title": "Why Princess Diana's beloved revenge dress sold for $7.2 million",
-    "summary": "Princess Diana's revenge dress set a world auction record at Sotheby's in New York. The little black dress that once stole the headlines is making them again.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/10/nx-s1-6070767/princess-diana-revenge-dress-auction-sothebys",
-    "publishedAt": "2026-12-10T09:44:25.000Z"
-  },
-  {
-    "id": "9a9603e59152aa6c",
-    "title": "Ahead of Eisenkot’s vote of confidence, who stands where in the Knesset?",
-    "summary": "Eisenkot's coalition of right, centrist and left-wing parties aims to end Netanyahu’s time in office.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset?traffic_source=rss",
-    "publishedAt": "2026-12-10T09:40:43.000Z"
-  },
-  {
-    "id": "442fa9f3827bdb76",
-    "title": "Australia cyber-attacks: Bunnings hit as Chemist Warehouse briefly offline and Woolworths faces class action threat",
-    "summary": "At least 15 companies report data breaches as cybersecurity minister says businesses need to provide ‘security over service’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
-    "publishedAt": "2026-12-10T09:28:31.000Z"
-  },
-  {
-    "id": "bb45aab649f6f593",
-    "title": "Global temperatures exceed 2 degrees for first time on record",
-    "summary": "Experts warn this marks a 'stark preview' of where the climate is heading, after warmest November on record.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record?traffic_source=rss",
-    "publishedAt": "2026-12-10T09:25:15.000Z"
-  },
-  {
-    "id": "52e0f5fbb38481b3",
-    "title": "North Korea spends second day launching ballistic missiles",
-    "summary": "Pyongyang continues weapons testing for second straight day with launches towards the East Sea/Sea of Japan.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles?traffic_source=rss",
-    "publishedAt": "2026-12-10T09:20:20.000Z"
-  },
-  {
-    "id": "06edbde5e47dc2ae",
-    "title": "North Korea performs ballistic missile tests for 2nd consecutive day",
-    "summary": "North Korea has fired several short-range ballistic missiles toward the sea for a second straight day, according to South Korea's military.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/north-korea-performs-ballistic-missile-tests-2nd-consecutive-138809505",
-    "publishedAt": "2026-12-10T09:11:33.000Z"
-  },
-  {
-    "id": "a72564c534155e6f",
-    "title": "Women footballers want better tournament pay, conditions: FIFPRO",
-    "summary": "Players demand equal prize money at FIFA World Cups and greater financial compensation at regional tournaments.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/10/women-footballers-want-better-tournament-pay-conditions-fifpro?traffic_source=rss",
-    "publishedAt": "2026-12-10T08:22:24.000Z"
   }
 ]
