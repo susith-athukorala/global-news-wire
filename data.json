@@ -1,5 +1,14 @@
 [
   {
+    "id": "0cb0c72125d96725",
+    "title": "WHO calls for six-month truce to contain DR Congo Ebola outbreak",
+    "summary": "Violence in eastern DR Congo is impacting efforts to contain the country's deadliest Ebola outbreak on record.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak?traffic_source=rss",
+    "publishedAt": "2026-12-10T04:07:08.000Z"
+  },
+  {
     "id": "071874e3630a6e22",
     "title": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
     "summary": "Government forces said 133 air strikes had been carried out against the Houthis in Sanaa over a 24-hour period.",
@@ -954,6 +963,15 @@
     "publishedAt": "2026-12-09T17:07:47.000Z"
   },
   {
+    "id": "f5afb628f20a0667",
+    "title": "Italy strikes deal with Nasa to build first home for humans on the moon",
+    "summary": "Giorgia Meloni calls agreement to develop pressurised habitat for astronauts ‘significant achievement’",
+    "category": "Science",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal",
+    "publishedAt": "2026-12-09T17:07:20.000Z"
+  },
+  {
     "id": "7284945f11496175",
     "title": "Andrew Tate charged with further four sex offences",
     "summary": "Influencer faces extradition from US at request of UK authorities after arrest in Miami last July.",
@@ -1015,6 +1033,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/09/dow-louisiana-test-tap-water-toxin",
     "publishedAt": "2026-12-09T16:30:03.000Z"
+  },
+  {
+    "id": "9c0d836fd749b731",
+    "title": "Andrew Tate charged with four child sex offences in UK",
+    "summary": "Prosecutors are seeking to extradite the manosphere influencer from Miami to the UK, where he now faces a total of 46 criminal charges, including 10 counts of rape.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-10/andrew-tate-charged-with-four-child-sex-offences-in-uk/107482082",
+    "publishedAt": "2026-12-09T16:26:23.000Z"
   },
   {
     "id": "8c850a47f974be7c",
@@ -1321,32 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o",
     "publishedAt": "2026-12-09T14:14:29.000Z"
-  },
-  {
-    "id": "4d9cc511036b3df5",
-    "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-    "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to replace Prime Minister Benjamin Netanyahu.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo",
-    "publishedAt": "2026-12-09T14:04:52.000Z"
-  },
-  {
-    "id": "e3af41030125d7ad",
-    "title": "My Brilliant Career and Tenzing lead 2027 Aacta award nominations",
-    "summary": "Netflix miniseries based on Miles Franklin classic lands 16 nominations, while Tom Hiddleston drama and horror movie Leviticus dominate film categories.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/tv-and-radio/2026/dec/10/aacta-award-nominations-my-brilliant-career-tenzing-2027",
-    "publishedAt": "2026-12-09T14:01:40.000Z"
-  },
-  {
-    "id": "1db8ea321cad7f85",
-    "title": "One year into Australia’s ‘world-leading’ social media ban, what has changed? It depends who you ask",
-    "summary": "Communications minister Anika Wells says ban having ‘real impact’, but for some teenagers the change has barely registered.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/10/one-year-into-australias-world-leading-social-media-ban-what-has-changed-it-depends-who-you-ask",
-    "publishedAt": "2026-12-09T14:00:42.000Z"
   }
 ]
