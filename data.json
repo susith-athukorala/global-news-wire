@@ -1,5 +1,77 @@
 [
   {
+    "id": "dfb26dcb1a356a75",
+    "title": "What can Germany's far-right AfD do with its new power in east?",
+    "summary": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do",
+    "publishedAt": "2026-12-10T16:12:12.000Z"
+  },
+  {
+    "id": "36a472d538aefecc",
+    "title": "UK blocks visitor visas for Eritreans over refusal to ‘take back’ deportees",
+    "summary": "'Let this stand as a warning to other countries,' British Home Secretary Shabana Mahmood says about the ban.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/10/uk-blocks-visitor-visas-for-eritreans-over-refusal-to-take-back-deportees?traffic_source=rss",
+    "publishedAt": "2026-12-10T15:55:26.000Z"
+  },
+  {
+    "id": "5c8cf42133dc8661",
+    "title": "CENTCOM chief’s secret note shows how badly US got Iran war planning wrong",
+    "summary": "Memo reveals that sheer military superiority does not always lead to victory, nor can it predict political outcomes.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news-analysis/2026/12/10/centcom-chiefs-secret-note-reveals-how-us-got-iran-war-planning-all-wrong?traffic_source=rss",
+    "publishedAt": "2026-12-10T15:43:29.000Z"
+  },
+  {
+    "id": "82c345f49ad19cd8",
+    "title": "Proposed ‘war on terrorism’ memorial in Washington DC gets the Trump redesign treatment",
+    "summary": "Trump’s White House ballroom architect tapped to redesign the proposed memorial intended to honor veterans.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/10/washington-dc-terrorism-war-memorial-trump-redesign",
+    "publishedAt": "2026-12-10T15:27:23.000Z"
+  },
+  {
+    "id": "550586b2ee27e0c8",
+    "title": "Meat is marshal: Tennessee town picks fried bologna sandwich to lead parade",
+    "summary": "Leiper’s Fork’s annual Christmas parade will be led by a revered southern culinary staple as grand marshal.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/10/tennessee-parade-fried-bologna-sandwich",
+    "publishedAt": "2026-12-10T15:24:05.000Z"
+  },
+  {
+    "id": "45bc32881a88434a",
+    "title": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
+    "summary": "Nvidia-backed company’s ‘temporary pause’ at West Virginia site in US adds to fears about AI buildout funds.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
+    "publishedAt": "2026-12-10T15:14:45.000Z"
+  },
+  {
+    "id": "9cf49e3898e03f6c",
+    "title": "US inflation eases to 3.7 percent in November, but stays stubbornly high",
+    "summary": "Consumer price index report in line with expectations, comes as federal reserve defied Trump to raise interest rates.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/10/us-consumer-inflation-eases-slightly-in-november-but-stays-stubbornly-high?traffic_source=rss",
+    "publishedAt": "2026-12-10T15:12:50.000Z"
+  },
+  {
+    "id": "4d7519feb24e5739",
+    "title": "‘Still fizzing with ideas’: Sadiq Khan plans to seek fourth term as London mayor",
+    "summary": "Exclusive: Insiders say Khan, who was expected to stand down, would relish going up against the Conservative candidate, James Cleverly, in May 2028.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/10/still-fizzing-with-ideas-sadiq-khan-plans-to-seek-fourth-term-as-london-mayor",
+    "publishedAt": "2026-12-10T15:04:50.000Z"
+  },
+  {
     "id": "976381e329d2bd16",
     "title": "EU delays budget talks to January as Spain unable to negotiate",
     "summary": "⁠Discussions on EU long-term budget and 2027 Ukraine financing were expected at a summit planned for December 17-18.",
@@ -205,6 +277,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/10/salman-rushdie-stabbing-attacker-sentencing",
     "publishedAt": "2026-12-10T13:45:22.000Z"
+  },
+  {
+    "id": "460766f49fa04d96",
+    "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+    "summary": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo",
+    "publishedAt": "2026-12-10T13:44:50.000Z"
   },
   {
     "id": "83fcad35c3e7dfe9",
@@ -583,6 +664,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/society/2026/dec/10/bad-cold-flu-covid-or-mystery-virus-why-are-so-many-britons-getting-sick",
     "publishedAt": "2026-12-10T11:07:07.000Z"
+  },
+  {
+    "id": "f9807530e89321d2",
+    "title": "Labour party confirms its systems were hit by ‘cyber incident’",
+    "summary": "Incident comes as UK’s National Cyber Security Centre warns organisations to take action over ‘critical vulnerability’ in a Microsoft service.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/10/labour-party-cyber-security-attack-internal-systems",
+    "publishedAt": "2026-12-10T11:01:11.000Z"
   },
   {
     "id": "1336c22db2480476",
@@ -1258,95 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/10/iraq-bans-grand-theft-auto-vi?traffic_source=rss",
     "publishedAt": "2026-12-10T02:36:28.000Z"
-  },
-  {
-    "id": "7943b0135dbd6cda",
-    "title": "Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk",
-    "summary": "Chip giant releases latest quarterly earnings after missing deadline over 'weaknesses' in internal controls.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss",
-    "publishedAt": "2026-12-10T02:21:22.000Z"
-  },
-  {
-    "id": "445cf5a0a6f8ec2b",
-    "title": "Media mogul Antony Catalano admits to falsely imprisoning wife",
-    "summary": "In deal with prosecutors, Catalano pleads guilty to single charge of false imprisonment with all other charges withdrawn.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/media/2026/dec/10/media-mogul-antony-catalano-pleads-guilty-falsely-imprisoning-wife-ntwnfb",
-    "publishedAt": "2026-12-10T02:20:20.000Z"
-  },
-  {
-    "id": "cbc6a7c4c60fd33a",
-    "title": "AI attacks targeted at least 17 US states’ unemployment systems",
-    "summary": "At least seven took their websites offline after spikes in claims by deceased people and changes to claimants’ details.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
-    "publishedAt": "2026-12-10T02:11:31.000Z"
-  },
-  {
-    "id": "3f33f1f1a598aad0",
-    "title": "Ukraine, US and Europe weigh peace talks with Russia",
-    "summary": "US envoy Jared Kushner warns efforts to end the Russia-Ukraine war still face 'significant challenges'.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
-    "publishedAt": "2026-12-10T02:05:53.000Z"
-  },
-  {
-    "id": "768dcb2db1be8c16",
-    "title": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
-    "summary": "The move comes shortly after the UAE withdrew from the Quad bloc of nations that aimed to end the devastating conflict.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
-    "publishedAt": "2026-12-10T02:00:56.000Z"
-  },
-  {
-    "id": "355c3f1b9c3d5025",
-    "title": "‘Exceptional and dangerous’ heatwave forecast for Australia’s eastern states",
-    "summary": "Temperatures above 40C expected across NSW by Sunday, as well as much of Victoria, South Australia and southern Queensland.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/10/exceptional-dangerous-heatwave-forecast-australia-eastern-states",
-    "publishedAt": "2026-12-10T02:00:14.000Z"
-  },
-  {
-    "id": "72b7aa946993e8f3",
-    "title": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",
-    "summary": "Showcase of military prowess suggests Beijing is making significant technological advances despite spending much less than the US.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might",
-    "publishedAt": "2026-12-10T01:56:53.000Z"
-  },
-  {
-    "id": "961042b4e6e68a9b",
-    "title": "Coal billionaire announced as preferred buyer of embattled Whyalla steelworks",
-    "summary": "Anthony Albanese says he hopes Matt Latimore’s resource firm can help the South Australian plant, and ‘nothing is more important than making steel’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/10/whyalla-steelworks-south-australia-buyer-matt-latimore",
-    "publishedAt": "2026-12-10T01:43:39.000Z"
-  },
-  {
-    "id": "0aa6fb3494aecc62",
-    "title": "Is it safe for teens to lift weights? What the evidence says",
-    "summary": "A look at why gyms impose restrictions on under 16s - and whether the rules are justified.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c9772jz3rr1lo",
-    "publishedAt": "2026-12-10T01:27:35.000Z"
-  },
-  {
-    "id": "459d28678789192f",
-    "title": "Cases of dengue increase by 40 percent in Andean countries, including Peru",
-    "summary": "Pan American Health Organization says dengue cases are down across the region but up in countries like Peru and Ecuador.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/10/cases-of-dengue-increase-by-40-percent-in-andean-countries-including-peru?traffic_source=rss",
-    "publishedAt": "2026-12-10T01:15:44.000Z"
   }
 ]
