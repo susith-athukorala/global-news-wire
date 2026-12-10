@@ -1,5 +1,95 @@
 [
   {
+    "id": "2882ea4761455480",
+    "title": "Flu cases in hospital hit record high as NHS warns of tough winter",
+    "summary": "The number of patients in hospital in England with flu has hit 5,793 – the highest since modern records began in 2021.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o",
+    "publishedAt": "2026-12-10T10:02:08.000Z"
+  },
+  {
+    "id": "6853ce7318bbb384",
+    "title": "‘Remarkable’ map of human skin raises hope of new treatments for eczema and psoriasis",
+    "summary": "Scientists find skin glands can act as secret bunkers for rogue immune cells, explaining why conditions reoccur in same spot after medications stopped.",
+    "category": "Science",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/science/2026/dec/10/human-skin-map-eczema-psoriasis-treatment-glands-rogue-immune-cells",
+    "publishedAt": "2026-12-10T10:00:25.000Z"
+  },
+  {
+    "id": "c64bdd6044aadc10",
+    "title": "Jensen Huang to testify before the House intelligence committee",
+    "summary": "This will be the CEO’s fourth government committee appearance after reports of his affair with a businesswoman suspected of helping smuggle Nvidia chips to China.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
+    "publishedAt": "2026-12-10T10:00:24.000Z"
+  },
+  {
+    "id": "0d6559bbf141118e",
+    "title": "This California city already had a soda tax. Voters just agreed to double it",
+    "summary": "Many midterm voters were motivated by concerns about inflation and affordability. But in Berkeley, Calif. voters chose to double an existing tax on sodas and sugary drinks.",
+    "category": "Health",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/10/nx-s1-6049119/this-california-city-already-had-a-soda-tax-voters-just-agreed-to-double-it",
+    "publishedAt": "2026-12-10T10:00:00.000Z"
+  },
+  {
+    "id": "3c571c6086d7a16e",
+    "title": "Foreign prison officers in England and Wales to keep jobs as government steps in",
+    "summary": "Source confirms immigration paperwork will be issued to hundreds of foreign prison staff by 31 December deadline.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/dec/10/overseas-prison-officers-england-wales-keep-jobs",
+    "publishedAt": "2026-12-10T09:59:02.000Z"
+  },
+  {
+    "id": "d0b1486ef0b9f7d0",
+    "title": "What you need to know about the Women’s World Cup draw in Brazil",
+    "summary": "Which teams can be drawn together? When is the draw?",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/10/fifa-womens-world-cup-brazil-2027-draw-pots-teams-format-livestreaming?traffic_source=rss",
+    "publishedAt": "2026-12-10T09:58:38.000Z"
+  },
+  {
+    "id": "2536a515ddceb3d3",
+    "title": "Elephants join search for Indian tiger on the loose for six days",
+    "summary": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo",
+    "publishedAt": "2026-12-10T09:53:36.000Z"
+  },
+  {
+    "id": "9a9603e59152aa6c",
+    "title": "Ahead of Eisenkot’s vote of confidence, who stands where in the Knesset?",
+    "summary": "Eisenkot's coalition of right, centrist and left-wing parties aims to end Netanyahu’s time in office.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset?traffic_source=rss",
+    "publishedAt": "2026-12-10T09:40:43.000Z"
+  },
+  {
+    "id": "bb45aab649f6f593",
+    "title": "Global temperatures exceed 2 degrees for first time on record",
+    "summary": "Experts warn this marks a 'stark preview' of where the climate is heading, after warmest November on record.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record?traffic_source=rss",
+    "publishedAt": "2026-12-10T09:25:15.000Z"
+  },
+  {
+    "id": "52e0f5fbb38481b3",
+    "title": "North Korea spends second day launching ballistic missiles",
+    "summary": "Pyongyang continues weapons testing for second straight day with launches towards the East Sea/Sea of Japan.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles?traffic_source=rss",
+    "publishedAt": "2026-12-10T09:20:20.000Z"
+  },
+  {
     "id": "06edbde5e47dc2ae",
     "title": "North Korea performs ballistic missile tests for 2nd consecutive day",
     "summary": "North Korea has fired several short-range ballistic missiles toward the sea for a second straight day, according to South Korea's military.",
@@ -43,6 +133,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/politics/2026/dec/10/2600-uk-jobs-india-firms-john-healey-trade-investment-trip",
     "publishedAt": "2026-12-10T07:58:30.000Z"
+  },
+  {
+    "id": "3a28aa506f641d6a",
+    "title": "Nigeria demands justice after citizen is shot dead by South African police",
+    "summary": "Xenophobic attacks targeting foreign nationals, including Nigerians, have risen in South Africa.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c60evy415n7eo",
+    "publishedAt": "2026-12-10T07:52:24.000Z"
   },
   {
     "id": "d69ecc99c3a99e92",
@@ -315,6 +414,24 @@
     "publishedAt": "2026-12-10T05:03:17.000Z"
   },
   {
+    "id": "70679b24c84cb344",
+    "title": "The hotel that wasn’t there: how a terrifying travel nightmare could ruin your holiday",
+    "summary": "You travel to your destination, excited for the days ahead, only to realise the accommodation you booked doesn’t actually exist. What to do next?",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/travel/2026/dec/10/hoax-hotel-travel-scam-holiday-travel-scam",
+    "publishedAt": "2026-12-10T05:00:19.000Z"
+  },
+  {
+    "id": "8148dcabe79a5d1c",
+    "title": "‘We didn’t want it to be too awe-inspiring’: can this raw, anti-iconic waterfront museum rescue Memphis?",
+    "summary": "The Tennessee city needs a downtown revival – but it has torn up the ‘flashy museum’ rulebook. Our writer watches the majestic Mississippi from the roof of Herzog and de Meuron’s wood-and-brick box.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/artanddesign/2026/dec/10/memphis-art-museum-herzog-and-de-meuron-waterfront",
+    "publishedAt": "2026-12-10T05:00:19.000Z"
+  },
+  {
     "id": "5f31036886c8cd3d",
     "title": "Fears over true extent of Iran’s clandestine networks as Europe hit by wave of terror plots",
     "summary": "Planned attacks in Netherlands, Sweden and UK suggest Tehran’s campaign of violence may extend further than once thought.",
@@ -547,6 +664,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o",
     "publishedAt": "2026-12-10T00:28:17.000Z"
+  },
+  {
+    "id": "c71ca525d608302e",
+    "title": "Militarised and fractured: 20 years of Mexico's drug war",
+    "summary": "Joint Operation Michoacán was meant to crush Mexico’s violent organised crime gangs - but two decades later, the killings continue.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ck4gn8yd39qpo",
+    "publishedAt": "2026-12-10T00:27:48.000Z"
   },
   {
     "id": "d0372dca2bfd3e95",
@@ -1197,6 +1323,15 @@
     "publishedAt": "2026-12-09T18:32:24.000Z"
   },
   {
+    "id": "5064447a271a835e",
+    "title": "Merz furiously denies own party helped AfD seize power in Saxony-Anhalt",
+    "summary": "Chancellor threatens to expel any party members found to have helped Ulrich Siegmund become premier in German state.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt",
+    "publishedAt": "2026-12-09T18:31:33.000Z"
+  },
+  {
     "id": "67a5cd065e3e98b8",
     "title": "Why the BBC and licence fee are under pressure, in six charts",
     "summary": "Corporation remains UK’s most trusted news source, but fewer households are paying and younger viewers are flocking to YouTube.",
@@ -1213,140 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o",
     "publishedAt": "2026-12-09T18:09:28.000Z"
-  },
-  {
-    "id": "0b1af7c9db96c8f9",
-    "title": "Who’s who in the all-male AfD cabinet appointed by Ulrich Siegmund in Saxony-Anhalt?",
-    "summary": "Here are some of the most prominent figures who’ll be running things for the far-right party in the German state.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/09/whos-who-in-the-all-male-afd-cabinet-appointed-by-ulrich-siegmund-in-saxony-anhalt",
-    "publishedAt": "2026-12-09T18:08:38.000Z"
-  },
-  {
-    "id": "26fafb0f1a652d8a",
-    "title": "At least 11 arrested at anti-datacenter protest outside New York AI summit",
-    "summary": "Dozens of protesters call on governor Kathy Hochul to sign broader legislation to block construction of AI datacenters.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/09/new-york-ai-datacenter-protest-arrests",
-    "publishedAt": "2026-12-09T18:04:35.000Z"
-  },
-  {
-    "id": "104383fd84feeeb2",
-    "title": "‘Disturbing’ debt collection tactics see Australians pursued at work and threatened with homelessness, report says",
-    "summary": "One debt collector even threatened to sell someone’s car despite them living in it, Asic finds.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/10/debt-collection-practices-australia-asic-report-lenders",
-    "publishedAt": "2026-12-09T18:00:05.000Z"
-  },
-  {
-    "id": "85b0245bd4f312f6",
-    "title": "John Healey promises to put ‘cheap energy first’ in 10-year plan",
-    "summary": "Chancellor declines to commit to further help for households with soaring bills, as he visits India on trade trip.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/money/2026/dec/09/john-healey-promises-to-put-cheap-energy-first-in-10-year-plan",
-    "publishedAt": "2026-12-09T18:00:04.000Z"
-  },
-  {
-    "id": "7aa42851abad9e6d",
-    "title": "Giving it up to get almost nothing. The data bind that traps us all",
-    "summary": "The Woolworths data breach shows how people can be exposed to hackers through simple activities like grocery shopping. So why are customers taking on all the risk?",
-    "category": "Economy",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-10/data-harvesting-risks-cyber-attacks-and-security-failures/107479506",
-    "publishedAt": "2026-12-09T18:00:00.000Z"
-  },
-  {
-    "id": "34c8b029b69a0abe",
-    "title": "Woolworths shoppers hit by scam emails as experts call for stronger penalties",
-    "summary": "Consumers and cybersecurity experts are questioning whether more can be done to protect personal data after a string of cyber attacks against some of Australia's largest retailers.",
-    "category": "Economy",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-10/woolworths-shoppers-get-scam-emails-after-cyber-attack/107473208",
-    "publishedAt": "2026-12-09T18:00:00.000Z"
-  },
-  {
-    "id": "de4f55672f8eb647",
-    "title": "Manosphere influencer Andrew Tate faces four new sex-offence charges",
-    "summary": "Andrew Tate and his brother Tristan are jailed in US, fighting extradition to UK to face charges including rape.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/9/manosphere-influencer-andrew-tate-faces-4-new-counts-of-sex-offence-charges?traffic_source=rss",
-    "publishedAt": "2026-12-09T17:57:44.000Z"
-  },
-  {
-    "id": "a0ebfb8a8888b2f7",
-    "title": "Thunderstorm leaves 11 dead and 800,000 without drinking water in Paraguay",
-    "summary": "President Pedro Alliana declared a 30-day emergency in the nation's capital and surrounding area.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay?traffic_source=rss",
-    "publishedAt": "2026-12-09T17:57:24.000Z"
-  },
-  {
-    "id": "b132dc02aa7219a7",
-    "title": "Businesses told to patch systems over vulnerability in Microsoft software",
-    "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go",
-    "publishedAt": "2026-12-09T17:57:17.000Z"
-  },
-  {
-    "id": "b42ceaabb09046ba",
-    "title": "Four men arrested near RAF Fairford cleared of criminal wrongdoing",
-    "summary": "Police to take no further action against four of the five men they detained close Gloucestershire base in September.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/09/four-men-arrested-near-raf-fairford-cleared-of-criminal-wrongdoing",
-    "publishedAt": "2026-12-09T17:52:31.000Z"
-  },
-  {
-    "id": "3f9d768362f0856c",
-    "title": "Meta faces a UK investigation into restrictions for third-party AI agents on WhatsApp",
-    "summary": "Britain’s competition regulator has launched an investigation into Meta for potentially breaking U.K. competition law by blocking rival AI agents on WhatsApp.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/meta-faces-uk-investigation-restrictions-party-ai-agents-138792549",
-    "publishedAt": "2026-12-09T17:48:33.000Z"
-  },
-  {
-    "id": "fc0084299c0772e1",
-    "title": "Hackers access Hargreaves Lansdown client data after cyber-attack",
-    "summary": "Balance information and NI numbers of customers visible during security breach for online investment platform.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/09/hackers-hargreaves-lansdown-client-data-cyber-attack",
-    "publishedAt": "2026-12-09T17:48:31.000Z"
-  },
-  {
-    "id": "1c64fd7c57edf8d8",
-    "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-    "summary": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o",
-    "publishedAt": "2026-12-09T17:45:48.000Z"
-  },
-  {
-    "id": "91675547cbaf95ab",
-    "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
-    "summary": "Air strikes reportedly hit Sanaa, Taiz, Saada as Yemeni government forces intensify attacks on Houthis.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss",
-    "publishedAt": "2026-12-09T17:40:01.000Z"
-  },
-  {
-    "id": "60ea5fc2f315a04b",
-    "title": "New dwarf planet identified beyond Neptune – with a little help from AI",
-    "summary": "Tess TNO-2, one-third the diameter of Pluto, was discovered independently by researchers in the US and Canada.",
-    "category": "Science",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/science/2026/dec/09/dwarf-planet-discovered-tess-tno-2-ai",
-    "publishedAt": "2026-12-09T17:31:40.000Z"
   }
 ]
