@@ -1,5 +1,77 @@
 [
   {
+    "id": "6b53a3b171b8e7fd",
+    "title": "I collected labels like Pokémon cards before PMDD diagnosis",
+    "summary": "It's hoped the Department of Health's Women's Health Action Plan will shape healthcare priorities and services.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq7027gzp0rpo",
+    "publishedAt": "2026-12-10T06:15:45.000Z"
+  },
+  {
+    "id": "6ae2613087ebb9e5",
+    "title": "Napoleon’s sword outlived his empire. Now it could fetch millions — but must stay in France",
+    "summary": "Napoleon's iconic saber, a gold-decorated sword, is going up for auction in Paris on Thursday.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/napoleons-sword-outlived-empire-now-fetch-millions-stay-138807371",
+    "publishedAt": "2026-12-10T05:24:28.000Z"
+  },
+  {
+    "id": "782854891de350d4",
+    "title": "‘Insane’: unusually close ‘twin’ tropical storms straddle equator, sending cyclone experts into a spin",
+    "summary": "Storms Kaani and Bertrand are swirling in opposite directions on either side of the equator above the Indian ocean. They are just 980km apart.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/10/twin-tropical-cyclones-storms-kaani-bertrand-equator-indian-ocean",
+    "publishedAt": "2026-12-10T05:19:46.000Z"
+  },
+  {
+    "id": "0e8ada236dc13c6a",
+    "title": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow",
+    "summary": "Traditional US allies are increasingly looking to chart a future beyond reliance on Washington.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow?traffic_source=rss",
+    "publishedAt": "2026-12-10T05:06:15.000Z"
+  },
+  {
+    "id": "233234b47eef20a4",
+    "title": "‘Half country’: Iran-Azerbaijan ties sour following Aliyev’s US visit",
+    "summary": "Analysts say the row reflects longstanding tensions, heightened by the US-Israel war on Iran.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news-analysis/2026/12/10/half-country-iran-azerbaijan-ties-sour-following-aliyevs-us-visit?traffic_source=rss",
+    "publishedAt": "2026-12-10T05:03:17.000Z"
+  },
+  {
+    "id": "5f31036886c8cd3d",
+    "title": "Fears over true extent of Iran’s clandestine networks as Europe hit by wave of terror plots",
+    "summary": "Planned attacks in Netherlands, Sweden and UK suggest Tehran’s campaign of violence may extend further than once thought.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots",
+    "publishedAt": "2026-12-10T05:00:18.000Z"
+  },
+  {
+    "id": "3c455df35a746c53",
+    "title": "Terrorist label ‘is worst thing in the world’, says mother of jailed Palestine Action supporter",
+    "summary": "Charlotte Head is one of four activists appealing against their sentences for raiding an Israeli arms factory in Bristol.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/10/terrorist-label-worst-thing-mother-jailed-palestine-action-supporter-charlotte-head",
+    "publishedAt": "2026-12-10T05:00:18.000Z"
+  },
+  {
+    "id": "b13c7669d8727cf3",
+    "title": "First gas exploration licence in more than a decade approved by NSW government",
+    "summary": "Achilles Energy to explore 8,800 sq km area in state’s far west, a move criticised as a ‘major threat’ to land, water and communities.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/10/first-gas-exploration-license-in-more-than-a-decade-approved-by-nsw-government",
+    "publishedAt": "2026-12-10T04:52:41.000Z"
+  },
+  {
     "id": "0cb0c72125d96725",
     "title": "WHO calls for six-month truce to contain DR Congo Ebola outbreak",
     "summary": "Violence in eastern DR Congo is impacting efforts to contain the country's deadliest Ebola outbreak on record.",
@@ -180,6 +252,24 @@
     "publishedAt": "2026-12-10T00:31:09.000Z"
   },
   {
+    "id": "04edf8b53397e317",
+    "title": "'I don't think Vance has it in the bag' - some top Republicans sceptical of VP's 2028 chances",
+    "summary": "Vance’s statements after the party's midterms defeat have rankled some, while others are waiting to see how the race shapes up.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c64gn9g0141wo",
+    "publishedAt": "2026-12-10T00:30:51.000Z"
+  },
+  {
+    "id": "04648a3d4b4bb3ec",
+    "title": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
+    "summary": "Bridal fashion show on wheels seeks to showcase local talent amid years of conflict in eastern Congo.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o",
+    "publishedAt": "2026-12-10T00:28:17.000Z"
+  },
+  {
     "id": "d0372dca2bfd3e95",
     "title": "Why this super El Niño is raising new questions about our changing climate",
     "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
@@ -187,6 +277,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po",
     "publishedAt": "2026-12-10T00:27:23.000Z"
+  },
+  {
+    "id": "dfb26dcb1a356a75",
+    "title": "What can Germany's far-right AfD do with its new power in the east?",
+    "summary": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do",
+    "publishedAt": "2026-12-10T00:26:50.000Z"
   },
   {
     "id": "8ac69f98abbd74a6",
@@ -342,6 +441,15 @@
     "publishedAt": "2026-12-09T22:55:49.000Z"
   },
   {
+    "id": "1db8ea321cad7f85",
+    "title": "One year into Australia’s ‘world-leading’ social media ban, what has changed? It depends who you ask",
+    "summary": "Communications minister Anika Wells says ban is having ‘real impact’, but for some teenagers the change has barely registered.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/10/one-year-into-australias-world-leading-social-media-ban-what-has-changed-it-depends-who-you-ask",
+    "publishedAt": "2026-12-09T22:43:14.000Z"
+  },
+  {
     "id": "0dfeae552718287d",
     "title": "Amazon trials step-climbing robot delivery dog in Texas",
     "summary": "Company says the new system is ‘collaborative’ and joins fleet of unmanned warehouse robots and aerial drones.",
@@ -430,6 +538,15 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/09/nx-s1-6069731/kenya-court-strikes-down-2-45-billion-u-s-health-deal-over-patient-privacy-concerns",
     "publishedAt": "2026-12-09T21:42:51.000Z"
+  },
+  {
+    "id": "4d9cc511036b3df5",
+    "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+    "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo",
+    "publishedAt": "2026-12-09T21:41:34.000Z"
   },
   {
     "id": "89bbebc1104f3556",
@@ -1231,122 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/music/2026/dec/09/pop-fans-online-promotion-marketing-pages-accounts-unpaid-labour",
     "publishedAt": "2026-12-09T15:00:42.000Z"
-  },
-  {
-    "id": "5119909e5ae927f5",
-    "title": "27 of the best UK Christmas gifts for 12-year-olds – chosen by 12-year-olds",
-    "summary": "Flip phones, lip balm, golf clubs and loungewear … tweens know exactly what they want.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/thefilter/2026/dec/09/best-toys-gifts-twelve-year-olds-uk",
-    "publishedAt": "2026-12-09T15:00:41.000Z"
-  },
-  {
-    "id": "a9b21c0eb0637ee4",
-    "title": "Megaspeed denies ties to Chinese businessman accused in Nvidia scandal",
-    "summary": "Singapore-based Megaspeed refutes claims linking Shao to its operations, reserving its rights for legal action against him.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal?traffic_source=rss",
-    "publishedAt": "2026-12-09T14:54:41.000Z"
-  },
-  {
-    "id": "18603868e74db6c5",
-    "title": "Man who spent 41 years on death row in Utah has murder conviction thrown out",
-    "summary": "Douglas Stewart Carter, 71, a Black man imprisoned for 1985 killing of a white woman, was freed on bail in September.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/09/douglas-carter-utah-murder-conviction-overturned",
-    "publishedAt": "2026-12-09T14:44:41.000Z"
-  },
-  {
-    "id": "2e80cff689827095",
-    "title": "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
-    "summary": "The scandal hasn't done Abu Dhabi's reputation in the UK any good, but whether that applies more broadly is up for debate.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo",
-    "publishedAt": "2026-12-09T14:44:10.000Z"
-  },
-  {
-    "id": "5fddb9ac5cf8d05e",
-    "title": "Burnham vows to set out BBC funding plan insisting its future is in national interest",
-    "summary": "PM says broadcaster is ‘vital asset’ as government considers charge through council tax or on streaming service users.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/media/2026/dec/09/bbc-future-funding-licence-andy-burnham",
-    "publishedAt": "2026-12-09T14:43:19.000Z"
-  },
-  {
-    "id": "f6b93fd08f452b23",
-    "title": "System failures delay or cancel more than 100 domestic flights across Japan",
-    "summary": "System failures have caused over 100 domestic flight cancellations or delays at airports across Japan, affecting thousands of passengers.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/system-failures-delay-cancel-100-domestic-flights-japan-138782848",
-    "publishedAt": "2026-12-09T14:36:23.000Z"
-  },
-  {
-    "id": "c3184c86bff881ea",
-    "title": "Datacentre in east London will be financed using crypto firm linked to Donald Trump",
-    "summary": "The storage sheds will be the size of 56 football pitches, while the development has been called a ‘massacre’ of green belt land by locals in Havering.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/09/datacentre-in-east-london-will-be-financed-using-crypto-firm-linked-to-donald-trump",
-    "publishedAt": "2026-12-09T14:32:40.000Z"
-  },
-  {
-    "id": "67029538d07c6e88",
-    "title": "European Commission reveals rapid-action trade war tools including ‘kill switch’",
-    "summary": "Diversify EU proposals will restrict access to markets if necessary and ‘act in advance’ to stop trade dependencies.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/09/european-commission-reveals-rapid-action-trade-war-tools-including-kill-switch",
-    "publishedAt": "2026-12-09T14:30:21.000Z"
-  },
-  {
-    "id": "c019b2654075fa03",
-    "title": "Spotify cuts hundreds of jobs as it reshapes operations amid AI push",
-    "summary": "Music streaming company says it is trimming 5% of its workforce, or about 400 ⁠employees, in a restructuring.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/09/spotify-layoffs-ai-piracy",
-    "publishedAt": "2026-12-09T14:30:17.000Z"
-  },
-  {
-    "id": "0a53d533eeed48a4",
-    "title": "Why Indonesia's treason probe shakes the country's political establishment",
-    "summary": "Indonesia’s widening treason investigation has become one of the biggest political crises of President Prabowo Subianto’s administration.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/indonesias-treason-probe-shakes-countrys-political-establishment-138773589",
-    "publishedAt": "2026-12-09T14:30:11.000Z"
-  },
-  {
-    "id": "83fd2c5d8ab9c8a3",
-    "title": "Seaside city near Rome divided over plans for a $650-million cruise ship port",
-    "summary": "The seaside city of Fiumicino outside Rome has sought for over a decade to develop its abandoned waterfront into a fancy big marina.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/seaside-city-rome-divided-plans-650-million-cruise-138776247",
-    "publishedAt": "2026-12-09T14:28:47.000Z"
-  },
-  {
-    "id": "c7842e405f80b66b",
-    "title": "Afghanistan says it struck Pakistan in retaliation for deadly airstrikes",
-    "summary": "Afghanistan says it has carried out retaliatory strikes against Pakistan.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/afghanistan-struck-pakistan-retaliation-deadly-airstrikes-138778494",
-    "publishedAt": "2026-12-09T14:28:23.000Z"
-  },
-  {
-    "id": "6d5c3306bfd1cef1",
-    "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
-    "summary": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o",
-    "publishedAt": "2026-12-09T14:14:29.000Z"
   }
 ]
