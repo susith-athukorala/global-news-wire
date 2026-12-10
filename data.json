@@ -1,5 +1,86 @@
 [
   {
+    "id": "79aacb0729d54bec",
+    "title": "Tax rebates to help councils clear up illegal waste sites",
+    "summary": "Landowners and farmers have criticised the government for failing to offer the rebate to other victims of waste crime.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo",
+    "publishedAt": "2026-12-10T11:10:54.000Z"
+  },
+  {
+    "id": "538f670555b2cc29",
+    "title": "Hezbollah calls for day of protest against the government in Lebanon",
+    "summary": "This is a breaking news story.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon?traffic_source=rss",
+    "publishedAt": "2026-12-10T10:56:29.000Z"
+  },
+  {
+    "id": "8e255186c7c0889f",
+    "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+    "summary": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o",
+    "publishedAt": "2026-12-10T10:55:51.000Z"
+  },
+  {
+    "id": "7bf146bed1ae5e93",
+    "title": "Royal Mail may be allowed to scrap Saturday deliveries after Ofcom warning",
+    "summary": "Watchdog chair, Ian Cheshire, writes to government saying ‘long-term future of service will require continued realism’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/10/royal-mail-saturday-deliveries-ofcom-warning",
+    "publishedAt": "2026-12-10T10:52:32.000Z"
+  },
+  {
+    "id": "e08c459dff865591",
+    "title": "Nvidia cuts Jensen Huang’s salary to $1: How will he get by?",
+    "summary": "The chipmaker's CEO will give up bonuses and new stock awards until 2028, while Nvidia rewards its other executives.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by?traffic_source=rss",
+    "publishedAt": "2026-12-10T10:35:26.000Z"
+  },
+  {
+    "id": "696383983ef12700",
+    "title": "Modest recovery in UK housing market expected in 2027",
+    "summary": "Nationwide predicts average house prices will rise by 1%, as higher energy and mortgage costs dampen demand.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/10/uk-housing-market-2027-house-prices-energy-mortgage-costs-nationwide",
+    "publishedAt": "2026-12-10T10:34:45.000Z"
+  },
+  {
+    "id": "f2e5ef77e112c8dd",
+    "title": "EU states agree deal to fast-track military movement across Europe",
+    "summary": "The move to speed up military responses comes amid growing concern over Russian threats to the European continent.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/10/eu-states-agree-deal-to-fast-track-military-movement-across-europe?traffic_source=rss",
+    "publishedAt": "2026-12-10T10:33:35.000Z"
+  },
+  {
+    "id": "59fe5ae55c8d9298",
+    "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+    "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro",
+    "publishedAt": "2026-12-10T10:27:49.000Z"
+  },
+  {
+    "id": "a52ecaf40affeb6e",
+    "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
+    "summary": "Ecuador's government launched a long-running security operation against gangs after murder rates soared.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o",
+    "publishedAt": "2026-12-10T10:18:59.000Z"
+  },
+  {
     "id": "2882ea4761455480",
     "title": "Flu cases in hospital hit record high as NHS warns of tough winter",
     "summary": "The number of patients in hospital in England with flu has hit 5,793 – the highest since modern records began in 2021.",
@@ -63,6 +144,15 @@
     "publishedAt": "2026-12-10T09:53:36.000Z"
   },
   {
+    "id": "751f442d78353bdf",
+    "title": "What to know about Israel's new government",
+    "summary": "Israel's parliament is expected to vote Thursday to approve a new government led by Gadi Eisenkot. Israel's 38th government is expected to be sworn in Thursday afternoon local time, following the historic elections in October.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government",
+    "publishedAt": "2026-12-10T09:44:44.000Z"
+  },
+  {
     "id": "9a9603e59152aa6c",
     "title": "Ahead of Eisenkot’s vote of confidence, who stands where in the Knesset?",
     "summary": "Eisenkot's coalition of right, centrist and left-wing parties aims to end Netanyahu’s time in office.",
@@ -124,6 +214,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/10/why-wont-the-bank-of-england-give-back-4bn-of-venezuelan-gold?traffic_source=rss",
     "publishedAt": "2026-12-10T08:05:01.000Z"
+  },
+  {
+    "id": "1656705b04f78577",
+    "title": "Fifa peace prize will not be awarded this year with future uncertain after Trump backlash",
+    "summary": "The Fifa peace prize will not be awarded this year with a decision on the long-term future of Gianni Infantino’s controversial award delayed until 2027.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/football/2026/dec/10/fifa-peace-prize-will-not-be-awarded-this-year-with-future-uncertain-after-trump-backlash",
+    "publishedAt": "2026-12-10T08:00:23.000Z"
   },
   {
     "id": "d3d5fd3802128193",
@@ -1215,6 +1314,15 @@
     "publishedAt": "2026-12-09T19:07:44.000Z"
   },
   {
+    "id": "b132dc02aa7219a7",
+    "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+    "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go",
+    "publishedAt": "2026-12-09T19:05:08.000Z"
+  },
+  {
     "id": "1317b41048cd3770",
     "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on the US",
     "summary": "First major update in two decades focuses on Ottawa’s ‘cornerstone’ relations with Europe, and underlines importance of China and India.",
@@ -1240,113 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill",
     "publishedAt": "2026-12-09T19:02:49.000Z"
-  },
-  {
-    "id": "c0a72cfb0da49adb",
-    "title": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
-    "summary": "Attack injures 13 people and is second strike on a skyscraper in Saudi capital in a week.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
-    "publishedAt": "2026-12-09T19:00:14.000Z"
-  },
-  {
-    "id": "04e613035d9a2032",
-    "title": "Abuse of women and girls using tech is increasing, UK attorney general says",
-    "summary": "Exclusive: Ellie Reeves promises new support for victims targeted by AI and tech devices in England and Wales.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/09/women-girls-targeted-ai-tech-devices-attorney-general-ellie-reeves",
-    "publishedAt": "2026-12-09T18:59:11.000Z"
-  },
-  {
-    "id": "aa2e04f51a17712e",
-    "title": "‘What Americans want’: Sanders and Wyden to introduce Medicare for All bill",
-    "summary": "Senators pledge to work toward a single-payer health system, and investigate insurance and drug companies.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/09/medicare-for-all-bill-bernie-sanders-ron-wyden",
-    "publishedAt": "2026-12-09T18:55:50.000Z"
-  },
-  {
-    "id": "b563a0e9727e85de",
-    "title": "Meek surrender would a bad way for Melrose to leave the FTSE 100 index | Nils Pratley",
-    "summary": "Takeover terms from US private equity duo are hardly knockout for a company with a bullish trading update – and outlook.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/09/melrose-ftse-100-us-private-equity-takeover-bid",
-    "publishedAt": "2026-12-09T18:53:54.000Z"
-  },
-  {
-    "id": "13e0d491798b4000",
-    "title": "Rubio backs Trump’s troop, Ukraine aid threats: ‘Makes all the sense’",
-    "summary": "The top US diplomat doubles down on remarks by President Donald Trump as the country veers towards a shutdown.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/9/rubio-backs-trumps-troop-ukraine-aid-threats-makes-all-the?traffic_source=rss",
-    "publishedAt": "2026-12-09T18:52:51.000Z"
-  },
-  {
-    "id": "4af058b43395d1e1",
-    "title": "Kemi wants to oppose whatever Burnham does with the BBC. The problem is, he can’t decide",
-    "summary": "While his opponents had no good ideas of their own, the PM’s instinctive response to any question is to delay.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/09/kemi-wants-to-oppose-whatever-burnham-does-with-the-bbc-the-problem-is-he-cant-decide",
-    "publishedAt": "2026-12-09T18:47:08.000Z"
-  },
-  {
-    "id": "d25086379dbd3619",
-    "title": "Muckamore inquiry recommendations accepted by Department of Health",
-    "summary": "The inquiry ran for three years and made more than 100 recommendations when it was published in June 2026.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ckge3p4n1v82o",
-    "publishedAt": "2026-12-09T18:40:09.000Z"
-  },
-  {
-    "id": "2855742df5e77b6d",
-    "title": "Nobel laureate ‘almost’ certain Israeli leaders will face trial over Gaza",
-    "summary": "Navi Pillay, who chaired the UN inquiry on Gaza, says ‘high-level perpetrators will be brought to book’ for the genocide.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/9/nobel-laureate-almost-certain-israeli-leaders-will-face-trial-over-gaza?traffic_source=rss",
-    "publishedAt": "2026-12-09T18:34:55.000Z"
-  },
-  {
-    "id": "6e9a5dd0cf3adcfe",
-    "title": "Sentimental Alex Eala draws huge crowd in Philippines tennis homecoming",
-    "summary": "World number 15 Alex Eala attracts a crowd of 31,000 for an exhibition tennis match in her home country.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/9/sentimental-alex-eala-draws-huge-crowd-in-philippines-tennis-homecoming?traffic_source=rss",
-    "publishedAt": "2026-12-09T18:32:24.000Z"
-  },
-  {
-    "id": "5064447a271a835e",
-    "title": "Merz furiously denies own party helped AfD seize power in Saxony-Anhalt",
-    "summary": "Chancellor threatens to expel any party members found to have helped Ulrich Siegmund become premier in German state.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt",
-    "publishedAt": "2026-12-09T18:31:33.000Z"
-  },
-  {
-    "id": "67a5cd065e3e98b8",
-    "title": "Why the BBC and licence fee are under pressure, in six charts",
-    "summary": "Corporation remains UK’s most trusted news source, but fewer households are paying and younger viewers are flocking to YouTube.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/media/2026/dec/09/why-the-bbc-and-licence-fee-are-under-pressure-in-six-charts",
-    "publishedAt": "2026-12-09T18:30:34.000Z"
-  },
-  {
-    "id": "37b909eea33d8bb2",
-    "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
-    "summary": "The late princess wore the strapless evening dress to a dinner hours after the then-Prince Charles publicly admitted to an affair during their marriage.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o",
-    "publishedAt": "2026-12-09T18:09:28.000Z"
   }
 ]
