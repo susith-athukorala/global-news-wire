@@ -1,5 +1,68 @@
 [
   {
+    "id": "58606f4882d0d96f",
+    "title": "Israel will have a new prime minister if parliament backs Eisenkot's government",
+    "summary": "Israel will get a new prime minister if parliament votes to approve opposition leader Gadi Eisenkot’s government and unseat Benjamin Netanyahu, the country’s longest-serving premier.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/israel-new-prime-minister-parliament-backs-eisenkots-government-138807166",
+    "publishedAt": "2026-12-10T07:14:52.000Z"
+  },
+  {
+    "id": "c1753e57869635b7",
+    "title": "Japanese police believe an 85-year-old man killed a dentist then himself with a revolver",
+    "summary": "Police in the western Japanese city of Hiroshima are investigating a shooting in which an 85-year-old South Korean man is believed to have killed a dentist then himself with a revolver of unknown origin.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/japanese-police-85-year-man-killed-dentist-revolver-138808769",
+    "publishedAt": "2026-12-10T07:14:36.000Z"
+  },
+  {
+    "id": "a6cf5da0386e3c1a",
+    "title": "Brazil’s soccer-loving girls watch closely and dream big as Women’s World Cup draw approaches",
+    "summary": "The excitement of young female footballers in Brazil ahead of Friday's Women's World Cup draw adds to the evidence that the sport is growing in Latin America’s powerhouse and could get a massive boost in next year’s tournament.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/brazils-soccer-loving-girls-watch-closely-dream-big-138807979",
+    "publishedAt": "2026-12-10T07:13:56.000Z"
+  },
+  {
+    "id": "56ddde5b7ca3b9ca",
+    "title": "Why the power struggle between Lebanon's government and Hezbollah is intensifying",
+    "summary": "Hezbollah supporters have been blocking roads in Lebanon, creating chaos in Beirut and beyond.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/power-struggle-lebanons-government-hezbollah-intensifying-138807378",
+    "publishedAt": "2026-12-10T07:13:28.000Z"
+  },
+  {
+    "id": "2cd8d59354eec027",
+    "title": "Napoleon's sword outlived his empire. Now it could fetch millions",
+    "summary": "The gold-decorated saber accompanied the feared French general into the Battle of Marengo. The buyer will get a piece of the legend, with one condition: it cannot permanently leave the country.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/10/nx-s1-6071489/napoleon-sword-auction-paris",
+    "publishedAt": "2026-12-10T07:13:14.000Z"
+  },
+  {
+    "id": "bc02c9316f099d84",
+    "title": "Indian state races to fight spread of deadly Nipah virus",
+    "summary": "At least five people have died from the virus and nearly 700 have been quarantined in Telangana state.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o",
+    "publishedAt": "2026-12-10T07:08:53.000Z"
+  },
+  {
+    "id": "18640bb696db9483",
+    "title": "When Israeli raids in occupied West Bank homes kill",
+    "summary": "There has been a spate of deaths caused by brain haemorrhages and other conditions following Israeli raids on homes.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/10/when-israeli-raids-in-occupied-west-bank-homes-kill?traffic_source=rss",
+    "publishedAt": "2026-12-10T06:52:41.000Z"
+  },
+  {
     "id": "065c7bb0977aac3e",
     "title": "Thursday briefing: In one German state, the far-right AfD is now in power – what happens next?",
     "summary": "In today’s newsletter: The AfD’s victory in Saxony-Anhalt has exposed the weakness in Germany’s frontier against the far right, and the rise of populism across Europe.",
@@ -7,6 +70,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/world/2026/dec/10/thursday-briefing-in-one-german-state-the-far-right-afd-is-now-in-power-what-happens-next",
     "publishedAt": "2026-12-10T06:43:48.000Z"
+  },
+  {
+    "id": "0fafcbda472eaff9",
+    "title": "‘Lives are like hell’: Gaza’s children forced to grow up before their time",
+    "summary": "Children in Gaza shoulder adult responsibilities amid loss, displacement, and trauma.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/10/lives-are-like-hell-gazas-children-forced-to-grow-up-before-their-time?traffic_source=rss",
+    "publishedAt": "2026-12-10T06:39:53.000Z"
   },
   {
     "id": "39c6336e4aa40d7d",
@@ -684,6 +756,15 @@
     "publishedAt": "2026-12-09T21:12:32.000Z"
   },
   {
+    "id": "3a1a5401338e95df",
+    "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+    "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o",
+    "publishedAt": "2026-12-09T21:05:59.000Z"
+  },
+  {
     "id": "34f4db9cfab2325f",
     "title": "Australian on trial for murder in Thailand says teen victim died during struggle and ‘fell’ into suitcase",
     "summary": "Simon Peter Carman, 46, denied he murdered Tunchanok Donhomla at his trial on Wednesday.",
@@ -1267,86 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar",
     "publishedAt": "2026-12-09T16:00:02.000Z"
-  },
-  {
-    "id": "b0416e0645372143",
-    "title": "EU rolls out economic defenses aimed at China in all but name",
-    "summary": "The European Commission has announced new economic measures to protect its industries and secure critical supplies for technologies like electric vehicles and AI.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/eu-rolls-economic-defenses-aimed-china-138786101",
-    "publishedAt": "2026-12-09T15:56:28.000Z"
-  },
-  {
-    "id": "7a3933a2a7152d55",
-    "title": "Malaria cases and deaths rose in 2025 as funding gaps persisted, WHO says",
-    "summary": "The World Health Organization reports that malaria cases and deaths rose worldwide in 2025.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/malaria-cases-deaths-rose-2025-funding-gaps-persisted-138785824",
-    "publishedAt": "2026-12-09T15:52:17.000Z"
-  },
-  {
-    "id": "7a6b448a948edc4f",
-    "title": "New Zealand finds design problems with an Airbus jet switch that killed an engine during a flight",
-    "summary": "New Zealand aviation safety investigators say 13,000 Airbus aircraft worldwide have switches that, if faulty, could shut down a plane engine without warning.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/new-zealand-finds-design-problems-airbus-jet-switch-138787118",
-    "publishedAt": "2026-12-09T15:52:13.000Z"
-  },
-  {
-    "id": "7d5206553b2a54d3",
-    "title": "UK prosecutors charge influencer Andrew Tate with 4 new counts of sexual activity",
-    "summary": "British prosecutors have charged influencer Andrew Tate with four new counts of sexual activity with a 15-year-old girl.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/uk-prosecutors-charge-influencer-andrew-tate-4-new-138787491",
-    "publishedAt": "2026-12-09T15:52:10.000Z"
-  },
-  {
-    "id": "9fecbf5cdf742c59",
-    "title": "Nobel Peace Prize winner Navi Pillay says the international legal order she helped build will endure",
-    "summary": "",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/nobel-peace-prize-winner-navi-pillay-international-legal-138788286",
-    "publishedAt": "2026-12-09T15:52:09.000Z"
-  },
-  {
-    "id": "8dae92accb6f5835",
-    "title": "Third of adults struggle financially, survey says",
-    "summary": "A survey says 31% of adults reported financial difficulties, a similar proportion to 2025 (30%).",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6x291k9198go",
-    "publishedAt": "2026-12-09T15:52:06.000Z"
-  },
-  {
-    "id": "8692e23114014a01",
-    "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
-    "summary": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo",
-    "publishedAt": "2026-12-09T15:45:58.000Z"
-  },
-  {
-    "id": "cc6362d5eb07687c",
-    "title": "Living wage campaign sets higher rate for 2027",
-    "summary": "The Jersey Living Wage Campaign has decided what minimum income is needed to meet basic needs.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ck79248w3077o",
-    "publishedAt": "2026-12-09T15:40:05.000Z"
-  },
-  {
-    "id": "59cb96114da341d6",
-    "title": "Farage says he would speak to Germany’s AfD – and Burnham should too",
-    "summary": "Reform leader says refusing to meet far-right party that has won power in Saxony-Anhalt would be ‘small-minded’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/09/nigel-farage-germany-far-right-afd-andy-burnham",
-    "publishedAt": "2026-12-09T15:35:10.000Z"
   }
 ]
