@@ -1,5 +1,59 @@
 [
   {
+    "id": "1568d72445e050d4",
+    "title": "Christmas gifts donated for 1,400 children",
+    "summary": "More than 800 referrals have been made to a charity providing Christmas gifts for children in Bristol.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq99elnd2e7lo",
+    "publishedAt": "2026-12-11T06:15:25.000Z"
+  },
+  {
+    "id": "ba42b33de76fcb63",
+    "title": "Warnings over surgeon years before he was stopped",
+    "summary": "A BBC investigation finds concerns about Tony Dixon were raised years before he was suspended.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c3dx1yv478r8o",
+    "publishedAt": "2026-12-11T06:11:46.000Z"
+  },
+  {
+    "id": "2c30ea7107b8be45",
+    "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+    "summary": "The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm752x02zy57o",
+    "publishedAt": "2026-12-11T06:02:24.000Z"
+  },
+  {
+    "id": "e89cc839f1d59cde",
+    "title": "India’s Modi visits Canada with a free trade deal in sight 2 years after diplomatic expulsions",
+    "summary": "Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi are expected to announce Saturday that they’ve concluded free trade talks, two years after their countries expelled each other’s top diplomats over allegations of murder and in.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/indias-modi-visits-canada-free-trade-deal-sight-138838411",
+    "publishedAt": "2026-12-11T05:40:39.000Z"
+  },
+  {
+    "id": "d86c2447bbc123f0",
+    "title": "NDIS cuts, no cost-of-living support and no gas tax: five key takeaways from Jim Chalmers’ Myefo 2026",
+    "summary": "The treasurer says the midyear economic and fiscal outlook strikes a ‘careful balance’ but critics say cuts should be aimed at big business.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/11/myefo-2026-key-takeaways-ndis-cuts-cost-of-living-gas-tax-midyear-budget-update-explained",
+    "publishedAt": "2026-12-11T05:39:56.000Z"
+  },
+  {
+    "id": "24148ee09a995cb4",
+    "title": "Modi’s Canada visit signals sharp break from Trudeau-era tensions",
+    "summary": "India-Canada relations in swift repair as PM Carney prioritises trade over New Delhi's alleged transnational crimes.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions?traffic_source=rss",
+    "publishedAt": "2026-12-11T05:20:11.000Z"
+  },
+  {
     "id": "4b9c2913f3ad1800",
     "title": "Can a government-backed telecoms company weaken Yemen’s Houthis?",
     "summary": "Yemen's government aims to challenge Houthi control of telecoms with a new $810m Saudi-backed company.",
@@ -25,6 +79,42 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur?traffic_source=rss",
     "publishedAt": "2026-12-11T05:02:53.000Z"
+  },
+  {
+    "id": "13dbe9e7e34ee312",
+    "title": "Figs and night-time gardening in vogue as climate heats up, says RHS",
+    "summary": "Annual report by Royal Horticultural Society predicts trend to continue as temperatures rise.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/11/figs-night-time-gardening-climate-heats-royal-horticultural-society",
+    "publishedAt": "2026-12-11T05:01:47.000Z"
+  },
+  {
+    "id": "ed5d1156004e6f64",
+    "title": "‘Extraordinary’ manuscript find suggests Shakespeare was being quoted even in his day",
+    "summary": "Lines from Much Ado About Nothing found among quotes compiled by law students to use in speeches soon after the play was published in 1600.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/culture/2026/dec/11/extraordinary-manuscript-find-suggests-shakespeare-was-being-quoted-even-in-his-day",
+    "publishedAt": "2026-12-11T05:00:50.000Z"
+  },
+  {
+    "id": "3e87b3c002d6213c",
+    "title": "Fossil fuel industry banned from recruitment fairs at one in eight UK universities",
+    "summary": "‘Incredible wins’ for student campaigns as survey finds most institutions have committed to divest from big oil.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/education/2026/dec/11/fossil-fuel-industry-recruitment-fairs-uk-universities",
+    "publishedAt": "2026-12-11T05:00:50.000Z"
+  },
+  {
+    "id": "d4002163cd55ee59",
+    "title": "Burnham expected to be drawn into battle over new UN secretary general",
+    "summary": "UAE to try to break deadlock over Lana Nusseibeh’s candidacy at G20 summit in Miami next week.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae",
+    "publishedAt": "2026-12-11T05:00:47.000Z"
   },
   {
     "id": "8b99f7ca437b8742",
@@ -1258,95 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo",
     "publishedAt": "2026-12-10T14:17:21.000Z"
-  },
-  {
-    "id": "71553d1b12fdd16c",
-    "title": "Germany’s far-right AfD now has a state government: What’s next?",
-    "summary": "Resentment and deprivation are cited as factors driving Germany’s far-right surge, experts say.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/10/germanys-far-right-afd-now-has-a-state-government-whats-next?traffic_source=rss",
-    "publishedAt": "2026-12-10T14:12:10.000Z"
-  },
-  {
-    "id": "70bed1d58d779ab6",
-    "title": "What is the ‘Netflix tax’ row brewing in the UK over BBC funding?",
-    "summary": "BBC faces funding crisis as the government outlines plans to fix broadcaster's cash shortfall.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/10/what-is-the-netflix-tax-row-brewing-in-the-uk-over-bbc-funding?traffic_source=rss",
-    "publishedAt": "2026-12-10T14:09:42.000Z"
-  },
-  {
-    "id": "aaee9e14ea82ab02",
-    "title": "CDs are back and we’re making more films – but not watching them: what’s the state of Australian culture in 2026?",
-    "summary": "A major new report by Creative Australia tracks the health of the arts industries. Some of it we already knew – but there are a few surprises.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/culture/2026/dec/11/state-of-australian-culture-creative-arts-2026-report",
-    "publishedAt": "2026-12-10T14:00:31.000Z"
-  },
-  {
-    "id": "c287af87558b8bc7",
-    "title": "Your personal information has been stolen in a cyber-attack. Can you sue?",
-    "summary": "With the personal data of millions of Australians exposed after a spate of hacking, an obvious question is what recourse do you have if you’re affected. We ask the experts.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/11/your-personal-information-has-been-stolen-in-a-cyber-attack-can-you-sue",
-    "publishedAt": "2026-12-10T14:00:31.000Z"
-  },
-  {
-    "id": "c05e9f09a752bcc8",
-    "title": "Australian court overturns denial of visa for Palestinian woman seeking medical care after Gaza bombing",
-    "summary": "Decision not to give Médecins Sans Frontières worker visa did not adequately consider her strong reason to go home after treatment, court says.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/11/palestinian-medecins-sans-frontieres-worker-australian-visa-medical-treatment-ntwnfb",
-    "publishedAt": "2026-12-10T14:00:30.000Z"
-  },
-  {
-    "id": "e45e23c85900f8bc",
-    "title": "UK suffers worst ever harvest after record heat and drought devastate crops",
-    "summary": "Extreme heat killed plants and made some farms economically unviable, with total losses of up to £322m according to the ECIU.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/10/uk-worst-ever-harvest-record-heat-drought-devastate-crops",
-    "publishedAt": "2026-12-10T13:53:57.000Z"
-  },
-  {
-    "id": "4c87d88682370250",
-    "title": "US inflation steady at 3.7% - here's what is happening with prices",
-    "summary": "US inflation eased slightly in November due to lower petrol prices.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o",
-    "publishedAt": "2026-12-10T13:49:52.000Z"
-  },
-  {
-    "id": "d0764ec9fefcb3b7",
-    "title": "US inflation remains stubbornly high as consumer prices rise",
-    "summary": "Economy saw annual inflation increase to 3.7% as war on Iran has caused energy prices to spike.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
-    "publishedAt": "2026-12-10T13:47:09.000Z"
-  },
-  {
-    "id": "fb84a389ea1c1841",
-    "title": "What’s behind growing US-Ukraine tensions?",
-    "summary": "President Zelenskyy believes Trump has no 'will' to end the war as the US leader cosies up to Russia.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/10/whats-behind-growing-us-ukraine-tensions?traffic_source=rss",
-    "publishedAt": "2026-12-10T13:47:01.000Z"
-  },
-  {
-    "id": "46325da170310929",
-    "title": "Man who stabbed Salman Rushdie faces sentencing on federal terrorism charge",
-    "summary": "Hadi Matar is already serving a 25-year term on state charges for attacking the novelist in 2022.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/10/salman-rushdie-stabbing-attacker-sentencing",
-    "publishedAt": "2026-12-10T13:45:22.000Z"
   }
 ]
