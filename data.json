@@ -1,5 +1,59 @@
 [
   {
+    "id": "9c71436062f1c7dd",
+    "title": "Woolworths cyber-attack far greater than reported, with CCTV and hot chicken checks hit",
+    "summary": "Exclusive : Internal documents sent to Woolworths staff reveal extent of hack which brought down supermarket’s online shopping services.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff",
+    "publishedAt": "2026-12-11T01:56:36.000Z"
+  },
+  {
+    "id": "aa1ac3f6154c79b4",
+    "title": "Uzbekistan’s Javokhir Sindarov wins World Chess Championship at 21",
+    "summary": "Sindarov secured the title with a game to spare in the 14-game match against Gukesh Dommaraju of India.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21?traffic_source=rss",
+    "publishedAt": "2026-12-11T01:42:30.000Z"
+  },
+  {
+    "id": "74c81ef28427e5cd",
+    "title": "Indonesia's Parliament chooses new VP as president seeks to fend off challenges",
+    "summary": "Indonesian lawmakers are holding a special session to elect a new vice president.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/indonesias-parliament-chooses-new-vp-president-seeks-fend-138833519",
+    "publishedAt": "2026-12-11T01:40:29.000Z"
+  },
+  {
+    "id": "a31d1ae29dda7fa5",
+    "title": "Nvidia’s Huang announces new safeguards to prevent chip transfers to China",
+    "summary": "Jensen Huang's third appearance before US Congress receives cool reaction from lawmakers.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss",
+    "publishedAt": "2026-12-11T01:34:40.000Z"
+  },
+  {
+    "id": "d04214f03dd77461",
+    "title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
+    "summary": "MPs want a full investigation into claims of corruption and favouritism in procurement contracts.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o",
+    "publishedAt": "2026-12-11T01:34:21.000Z"
+  },
+  {
+    "id": "22592ef54f7e2d09",
+    "title": "I was in excruciating pain for years but doctors asked if it was all in my head",
+    "summary": "Beth Smith shares her story of battling to get a diagnosis for her symptoms of pain, fatigue and facial redness.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm3egn09pjgxo",
+    "publishedAt": "2026-12-11T01:21:52.000Z"
+  },
+  {
     "id": "949dbb925a8c0bc5",
     "title": "Worst A&Es for corridor care revealed - is your local hospital one of them?",
     "summary": "Half of the corridor cases last month were seen at just 26 of the 120 hospital trusts in England.",
@@ -34,6 +88,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o",
     "publishedAt": "2026-12-11T00:18:04.000Z"
+  },
+  {
+    "id": "16576b2773649e94",
+    "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+    "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po",
+    "publishedAt": "2026-12-11T00:12:22.000Z"
   },
   {
     "id": "2bc9b7ee4ebe21cb",
@@ -97,6 +160,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
     "publishedAt": "2026-12-10T23:43:53.000Z"
+  },
+  {
+    "id": "d8f43f0e41e69513",
+    "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+    "summary": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go",
+    "publishedAt": "2026-12-10T23:43:05.000Z"
   },
   {
     "id": "4e0caba8db757d98",
@@ -205,6 +277,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings",
     "publishedAt": "2026-12-10T21:39:26.000Z"
+  },
+  {
+    "id": "a7835e02a3dd05e6",
+    "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
+    "summary": "There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo",
+    "publishedAt": "2026-12-10T21:37:53.000Z"
   },
   {
     "id": "53252c608cc6c738",
@@ -376,6 +457,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/10/residents-of-saddam-husseins-birthplace-return-home-after-long-iraq-exile?traffic_source=rss",
     "publishedAt": "2026-12-10T19:42:15.000Z"
+  },
+  {
+    "id": "66e0d622de7cde09",
+    "title": "Company drops appeal to work near Cape York Aboriginal cultural heritage sites",
+    "summary": "A mining company with links to a former LNP figure abandons its appeal to conduct mining operations near Aboriginal cultural heritage sites on Cape York, the ABC has confirmed.",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-11/cape-york-company-abandons-bid-work-near-aboriginal-sites/107421244",
+    "publishedAt": "2026-12-10T19:34:29.000Z"
   },
   {
     "id": "e8428e3cc480313b",
@@ -700,6 +790,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/canada-create-foreign-spy-service-gather-intelligence-trade-138819326",
     "publishedAt": "2026-12-10T16:11:30.000Z"
+  },
+  {
+    "id": "be43771c2db75b85",
+    "title": "ChatGPT spots man is having stroke in chat about tech support",
+    "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o",
+    "publishedAt": "2026-12-10T16:09:02.000Z"
   },
   {
     "id": "15a493791059368b",
@@ -1249,104 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/politics/2026/dec/10/thames-water-capita-andy-burnham-war-on-neoliberalism-10-year-plan",
     "publishedAt": "2026-12-10T12:17:45.000Z"
-  },
-  {
-    "id": "3a28aa506f641d6a",
-    "title": "Nigeria demands justice after citizen is shot dead by South African police",
-    "summary": "Xenophobic attacks targeting foreign nationals, including Nigerians, have risen in South Africa.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c60evy415n7eo",
-    "publishedAt": "2026-12-10T12:14:04.000Z"
-  },
-  {
-    "id": "7a51350e40634b5b",
-    "title": "Second terminal to reopen at Holyhead Port in the new year",
-    "summary": "The UK's second largest port has faced disruption for more than two years, partly due to weather damage.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o",
-    "publishedAt": "2026-12-10T12:09:06.000Z"
-  },
-  {
-    "id": "faaae2cc1c849f49",
-    "title": "Netanyahu out, Eisenkot in: What changes for Iran?",
-    "summary": "Tehran will watch closely to see if Israel's threshold for war changes, but it will not expect a strategic shift.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/10/netanyahu-out-eisenkot-in-what-changes-for-iran?traffic_source=rss",
-    "publishedAt": "2026-12-10T12:05:35.000Z"
-  },
-  {
-    "id": "3726555bcac476b5",
-    "title": "Shopping for Christmas beauty gifts? Read this to avoid buying fakes online",
-    "summary": "Giorgia Aloi details the skin reaction her mother got from a counterfeit foundation and experts share tips on how to spot the fakes.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo",
-    "publishedAt": "2026-12-10T12:03:26.000Z"
-  },
-  {
-    "id": "96c7e111ed8337d7",
-    "title": "Eisenkot’s government takes its first swing at Netanyahu’s judicial legacy",
-    "summary": "Undoing some Netanyahu-era laws could be relatively easy for the new Knesset — except those concerning Palestinians.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/10/eisenkots-government-takes-its-first-swing-at-netanyahus-judicial-legacy?traffic_source=rss",
-    "publishedAt": "2026-12-10T12:02:41.000Z"
-  },
-  {
-    "id": "956ffe9b04949a94",
-    "title": "Hospital gynaecology service problematic, board told",
-    "summary": "Concerns are raised about \"very long waits\" and a review will be done at Addenbrooke's Hospital.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw4gn88re5gzo",
-    "publishedAt": "2026-12-10T12:02:37.000Z"
-  },
-  {
-    "id": "f0eddd888db210ab",
-    "title": "Louisiana priest accused of sexual misconduct returns to US despite orders to remain in Lebanon, diocese says",
-    "summary": "Baton Rouge bishop says Charbel Jamhoury, suspended over coercive behavior, returned ‘in direct disobedience’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/10/louisiana-church-priest-sexually-coercive-behavior",
-    "publishedAt": "2026-12-10T12:00:28.000Z"
-  },
-  {
-    "id": "f8f84086c2bedb72",
-    "title": "Starvation is being used as a weapon of war in Sudan, investigators warn",
-    "summary": "UK minister says report shows hunger has become ‘a deliberate tactic inflicted on innocent civilians’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
-    "publishedAt": "2026-12-10T12:00:27.000Z"
-  },
-  {
-    "id": "ae1b2cee06b2a97c",
-    "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
-    "summary": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
-    "publishedAt": "2026-12-10T11:52:03.000Z"
-  },
-  {
-    "id": "75d4767a663b6803",
-    "title": "Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin",
-    "summary": "Russian president will not give timeline for end of Ukraine war, but says Russia is ready to sign security guarantees.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin?traffic_source=rss",
-    "publishedAt": "2026-12-10T11:49:09.000Z"
-  },
-  {
-    "id": "7ed07827557ca66b",
-    "title": "Gadi Eisenkot’s incoming Israeli cabinet: Who might be in it?",
-    "summary": "Meet the rival hawks, returning Haredi ministers and controversial picks in Gadi Eisenkot’s potential Israeli cabinet.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/10/gadi-eisenkots-incoming-israeli-cabinet-who-might-be-in-it?traffic_source=rss",
-    "publishedAt": "2026-12-10T11:48:51.000Z"
   }
 ]
