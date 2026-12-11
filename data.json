@@ -1,5 +1,86 @@
 [
   {
+    "id": "278172b96088f540",
+    "title": "Eat, pray, write. Why Liz Gilbert thinks you should pen a love letter to yourself",
+    "summary": "The Eat, Pray, Love author has come through some tumultuous times by practicing a radical form of self love. She shares a practice to unlock your own voice of compassion.",
+    "category": "Health",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/11/nx-s1-6068158/self-doubt-love-yourself-elizabeth-gilbert",
+    "publishedAt": "2026-12-11T10:00:00.000Z"
+  },
+  {
+    "id": "09ad83bcf10ba797",
+    "title": "Colombia’s president declares 20 FARC rebels killed in gang camp strike",
+    "summary": "President Abelardo De La Espriella has overseen a clampdown on rebel groups and drug gangs since taking power.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike?traffic_source=rss",
+    "publishedAt": "2026-12-11T09:57:12.000Z"
+  },
+  {
+    "id": "4e34b769159dc2bd",
+    "title": "What does CVS breakup say about the state of U.S. healthcare?",
+    "summary": "After spending billions of dollars to become a healthcare empire, CVS now wants to split its retail pharmacy from its health insurance side. What does it say about the state of U.S. healthcare?",
+    "category": "Health",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/11/nx-s1-6068140/what-does-cvs-breakup-say-about-the-state-of-u-s-healthcare",
+    "publishedAt": "2026-12-11T09:41:41.000Z"
+  },
+  {
+    "id": "deb206b705bac50e",
+    "title": "Australia's social media ban shows modest effects",
+    "summary": "Australia banned social media for all kids under age 16 a year ago. Data released from the government shows moderate impact.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/11/nx-s1-6068028/australias-social-media-ban-shows-modest-effects",
+    "publishedAt": "2026-12-11T09:39:15.000Z"
+  },
+  {
+    "id": "e77bb6c0e22ce187",
+    "title": "Annual respiratory virus season is here",
+    "summary": "First, this year's flu season started early. Then, the usual menagerie of germs that can cause miserable colds returned.",
+    "category": "Health",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/11/nx-s1-6067990/annual-respiratory-virus-season-is-here",
+    "publishedAt": "2026-12-11T09:38:22.000Z"
+  },
+  {
+    "id": "b3bc03832a9b0044",
+    "title": "Tropical cyclone in Indian Ocean makes meteorological history",
+    "summary": "Bertrand sets record after intensifying in close proximity to equator despite Coriolis effect. Plus, abnormal heat in Asia.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
+    "publishedAt": "2026-12-11T09:37:53.000Z"
+  },
+  {
+    "id": "c9b90ec25ea82d34",
+    "title": "Riverbank hero finds pulling up invasive plants 'extremely satisfying'",
+    "summary": "Nick Cheales, from Peebles, has cleared away huge swathes of Himalayan balsam along the River Tweed.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c38x028kqwvno",
+    "publishedAt": "2026-12-11T09:28:48.000Z"
+  },
+  {
+    "id": "4308240d4ad72609",
+    "title": "Infantino’s presidency rival Tashima says FIFA faces ‘final crossroads’",
+    "summary": "Kozo Tashima expresses concern for FIFA's future should president Gianni Infantino be re-elected in the March election.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/11/infantinos-presidency-rival-tashima-says-fifa-facing-final-crossroads?traffic_source=rss",
+    "publishedAt": "2026-12-11T09:21:52.000Z"
+  },
+  {
+    "id": "e4340a9356108725",
+    "title": "Who’s who in Israeli Prime Minister Gadi Eisenkot’s new cabinet?",
+    "summary": "The cabinet boasts a heavy security profile with a former head of Shin Bet and retired major-general amongst its ranks.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/11/whos-who-in-israeli-prime-minister-gadi-eisenkots-new-cabinet?traffic_source=rss",
+    "publishedAt": "2026-12-11T09:13:11.000Z"
+  },
+  {
     "id": "b295759e96e0ec60",
     "title": "Nigerian authorities confirm major data breach of world leaders' travel documents",
     "summary": "The Nigerian government has confirmed a large-scale data breach of its migration database.",
@@ -7,6 +88,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/nigerian-authorities-confirm-large-scale-data-breach-world-138840373",
     "publishedAt": "2026-12-11T09:10:53.000Z"
+  },
+  {
+    "id": "367e883417605b78",
+    "title": "Fury vs Joshua: Unhyped and years late, but ‘huge’ fight is finally here",
+    "summary": "Tyson Fury and Anthony Joshua are past their prime, but the British heavyweights still present a compelling match-up.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/11/tyson-fury-vs-anthony-joshua-preview-british-boxing-heavyweight-bout?traffic_source=rss",
+    "publishedAt": "2026-12-11T09:04:11.000Z"
   },
   {
     "id": "072360f27dcc3964",
@@ -1258,95 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro",
     "publishedAt": "2026-12-10T17:31:39.000Z"
-  },
-  {
-    "id": "f2646f7a32ef1b63",
-    "title": "AfD’s Ulrich Siegmund joins Germany’s 16 state leaders at meeting led by Merz",
-    "summary": "Other state leaders at odds over how to interact with the new far-right premier of Saxony-Anhalt at gathering in Berlin.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/10/afd-ulrich-siegmund-germany-state-leaders-meeting-merz",
-    "publishedAt": "2026-12-10T17:22:57.000Z"
-  },
-  {
-    "id": "5ac72f1a95fa878a",
-    "title": "Farmers’ incomes and the protection of nature | Letters",
-    "summary": "Responding to an article on possible cuts to the sustainable farming initiative John Cutting says the scheme has made progress, but needs to be properly funded. Plus letters from Dr Richard Birch , Elizabeth Lakesman and Luke Gaskell.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/10/farmers-incomes-and-the-protection-of-nature",
-    "publishedAt": "2026-12-10T17:19:46.000Z"
-  },
-  {
-    "id": "64f785870b23c517",
-    "title": "Trump asks White House lawyers to review presidential pardon industry",
-    "summary": "A string of high-profile, lucrative clemency cases have faced scrutiny for having monetary ties to Trump’s allies.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/10/trump-pardon-industry",
-    "publishedAt": "2026-12-10T17:19:31.000Z"
-  },
-  {
-    "id": "e879ebbd3331059f",
-    "title": "Thames Water needs a bold mutual model | Letters",
-    "summary": "Ed Mayo and Cat Hobbs respond to reports that Andy Burnhan is thinking of turning the company into a non-profit.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/10/thames-water-needs-a-bold-mutual-model",
-    "publishedAt": "2026-12-10T17:16:29.000Z"
-  },
-  {
-    "id": "f759017fa33a4238",
-    "title": "Man who slapped French billionaire says: ‘Je ne regrette rien’",
-    "summary": "Michel Bosio has been locked in decades-long dispute with industrialist Vincent Bolloré.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/10/michel-bosio-regret-nothing-slapped-french-billionaire-vincent-bollore",
-    "publishedAt": "2026-12-10T17:14:40.000Z"
-  },
-  {
-    "id": "d3b33d02af41ba1f",
-    "title": "Trump says Eisenkot will ‘be excellent’ shortly before Israeli govt vote",
-    "summary": "Statement came as Knesset set to hold confidence vote on Eisenkot coalition that could end Netanyahu's tenure.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/10/trump-says-eisenkot-will-be-excellent-shortly-before-israeli-govt-vote?traffic_source=rss",
-    "publishedAt": "2026-12-10T16:52:20.000Z"
-  },
-  {
-    "id": "07ae956dcfe3e527",
-    "title": "How much crime is there on the New York City subway?",
-    "summary": "The death of Liang Jie Cai, who was attacked at a subway station, has led to a renewed focus on crime in the city's transit system.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6y97r848515o",
-    "publishedAt": "2026-12-10T16:46:44.000Z"
-  },
-  {
-    "id": "72d883137bda1cf5",
-    "title": "Palestine Action activists’ sentencing corrupts the definition of terrorism, court told",
-    "summary": "Protesters ‘in peril of disproportionate criminalisation’, says KC of judge’s finding that damage at Israeli-owned UK defence firm had a terrorist link.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/10/palestine-action-activists-sentencing-corrupts-the-definition-of-terrorism-court-told",
-    "publishedAt": "2026-12-10T16:45:22.000Z"
-  },
-  {
-    "id": "d9c32c21055ed887",
-    "title": "Trump says US will extend trade truce with China",
-    "summary": "Key China-US trade agreement was set to expire January 10.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china?traffic_source=rss",
-    "publishedAt": "2026-12-10T16:39:21.000Z"
-  },
-  {
-    "id": "ba3112a28d014165",
-    "title": "Maternity changes 'sticking plaster over real causes'",
-    "summary": "Oxford campaigners criticise government proposals to reform maternity care for not going far enough.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmr4g72gz606o",
-    "publishedAt": "2026-12-10T16:37:18.000Z"
   }
 ]
