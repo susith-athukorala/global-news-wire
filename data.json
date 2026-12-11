@@ -1,5 +1,23 @@
 [
   {
+    "id": "7f00cb24c582a134",
+    "title": "Zoe Kleinman: The passport hacker was on our side - we might not be so lucky next time",
+    "summary": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo",
+    "publishedAt": "2026-12-11T16:21:44.000Z"
+  },
+  {
+    "id": "0678083552b17b8c",
+    "title": "Power plants for Elon Musk’s giant datacenter in Tennessee produce plume of air pollution visible from space",
+    "summary": "SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollution.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
+    "publishedAt": "2026-12-11T16:07:57.000Z"
+  },
+  {
     "id": "ffcfcddb1297310d",
     "title": "Acorn Computers co-founder Chris Curry dies aged 80",
     "summary": "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT.",
@@ -261,6 +279,15 @@
     "publishedAt": "2026-12-11T13:52:16.000Z"
   },
   {
+    "id": "f4b3587871c74f0f",
+    "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+    "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo",
+    "publishedAt": "2026-12-11T13:47:05.000Z"
+  },
+  {
     "id": "50831c48f6f82a9c",
     "title": "French journalist accused of making up visit to North Korea for new book",
     "summary": "Anne-Isabelle Tollet faces scrutiny over account of running in Pyongyang marathon after experts cast doubt on trip.",
@@ -295,6 +322,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c62e8y9z17j4o",
     "publishedAt": "2026-12-11T13:10:22.000Z"
+  },
+  {
+    "id": "5f0d6a9d36c42873",
+    "title": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
+    "summary": "Department store says customer data stolen as intelligence agency boss claims ‘literally hundreds of criminal cyber actors involved’ in attacks across Australia.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
+    "publishedAt": "2026-12-11T13:08:44.000Z"
   },
   {
     "id": "0e4abcd53a688b67",
@@ -1312,41 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o",
     "publishedAt": "2026-12-11T00:50:27.000Z"
-  },
-  {
-    "id": "c46ba3425b5fa302",
-    "title": "India-Bangladesh water treaty set to expire with no deal in sight",
-    "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o",
-    "publishedAt": "2026-12-11T00:42:04.000Z"
-  },
-  {
-    "id": "661ef90e80469bda",
-    "title": "Florida governor Ron DeSantis crosses grim milestone of 50 executions in office",
-    "summary": "Term-limited governor’s last execution was Willie Crain, 80, who was killed for the 1998 murder of a seven-year-old girl.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/10/ron-desantis-50th-florida-execution",
-    "publishedAt": "2026-12-11T00:39:34.000Z"
-  },
-  {
-    "id": "3dd14c9368082b5a",
-    "title": "World reacts as Gadi Eisenkot prepares to lead Israel",
-    "summary": "Global leaders welcome new prime minister following Israel's international isolation under Netanyahu.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss",
-    "publishedAt": "2026-12-11T00:38:41.000Z"
-  },
-  {
-    "id": "1eb4bcac31b8bdd4",
-    "title": "Professional footballers face 'double the risk' of motor neurone disease",
-    "summary": "Most athletes never develop the condition, but a theory is that people capable of playing at a professional level could be more susceptible to it.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o",
-    "publishedAt": "2026-12-11T00:18:04.000Z"
   }
 ]
