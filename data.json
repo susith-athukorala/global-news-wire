@@ -1,5 +1,95 @@
 [
   {
+    "id": "c91f80e8f67f3a08",
+    "title": "Pakistan warns US of threat from 25 militant groups operating from Afghanistan",
+    "summary": "Pakistan’s interior minister has told a visiting senior U.S. official Friday that 25 militant groups are operating in neighboring Afghanistan, warning that cooperation among them could threaten security beyond the region.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/pakistan-warns-us-threat-25-militant-groups-operating-138854582",
+    "publishedAt": "2026-12-11T19:01:59.000Z"
+  },
+  {
+    "id": "6346f0d778d7e732",
+    "title": "Fraudster jailed after using false identities to avoid paying creditors nearly £3m",
+    "summary": "Terence Kelly used fake names to run 50 pubs and invented having cancer in case described as ‘abusive phoenixism at its absolute worst’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/11/fraudster-jailed-alse-identities-creditors",
+    "publishedAt": "2026-12-11T18:56:54.000Z"
+  },
+  {
+    "id": "67eecd9dc76d99c5",
+    "title": "Florida’s record-setting dengue outbreak may be winding down after over 700 cases",
+    "summary": "Public health officer calls it ‘the largest dengue outbreak in the continental United States in modern history’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/11/florida-dengue-outbreak",
+    "publishedAt": "2026-12-11T18:42:17.000Z"
+  },
+  {
+    "id": "9a905ef429cdc203",
+    "title": "Burnham promises ‘profound’ change for struggling families in 10-year plan",
+    "summary": "Exclusive: Downing Street prepare series of ‘everyday fixes’ as PM vows to set out formal process for EU reset.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/11/burnham-promises-tangible-benefits-for-struggling-families-10-year-plan",
+    "publishedAt": "2026-12-11T18:40:14.000Z"
+  },
+  {
+    "id": "dbd7420c22704212",
+    "title": "Andy Burnham had 54 meetings with Manchester City officials, records show",
+    "summary": "Details of events prime minister attended while Greater Manchester mayor disclosed amid scandal over club’s finances.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/11/andy-burnham-meetings-manchester-city-officials-records-show",
+    "publishedAt": "2026-12-11T18:38:19.000Z"
+  },
+  {
+    "id": "cf4f1c6a7ee37acd",
+    "title": "US House passes a 5-year farm bill with rare buy-in from both parties",
+    "summary": "The bill has to be passed in the Senate for it to become law and the Senate adjourns end of next week.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/11/us-house-passes-a-5-year-farm-bill-with-rare-buy-in-from-both-parties?traffic_source=rss",
+    "publishedAt": "2026-12-11T18:31:54.000Z"
+  },
+  {
+    "id": "e4c64f7fd94a9ffc",
+    "title": "Hoo-dunnit? Mystery of people-blitzing owl deepens after prime suspect’s death",
+    "summary": "Massachusetts officials caught allegedly aggressive raptor, which died in captivity – but aerial onslaught continued.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/11/owl-attacks-humans-massachusetts",
+    "publishedAt": "2026-12-11T18:27:25.000Z"
+  },
+  {
+    "id": "8400979a9c0f8595",
+    "title": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
+    "summary": "Guggenheim Abu Dhabi museum opens to the public 20 years after its inception, revealing an architectural marvel with regional pieces alongside the giants of modern art.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
+    "publishedAt": "2026-12-11T18:26:52.000Z"
+  },
+  {
+    "id": "85742db592f3ea8b",
+    "title": "Israel’s ambassador to the US to resign amid change of gov’t: Reports",
+    "summary": "Yechiel Leiter, a staunch Netanyahu supporter, reportedly submitted resignation letter to new Prime Minister Eisenkot.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/11/israels-ambassador-to-the-us-to-resign-amid-change-of-govt-reports?traffic_source=rss",
+    "publishedAt": "2026-12-11T18:23:22.000Z"
+  },
+  {
+    "id": "269277753c038a2b",
+    "title": "Police hunt man after alleged attempted abduction of three-year-old girl in south London",
+    "summary": "Mother and daughter were walking in Streatham when suspect approached and allegedly tried to grab girl.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/11/police-hunt-man-alleged-attempted-abduction-girl-3-south-london",
+    "publishedAt": "2026-12-11T18:12:48.000Z"
+  },
+  {
     "id": "3d8b10e2eb2839d9",
     "title": "Healey orders petrol retailers making extra profits due to Iran war to drop prices",
     "summary": "Chancellor ‘very concerned’ about report identifying vendors not passing on price reductions at pumps.",
@@ -90,6 +180,15 @@
     "publishedAt": "2026-12-11T17:20:13.000Z"
   },
   {
+    "id": "8e5982917112e117",
+    "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+    "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
+    "publishedAt": "2026-12-11T17:19:25.000Z"
+  },
+  {
     "id": "18ca3fc77453d2c6",
     "title": "After Ocasio-Cortez passes on White House, what do US progressives do now?",
     "summary": "The search for the movement’s new standard-bearer is under way as the 2028 presidential election prepares to kick off.",
@@ -106,6 +205,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o",
     "publishedAt": "2026-12-11T17:06:23.000Z"
+  },
+  {
+    "id": "2a23e6bc738a89a4",
+    "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+    "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o",
+    "publishedAt": "2026-12-11T17:03:26.000Z"
   },
   {
     "id": "99abd0daa5e29e38",
@@ -1240,113 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss",
     "publishedAt": "2026-12-11T05:04:56.000Z"
-  },
-  {
-    "id": "657eabe90c9ecd45",
-    "title": "Jerusalem bakers struggle to keep traditional bread heritage alive",
-    "summary": "Despite new UNESCO status for traditional sesame bread, many challenges remain for ka'ak al-Quds bakers.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/features/2026/12/11/jerusalem-bakers-struggle-to-keep-traditional-bread-heritage-alive?traffic_source=rss",
-    "publishedAt": "2026-12-11T05:04:08.000Z"
-  },
-  {
-    "id": "286c845e15c12cfa",
-    "title": "Sudanese find refuge in Chad again as war upturns West Darfur",
-    "summary": "Chad has become a place of refuge for Sudanese in West Darfur fleeing war again.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur?traffic_source=rss",
-    "publishedAt": "2026-12-11T05:02:53.000Z"
-  },
-  {
-    "id": "13dbe9e7e34ee312",
-    "title": "Figs and night-time gardening in vogue as climate heats up, says RHS",
-    "summary": "Annual report by Royal Horticultural Society predicts trend to continue as temperatures rise.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/11/figs-night-time-gardening-climate-heats-royal-horticultural-society",
-    "publishedAt": "2026-12-11T05:01:47.000Z"
-  },
-  {
-    "id": "ed5d1156004e6f64",
-    "title": "‘Extraordinary’ manuscript find suggests Shakespeare was being quoted even in his day",
-    "summary": "Lines from Much Ado About Nothing found among quotes compiled by law students to use in speeches soon after the play was published in 1600.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/culture/2026/dec/11/extraordinary-manuscript-find-suggests-shakespeare-was-being-quoted-even-in-his-day",
-    "publishedAt": "2026-12-11T05:00:50.000Z"
-  },
-  {
-    "id": "3e87b3c002d6213c",
-    "title": "Fossil fuel industry banned from recruitment fairs at one in eight UK universities",
-    "summary": "‘Incredible wins’ for student campaigns as survey finds most institutions have committed to divest from big oil.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/education/2026/dec/11/fossil-fuel-industry-recruitment-fairs-uk-universities",
-    "publishedAt": "2026-12-11T05:00:50.000Z"
-  },
-  {
-    "id": "20509b40f23159c4",
-    "title": "Experience: I was fed up with delayed trains – so created a game to bet on them",
-    "summary": "It was just supposed to be a little joke. Then it went viral.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/lifeandstyle/2026/dec/11/experience-i-was-fed-up-with-delayed-trains-so-created-a-game-to-bet-on-them",
-    "publishedAt": "2026-12-11T05:00:49.000Z"
-  },
-  {
-    "id": "d4002163cd55ee59",
-    "title": "Burnham expected to be drawn into battle over new UN secretary general",
-    "summary": "UAE to try to break deadlock over Lana Nusseibeh’s candidacy at G20 summit in Miami next week.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae",
-    "publishedAt": "2026-12-11T05:00:47.000Z"
-  },
-  {
-    "id": "8b99f7ca437b8742",
-    "title": "Africa's $10bn startup boom in question as firms close shop",
-    "summary": "Since 2022, some of Africa's most heavily funded businesses have shut down leaving thousands without jobs.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o",
-    "publishedAt": "2026-12-11T04:57:17.000Z"
-  },
-  {
-    "id": "326b10e9f3810798",
-    "title": "Plain cakes and fewer parties: Santa tightens his belt in Japan amid surging prices",
-    "summary": "Stores in the world’s fourth-largest economy offering cheaper versions of items that once symbolised a brief period of indulgence.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/11/japan-inflation-surging-prices-food-costs-christmas",
-    "publishedAt": "2026-12-11T04:54:06.000Z"
-  },
-  {
-    "id": "03b953407e298471",
-    "title": "Who is Time Person of The Year Dario Amodei?",
-    "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o",
-    "publishedAt": "2026-12-11T04:44:15.000Z"
-  },
-  {
-    "id": "ea50d78735fc92a8",
-    "title": "Will the US government shut down? Here’s what to know",
-    "summary": "Congressional leaders hustle to avert a government shutdown before the Friday deadline.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know?traffic_source=rss",
-    "publishedAt": "2026-12-11T04:26:04.000Z"
-  },
-  {
-    "id": "fbe823bf2787e54e",
-    "title": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment",
-    "summary": "Claude creator says cataclysmic risks from misalignment and automated AI development have risen since August.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment?traffic_source=rss",
-    "publishedAt": "2026-12-11T04:18:58.000Z"
   }
 ]
