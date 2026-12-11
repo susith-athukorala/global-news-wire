@@ -1,5 +1,104 @@
 [
   {
+    "id": "36e953dfad6b7fce",
+    "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
+    "summary": "Israel approved a new government, but Netanyahu has vowed to take it down. And, Diane Rehm explains her decision after a terminal cancer diagnosis and shares how she wants to cherish her remaining time.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
+    "publishedAt": "2026-12-11T12:14:30.000Z"
+  },
+  {
+    "id": "1087fe3c9fae2d4e",
+    "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+    "summary": "Money, reportedly shipped in airplanes, is from Venezuelan oil sales after US took over financial management.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+    "publishedAt": "2026-12-11T12:00:06.000Z"
+  },
+  {
+    "id": "c9d045da766ff6f1",
+    "title": "We can’t let billionaire tech CEOs set the rules",
+    "summary": "Executives who set loose AI, putting people at risk, should face serious consequences, even jail time, if someone gets hurt.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/10/elizabeth-warren-oped-tech-jensen-huang",
+    "publishedAt": "2026-12-11T12:00:06.000Z"
+  },
+  {
+    "id": "eee57c2b32feb99d",
+    "title": "Decorated Texas firefighter who won live-saving award detained by ICE",
+    "summary": "Plainclothes agents seized Mayura Saranga Don Dissanayaka at Long Beach airport in California on 5 November.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/11/texas-firefighter-ice-detention",
+    "publishedAt": "2026-12-11T12:00:05.000Z"
+  },
+  {
+    "id": "70d27c8dc7f31b44",
+    "title": "‘Remorse? For what?’: Podcaster James English sentenced to community work for domestic abuse",
+    "summary": "Podcast host with links to the far right must complete 220 hours of unpaid work after attacking pregnant ex-partner.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/11/podcaster-james-english-convicted-attacking-pregnant-ex-partner-domestic-abuse",
+    "publishedAt": "2026-12-11T11:59:41.000Z"
+  },
+  {
+    "id": "5e01dc35112b2124",
+    "title": "Eritrea condemns UK’s visa ban over migrant returns",
+    "summary": "Home Office has banned all visitors from Eritrea it refused to accept migrant returns.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
+    "publishedAt": "2026-12-11T11:48:18.000Z"
+  },
+  {
+    "id": "24dbb7798cb8e0fa",
+    "title": "Trump orders scrutiny of ‘pardon industry’ while becoming an honorary FBI agent | First Thing",
+    "summary": "US president also issues executive order seeking stronger action against minors who commit violent offenses. Plus an astounding revelation about William Shakespeare.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/11/first-thing-trump-scrutiny-pardon-industry-honorary-fbi-agent",
+    "publishedAt": "2026-12-11T11:27:05.000Z"
+  },
+  {
+    "id": "b103665dece1db01",
+    "title": "Unseated Israeli PM Netanyahu calls for protests against Eisenkot",
+    "summary": "Eyeing political and legal pressure, the fallen leader pledges to topple the 'evil, leftist and dangerous government'.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot?traffic_source=rss",
+    "publishedAt": "2026-12-11T11:26:09.000Z"
+  },
+  {
+    "id": "c5599a149ee7e88a",
+    "title": "GTA VI sweeps the board at Video Game Awards 2026 with eight wins",
+    "summary": "Rockstar’s smash hit won in eight categories including the overall game of the year, with further British success for Star Wars: Galactic Racer, which took best sports/racing game.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/games/2026/dec/11/gta-vi-sweeps-the-board-at-game-awards-2026-with-eight-wins",
+    "publishedAt": "2026-12-11T11:14:40.000Z"
+  },
+  {
+    "id": "5b78141775be6b72",
+    "title": "Guardian’s Anna Isaac named British journalist of the year",
+    "summary": "Isaac praised for work investigating Reform UK’s finances as Guardian is joint-biggest winner overall.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/media/2026/dec/11/guardian-anna-isaac-named-british-journalist-of-the-year",
+    "publishedAt": "2026-12-11T11:13:00.000Z"
+  },
+  {
+    "id": "c108feb52a70f765",
+    "title": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know",
+    "summary": "Iran already bans Israel-linked ships from the Strait of Hormuz, so how does this new ban change things?",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss",
+    "publishedAt": "2026-12-11T11:05:38.000Z"
+  },
+  {
     "id": "d3c3908bf4333fee",
     "title": "BioShock, The Simpsons and … Lady Gaga? The biggest trailers and announcements from the Game Awards 2026",
     "summary": "The return to Rapture and a big Witcher IV reveal asides, a host of millennial-pleasing revivals, the return of Ace Attorney and some intriguing new projects abounded in LA.",
@@ -1249,104 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/society/2026/dec/10/overseas-prison-officers-england-wales-keep-jobs",
     "publishedAt": "2026-12-10T19:16:18.000Z"
-  },
-  {
-    "id": "a7de4cf7e7c4d47a",
-    "title": "Pope Leo calls his predecessor's divisive text on divorce 'prophetic'",
-    "summary": "Pope Leo XIV has embraced Pope Francis’ approach to ministering to Catholic families, calling it “prophetic.”",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/pope-leo-calls-predecessors-divisive-text-divorce-prophetic-138814846",
-    "publishedAt": "2026-12-10T19:16:00.000Z"
-  },
-  {
-    "id": "6d06591b2f09898f",
-    "title": "Best 10 gift ideas for people who are impossible to shop for – inspired by our own carts",
-    "summary": "Household upgrades, frozen treats, a red light therapy mask and other gifts we’re giving the trickiest people in our lives.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/thefilter-us/2026/dec/10/hard-to-buy-for-christmas-gift-ideas",
-    "publishedAt": "2026-12-10T19:15:35.000Z"
-  },
-  {
-    "id": "ec66072d1ccd2cad",
-    "title": "Zelenskyy says Russia is preparing more disruption in Europe and boosting its Kaliningrad forces",
-    "summary": "Ukrainian President Volodymyr Zelenskyy says Russia is preparing more destabilization operations in Europe and increasing its military presence in its Kaliningrad exclave.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/zelenskyy-russia-preparing-disruption-europe-boosting-kaliningrad-forces-138819540",
-    "publishedAt": "2026-12-10T19:15:22.000Z"
-  },
-  {
-    "id": "bb37e3fc4c043c88",
-    "title": "How an expired surveillance law became a defining fight in US Congress",
-    "summary": "US spy chief Jay Clayton is urging Congress to renew Section 702 by year’s end as lawmakers press for reform.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/10/how-an-expired-surveillance-law-became-a-defining-fight-in-us-congress?traffic_source=rss",
-    "publishedAt": "2026-12-10T19:13:06.000Z"
-  },
-  {
-    "id": "daa743a8e307a8d6",
-    "title": "Trump seeks harsher sentences for minors after New York subway killing",
-    "summary": "US president signs order outlining legislation around minors who commit crimes amid plans to launch federal taskforce.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/10/trump-federal-crime-taskforce-us-cities",
-    "publishedAt": "2026-12-10T19:03:15.000Z"
-  },
-  {
-    "id": "94535d839e31f0aa",
-    "title": "Do mosquitoes like beer drinkers? Shun sunscreen users? An offbeat study dives in",
-    "summary": "At a Dutch music festival, researchers came up with an unusual plan to learn what attracts — and repels — skeeters. It involved human volunteers.",
-    "category": "Health",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/10/g-s1-158411/mosquitoes-beer-sunscreen-viruses",
-    "publishedAt": "2026-12-10T19:01:50.000Z"
-  },
-  {
-    "id": "686bd1a6ad21b21c",
-    "title": "Mosquitoes more attracted to ‘less responsible’ people at festivals, study says",
-    "summary": "The insects seem to have a ‘soft spot’ for those who drink more beer or share their bed at such events, scientists claim.",
-    "category": "Science",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/10/mosquitoes-more-attracted-less-responsible-festivals-beer-bed",
-    "publishedAt": "2026-12-10T19:00:35.000Z"
-  },
-  {
-    "id": "7b0c2aabf823c928",
-    "title": "Mozzies like you more if you drink beer and party hard, study suggests",
-    "summary": "In a quest to find out why some people get bitten more than others, researchers asked people at a Netherlands music festival to roll up their sleeves for science.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/science/2026-12-11/mosquitoes-beer-festival-party/107255058",
-    "publishedAt": "2026-12-10T19:00:00.000Z"
-  },
-  {
-    "id": "de57d172e2263a08",
-    "title": "France to spend €100bn on nuclear power as EDF gives projects green light",
-    "summary": "State-owned utility committed to investing in first phase of six nuclear power plants to operate from 2038.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light",
-    "publishedAt": "2026-12-10T18:59:41.000Z"
-  },
-  {
-    "id": "60c33146560de07a",
-    "title": "Hundreds of Papuans protest in Indonesia, call for independence referendum",
-    "summary": "Students and activists call for new referendum to determine Papua's future amid escalating tensions.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/10/hundreds-of-papuans-protest-in-indonesia-call-for-independence-referendum?traffic_source=rss",
-    "publishedAt": "2026-12-10T18:48:30.000Z"
-  },
-  {
-    "id": "6a68431ef8d1cb88",
-    "title": "FBI names Trump an ‘honorary special agent’ despite his 34 felony convictions",
-    "summary": "Kash Patel ignores agency’s own eligibility requirements to honor ‘greatest president’ at graduation ceremony.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/10/trump-fbi-honorary-special-agent",
-    "publishedAt": "2026-12-10T18:33:50.000Z"
   }
 ]
