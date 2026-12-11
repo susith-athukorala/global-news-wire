@@ -1,5 +1,59 @@
 [
   {
+    "id": "8b2fc5bd056d2cb9",
+    "title": "Ukraine's Zelenskyy says he's 'afraid' of the presidential election in France",
+    "summary": "Volodymyr Zelenskyy has expressed concern about the upcoming French presidential election.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/ukraines-zelenskyy-afraid-presidential-election-france-138838409",
+    "publishedAt": "2026-12-11T08:16:36.000Z"
+  },
+  {
+    "id": "3763c67adc8a6f8d",
+    "title": "At least 200 UK shopping centres need major redevelopment, experts say",
+    "summary": "About 40 ageing malls should be completely demolished, report suggests – but there are signs that the shift away from physical stores is slowing.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/11/at-least-200-uk-shopping-centres-need-major-redevelopment-experts-say",
+    "publishedAt": "2026-12-11T08:00:09.000Z"
+  },
+  {
+    "id": "838261a153141ab7",
+    "title": "Spain braces for the return of exiled separatist leader Carles Puigdemont",
+    "summary": "Anticipation rises in Catalonia, where Puigdemont will receive a hero's welcome, but not all welcome his homecoming.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/11/spain-braces-for-the-return-of-exiled-separatist-leader-carles-puigdemont?traffic_source=rss",
+    "publishedAt": "2026-12-11T07:56:26.000Z"
+  },
+  {
+    "id": "16c66fc30f64fc72",
+    "title": "Cambodia Supreme Court affirms defamation conviction with $1.5M damages for top opposition figure",
+    "summary": "Cambodia’s highest court has affirmed the defamation conviction of Teav Vannol, president of the opposition Candelight Party.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/cambodia-supreme-court-affirms-defamation-conviction-15m-damages-138839711",
+    "publishedAt": "2026-12-11T07:54:00.000Z"
+  },
+  {
+    "id": "421ebaaf4315128c",
+    "title": "Cyclone Kaani makes rare landfall in Maldives but no significant damage reported",
+    "summary": "Cyclone Kaani has made landfall in the southern atolls of the Maldives, but no significant damage has been reported in the archipelago nation.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/cyclone-kaani-makes-rare-landfall-maldives-significant-damage-138839896",
+    "publishedAt": "2026-12-11T07:53:56.000Z"
+  },
+  {
+    "id": "c5dce8540c875477",
+    "title": "Thai prime minister survives no-confidence vote after debate over abuse of power allegations",
+    "summary": "Thai Prime Minister Anutin Charnvirakul has won a no-confidence vote in Parliament.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/thai-prime-minister-survives-confidence-vote-after-debate-138840092",
+    "publishedAt": "2026-12-11T07:53:16.000Z"
+  },
+  {
     "id": "296edf304e1b594d",
     "title": "UK economy sees no growth in October",
     "summary": "Growth in the production and construction sectors was offset by a fall in the dominant services sector.",
@@ -7,6 +61,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo",
     "publishedAt": "2026-12-11T07:13:48.000Z"
+  },
+  {
+    "id": "1ab4e3deaa3bc350",
+    "title": "UK economy stalled in October as consumers faced higher energy costs",
+    "summary": "ONS figures show Britain’s GDP remained flat after modest increase in previous month.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs",
+    "publishedAt": "2026-12-11T07:01:21.000Z"
   },
   {
     "id": "0fa035177b0aa586",
@@ -223,6 +286,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/education/2026/dec/11/fossil-fuel-industry-recruitment-fairs-uk-universities",
     "publishedAt": "2026-12-11T05:00:50.000Z"
+  },
+  {
+    "id": "20509b40f23159c4",
+    "title": "Experience: I was fed up with delayed trains – so created a game to bet on them",
+    "summary": "It was just supposed to be a little joke. Then it went viral.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/lifeandstyle/2026/dec/11/experience-i-was-fed-up-with-delayed-trains-so-created-a-game-to-bet-on-them",
+    "publishedAt": "2026-12-11T05:00:49.000Z"
   },
   {
     "id": "d4002163cd55ee59",
@@ -864,6 +936,15 @@
     "publishedAt": "2026-12-10T19:50:00.000Z"
   },
   {
+    "id": "1ccf856f5745862b",
+    "title": "Construction jobs shielded as visa rules tightened further",
+    "summary": "It will become harder to hire workers in 32 roles but jobs linked to construction are spared major changes.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cw143yg8x843o",
+    "publishedAt": "2026-12-10T19:49:11.000Z"
+  },
+  {
     "id": "ae46fea06d9348a1",
     "title": "Israeli parliament backs new Eisenkot government, ending Netanyahu rule",
     "summary": "Gadi Eisenkot becomes Israel's next prime minister after a complicated coalition of parties demonstrated it could command a majority on the floor of the Knesset.",
@@ -1267,86 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/10/uk-blocks-visitor-visas-for-eritreans-over-refusal-to-take-back-deportees?traffic_source=rss",
     "publishedAt": "2026-12-10T15:55:26.000Z"
-  },
-  {
-    "id": "c8e2206c1030cacb",
-    "title": "Anthropic CEO Dario Amodei named Time's 'Person of the Year'",
-    "summary": "The magazine says Dario Amodei is the most influential person of 2026 because he is \"willing humanity into a new reality of his making\".",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-11/time-person-of-the-year-dario-amodei-anthropic/107487216",
-    "publishedAt": "2026-12-10T15:44:45.000Z"
-  },
-  {
-    "id": "5c8cf42133dc8661",
-    "title": "CENTCOM chief’s secret note shows how badly US got Iran war planning wrong",
-    "summary": "Memo reveals that sheer military superiority does not always lead to victory, nor can it predict political outcomes.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news-analysis/2026/12/10/centcom-chiefs-secret-note-reveals-how-us-got-iran-war-planning-all-wrong?traffic_source=rss",
-    "publishedAt": "2026-12-10T15:43:29.000Z"
-  },
-  {
-    "id": "82c345f49ad19cd8",
-    "title": "Proposed ‘war on terrorism’ memorial in Washington DC gets the Trump redesign treatment",
-    "summary": "Trump’s White House ballroom architect tapped to redesign the proposed memorial intended to honor veterans.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/10/washington-dc-terrorism-war-memorial-trump-redesign",
-    "publishedAt": "2026-12-10T15:27:23.000Z"
-  },
-  {
-    "id": "550586b2ee27e0c8",
-    "title": "Meat is marshal: Tennessee town picks fried bologna sandwich to lead parade",
-    "summary": "Leiper’s Fork’s annual Christmas parade will be led by a revered southern culinary staple as grand marshal.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/10/tennessee-parade-fried-bologna-sandwich",
-    "publishedAt": "2026-12-10T15:24:05.000Z"
-  },
-  {
-    "id": "8e255186c7c0889f",
-    "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-    "summary": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o",
-    "publishedAt": "2026-12-10T15:21:37.000Z"
-  },
-  {
-    "id": "45bc32881a88434a",
-    "title": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
-    "summary": "Nvidia-backed company’s ‘temporary pause’ at West Virginia site in US adds to fears about AI buildout funds.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
-    "publishedAt": "2026-12-10T15:14:45.000Z"
-  },
-  {
-    "id": "9cf49e3898e03f6c",
-    "title": "US inflation eases to 3.7 percent in November, but stays stubbornly high",
-    "summary": "Consumer price index report in line with expectations, comes as federal reserve defied Trump to raise interest rates.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/10/us-consumer-inflation-eases-slightly-in-november-but-stays-stubbornly-high?traffic_source=rss",
-    "publishedAt": "2026-12-10T15:12:50.000Z"
-  },
-  {
-    "id": "4d7519feb24e5739",
-    "title": "‘Still fizzing with ideas’: Sadiq Khan plans to seek fourth term as London mayor",
-    "summary": "Exclusive: Insiders say Khan, who was expected to stand down, would relish going up against the Conservative candidate, James Cleverly, in May 2028.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/10/still-fizzing-with-ideas-sadiq-khan-plans-to-seek-fourth-term-as-london-mayor",
-    "publishedAt": "2026-12-10T15:04:50.000Z"
-  },
-  {
-    "id": "4a33f4b038026690",
-    "title": "This nut could survive anything. Why are its crops coming up empty in California?",
-    "summary": "For decades, pistachios seemed particularly well suited to the US state. Now growers are confronting an agricultural puzzle with no easy answers.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/09/pistachio-trees-struggling-california",
-    "publishedAt": "2026-12-10T15:00:31.000Z"
   }
 ]
