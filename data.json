@@ -1,5 +1,41 @@
 [
   {
+    "id": "6bde7fd7817bd91c",
+    "title": "Will there be clear skies for the peak of the Geminid meteor shower?",
+    "summary": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o",
+    "publishedAt": "2026-12-11T17:06:23.000Z"
+  },
+  {
+    "id": "c28d1c5b1172d0db",
+    "title": "William the Conqueror’s thigh bone to be unearthed for his 1,000th birthday",
+    "summary": "Remains of first Norman king of England to be exhumed next year could reveal his hair, skin and eye colour.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday",
+    "publishedAt": "2026-12-11T16:51:51.000Z"
+  },
+  {
+    "id": "f390f552f82adda1",
+    "title": "Healthcare groups warn of 'serious concerns' over flu preparations",
+    "summary": "Two healthcare groups write to the health minister over what they described as the \"apparent lack of winter preparedness\" amid flu season.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cwvg2m231qepo",
+    "publishedAt": "2026-12-11T16:42:02.000Z"
+  },
+  {
+    "id": "52cf80b382752c39",
+    "title": "Georgian animal activists protest new legislation to control stray dogs",
+    "summary": "Georgia's parliament has approved new animal welfare legislation, sparking protests from activists who say it will make it easier to euthanize stray dogs.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/georgian-animal-activists-protest-new-legislation-control-stray-138850119",
+    "publishedAt": "2026-12-11T16:39:31.000Z"
+  },
+  {
     "id": "7f00cb24c582a134",
     "title": "Zoe Kleinman: The passport hacker was on our side - we might not be so lucky next time",
     "summary": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.",
@@ -1312,41 +1348,5 @@
     "source": "ABC Australia",
     "link": "https://www.abc.net.au/news/2026-12-11/thunderclap-of-tax-downgrades-heralds-economic-storm-ahead/107488406",
     "publishedAt": "2026-12-11T01:27:57.000Z"
-  },
-  {
-    "id": "a0e8b7ad8adc1db1",
-    "title": "Political end for Netanyahu, Israel's architect of 'permanent conflict'",
-    "summary": "Even as a vote in the Israeli Knesset forces Benjamin Netanyahu out of the prime ministership, few in Israel seem to believe he is truly finished.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-11/israel-longest-prime-minister-benjamin-netanyahu-out-of-power/107350086",
-    "publishedAt": "2026-12-11T01:24:21.000Z"
-  },
-  {
-    "id": "22592ef54f7e2d09",
-    "title": "I was in excruciating pain for years but doctors asked if it was all in my head",
-    "summary": "Beth Smith shares her story of battling to get a diagnosis for her symptoms of pain, fatigue and facial redness.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm3egn09pjgxo",
-    "publishedAt": "2026-12-11T01:21:52.000Z"
-  },
-  {
-    "id": "949dbb925a8c0bc5",
-    "title": "Worst A&Es for corridor care revealed - is your local hospital one of them?",
-    "summary": "Half of the corridor cases last month were seen at just 26 of the 120 hospital trusts in England.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo",
-    "publishedAt": "2026-12-11T01:04:29.000Z"
-  },
-  {
-    "id": "9b44e7bbef448c75",
-    "title": "What to know about the new US ban on popular hemp products",
-    "summary": "Gummies, drinks and vapes will be taken off shelves across the country as a new hemp ban comes into effect.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o",
-    "publishedAt": "2026-12-11T00:50:27.000Z"
   }
 ]
