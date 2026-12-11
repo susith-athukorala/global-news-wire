@@ -1,5 +1,68 @@
 [
   {
+    "id": "b295759e96e0ec60",
+    "title": "Nigerian authorities confirm major data breach of world leaders' travel documents",
+    "summary": "The Nigerian government has confirmed a large-scale data breach of its migration database.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/nigerian-authorities-confirm-large-scale-data-breach-world-138840373",
+    "publishedAt": "2026-12-11T09:10:53.000Z"
+  },
+  {
+    "id": "072360f27dcc3964",
+    "title": "Rare cat-sized crocodile roamed land in North America 100m years ago, study finds",
+    "summary": "Scientists discover that rare species previously only found in Asia and Europe hunted on land in what is today Idaho.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/11/crocodile-ancestor-cat-idaho-discovery",
+    "publishedAt": "2026-12-11T09:00:10.000Z"
+  },
+  {
+    "id": "3e2ada25346ae6e8",
+    "title": "BAE Systems wins £3.9bn deal with RAF weeks after revealing job cut plans",
+    "summary": "Wes Streeting says firm’s 10-year MoD contract helps to make ‘war less likely’ as Europe faces increased threats.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/11/bae-systems-wins-deal-with-raf-weeks-after-revealing-job-cut-plans",
+    "publishedAt": "2026-12-11T08:53:06.000Z"
+  },
+  {
+    "id": "d271ff26aa693f7f",
+    "title": "Escaped tiger in India evades capture despite being hit by tranquiliser dart",
+    "summary": "Authorities in Tamil Nadu say male tiger that broke out of zoo enclosure fled into thick forest after dodging pursuers.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart",
+    "publishedAt": "2026-12-11T08:36:51.000Z"
+  },
+  {
+    "id": "3bff4e5e0b863324",
+    "title": "UK urgently investigating claims passport details of royals and ex-PMs have been exposed",
+    "summary": "Security researcher says he gained access to information of world leaders and royals including Harry and Meghan.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed",
+    "publishedAt": "2026-12-11T08:34:21.000Z"
+  },
+  {
+    "id": "b427393c530e2c22",
+    "title": "Battle against armed gangs leaves Haitian neighbourhood under siege",
+    "summary": "Residents are trapped in Port-au-Prince's Carrefour as troops battle armed gangs.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege?traffic_source=rss",
+    "publishedAt": "2026-12-11T08:27:52.000Z"
+  },
+  {
+    "id": "e0028eb3486a6d42",
+    "title": "‘Seven minutes to paralysis’: UK defence tech chief’s warning of AI attacks",
+    "summary": "A 'seven-minute war' could bring countries to a standstill, leaving governments powerless to intervene.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/11/seven-minutes-to-paralysis-uk-defence-tech-chiefs-warning-of-ai-attacks?traffic_source=rss",
+    "publishedAt": "2026-12-11T08:21:20.000Z"
+  },
+  {
     "id": "8b2fc5bd056d2cb9",
     "title": "Ukraine's Zelenskyy says he's 'afraid' of the presidential election in France",
     "summary": "Volodymyr Zelenskyy has expressed concern about the upcoming French presidential election.",
@@ -9,6 +72,15 @@
     "publishedAt": "2026-12-11T08:16:36.000Z"
   },
   {
+    "id": "61fd6cb69ae461c2",
+    "title": "Eritreans flee to the mountains as military call-up intensifies",
+    "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo",
+    "publishedAt": "2026-12-11T08:02:42.000Z"
+  },
+  {
     "id": "3763c67adc8a6f8d",
     "title": "At least 200 UK shopping centres need major redevelopment, experts say",
     "summary": "About 40 ageing malls should be completely demolished, report suggests – but there are signs that the shift away from physical stores is slowing.",
@@ -16,6 +88,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/business/2026/dec/11/at-least-200-uk-shopping-centres-need-major-redevelopment-experts-say",
     "publishedAt": "2026-12-11T08:00:09.000Z"
+  },
+  {
+    "id": "0316f304a7bf7525",
+    "title": "Asia’s stock markets plunge as AI, interest rate fears rattle investors",
+    "summary": "Taiwan and South Korea lead sell-off, with their benchmark indexes slumping 5.3 percent.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors?traffic_source=rss",
+    "publishedAt": "2026-12-11T07:59:56.000Z"
   },
   {
     "id": "838261a153141ab7",
@@ -1267,86 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cmr4g72gz606o",
     "publishedAt": "2026-12-10T16:37:18.000Z"
-  },
-  {
-    "id": "a2bfb68caebb4e6f",
-    "title": "Iran closes some schools to save energy as Rubio defends US pressure",
-    "summary": "US says Tehran is ‘hurting’ as schools, universities shut in at least five provinces amid energy shortages.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/10/iran-closes-some-schools-to-save-energy-as-rubio-defends-us-pressure?traffic_source=rss",
-    "publishedAt": "2026-12-10T16:34:04.000Z"
-  },
-  {
-    "id": "e3289d9771fd1e04",
-    "title": "Every pregnant woman in England to have named midwifery team in maternity overhaul",
-    "summary": "The £70m investment in maternity care follows a series of scandals that led to hundreds of families suffering avoidable deaths and injuries.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo",
-    "publishedAt": "2026-12-10T16:15:03.000Z"
-  },
-  {
-    "id": "dfb26dcb1a356a75",
-    "title": "What can Germany's far-right AfD do with its new power in east?",
-    "summary": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do",
-    "publishedAt": "2026-12-10T16:12:12.000Z"
-  },
-  {
-    "id": "17d220b1440d87e2",
-    "title": "Canada will create foreign spy service to gather intelligence on trade and diplomacy",
-    "summary": "Canada plans to create a foreign intelligence service to spy on trade, diplomacy and global politics.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/canada-create-foreign-spy-service-gather-intelligence-trade-138819326",
-    "publishedAt": "2026-12-10T16:11:30.000Z"
-  },
-  {
-    "id": "be43771c2db75b85",
-    "title": "ChatGPT spots man is having stroke in chat about tech support",
-    "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o",
-    "publishedAt": "2026-12-10T16:09:02.000Z"
-  },
-  {
-    "id": "15a493791059368b",
-    "title": "Life expectancy in UK rises to highest on record, with bigger jump for girls",
-    "summary": "Averages for babies born from 2023 to 2025 higher than pre-Covid, but gap remains between richer and poorer areas.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/society/2026/dec/10/life-expectancy-uk-highest-on-record",
-    "publishedAt": "2026-12-10T16:06:48.000Z"
-  },
-  {
-    "id": "5644c17c265b9d08",
-    "title": "No Kings organizer launches post-Trump plan to end ‘authoritarian doom loop’",
-    "summary": "Indivisible unveils plan for grassroots organizers to build power over next two years.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/10/indivisible-guide-post-trump-era",
-    "publishedAt": "2026-12-10T16:00:31.000Z"
-  },
-  {
-    "id": "07790846feb7780c",
-    "title": "Judge rejects Mangione's double jeopardy claims, allowing state murder trial",
-    "summary": "Luigi Mangione can be still be prosecuted on state murder charges over the killing of UnitedHealthcare chief executive Brian Thompson, a judge has ruled.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-11/luigi-mangione-has-double-jeopardy-claim-dismissed/107487254",
-    "publishedAt": "2026-12-10T15:59:36.000Z"
-  },
-  {
-    "id": "36a472d538aefecc",
-    "title": "UK blocks visitor visas for Eritreans over refusal to ‘take back’ deportees",
-    "summary": "'Let this stand as a warning to other countries,' British Home Secretary Shabana Mahmood says about the ban.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/10/uk-blocks-visitor-visas-for-eritreans-over-refusal-to-take-back-deportees?traffic_source=rss",
-    "publishedAt": "2026-12-10T15:55:26.000Z"
   }
 ]
