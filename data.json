@@ -1,5 +1,68 @@
 [
   {
+    "id": "2acccaa578da49c1",
+    "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
+    "summary": "The U.S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June. Here's what to know about the draw and the road ahead.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
+    "publishedAt": "2026-12-11T22:05:31.000Z"
+  },
+  {
+    "id": "4b3c601fdb37a103",
+    "title": "Outside Modi rally in Canada, Sikh protesters demand accountability",
+    "summary": "As the Indian leader's supporters welcome renewed ties, Sikh activists claim Canada is prioritising trade over safety.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability?traffic_source=rss",
+    "publishedAt": "2026-12-11T21:57:05.000Z"
+  },
+  {
+    "id": "12dc3acea084f60f",
+    "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+    "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo",
+    "publishedAt": "2026-12-11T21:49:15.000Z"
+  },
+  {
+    "id": "7050cc2b7c460ad8",
+    "title": "Israeli strikes kill 10 in Gaza on Eisenkot’s first day as PM",
+    "summary": "Former national basketball team player and married couple among those killed in series of strikes across strip.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+    "publishedAt": "2026-12-11T21:41:24.000Z"
+  },
+  {
+    "id": "a567b741461ac104",
+    "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+    "summary": "US President Trump says temporary ceasefires to be held over the New Year and Orthodox Christmas holidays.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss",
+    "publishedAt": "2026-12-11T21:26:44.000Z"
+  },
+  {
+    "id": "6bdb78f45f409b63",
+    "title": "Ryanair reports data breach, affecting half a million passengers",
+    "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
+    "publishedAt": "2026-12-11T21:22:27.000Z"
+  },
+  {
+    "id": "485471e41fc548fa",
+    "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+    "summary": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+    "publishedAt": "2026-12-11T21:17:05.000Z"
+  },
+  {
     "id": "693dbb411250cdea",
     "title": "Why India’s Modi visit to Canada is dividing the diaspora",
     "summary": "As India's prime minister arrives in Canada, some communities have embraced his visit while others have objected.",
@@ -1170,6 +1233,15 @@
     "publishedAt": "2026-12-11T09:00:10.000Z"
   },
   {
+    "id": "9ceb50dcb2dc906c",
+    "title": "Indonesia elects new vice-president in a sign of reconfiguring power",
+    "summary": "Indonesia's Agriculture Minister Andi Amran Sulaiman has been selected as the country's new vice-president. President Prabowo Subianto had hand-picked the candidates, both considered his key allies.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-11/indonesia-vice-president-andi-amran-sulaiman-elected/107491458",
+    "publishedAt": "2026-12-11T08:59:47.000Z"
+  },
+  {
     "id": "3e2ada25346ae6e8",
     "title": "BAE Systems wins £3.9bn deal with RAF weeks after revealing job cut plans",
     "summary": "Wes Streeting says firm’s 10-year MoD contract helps to make ‘war less likely’ as Europe faces increased threats.",
@@ -1276,77 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/cambodia-supreme-court-affirms-defamation-conviction-15m-damages-138839711",
     "publishedAt": "2026-12-11T07:54:00.000Z"
-  },
-  {
-    "id": "421ebaaf4315128c",
-    "title": "Cyclone Kaani makes rare landfall in Maldives but no significant damage reported",
-    "summary": "Cyclone Kaani has made landfall in the southern atolls of the Maldives, but no significant damage has been reported in the archipelago nation.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/cyclone-kaani-makes-rare-landfall-maldives-significant-damage-138839896",
-    "publishedAt": "2026-12-11T07:53:56.000Z"
-  },
-  {
-    "id": "c5dce8540c875477",
-    "title": "Thai prime minister survives no-confidence vote after debate over abuse of power allegations",
-    "summary": "Thai Prime Minister Anutin Charnvirakul has won a no-confidence vote in Parliament.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/thai-prime-minister-survives-confidence-vote-after-debate-138840092",
-    "publishedAt": "2026-12-11T07:53:16.000Z"
-  },
-  {
-    "id": "296edf304e1b594d",
-    "title": "UK economy sees no growth in October",
-    "summary": "Growth in the production and construction sectors was offset by a fall in the dominant services sector.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo",
-    "publishedAt": "2026-12-11T07:13:48.000Z"
-  },
-  {
-    "id": "1ab4e3deaa3bc350",
-    "title": "UK economy stalled in October as consumers faced higher energy costs",
-    "summary": "ONS figures show Britain’s GDP remained flat after modest increase in previous month.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs",
-    "publishedAt": "2026-12-11T07:01:21.000Z"
-  },
-  {
-    "id": "0fa035177b0aa586",
-    "title": "Ireland has the most expensive household electricity in Europe. Experts blame datacentres",
-    "summary": "Half of Dublin’s electricity and 23% of Ireland’s is swallowed by the power-hungry tech units, and anger is building.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/11/ireland-expensive-household-electricity-europe-datacentres",
-    "publishedAt": "2026-12-11T07:00:50.000Z"
-  },
-  {
-    "id": "8538a7364e153d06",
-    "title": "The NSW Liberals are cash-strapped and depleted but can ‘Kell-yeah’ stick?",
-    "summary": "Kellie Sloane says momentum is building for the party with 100 days to the state election – but it faces an exodus of MPs and a serious lack of cash.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/11/nsw-liberals-kellie-sloane-coalition-state-election-polls",
-    "publishedAt": "2026-12-11T06:45:24.000Z"
-  },
-  {
-    "id": "67d9d4f0fa2aaebf",
-    "title": "Friday briefing: ​Will Israel’s new coalition deliver real change?",
-    "summary": "In today’s newsletter: ​The fall of Benjamin Netanyahu marks a shift in the country’s governance, but it remains to be seen what new PM Gadi Eisenkot can achieve.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change",
-    "publishedAt": "2026-12-11T06:44:48.000Z"
-  },
-  {
-    "id": "7827e9159ec34e6e",
-    "title": "Thousands of migrant children were detained in Europe, some alone",
-    "summary": "Report says more than 23,000 were held over a five-year period, raising alarm among human rights groups.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/11/migrant-children-detained-in-europe?traffic_source=rss",
-    "publishedAt": "2026-12-11T06:33:16.000Z"
   }
 ]
