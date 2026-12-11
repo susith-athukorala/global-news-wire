@@ -1,5 +1,77 @@
 [
   {
+    "id": "296edf304e1b594d",
+    "title": "UK economy sees no growth in October",
+    "summary": "Growth in the production and construction sectors was offset by a fall in the dominant services sector.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo",
+    "publishedAt": "2026-12-11T07:13:48.000Z"
+  },
+  {
+    "id": "0fa035177b0aa586",
+    "title": "Ireland has the most expensive household electricity in Europe. Experts blame datacentres",
+    "summary": "Half of Dublin’s electricity and 23% of Ireland’s is swallowed by the power-hungry tech units, and anger is building.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/11/ireland-expensive-household-electricity-europe-datacentres",
+    "publishedAt": "2026-12-11T07:00:50.000Z"
+  },
+  {
+    "id": "8538a7364e153d06",
+    "title": "The NSW Liberals are cash-strapped and depleted but can ‘Kell-yeah’ stick?",
+    "summary": "Kellie Sloane says momentum is building for the party with 100 days to the state election – but it faces an exodus of MPs and a serious lack of cash.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/11/nsw-liberals-kellie-sloane-coalition-state-election-polls",
+    "publishedAt": "2026-12-11T06:45:24.000Z"
+  },
+  {
+    "id": "67d9d4f0fa2aaebf",
+    "title": "Friday briefing: ​Will Israel’s new coalition deliver real change?",
+    "summary": "In today’s newsletter: ​The fall of Benjamin Netanyahu marks a shift in the country’s governance, but it remains to be seen what new PM Gadi Eisenkot can achieve.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change",
+    "publishedAt": "2026-12-11T06:44:48.000Z"
+  },
+  {
+    "id": "7827e9159ec34e6e",
+    "title": "Thousands of migrant children were detained in Europe, some alone",
+    "summary": "Report says more than 23,000 were held over a five-year period, raising alarm among human rights groups.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/11/migrant-children-detained-in-europe?traffic_source=rss",
+    "publishedAt": "2026-12-11T06:33:16.000Z"
+  },
+  {
+    "id": "d66a3977d73943bb",
+    "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+    "summary": "Deadly strike comes a day after De la Espriella survived what he said was an attempted drone attack on his helicopter.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
+    "publishedAt": "2026-12-11T06:23:16.000Z"
+  },
+  {
+    "id": "4a40b7158d0f58db",
+    "title": "What GWR renationalisation means for passengers",
+    "summary": "GWR is returning to public ownership, but will fares, delays and overcrowding improve?",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm62pr935z04o",
+    "publishedAt": "2026-12-11T06:20:05.000Z"
+  },
+  {
+    "id": "d03ab7e7c7147cb3",
+    "title": "Mice destroy £10k of donated toys before Christmas",
+    "summary": "The Toy Project rehomes unwanted toys, selling some through its shops and donating others.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cvkg50y01w5ko",
+    "publishedAt": "2026-12-11T06:19:42.000Z"
+  },
+  {
     "id": "1568d72445e050d4",
     "title": "Christmas gifts donated for 1,400 children",
     "summary": "More than 800 referrals have been made to a charity providing Christmas gifts for children in Bristol.",
@@ -18,6 +90,24 @@
     "publishedAt": "2026-12-11T06:11:46.000Z"
   },
   {
+    "id": "13b6a935d4562815",
+    "title": "‘Money, desperation, opportunism’ behind Alan Jones allegations, defence says in closing submissions",
+    "summary": "Broadcaster’s barrister says ‘rivalry, treachery, double dealing’ are at heart of indecent assault case.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/11/alan-jones-trial-defence-closing-arguments-money-desperation-opportunism-ntwnfb",
+    "publishedAt": "2026-12-11T06:05:18.000Z"
+  },
+  {
+    "id": "9a74454bbf70c4a5",
+    "title": "Cubans' mental health at breaking point as US blockade bites",
+    "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o",
+    "publishedAt": "2026-12-11T06:03:06.000Z"
+  },
+  {
     "id": "2c30ea7107b8be45",
     "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
     "summary": "The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.",
@@ -25,6 +115,33 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cm752x02zy57o",
     "publishedAt": "2026-12-11T06:02:24.000Z"
+  },
+  {
+    "id": "efed571085eb4219",
+    "title": "Older people who heat homes with solid fuel see lung function decline faster, says study",
+    "summary": "Researchers raise concern over ‘newer threats’ to lung health amid increase in home wood-burning in England.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/11/wood-burning-stoveolder-people-heat-solid-fuel-lung-function",
+    "publishedAt": "2026-12-11T06:00:49.000Z"
+  },
+  {
+    "id": "0a7f78d1e4cf4d40",
+    "title": "Heat pump grant scheme in England and Wales may run out of money, industry warns",
+    "summary": "Surge in applications for grant to help replace gas boilers means households could be turned away unless funding is increased.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/11/heat-pump-grant-scheme-england-wales-may-run-out-money-industry-warns",
+    "publishedAt": "2026-12-11T06:00:49.000Z"
+  },
+  {
+    "id": "327feba544064017",
+    "title": "‘They moved the goalposts’: how UK earned settlement changes are putting lives on hold",
+    "summary": "Shifting rules for permanent residency are taking a severe toll on mental health – forcing people to delay buying homes, starting families and planning futures.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/11/uk-earned-settlement-lives-on-hold-limbo-immigration",
+    "publishedAt": "2026-12-11T06:00:48.000Z"
   },
   {
     "id": "e89cc839f1d59cde",
@@ -538,6 +655,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss",
     "publishedAt": "2026-12-10T22:04:32.000Z"
+  },
+  {
+    "id": "d0764ec9fefcb3b7",
+    "title": "US stocks tumble amid fears over AI overspending and higher interest rates",
+    "summary": "New data shows inflation remained stubbornly high in November as prices increased at an annual rate of 3.7%.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+    "publishedAt": "2026-12-10T22:02:47.000Z"
   },
   {
     "id": "8645e67c76eabd71",
@@ -1222,131 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/09/pistachio-trees-struggling-california",
     "publishedAt": "2026-12-10T15:00:31.000Z"
-  },
-  {
-    "id": "976381e329d2bd16",
-    "title": "EU delays budget talks to January as Spain unable to negotiate",
-    "summary": "⁠Discussions on EU long-term budget and 2027 Ukraine financing were expected at a summit planned for December 17-18.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate?traffic_source=rss",
-    "publishedAt": "2026-12-10T15:00:26.000Z"
-  },
-  {
-    "id": "a9561c82b34d98ee",
-    "title": "Greetings from a Nairobi market, where the West's unwanted clothes begin a second life",
-    "summary": "Ever wondered where the clothes you drop in a charity bin end up? Some of them — jeans, hoodies, wedding dresses, even winter gloves — come to Nairobi's Gikomba market and are sold as \"brand-new secondhand.\"",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/10/g-s1-158199/nairobi-gikomba-secondhand-clothing-market-kenya",
-    "publishedAt": "2026-12-10T14:58:59.000Z"
-  },
-  {
-    "id": "a2ef3934e5efdcf8",
-    "title": "BBC warns MPs of ‘spiral of decline’ without new funding deal",
-    "summary": "Corporation says ministers face ‘hard choices’ as Andy Burnham acknowledges leaks have probably hampered debate over the licence fee.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/media/2026/dec/10/bbc-warns-mps-of-spiral-of-decline-without-new-funding-deal",
-    "publishedAt": "2026-12-10T14:57:37.000Z"
-  },
-  {
-    "id": "8d8f2e7a212e9a4d",
-    "title": "Gatwick Airport announces £7bn investment",
-    "summary": "The airport's chief executive says this is the largest investment in Gatwick's history.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o",
-    "publishedAt": "2026-12-10T14:54:14.000Z"
-  },
-  {
-    "id": "0636e333ffcd5e4c",
-    "title": "Dolly Alderton rumoured to be adapting Jane Austen’s Emma after Pride and Prejudice success",
-    "summary": "Rare book dealer reportedly told by Alderton’s husband about next project after rave reviews of Netflix series.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/books/2026/dec/10/dolly-alderton-rumour-adapting-jane-austen-emma",
-    "publishedAt": "2026-12-10T14:51:48.000Z"
-  },
-  {
-    "id": "9acd28862a8c317f",
-    "title": "Gatwick announces plan to expand both terminals alongside second runway",
-    "summary": "Total spending on development now expected to be £7bn, in project it hopes will double passenger numbers by 2041.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/10/london-gatwick-airport-plans-expand-terminals-second-runway",
-    "publishedAt": "2026-12-10T14:46:56.000Z"
-  },
-  {
-    "id": "976eb0248cd7a025",
-    "title": "Swedish academic deported by France, rejected by the UK: ‘It’s ridiculous’",
-    "summary": "Andreas Malm, who supports Palestine, calls France's move an infringement of academic freedom.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/10/swedish-academic-deported-by-france-rejected-by-the-uk-its-ridiculous?traffic_source=rss",
-    "publishedAt": "2026-12-10T14:46:46.000Z"
-  },
-  {
-    "id": "25e7569cf4c24dee",
-    "title": "Three men charged as Scottish police investigate 18 cases of alleged drug-facilitated sexual assault",
-    "summary": "Senior officer describes scale of offending as ‘industrial’ with investigations going back to at least November 2025.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/10/three-men-charged-scottish-police-investigate-alleged-drug-facilitated-sexual-assaults",
-    "publishedAt": "2026-12-10T14:42:54.000Z"
-  },
-  {
-    "id": "2882ea4761455480",
-    "title": "Flu cases in hospital hit record high as NHS warns of tough winter",
-    "summary": "The number of patients in hospital in England with flu has hit 5,793 – the highest since 2021.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o",
-    "publishedAt": "2026-12-10T14:31:08.000Z"
-  },
-  {
-    "id": "776b73e5c96fce67",
-    "title": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
-    "summary": "Russian president claims Moscow is winning on battlefield and challenges UK and French leaders to publicly deny fake phone conversation.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference",
-    "publishedAt": "2026-12-10T14:29:25.000Z"
-  },
-  {
-    "id": "4e5bc921d6941d4d",
-    "title": "Tory MP accuses Reform of ‘disgraceful’ attack over his Commons vote absence",
-    "summary": "Richard Holden had been ‘paired’ with Labour MP for vote the day before he attended his mother’s funeral.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/10/tory-mp-richard-holden-reform-disgraceful-attack-commons-vote-absence",
-    "publishedAt": "2026-12-10T14:25:53.000Z"
-  },
-  {
-    "id": "fb27e2b3ebd9ae0d",
-    "title": "Why has Egypt raised petrol prices by 10 percent again?",
-    "summary": "With gas output falling and import bills soaring, analysts say Egypt is caught in a double squeeze.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/10/why-has-egypt-raised-petrol-prices-by-10-percent-again?traffic_source=rss",
-    "publishedAt": "2026-12-10T14:22:42.000Z"
-  },
-  {
-    "id": "8c59c8de2370bc66",
-    "title": "JP Morgan to build giant glass pyramid by Thames for London HQ",
-    "summary": "Planned 265-metre-high skyscraper with triangular facade will dwarf other high-rises in Canary Wharf finance district.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/10/jp-morgan-giant-glass-pyramid-thames-london-hq",
-    "publishedAt": "2026-12-10T14:18:49.000Z"
-  },
-  {
-    "id": "40dd919fe8a6f485",
-    "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
-    "summary": "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo",
-    "publishedAt": "2026-12-10T14:17:21.000Z"
   }
 ]
