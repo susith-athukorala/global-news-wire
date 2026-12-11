@@ -1,5 +1,41 @@
 [
   {
+    "id": "2df64c822a8117bf",
+    "title": "Rare bats get £260k home renovation to protect species",
+    "summary": "A stone building and an old cottage are being renovated to make them better homes for rare bats.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo",
+    "publishedAt": "2026-12-11T23:01:13.000Z"
+  },
+  {
+    "id": "1d33d441b036d0cc",
+    "title": "I watched my son suffocate in a hospital bed as a tumour blocked his airway - the NHS needs to change",
+    "summary": "Michael died aged 26 after a scan showing the tumour blocking his airway was not analysed quickly enough.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6m2ljdnyde8o",
+    "publishedAt": "2026-12-11T23:00:08.000Z"
+  },
+  {
+    "id": "bdee5ac86707450f",
+    "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
+    "summary": "Principal Financial Group hasn't revealed the details behind the outage — and that's led to some criticism.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
+    "publishedAt": "2026-12-11T22:58:14.000Z"
+  },
+  {
+    "id": "620ce8dfad0156fa",
+    "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+    "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
+    "publishedAt": "2026-12-11T22:08:16.000Z"
+  },
+  {
     "id": "2acccaa578da49c1",
     "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
     "summary": "The U.S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June. Here's what to know about the draw and the road ahead.",
@@ -1125,6 +1161,15 @@
     "publishedAt": "2026-12-11T10:10:35.000Z"
   },
   {
+    "id": "296edf304e1b594d",
+    "title": "UK economy stalls in October but overall growth robust",
+    "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo",
+    "publishedAt": "2026-12-11T10:07:51.000Z"
+  },
+  {
     "id": "278172b96088f540",
     "title": "Eat, pray, write. Why Liz Gilbert thinks you should pen a love letter to yourself",
     "summary": "The Eat, Pray, Love author has come through some tumultuous times by practicing a radical form of self love. She shares a practice to unlock your own voice of compassion.",
@@ -1303,50 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo",
     "publishedAt": "2026-12-11T08:02:42.000Z"
-  },
-  {
-    "id": "e2cff4ce0e1a6aac",
-    "title": "Lewis Hamilton’s collision course with Elon Musk sets a much-needed example for us | Emma John",
-    "summary": "It’s tempting to feel sceptical in mirror-maze of hypocrisy, but F1 star has presented an invitation well worth taking up.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/sport/2026/dec/11/lewis-hamilton-collision-course-elon-musk",
-    "publishedAt": "2026-12-11T08:00:09.000Z"
-  },
-  {
-    "id": "3763c67adc8a6f8d",
-    "title": "At least 200 UK shopping centres need major redevelopment, experts say",
-    "summary": "About 40 ageing malls should be completely demolished, report suggests – but there are signs that the shift away from physical stores is slowing.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/11/at-least-200-uk-shopping-centres-need-major-redevelopment-experts-say",
-    "publishedAt": "2026-12-11T08:00:09.000Z"
-  },
-  {
-    "id": "0316f304a7bf7525",
-    "title": "Asia’s stock markets plunge as AI, interest rate fears rattle investors",
-    "summary": "Taiwan and South Korea lead sell-off, with their benchmark indexes slumping 5.3 percent.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors?traffic_source=rss",
-    "publishedAt": "2026-12-11T07:59:56.000Z"
-  },
-  {
-    "id": "838261a153141ab7",
-    "title": "Spain braces for the return of exiled separatist leader Carles Puigdemont",
-    "summary": "Anticipation rises in Catalonia, where Puigdemont will receive a hero's welcome, but not all welcome his homecoming.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/11/spain-braces-for-the-return-of-exiled-separatist-leader-carles-puigdemont?traffic_source=rss",
-    "publishedAt": "2026-12-11T07:56:26.000Z"
-  },
-  {
-    "id": "16c66fc30f64fc72",
-    "title": "Cambodia Supreme Court affirms defamation conviction with $1.5M damages for top opposition figure",
-    "summary": "Cambodia’s highest court has affirmed the defamation conviction of Teav Vannol, president of the opposition Candelight Party.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/cambodia-supreme-court-affirms-defamation-conviction-15m-damages-138839711",
-    "publishedAt": "2026-12-11T07:54:00.000Z"
   }
 ]
