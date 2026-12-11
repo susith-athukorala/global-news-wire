@@ -1,5 +1,95 @@
 [
   {
+    "id": "ffcfcddb1297310d",
+    "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+    "summary": "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+    "publishedAt": "2026-12-11T16:02:35.000Z"
+  },
+  {
+    "id": "d6f56cb377184359",
+    "title": "‘It will force players to confront life, death, and human ambition’: after 13 years, what’s next for BioShock?",
+    "summary": "Franchise head Rod Fergusson reveals what players can expect from the newly announced 2028 BioShock remake and teases the long-awaited fourth game in the series, Bioshock Memento Mori.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/games/2026/dec/11/bioshock-2028-memento-mori",
+    "publishedAt": "2026-12-11T16:00:47.000Z"
+  },
+  {
+    "id": "8ccc4dd9e37200ff",
+    "title": "Bird that has fathered up to 70 chicks becomes oldest tit on record in UK",
+    "summary": "Marsh tit, last seen at Monks Wood national nature reserve last week, is nearly 12 years old and has had 10 mates.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/11/marsh-tit-bird-becomes-oldest-tit-on-record-uk",
+    "publishedAt": "2026-12-11T16:00:10.000Z"
+  },
+  {
+    "id": "c7acd4249ef38e67",
+    "title": "‘Keep fighting the fight’: women still struggle for equal standing in the City",
+    "summary": "A decade on from the launch of a charter to get more women into top finance jobs, progress has been slower than hoped.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/11/women-finance-struggle-for-equal-standing-in-the-city",
+    "publishedAt": "2026-12-11T16:00:09.000Z"
+  },
+  {
+    "id": "83164f922a9939d7",
+    "title": "Zimbabwe gold mining accidents kill at least 7, with toll expected to rise",
+    "summary": "At least seven gold miners have died in two separate mining incidents in Zimbabwe this week, according to authorities and state media.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/zimbabwe-gold-mining-accidents-kill-7-toll-expected-138848470",
+    "publishedAt": "2026-12-11T15:41:37.000Z"
+  },
+  {
+    "id": "6f0895b174760eab",
+    "title": "Investigation opened into auditors of Manchester City’s accounts",
+    "summary": "An investigation has been opened into the auditors of Manchester City’s accounts for the period in which the club have been found guilty of serious financial misconduct.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/football/2026/dec/11/investigation-opened-into-auditors-of-manchester-city-accounts",
+    "publishedAt": "2026-12-11T15:34:14.000Z"
+  },
+  {
+    "id": "0c7b63a8cac7ccb7",
+    "title": "'Supply disruptions' to some HRT products",
+    "summary": "The Department of Health said it understands \"the impact medicine shortages can have on patients but wants to assure patients affected that a wide range of HRT medications remain available\".",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6n83kn8mmkjo",
+    "publishedAt": "2026-12-11T15:31:53.000Z"
+  },
+  {
+    "id": "8389ac2cce3abe8e",
+    "title": "Indonesia picks agriculture minister Amran Sulaiman as new vice president",
+    "summary": "Agriculture minister replaces Gibran as authorities probe alleged plot to undermine President Prabowo's administration.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/11/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president?traffic_source=rss",
+    "publishedAt": "2026-12-11T15:29:14.000Z"
+  },
+  {
+    "id": "1dc37ebb5014f3bd",
+    "title": "Research group releases new partial count of deaths in custody in Chinese region of Xinjiang",
+    "summary": "A new partial picture of the deaths of Uyghurs in custody in China's far-west Xinjiang region has emerged.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/research-group-releases-new-partial-count-deaths-custody-138848125",
+    "publishedAt": "2026-12-11T15:24:23.000Z"
+  },
+  {
+    "id": "4be2c1626f2a6596",
+    "title": "Price of supermarket Christmas dinner slashed to £1 as chains accused of ‘race to bottom’",
+    "summary": "Food producers express dismay as price war means some ingredients are sold at less than cost of production.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/11/uk-supermarket-christmas-dinner-price-cost-turkey-aldi",
+    "publishedAt": "2026-12-11T15:18:39.000Z"
+  },
+  {
     "id": "28c6128db23f5c8b",
     "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
     "summary": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
@@ -367,6 +457,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
     "publishedAt": "2026-12-11T11:48:18.000Z"
+  },
+  {
+    "id": "1cef4d712047e8ec",
+    "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+    "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
+    "publishedAt": "2026-12-11T11:40:39.000Z"
   },
   {
     "id": "24dbb7798cb8e0fa",
@@ -810,6 +909,15 @@
     "publishedAt": "2026-12-11T06:19:42.000Z"
   },
   {
+    "id": "85403d8d1d74b2ad",
+    "title": "Women waiting months in Scotland for contraception appointments",
+    "summary": "There are 10,000 fewer procedures being done now in primary care than five years ago.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cw20x8851mpeo",
+    "publishedAt": "2026-12-11T06:15:26.000Z"
+  },
+  {
     "id": "1568d72445e050d4",
     "title": "Christmas gifts donated for 1,400 children",
     "summary": "More than 800 referrals have been made to a charity providing Christmas gifts for children in Bristol.",
@@ -1240,113 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o",
     "publishedAt": "2026-12-11T00:18:04.000Z"
-  },
-  {
-    "id": "16576b2773649e94",
-    "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-    "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po",
-    "publishedAt": "2026-12-11T00:12:22.000Z"
-  },
-  {
-    "id": "2bc9b7ee4ebe21cb",
-    "title": "Kenya’s femicide crisis: When home is no longer safe",
-    "summary": "Despite legal reforms, rights activists say gaps in protection and justice leave women at risk.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/11/kenyas-femicide-crisis-when-home-is-no-longer-safe?traffic_source=rss",
-    "publishedAt": "2026-12-11T00:05:14.000Z"
-  },
-  {
-    "id": "c2558de84f8c51b7",
-    "title": "Why packaging is becoming collectable",
-    "summary": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o",
-    "publishedAt": "2026-12-11T00:02:31.000Z"
-  },
-  {
-    "id": "ebb04bf5baf17b84",
-    "title": "Cost of Palantir’s NHS data contract triples to £570m",
-    "summary": "National Audit Office also finds contract with AI data firm has produced £245m of benefits from a £241m cost.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office",
-    "publishedAt": "2026-12-11T00:01:41.000Z"
-  },
-  {
-    "id": "60182dd0dab1376c",
-    "title": "Should you always go to work socials?",
-    "summary": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm62y945g52wo",
-    "publishedAt": "2026-12-11T00:01:36.000Z"
-  },
-  {
-    "id": "f4b3587871c74f0f",
-    "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-    "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo",
-    "publishedAt": "2026-12-11T00:00:21.000Z"
-  },
-  {
-    "id": "5f0d6a9d36c42873",
-    "title": "Australian attorney general’s department hit by cyber-attack as Woolworths remains offline",
-    "summary": "‘All of these attacks are coming at the same time but they’re not necessarily coming from the same place,’ treasurer says of incidents spreading across Australia.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
-    "publishedAt": "2026-12-10T23:56:09.000Z"
-  },
-  {
-    "id": "29a9585d78c6e6fb",
-    "title": "US House passes fourth war powers resolution in effort to end Iran war",
-    "summary": "Resolution introduced by Thomas Massie passes by 213-208 vote, with support of all Democrats and four Republicans.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
-    "publishedAt": "2026-12-10T23:43:53.000Z"
-  },
-  {
-    "id": "d8f43f0e41e69513",
-    "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
-    "summary": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go",
-    "publishedAt": "2026-12-10T23:43:05.000Z"
-  },
-  {
-    "id": "8b9ee44261a668df",
-    "title": "Thomas Markle pleads not guilty to possessing child sex abuse material",
-    "summary": "The estranged father of Britain's Duchess of Sussex Meghan Markle and Prince Harry's father-in-law denied allegations he kept child sex abuse material in two LA storage units.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-11/thomas-markle-pleads-not-guilty-to-child-sex-abuse-charges/107488110",
-    "publishedAt": "2026-12-10T23:41:07.000Z"
-  },
-  {
-    "id": "4e0caba8db757d98",
-    "title": "Can Brazil’s ‘panda bonds’ in China undercut the US dollar?",
-    "summary": "Brazil becomes the first Latin American nation to issue panda bonds, boosting economic collaboration with China.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/10/can-brazils-panda-bonds-in-china-undercut-the-us-dollar?traffic_source=rss",
-    "publishedAt": "2026-12-10T23:07:06.000Z"
-  },
-  {
-    "id": "22f4e83a9e3ccb35",
-    "title": "The rising cost to fix VA electronic records puts Oracle's Larry Ellison in the hotseat",
-    "summary": "Larry Ellison of Oracle faced a House Committee about his company's $10 billion no-bid contract to modernize the VA's electronic health records — and why the price has gone up another $17 billion.",
-    "category": "Health",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/10/nx-s1-6071876/the-rising-cost-to-fix-va-electronic-records-puts-oracles-larry-ellison-in-the-hotseat",
-    "publishedAt": "2026-12-10T23:03:20.000Z"
   }
 ]
