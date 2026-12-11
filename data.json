@@ -1,5 +1,50 @@
 [
   {
+    "id": "8e5982917112e117",
+    "title": "Government investigating breach appearing to expose royals and ex-PMs' passports",
+    "summary": "The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
+    "publishedAt": "2026-12-11T03:02:59.000Z"
+  },
+  {
+    "id": "813c15069fa2379f",
+    "title": "NBA star Dwyane Wade’s eldest son charged with attempted murder and animal cruelty",
+    "summary": "Zaire Wade, 24, pleaded not guilty to all charges stemming from an incident that took place last June.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/10/zaire-wade-attempted-murder-animal-cruelty-charge",
+    "publishedAt": "2026-12-11T02:44:46.000Z"
+  },
+  {
+    "id": "a31357fa7e29a764",
+    "title": "Salman Rushdi attacker gets 10 more years for aiding Hezbollah",
+    "summary": "Hadi Matar was found guilty for acting on behalf of Hezbollah, a US-designated terrorist organisation.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss",
+    "publishedAt": "2026-12-11T02:23:25.000Z"
+  },
+  {
+    "id": "d03aa81ffc3ac2cf",
+    "title": "CFMEU witness denies feeling intimidated by Mick Gatto’s presence at Big Build inquiry",
+    "summary": "Former Victorian union official Joe Myles tells royal commission of ‘good working relationship’ with underworld figure.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/11/cfmeu-witness-denies-feeling-intimidated-mick-gatto-big-build-royal-commission-ntwnfb",
+    "publishedAt": "2026-12-11T02:17:42.000Z"
+  },
+  {
+    "id": "f5b520ca466bdba1",
+    "title": "US, South Korea agree to resume nuclear submarine and fuel talks",
+    "summary": "US and South Korea agree to revive stalled nuclear talks, six months after the first round of negotiations in Seoul.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss",
+    "publishedAt": "2026-12-11T02:04:58.000Z"
+  },
+  {
     "id": "9c71436062f1c7dd",
     "title": "Woolworths cyber-attack far greater than reported, with CCTV and hot chicken checks hit",
     "summary": "Exclusive : Internal documents sent to Woolworths staff reveal extent of hack which brought down supermarket’s online shopping services.",
@@ -450,6 +495,15 @@
     "publishedAt": "2026-12-10T19:50:00.000Z"
   },
   {
+    "id": "ae46fea06d9348a1",
+    "title": "Israeli parliament backs new Eisenkot government, ending Netanyahu rule",
+    "summary": "Gadi Eisenkot becomes Israel's next prime minister after a complicated coalition of parties demonstrated it could command a majority on the floor of the Knesset.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-11/israeli-parliament-vote-new-gadi-eisenkot-government/107487112",
+    "publishedAt": "2026-12-10T19:45:34.000Z"
+  },
+  {
     "id": "491f1c6732e12029",
     "title": "Residents of Saddam Hussein’s birthplace return home after long Iraq exile",
     "summary": "The government has promised to solve the country’s internally displaced problem by next year.",
@@ -628,6 +682,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o",
     "publishedAt": "2026-12-10T18:01:01.000Z"
+  },
+  {
+    "id": "ae1b2cee06b2a97c",
+    "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+    "summary": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+    "publishedAt": "2026-12-10T17:42:51.000Z"
   },
   {
     "id": "516a46f405ff556e",
@@ -1285,68 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/society/2026/dec/10/guardian-readers-raise-over-100000-for-charity-appeal-in-less-than-a-week",
     "publishedAt": "2026-12-10T12:40:10.000Z"
-  },
-  {
-    "id": "7bf146bed1ae5e93",
-    "title": "Royal Mail could be allowed to scrap Saturday deliveries after Ofcom warning",
-    "summary": "Watchdog chair writes to business committee saying ‘long-term future of service will require continued realism’",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/10/royal-mail-saturday-deliveries-ofcom-warning",
-    "publishedAt": "2026-12-10T12:39:57.000Z"
-  },
-  {
-    "id": "5ecf194d09476af0",
-    "title": "South Korea parliament votes to impeach Supreme Court chief justice",
-    "summary": "Chaos unfolds in parliament, as top judge Jo Hee-de impeached over martial law cases, a first in South Korea's history.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice?traffic_source=rss",
-    "publishedAt": "2026-12-10T12:31:02.000Z"
-  },
-  {
-    "id": "2eccde2c6d39c31c",
-    "title": "Britain hits Eritrea with a sweeping visa ban over refused migrant returns",
-    "summary": "Britain says it will block Eritreans from visiting the U.K. in its first blanket visa ban against a country.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/britain-hits-eritrea-sweeping-visa-ban-refused-migrant-138811792",
-    "publishedAt": "2026-12-10T12:26:50.000Z"
-  },
-  {
-    "id": "3235efd6dea1ec2a",
-    "title": "‘He radiated power, knowledge, and cool’: the final work of a legendary video game artist",
-    "summary": "The late Viktor Antonov was the artist behind the extraordinary video game cities of Dishonored and Half-Life 2. On the release of his final game Guns of Eschaton, an apocalyptic Western, collaborators and friends pay tribute to a groundbreaking worldbuilder.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/games/2026/dec/10/he-radiated-power-knowledge-and-cool-the-final-work-of-a-legendary-video-game-artist",
-    "publishedAt": "2026-12-10T12:20:27.000Z"
-  },
-  {
-    "id": "1b4dadf0aa12ba8c",
-    "title": "Why is the US Fed raising interest rates and will it curb inflation?",
-    "summary": "Analysts say the move should help tame rising prices, but possibly at the expense of higher unemployment.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/10/why-is-the-us-fed-raising-interest-rates-and-will-it-curb-inflation?traffic_source=rss",
-    "publishedAt": "2026-12-10T12:19:49.000Z"
-  },
-  {
-    "id": "2158e74a3a1b3709",
-    "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
-    "summary": "With a Friday deadline looming, Senate and House Republicans have vastly different strategies for how they want to fund the government. And, Israel's parliament is expected to approve a new government led by Gadi Eisenkot.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
-    "publishedAt": "2026-12-10T12:19:15.000Z"
-  },
-  {
-    "id": "3b9f9b3611622277",
-    "title": "Thames Water in limbo, Capita in a fresh crisis: why trouble lies ahead for Burnham’s war on neoliberalism",
-    "summary": "As UK awaits PM’s 10-year plan, critics say mooted policies are a ‘political fudge’ to appease private finance.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/10/thames-water-capita-andy-burnham-war-on-neoliberalism-10-year-plan",
-    "publishedAt": "2026-12-10T12:17:45.000Z"
   }
 ]
