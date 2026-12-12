@@ -1,5 +1,50 @@
 [
   {
+    "id": "621f4fc1b6150a73",
+    "title": "I suffered the agony of losing my dad when I was five - now I help other grieving children",
+    "summary": "Hannah is calling for more support for children struggling with grief after losing her own father.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6y49l3n5q0xo",
+    "publishedAt": "2026-12-12T21:52:05.000Z"
+  },
+  {
+    "id": "59d0e1edd95df868",
+    "title": "World leaders arrive in Miami for G20 summit hosted by an embattled Trump",
+    "summary": "Representatives from about 35 countries to discuss issues including wars in Iran and Ukraine, trade, AI governance and tariffs.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+    "publishedAt": "2026-12-12T21:48:48.000Z"
+  },
+  {
+    "id": "44db5c41607b1aa0",
+    "title": "Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’",
+    "summary": "Local Muslim leaders say anti-Muslim rhetoric helped fuel the attack and call for elected officials to act.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger?traffic_source=rss",
+    "publishedAt": "2026-12-12T21:41:21.000Z"
+  },
+  {
+    "id": "a8ce0bacc6cb56c1",
+    "title": "Italian police fire water cannon as clashes erupt at Rome protest",
+    "summary": "Thousands demand higher wages, affordable housing and the resignation of Prime Minister Giorgia Meloni’s government.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest?traffic_source=rss",
+    "publishedAt": "2026-12-12T20:55:33.000Z"
+  },
+  {
+    "id": "63cd5768ea9a71fb",
+    "title": "‘It is not getting better’: Poverty rises again in Milei’s Argentina",
+    "summary": "Inflation has fallen, but poverty is increasing with less than a year until Argentine elections.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina?traffic_source=rss",
+    "publishedAt": "2026-12-12T20:51:05.000Z"
+  },
+  {
     "id": "07cd422edd3ef0d8",
     "title": "Mourning Jacky Liang, Asian New Yorkers grapple with what justice means",
     "summary": "Community leaders warn that Liang Jie Cai's death should not be used to fuel anti-Black sentiment.",
@@ -1125,6 +1170,15 @@
     "publishedAt": "2026-12-12T03:26:49.000Z"
   },
   {
+    "id": "485471e41fc548fa",
+    "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+    "summary": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+    "publishedAt": "2026-12-12T03:13:27.000Z"
+  },
+  {
     "id": "5eaccf4616465f9f",
     "title": "Senate passes funding bill to avert US government shutdown",
     "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
@@ -1206,6 +1260,15 @@
     "publishedAt": "2026-12-12T00:32:35.000Z"
   },
   {
+    "id": "869e180597393b0a",
+    "title": "The 'ticking time bomb' on Australia's doorstep",
+    "summary": "Tensions have simmered for decades in the Indonesian territory of Papua, but a recent escalation in violence has left 60 dead and thousands displaced.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-12/papua-forgotten-independence-war-on-australia-doorstep/107484492",
+    "publishedAt": "2026-12-12T00:13:02.000Z"
+  },
+  {
     "id": "7e414b3717425969",
     "title": "Outdated 'no water' advice for surgery patients scrapped by NHS",
     "summary": "Rather than stopping all fluid intake two hours before surgery, most patients will now be allowed to sip water right up to going under the knife, say new guidelines.",
@@ -1285,68 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
     "publishedAt": "2026-12-11T22:08:16.000Z"
-  },
-  {
-    "id": "2acccaa578da49c1",
-    "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
-    "summary": "The U.S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June. Here's what to know about the draw and the road ahead.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
-    "publishedAt": "2026-12-11T22:05:31.000Z"
-  },
-  {
-    "id": "4b3c601fdb37a103",
-    "title": "Outside Modi rally in Canada, Sikh protesters demand accountability",
-    "summary": "As the Indian leader's supporters welcome renewed ties, Sikh activists claim Canada is prioritising trade over safety.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability?traffic_source=rss",
-    "publishedAt": "2026-12-11T21:57:05.000Z"
-  },
-  {
-    "id": "d28f52270c7cd3d9",
-    "title": "Swastika-clad attacker kills one at US Islamic centre",
-    "summary": "Milwaukee police said the shooter was wearing ballistic armour with a swastika on it.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-12/two-dead-suspected-attacker-islamic-dawa-center-milwaukee-us/107492316",
-    "publishedAt": "2026-12-11T21:50:17.000Z"
-  },
-  {
-    "id": "12dc3acea084f60f",
-    "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-    "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo",
-    "publishedAt": "2026-12-11T21:49:15.000Z"
-  },
-  {
-    "id": "7050cc2b7c460ad8",
-    "title": "Israeli strikes kill 10 in Gaza on Eisenkot’s first day as PM",
-    "summary": "Former national basketball team player and married couple among those killed in series of strikes across strip.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
-    "publishedAt": "2026-12-11T21:41:24.000Z"
-  },
-  {
-    "id": "a567b741461ac104",
-    "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
-    "summary": "US President Trump says temporary ceasefires to be held over the New Year and Orthodox Christmas holidays.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss",
-    "publishedAt": "2026-12-11T21:26:44.000Z"
-  },
-  {
-    "id": "6bdb78f45f409b63",
-    "title": "Ryanair reports data breach, affecting half a million passengers",
-    "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
-    "publishedAt": "2026-12-11T21:22:27.000Z"
   }
 ]
