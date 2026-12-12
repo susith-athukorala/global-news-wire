@@ -1,5 +1,158 @@
 [
   {
+    "id": "4ff5a81d54cebaac",
+    "title": "A 117-year-old American woman is now the world’s oldest person",
+    "summary": "The great-great-great-grandmother was a toddler when the Titanic sank, and nine when women gained the right to vote in the US.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/12/naomi-whitehead-oldest-person",
+    "publishedAt": "2026-12-12T12:00:37.000Z"
+  },
+  {
+    "id": "e660bbe3baa229d1",
+    "title": "World’s tiniest Christmas tree created at 1/50,000th the width of a human hair",
+    "summary": "Scientists used 39 carbon and 17 hydrogen atoms to make fir-shaped molecule visible only with specialist microscopes.",
+    "category": "Science",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/science/2026/dec/12/worlds-tiniest-christmas-tree-created",
+    "publishedAt": "2026-12-12T12:00:37.000Z"
+  },
+  {
+    "id": "33fa8eb764969b01",
+    "title": "Mohsen Mahdawi, Palestinian activist, appeals deportation ruling from obscure DoJ agency",
+    "summary": "Critics argue move would allow government could deport immigrants even if doing so violated right to free speech.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/12/mohsen-mahdawi-palestinian-activist-deportation",
+    "publishedAt": "2026-12-12T12:00:36.000Z"
+  },
+  {
+    "id": "a904a5aefab82508",
+    "title": "‘Run for the hills’: New York City braces for another year of SantaCon",
+    "summary": "Billed as a charity event, the annual extravaganza of fights, pee and vomit for costumed revelers is set to hit Manhattan.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/12/new-york-city-santacon",
+    "publishedAt": "2026-12-12T12:00:35.000Z"
+  },
+  {
+    "id": "b4c4c7d861e4a146",
+    "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
+    "summary": "Lawmakers have promised more scrutiny into Nvidia, but even after two Senate hearings, answers remain evasive.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry",
+    "publishedAt": "2026-12-12T12:00:35.000Z"
+  },
+  {
+    "id": "6c3d3c13dca39645",
+    "title": "Silent deliveries and sodden packages: tales from Britain’s parcel frontline",
+    "summary": "As the regulator Ofcom considers taking action to protect customers, readers reveal their battles with courier companies.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/12/amazon-evri-couriers-britain-parcel-frontline",
+    "publishedAt": "2026-12-12T12:00:34.000Z"
+  },
+  {
+    "id": "87c7978c780483cf",
+    "title": "What’s ruining grandma’s recipes? It’s probably Wall Street",
+    "summary": "As food companies find new ways to cut costs, US bakers are finding that ingredient changes and shrinking packaging is wreaking havoc on beloved family recipes.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes",
+    "publishedAt": "2026-12-12T12:00:33.000Z"
+  },
+  {
+    "id": "6b94bd8a66563b3c",
+    "title": "Data centers are eyesores. Better design could help more than just their looks",
+    "summary": "From bright blue walls in Virginia to barn-inspired siding in Ohio, developers are trying to make massive data centers more attractive. But experts and neighbors say good design must go beyond cosmetics.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture",
+    "publishedAt": "2026-12-12T12:00:00.000Z"
+  },
+  {
+    "id": "f5275e41bae72f21",
+    "title": "Zarah Sultana quits Your Party after accusing its leaders of ‘bullying’",
+    "summary": "Coventry South MP claims she has been the victim of ‘vindictive and harassing treatment’ by party.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/12/zarah-sultana-quits-your-party-after-accusing-its-leaders-of-bullying",
+    "publishedAt": "2026-12-12T11:43:26.000Z"
+  },
+  {
+    "id": "93a0964c6e2e85ec",
+    "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+    "summary": "Carles Puigdemont, who led Catalonia’s failed bid for independence from Spain nearly a decade ago, has returned home without facing arrest.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/catalan-separatist-puigdemont-returns-spain-after-9-years-138867231",
+    "publishedAt": "2026-12-12T11:42:25.000Z"
+  },
+  {
+    "id": "111b69968c133a1e",
+    "title": "Anwar hails China’s 'fairer' trade as Malaysia opens a major Beijing-backed rail link",
+    "summary": "Malaysian Prime Minister Anwar Ibrahim has praised China's \"fairer\" trade approach, contrasting it with U.S. restrictions that he says threaten developing economies.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/anwar-hails-chinas-fairer-trade-malaysia-opens-major-138867925",
+    "publishedAt": "2026-12-12T11:42:22.000Z"
+  },
+  {
+    "id": "8b576dd550b59be4",
+    "title": "Death toll from strike on Houthi-run prison climbs to 41, and more Mideast news",
+    "summary": "The death toll from an airstrike on a Houthi-run prison in Yemen climbed to 41 people Saturday, according to health authorities.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/death-toll-strike-houthi-run-prison-climbs-41-138868235",
+    "publishedAt": "2026-12-12T11:42:16.000Z"
+  },
+  {
+    "id": "42e70008f412f312",
+    "title": "Catalan separatist Puigdemont returns to Spain after nine years of exile",
+    "summary": "Puigdemont, who fled to Belgium in 2017 to avoid arrest, has returned after amnesty decision by Supreme Court.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile?traffic_source=rss",
+    "publishedAt": "2026-12-12T11:40:51.000Z"
+  },
+  {
+    "id": "a64b714eb3d23ab9",
+    "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+    "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo",
+    "publishedAt": "2026-12-12T11:25:39.000Z"
+  },
+  {
+    "id": "c83db6fbb37796cd",
+    "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
+    "summary": "Fresh reports of data breaches come shortly after Ryanair said customer data had been compromised.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
+    "publishedAt": "2026-12-12T11:22:22.000Z"
+  },
+  {
+    "id": "c09ac696c142bfd2",
+    "title": "‘They’re not fascists’: Some welcome AfD win in Germany, amid disdain",
+    "summary": "The far-right Alternative for Germany party has won control of the state of Saxony-Anhalt.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain?traffic_source=rss",
+    "publishedAt": "2026-12-12T11:21:42.000Z"
+  },
+  {
+    "id": "274af26fc8b7aab3",
+    "title": "Mourners pay tribute to Punch the lonely monkey in Japan",
+    "summary": "The 16-month-old macaque became an internet sensation for clinging to an IKEA orangutan toy.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/12/mourners-pay-tribute-to-punch-the-lonely-monkey-in-japan?traffic_source=rss",
+    "publishedAt": "2026-12-12T11:03:56.000Z"
+  },
+  {
     "id": "0a09898cf0b45aa9",
     "title": "£90bn of water firms’ debts could be reclassified as UK government’s",
     "summary": "Move would remove reason for avoiding full-blown nationalisation of sector in England and Wales, say campaigners.",
@@ -61,6 +214,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss",
     "publishedAt": "2026-12-12T10:02:37.000Z"
+  },
+  {
+    "id": "9a1063c2764c0ddd",
+    "title": "Britain’s ultra-Orthodox Jews attempting to bridge growing gap with digital world",
+    "summary": "Families who limit their internet use for religious reasons are seeking help to deal with cost of living crisis and access essential services.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/12/britains-ultra-orthodox-jews-attempting-to-bridge-growing-gap-with-digital-world",
+    "publishedAt": "2026-12-12T10:00:33.000Z"
   },
   {
     "id": "79aca02825096886",
@@ -1186,167 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c6n83kn8mmkjo",
     "publishedAt": "2026-12-11T15:31:53.000Z"
-  },
-  {
-    "id": "8389ac2cce3abe8e",
-    "title": "Indonesia picks agriculture minister Amran Sulaiman as new vice president",
-    "summary": "Agriculture minister replaces Gibran as authorities probe alleged plot to undermine President Prabowo's administration.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/11/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president?traffic_source=rss",
-    "publishedAt": "2026-12-11T15:29:14.000Z"
-  },
-  {
-    "id": "1dc37ebb5014f3bd",
-    "title": "Research group releases new partial count of deaths in custody in Chinese region of Xinjiang",
-    "summary": "A new partial picture of the deaths of Uyghurs in custody in China's far-west Xinjiang region has emerged.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/research-group-releases-new-partial-count-deaths-custody-138848125",
-    "publishedAt": "2026-12-11T15:24:23.000Z"
-  },
-  {
-    "id": "4be2c1626f2a6596",
-    "title": "Price of supermarket Christmas dinner slashed to £1 as chains accused of ‘race to bottom’",
-    "summary": "Food producers express dismay as price war means some ingredients are sold at less than cost of production.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/11/uk-supermarket-christmas-dinner-price-cost-turkey-aldi",
-    "publishedAt": "2026-12-11T15:18:39.000Z"
-  },
-  {
-    "id": "28c6128db23f5c8b",
-    "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-    "summary": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go",
-    "publishedAt": "2026-12-11T15:11:21.000Z"
-  },
-  {
-    "id": "e311211d02565833",
-    "title": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas",
-    "summary": "Escalating violence and lack of vaccine for Bundibugyo strain are hampering efforts to control the spread.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas?traffic_source=rss",
-    "publishedAt": "2026-12-11T15:02:33.000Z"
-  },
-  {
-    "id": "aecd10964b3e65f7",
-    "title": "The secrets to living a long and healthy life",
-    "summary": "Are supplements a waste of money? How important are genetics?",
-    "category": "Science",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/lifeandstyle/2026/dec/11/secrets-to-living-long-healthy-life",
-    "publishedAt": "2026-12-11T15:00:08.000Z"
-  },
-  {
-    "id": "58f2bd61cccdfebd",
-    "title": "God, drugs and rock 'n' roll - the true meaning of Don McLean's American Pie",
-    "summary": "The song's lyrics sparked fevered speculation, but McLean did reveal their meaning before his death.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo",
-    "publishedAt": "2026-12-11T14:55:06.000Z"
-  },
-  {
-    "id": "a14103aeba7744ed",
-    "title": "Police issue ‘romance fraud’ warning after two sisters cheated elderly man",
-    "summary": "Exclusive: Woman married man 45 years older to take money and property and then ‘passed him on’ to her sister.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/11/police-romance-fraud-warning-sisters-cheat-elderly-man",
-    "publishedAt": "2026-12-11T14:36:10.000Z"
-  },
-  {
-    "id": "cd1272afd5e3a717",
-    "title": "John Bolton could serve sentence in high-security unit due to threat from Iran",
-    "summary": "Former national security adviser has received credible threats to his safety from Iran, according to FBI.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/11/john-bolton-prison-iran-threat",
-    "publishedAt": "2026-12-11T14:30:17.000Z"
-  },
-  {
-    "id": "e04daf07d6898132",
-    "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’",
-    "summary": "War monitors also doubt Russian claims about land grabs in Ukraine as dozens more are killed.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well?traffic_source=rss",
-    "publishedAt": "2026-12-11T14:27:56.000Z"
-  },
-  {
-    "id": "29580b4256eb1b3f",
-    "title": "Wildlife officials dart an escaped tiger in India but it evades capture again",
-    "summary": "Wildlife officials have struck an escaped tiger with a tranquilizer dart, but it has evaded capture again.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/wildlife-officials-dart-escaped-tiger-india-evades-capture-138841338",
-    "publishedAt": "2026-12-11T14:27:39.000Z"
-  },
-  {
-    "id": "a9cd3aaa23ff7d92",
-    "title": "Guggenheim Abu Dhabi opens its doors after a nearly 20-year wait",
-    "summary": "The Guggenheim Abu Dhabi has opened to the public after a nearly 20-year wait.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/guggenheim-abu-dhabi-opens-doors-after-20-year-138842381",
-    "publishedAt": "2026-12-11T14:26:27.000Z"
-  },
-  {
-    "id": "2d661e819bebbd32",
-    "title": "Pope tells superiors they must never take advantage of vows of obedience to abuse or manipulate",
-    "summary": "Pope Leo XIV has told religious superiors they must never exploit vows of obedience to manipulate or abuse members.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/pope-tells-superiors-advantage-vows-obedience-abuse-manipulate-138842206",
-    "publishedAt": "2026-12-11T14:25:17.000Z"
-  },
-  {
-    "id": "124234434a7d70c3",
-    "title": "B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack",
-    "summary": "Reports online suggest hack carried out by group specialising in data theft with aim of gaining ransom payments.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack",
-    "publishedAt": "2026-12-11T14:10:41.000Z"
-  },
-  {
-    "id": "bce96bad55e1fa1c",
-    "title": "Thomas Meaney leaves Granta after three and a half years as editor",
-    "summary": "The literary magazine published by Sigrid Rausing says the US author has decided to focus more on his own writing.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/books/2026/dec/11/thomas-meaney-leaves-granta-after-three-and-a-half-years-as-editor",
-    "publishedAt": "2026-12-11T14:10:36.000Z"
-  },
-  {
-    "id": "d328064150dbb1e3",
-    "title": "Man City boss Maresca ‘cannot speak’ about Chelsea exit ahead of reunion",
-    "summary": "Manchester City face Chelsea in the Premier League, but Enzo Maresca cannot expand on his 'worst 48 hours' at the Blues.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/11/man-city-boss-maresca-cannot-speak-about-chelsea-exit-ahead-of-reunion?traffic_source=rss",
-    "publishedAt": "2026-12-11T14:03:39.000Z"
-  },
-  {
-    "id": "cfe794aab9719975",
-    "title": "Why is Canada launching its first foreign spy agency?",
-    "summary": "Analysts say strained ties with Trump's US are prompting Ottawa to rely less on US intelligence.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/11/why-is-canada-launching-its-first-foreign-spy-agency?traffic_source=rss",
-    "publishedAt": "2026-12-11T14:02:06.000Z"
-  },
-  {
-    "id": "807546ecab268261",
-    "title": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks",
-    "summary": "Experts point the finger at AI for enabling rapid cyber disruption across multiple fronts, but Anthony Albanese’s government also does not escape blame.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks",
-    "publishedAt": "2026-12-11T14:00:10.000Z"
   }
 ]
