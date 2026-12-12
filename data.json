@@ -1,5 +1,50 @@
 [
   {
+    "id": "33484c65c80a8200",
+    "title": "Massive explosion rips through Serbian sky early Saturday morning",
+    "summary": "NPR's Felix Contreras speaks with veteran journalist Guy De Launey about the massive explosion at a weapon manufacturing facility near the Serbian capital Belgrade.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning",
+    "publishedAt": "2026-12-12T23:15:10.000Z"
+  },
+  {
+    "id": "e8ee9ed275ecaa0c",
+    "title": "Thousands evacuated from a city near Haiti's capital as international forces battle local gangs",
+    "summary": "Haiti is evacuating thousands from Carrefour, a city near Port-au-Prince, as international forces battle local gangs there.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/thousands-evacuated-city-haitis-capital-international-forces-battle-138878752",
+    "publishedAt": "2026-12-12T23:10:46.000Z"
+  },
+  {
+    "id": "df804c6694fb644e",
+    "title": "As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril",
+    "summary": "Russia's escalating missile and jet-powered drone strikes on central Kyiv have made life dangerously unpredictable for residents of the Ukrainian capital, including diplomats whose embassies were damaged by attacks.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril",
+    "publishedAt": "2026-12-12T22:35:46.000Z"
+  },
+  {
+    "id": "7ce3f1745350c6e2",
+    "title": "Maryland declares state of emergency amid payroll and benefits cybersecurity concern",
+    "summary": "As more than a dozen states face possible digital threats to the unemployment benefits or payroll systems, Maryland's governor declares a state of emergency to respond to the problem.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/12/nx-s1-6075916/maryland-declares-state-of-emergency-amid-payroll-and-benefits-cybersecurity-concern",
+    "publishedAt": "2026-12-12T22:33:44.000Z"
+  },
+  {
+    "id": "affa7d8784edcf6f",
+    "title": "Burnham pledges youth clubs, libraries and green spaces for deprived English towns",
+    "summary": "Areas most in need will have access by 2030 under 10-year plan set to be unveiled next week.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/12/burnham-pledges-youth-clubs-libraries-and-green-spaces-for-deprived-english-towns",
+    "publishedAt": "2026-12-12T22:30:46.000Z"
+  },
+  {
     "id": "621f4fc1b6150a73",
     "title": "I suffered the agony of losing my dad when I was five - now I help other grieving children",
     "summary": "Hannah is calling for more support for children struggling with grief after losing her own father.",
@@ -630,6 +675,15 @@
     "publishedAt": "2026-12-12T11:57:49.000Z"
   },
   {
+    "id": "7050cc2b7c460ad8",
+    "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+    "summary": "Former national basketball team player and married couple among those killed in series of strikes.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+    "publishedAt": "2026-12-12T11:50:21.000Z"
+  },
+  {
     "id": "f5275e41bae72f21",
     "title": "Zarah Sultana quits Your Party after accusing its leaders of ‘bullying’",
     "summary": "Coventry South MP claims she has been the victim of ‘vindictive and harassing treatment’ by party.",
@@ -700,6 +754,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain?traffic_source=rss",
     "publishedAt": "2026-12-12T11:21:42.000Z"
+  },
+  {
+    "id": "6bdb78f45f409b63",
+    "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+    "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
+    "publishedAt": "2026-12-12T11:14:55.000Z"
   },
   {
     "id": "274af26fc8b7aab3",
@@ -1285,68 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/politics/2026/dec/12/the-key-questions-about-andy-burnhams-meetings-with-manchester-city-officials",
     "publishedAt": "2026-12-12T00:01:12.000Z"
-  },
-  {
-    "id": "5b418581e5a26acb",
-    "title": "Somali military helicopter crash kills 13",
-    "summary": "Defence Ministry says aircraft crashed returning to Mogadishu from Baidoa, where military is fighting rebel forces.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13?traffic_source=rss",
-    "publishedAt": "2026-12-12T00:00:40.000Z"
-  },
-  {
-    "id": "a9007e0d148aca81",
-    "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-    "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
-    "publishedAt": "2026-12-11T23:53:09.000Z"
-  },
-  {
-    "id": "14a1207e8a53f342",
-    "title": "How Canada's Carney and India's Modi are mending ruptured ties",
-    "summary": "The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo",
-    "publishedAt": "2026-12-11T23:37:14.000Z"
-  },
-  {
-    "id": "2df64c822a8117bf",
-    "title": "Rare bats get £260k home renovation to protect species",
-    "summary": "A stone building and an old cottage are being renovated to make them better homes for rare bats.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo",
-    "publishedAt": "2026-12-11T23:01:13.000Z"
-  },
-  {
-    "id": "1d33d441b036d0cc",
-    "title": "I watched my son suffocate in a hospital bed as a tumour blocked his airway - the NHS needs to change",
-    "summary": "Michael died aged 26 after a scan showing the tumour blocking his airway was not analysed quickly enough.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6m2ljdnyde8o",
-    "publishedAt": "2026-12-11T23:00:08.000Z"
-  },
-  {
-    "id": "bdee5ac86707450f",
-    "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
-    "summary": "Principal Financial Group hasn't revealed the details behind the outage — and that's led to some criticism.",
-    "category": "Technology",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
-    "publishedAt": "2026-12-11T22:58:14.000Z"
-  },
-  {
-    "id": "620ce8dfad0156fa",
-    "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-    "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
-    "publishedAt": "2026-12-11T22:08:16.000Z"
   }
 ]
