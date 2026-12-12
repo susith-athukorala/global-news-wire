@@ -1,5 +1,41 @@
 [
   {
+    "id": "d42a7a73a6a23a31",
+    "title": "I tried to lower my biological age by 10 years in 10 weeks - here's how",
+    "summary": "Join the BBC's Chloe Hayward as she finds out if she can hack the ageing process.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqly4dgdplg3o",
+    "publishedAt": "2026-12-12T02:03:00.000Z"
+  },
+  {
+    "id": "3f042ab4c3a80934",
+    "title": "US Senate passes short-term measure to avoid government shutdown",
+    "summary": "Bill continuing government operations until March passed Senate by a bipartisan 82-14 vote after House approved it earlier this week.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown",
+    "publishedAt": "2026-12-12T02:00:15.000Z"
+  },
+  {
+    "id": "4dacb974ed0a28a7",
+    "title": "Robert Singleton, civil rights activist and Freedom Rider, dies aged 90",
+    "summary": "The educator died in California after battling cancer and Alzheimer’s disease, according to a statement from his family.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/11/robert-singleton-dies",
+    "publishedAt": "2026-12-12T01:43:43.000Z"
+  },
+  {
+    "id": "3446b7244aa74a93",
+    "title": "Harry, Meghan, Altman: What we know about the global passport data exposure",
+    "summary": "Eaton Zveare says security flaws in six countries exposed millions of records, including those of Prince Harry and Modi.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure?traffic_source=rss",
+    "publishedAt": "2026-12-12T01:41:48.000Z"
+  },
+  {
     "id": "e091a590d48c1d04",
     "title": "Judge declines to release 15-year-old girl involved in fatal subway attack of Jacky Jie Cai Liang",
     "summary": "She stands accused for jumping a turnstile to board the train without paying, menacing and attempted assault.",
@@ -1312,41 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/sports/2026/12/11/infantinos-presidency-rival-tashima-says-fifa-facing-final-crossroads?traffic_source=rss",
     "publishedAt": "2026-12-11T09:21:52.000Z"
-  },
-  {
-    "id": "e4340a9356108725",
-    "title": "Who’s who in Israeli Prime Minister Gadi Eisenkot’s new cabinet?",
-    "summary": "The cabinet boasts a heavy security profile with a former head of Shin Bet and retired major-general amongst its ranks.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/11/whos-who-in-israeli-prime-minister-gadi-eisenkots-new-cabinet?traffic_source=rss",
-    "publishedAt": "2026-12-11T09:13:11.000Z"
-  },
-  {
-    "id": "b295759e96e0ec60",
-    "title": "Nigerian authorities confirm major data breach of world leaders' travel documents",
-    "summary": "The Nigerian government has confirmed a large-scale data breach of its migration database.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/nigerian-authorities-confirm-large-scale-data-breach-world-138840373",
-    "publishedAt": "2026-12-11T09:10:53.000Z"
-  },
-  {
-    "id": "367e883417605b78",
-    "title": "Fury vs Joshua: Unhyped and years late, but ‘huge’ fight is finally here",
-    "summary": "Tyson Fury and Anthony Joshua are past their prime, but the British heavyweights still present a compelling match-up.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/11/tyson-fury-vs-anthony-joshua-preview-british-boxing-heavyweight-bout?traffic_source=rss",
-    "publishedAt": "2026-12-11T09:04:11.000Z"
-  },
-  {
-    "id": "072360f27dcc3964",
-    "title": "Rare cat-sized crocodile roamed land in North America 100m years ago, study finds",
-    "summary": "Scientists discover that rare species previously only found in Asia and Europe hunted on land in what is today Idaho.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/11/crocodile-ancestor-cat-idaho-discovery",
-    "publishedAt": "2026-12-11T09:00:10.000Z"
   }
 ]
