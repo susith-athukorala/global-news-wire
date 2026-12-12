@@ -1,5 +1,113 @@
 [
   {
+    "id": "46a3fef587d1298a",
+    "title": "Tunisians rally in four regions for jobs, freedom and dialogue",
+    "summary": "Protesters rally against incumbent government, demanding jobs and an end to the targeting of government critics.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/12/tunisians-rally-in-four-regions-for-jobs-freedom-and-dialogue?traffic_source=rss",
+    "publishedAt": "2026-12-12T13:03:08.000Z"
+  },
+  {
+    "id": "81420c6c6024d902",
+    "title": "US psychiatric group makes radical change to how personality disorders are diagnosed",
+    "summary": "Change to American Psychiatric Association’s DSM-5 moves 10 disorders into a single personality disorder category.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/12/american-psychiatric-association-dsm-5-personality-disorder",
+    "publishedAt": "2026-12-12T13:00:37.000Z"
+  },
+  {
+    "id": "b3c70cd29f6791c2",
+    "title": "US’s Haitian churches fall quiet for Christmas as families flee Trump crackdown",
+    "summary": "Immigrants helped to turn Springfield around – but ICE arrests have been ‘devastating’ for Haitian community.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/12/haitian-churches-christmas-trump-crackdown",
+    "publishedAt": "2026-12-12T13:00:36.000Z"
+  },
+  {
+    "id": "e5b7bcae1a4885cf",
+    "title": "‘Windmills of shame’: what does far-right win mean for green agenda in Germany and beyond?",
+    "summary": "The AfD in Saxony-Anhalt says it ‘rejects globalist climate ideology’, but it may not be able to go as far as it wishes.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/12/what-does-far-right-afd-win-mean-green-agenda-germany",
+    "publishedAt": "2026-12-12T13:00:34.000Z"
+  },
+  {
+    "id": "9591310b2eee6bc3",
+    "title": "Belgian prime minister to resubmit resignation to king",
+    "summary": "King Philippe faces a renewed political crisis after another collapse in government austerity talks and budget deadlock.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king?traffic_source=rss",
+    "publishedAt": "2026-12-12T12:57:33.000Z"
+  },
+  {
+    "id": "d11ad8ffd2989b10",
+    "title": "Airlines say data from over half a million customers has been compromised",
+    "summary": "Three European budget airlines say data breaches have compromised passenger information.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/airlines-data-half-million-customers-compromised-138868860",
+    "publishedAt": "2026-12-12T12:50:42.000Z"
+  },
+  {
+    "id": "4f9fb5bd5b84a18e",
+    "title": "Carney sees predecessor’s diplomacy as ‘preachy,’ ex-adviser says, as Canada-India trade deal nears",
+    "summary": "Canadian Prime Minister Mark Carney’s pursuit of a trade agreement with India underscores a shift in Canadian foreign policy as U.S. President Donald Trump’s trade war pushes Canada to give greater weight to economic interests.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/carney-sees-predecessors-diplomacy-preachy-adviser-canada-india-138868896",
+    "publishedAt": "2026-12-12T12:49:18.000Z"
+  },
+  {
+    "id": "bf9f478599608d11",
+    "title": "Will the UN enter the new year without a secretary-general?",
+    "summary": "Will the Security Council finally agree on who should be the next Secretary General or will the world body be leaderless in the new year? That's the question many UN watchers are asking these days.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/12/nx-s1-6071595/will-the-un-enter-the-new-year-without-a-secretary-general",
+    "publishedAt": "2026-12-12T12:40:41.000Z"
+  },
+  {
+    "id": "7e2566ae2b5434e1",
+    "title": "Hackers target state services like payroll and unemployment as AI exposes flaws",
+    "summary": "Hackers have been targeting state services from unemployment insurance to payroll during a time when AI is exposing digital vulnerabilities.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/12/nx-s1-6073189/hackers-target-state-services-like-payroll-and-unemployment-as-ai-exposes-flaws",
+    "publishedAt": "2026-12-12T12:40:39.000Z"
+  },
+  {
+    "id": "a0aaf7571d447e83",
+    "title": "Ex-Catalan separatist leader returns to Spain from self-imposed exile",
+    "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko",
+    "publishedAt": "2026-12-12T12:33:50.000Z"
+  },
+  {
+    "id": "231c4e61d3adb58b",
+    "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
+    "summary": "Moscow and Kyiv back two short truces and a 3,404-person prisoner swap after Trump calls Putin and Zelenskyy.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold?traffic_source=rss",
+    "publishedAt": "2026-12-12T12:14:09.000Z"
+  },
+  {
+    "id": "0d0bc543c378f0f9",
+    "title": "The daily struggle of Sudanese families to access safe drinking water",
+    "summary": "When the taps run dry in Ombada, Ibrahim Ahmed buys water for his family without knowing whether it is safe to drink.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/features/2026/12/12/the-daily-struggle-of-sudanese-families-to-access-safe-drinking-water?traffic_source=rss",
+    "publishedAt": "2026-12-12T12:13:12.000Z"
+  },
+  {
     "id": "4ff5a81d54cebaac",
     "title": "A 117-year-old American woman is now the world’s oldest person",
     "summary": "The great-great-great-grandmother was a toddler when the Titanic sank, and nine when women gained the right to vote in the US.",
@@ -70,6 +178,15 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture",
     "publishedAt": "2026-12-12T12:00:00.000Z"
+  },
+  {
+    "id": "36aabfdca2c3c2dc",
+    "title": "‘Why have they cut aid?’ Hungry Yemenis struggle to feed families amid war",
+    "summary": "Renewed fighting, rising food prices, and dwindling humanitarian aid push Yemeni families deeper into hunger.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/12/why-have-they-cut-aid-hungry-yemenis-struggle-to-feed-families-amid-war?traffic_source=rss",
+    "publishedAt": "2026-12-12T11:57:49.000Z"
   },
   {
     "id": "f5275e41bae72f21",
@@ -1231,122 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/11/hezbollah-government-lebanon-positions-harden?traffic_source=rss",
     "publishedAt": "2026-12-11T16:57:34.000Z"
-  },
-  {
-    "id": "9b44e7bbef448c75",
-    "title": "What to know about the new US ban on popular hemp products",
-    "summary": "Gummies, drinks and vapes will be taken off shelves across the country as a new hemp ban comes into effect.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o",
-    "publishedAt": "2026-12-11T16:54:17.000Z"
-  },
-  {
-    "id": "c28d1c5b1172d0db",
-    "title": "William the Conqueror’s thigh bone to be unearthed for his 1,000th birthday",
-    "summary": "Remains of first Norman king of England to be exhumed next year could reveal his hair, skin and eye colour.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday",
-    "publishedAt": "2026-12-11T16:51:51.000Z"
-  },
-  {
-    "id": "f390f552f82adda1",
-    "title": "Healthcare groups warn of 'serious concerns' over flu preparations",
-    "summary": "Two healthcare groups write to the health minister over what they described as the \"apparent lack of winter preparedness\" amid flu season.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cwvg2m231qepo",
-    "publishedAt": "2026-12-11T16:42:02.000Z"
-  },
-  {
-    "id": "52cf80b382752c39",
-    "title": "Georgian animal activists protest new legislation to control stray dogs",
-    "summary": "Georgia's parliament has approved new animal welfare legislation, sparking protests from activists who say it will make it easier to euthanize stray dogs.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/georgian-animal-activists-protest-new-legislation-control-stray-138850119",
-    "publishedAt": "2026-12-11T16:39:31.000Z"
-  },
-  {
-    "id": "7f00cb24c582a134",
-    "title": "Zoe Kleinman: The passport hacker was on our side - we might not be so lucky next time",
-    "summary": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo",
-    "publishedAt": "2026-12-11T16:21:44.000Z"
-  },
-  {
-    "id": "0678083552b17b8c",
-    "title": "Power plants for Elon Musk’s giant datacenter in Tennessee produce plume of air pollution visible from space",
-    "summary": "SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollution.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
-    "publishedAt": "2026-12-11T16:07:57.000Z"
-  },
-  {
-    "id": "ffcfcddb1297310d",
-    "title": "Acorn Computers co-founder Chris Curry dies aged 80",
-    "summary": "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
-    "publishedAt": "2026-12-11T16:02:35.000Z"
-  },
-  {
-    "id": "d6f56cb377184359",
-    "title": "‘It will force players to confront life, death, and human ambition’: after 13 years, what’s next for BioShock?",
-    "summary": "Franchise head Rod Fergusson reveals what players can expect from the newly announced 2028 BioShock remake and teases the long-awaited fourth game in the series, Bioshock Memento Mori.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/games/2026/dec/11/bioshock-2028-memento-mori",
-    "publishedAt": "2026-12-11T16:00:47.000Z"
-  },
-  {
-    "id": "8ccc4dd9e37200ff",
-    "title": "Bird that has fathered up to 70 chicks becomes oldest tit on record in UK",
-    "summary": "Marsh tit, last seen at Monks Wood national nature reserve last week, is nearly 12 years old and has had 10 mates.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/11/marsh-tit-bird-becomes-oldest-tit-on-record-uk",
-    "publishedAt": "2026-12-11T16:00:10.000Z"
-  },
-  {
-    "id": "c7acd4249ef38e67",
-    "title": "‘Keep fighting the fight’: women still struggle for equal standing in the City",
-    "summary": "A decade on from the launch of a charter to get more women into top finance jobs, progress has been slower than hoped.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/11/women-finance-struggle-for-equal-standing-in-the-city",
-    "publishedAt": "2026-12-11T16:00:09.000Z"
-  },
-  {
-    "id": "83164f922a9939d7",
-    "title": "Zimbabwe gold mining accidents kill at least 7, with toll expected to rise",
-    "summary": "At least seven gold miners have died in two separate mining incidents in Zimbabwe this week, according to authorities and state media.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/zimbabwe-gold-mining-accidents-kill-7-toll-expected-138848470",
-    "publishedAt": "2026-12-11T15:41:37.000Z"
-  },
-  {
-    "id": "6f0895b174760eab",
-    "title": "Investigation opened into auditors of Manchester City’s accounts",
-    "summary": "An investigation has been opened into the auditors of Manchester City’s accounts for the period in which the club have been found guilty of serious financial misconduct.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/football/2026/dec/11/investigation-opened-into-auditors-of-manchester-city-accounts",
-    "publishedAt": "2026-12-11T15:34:14.000Z"
-  },
-  {
-    "id": "0c7b63a8cac7ccb7",
-    "title": "'Supply disruptions' to some HRT products",
-    "summary": "The Department of Health said it understands \"the impact medicine shortages can have on patients but wants to assure patients affected that a wide range of HRT medications remain available\".",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6n83kn8mmkjo",
-    "publishedAt": "2026-12-11T15:31:53.000Z"
   }
 ]
