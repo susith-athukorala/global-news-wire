@@ -1,5 +1,23 @@
 [
   {
+    "id": "2a9d5841d75425c8",
+    "title": "Food bank fears closure could lead to shoplifting",
+    "summary": "Rising demand and falling donations put increasing pressure on food banks across East Yorkshire.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6regp77nw8ro",
+    "publishedAt": "2026-12-12T09:07:35.000Z"
+  },
+  {
+    "id": "1233d06e8e3c2a80",
+    "title": "The Guardian charity telethon 2026: speak to our journalists and donate",
+    "summary": "Call 020 3353 4368 to make a donation to our climate emergency appeal and talk to some of our best-known journalists.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/dec/12/the-guardian-charity-telethon-2026-speak-to-our-journalists-and-donate",
+    "publishedAt": "2026-12-12T08:45:39.000Z"
+  },
+  {
     "id": "bbb5d97a15df2c4f",
     "title": "US Senate passes bill to avert government shutdown, sending it to Trump",
     "summary": "The bill extends funding for federal agencies through March 19, when Democrats will control both the House and Senate.",
@@ -1330,23 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo",
     "publishedAt": "2026-12-11T12:32:25.000Z"
-  },
-  {
-    "id": "2d89c181f9f143f2",
-    "title": "The seven best video games to play with your kids this Christmas",
-    "summary": "Relive the excitement of Zelda through fresh eyes, build a Pokémon paradise, dance like only your family’s watching and get snap happy with Bluey.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/games/2026/dec/11/the-seven-best-video-games-to-play-with-your-kids-this-christmas",
-    "publishedAt": "2026-12-11T12:30:05.000Z"
-  },
-  {
-    "id": "a52ac117aa0cb439",
-    "title": "NHS contract with Palantir to cost three times original estimate",
-    "summary": "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o",
-    "publishedAt": "2026-12-11T12:14:37.000Z"
   }
 ]
