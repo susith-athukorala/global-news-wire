@@ -1,5 +1,32 @@
 [
   {
+    "id": "943b14898200995a",
+    "title": "Man arrested on suspicion of trying to kidnap three-year-old girl in south London",
+    "summary": "The 24-year-old was detained under Mental Health Act after CCTV footage showed man trying to abduct child in Streatham.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/12/man-arrested-on-suspicion-of-trying-to-kidnap-three-year-old-girl-in-south-london",
+    "publishedAt": "2026-12-12T13:56:21.000Z"
+  },
+  {
+    "id": "e1db0515f286bd26",
+    "title": "Palestinian triathlete Abdelrahman Tantish sets sights on 2028 Olympics",
+    "summary": "'I don't want to be famous; I just want to be an Olympian,' Abdelrahman Tantish, from Gaza, tells Al Jazeera.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/12/palestinian-triathlete-abdelrahman-tantish?traffic_source=rss",
+    "publishedAt": "2026-12-12T13:25:42.000Z"
+  },
+  {
+    "id": "1018698e7b5d1d9a",
+    "title": "Tehran hits back after US taunts Iran over energy shortages and blackouts",
+    "summary": "Iran’s government says Washington is relishing the ‘cruel’ impact of its all-out economic punishment on Iranians.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/12/tehran-hits-back-after-us-taunts-iran-over-energy-shortages-and-blackouts?traffic_source=rss",
+    "publishedAt": "2026-12-12T13:23:02.000Z"
+  },
+  {
     "id": "46a3fef587d1298a",
     "title": "Tunisians rally in four regions for jobs, freedom and dialogue",
     "summary": "Protesters rally against incumbent government, demanding jobs and an end to the targeting of government critics.",
@@ -1197,6 +1224,15 @@
     "publishedAt": "2026-12-11T18:00:11.000Z"
   },
   {
+    "id": "c28d1c5b1172d0db",
+    "title": "William the Conqueror’s thigh bone to be unearthed for his 1,000th birthday",
+    "summary": "Remains of first Norman king of England to be exhumed next year could reveal his hair, skin and eye colour.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday",
+    "publishedAt": "2026-12-11T17:51:37.000Z"
+  },
+  {
     "id": "85aa82cb7515a075",
     "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
     "summary": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.",
@@ -1312,41 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/11/after-ocasio-cortez-passes-on-white-house-what-do-us-progressives-do-now?traffic_source=rss",
     "publishedAt": "2026-12-11T17:15:39.000Z"
-  },
-  {
-    "id": "6bde7fd7817bd91c",
-    "title": "Will there be clear skies for the peak of the Geminid meteor shower?",
-    "summary": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o",
-    "publishedAt": "2026-12-11T17:06:23.000Z"
-  },
-  {
-    "id": "2a23e6bc738a89a4",
-    "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-    "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o",
-    "publishedAt": "2026-12-11T17:03:26.000Z"
-  },
-  {
-    "id": "99abd0daa5e29e38",
-    "title": "States brace to pay bigger share of food aid as millions kicked off Snap program",
-    "summary": "New restrictions and stricter work mandates, along with states paying more, have thrown program into disarray.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/11/states-lose-snap-food-stamp-assistance",
-    "publishedAt": "2026-12-11T17:00:59.000Z"
-  },
-  {
-    "id": "1320adaaec1efbce",
-    "title": "Walking a fine line: Hezbollah and government positions harden in Lebanon",
-    "summary": "Hezbollah, government rhetoric suggests confrontation may happen as dispute over weapons, disarmament grows.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/11/hezbollah-government-lebanon-positions-harden?traffic_source=rss",
-    "publishedAt": "2026-12-11T16:57:34.000Z"
   }
 ]
