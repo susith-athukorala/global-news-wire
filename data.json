@@ -1,5 +1,41 @@
 [
   {
+    "id": "510db2d29bc02561",
+    "title": "Barcelona move 11 points clear of Real Madrid with 6-0 win over Malaga",
+    "summary": "La Liga leaders Barca put six goals past winless Malaga as Fermin Lopez and Gabriel Jesus both score twice.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/12/barcelona-put-six-goals-past-winless-malaga-to-extend-la-liga-lead?traffic_source=rss",
+    "publishedAt": "2026-12-12T20:07:06.000Z"
+  },
+  {
+    "id": "77b748312b4e5414",
+    "title": "Trump signs spending bill, averting last-minute government shutdown",
+    "summary": "The stopgap measure will only extend government funding for three months.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss",
+    "publishedAt": "2026-12-12T19:21:06.000Z"
+  },
+  {
+    "id": "25d6a677a906db83",
+    "title": "Who is Ron Prosor, Eisenkot’s pick for Israeli Ambassador to the US?",
+    "summary": "Prosor, 68, has held diplomatic posts in the UK, US, at the UN and most recently as Israeli ambassador to Germany.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/12/who-is-ron-prosor-eisenkots-pick-for-israeli-ambassador-to-the-us?traffic_source=rss",
+    "publishedAt": "2026-12-12T19:16:45.000Z"
+  },
+  {
+    "id": "c844ccbd39d2fe0a",
+    "title": "JD Vance to urge executives to expand profit-sharing amid AI boom to avert ‘revolution’",
+    "summary": "In prepared remarks for Business Roundtable, US vice-president further embraces rhetoric of economic populism.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits",
+    "publishedAt": "2026-12-12T19:12:24.000Z"
+  },
+  {
     "id": "1ea0fa93dd3bbc79",
     "title": "Adelaide University accuses Joanna Howe of making ‘harmful’ comments about Muslim and transgender people, court told",
     "summary": "Howe’s employer responds to anti-abortion campaigner’s legal action accusing it of humiliating her and damaging her reputation.",
@@ -16,6 +52,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/12/israeli-pm-eisenkot-names-diplomat-ron-prosor-as-next-ambassador-to-us?traffic_source=rss",
     "publishedAt": "2026-12-12T18:28:55.000Z"
+  },
+  {
+    "id": "cfde6d67e7ca6ccd",
+    "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+    "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o",
+    "publishedAt": "2026-12-12T18:15:40.000Z"
   },
   {
     "id": "6da7e0285c3e2055",
@@ -1303,50 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
     "publishedAt": "2026-12-11T20:32:00.000Z"
-  },
-  {
-    "id": "d445aea64f2c3864",
-    "title": "Gotye sues Doechii for $10m, claiming uncleared sampling in Anxiety",
-    "summary": "Musician behind Somebody That I Used to Know is claiming that he has ‘not received a single dollar’ from 2025 hit.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/music/2026/dec/11/gotye-sues-doechii-sampling-anxiety",
-    "publishedAt": "2026-12-11T20:24:34.000Z"
-  },
-  {
-    "id": "6545838777c35db7",
-    "title": "UK PM Burnham details 54 Man City events after criticism of links to club",
-    "summary": "Andy Burnham details 54 events with Manchester City figures after criticism of support for Premier League club's owners.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/11/uk-pm-burnham-details-54-man-city-events-after-criticism-of-links-to-club?traffic_source=rss",
-    "publishedAt": "2026-12-11T20:23:05.000Z"
-  },
-  {
-    "id": "1403d91cacece00b",
-    "title": "Qatar coach Lopetegui falls before Asian Cup with Martinez lined up",
-    "summary": "Qatar coach Julen Lopetegui leaves before postponed Asian Cup with Roberto Martinez set to be hired.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/11/qatar-coach-lopetegui-falls-ahead-of-asian-cup-with-martinez-lined-up?traffic_source=rss",
-    "publishedAt": "2026-12-11T20:06:26.000Z"
-  },
-  {
-    "id": "9a905ef429cdc203",
-    "title": "Burnham promises ‘profound’ change in 10-year plan",
-    "summary": "Exclusive: Prime minister vows people will feel ‘tangible’ economic benefits of plan before next general election.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/11/burnham-promises-tangible-benefits-for-struggling-families-10-year-plan",
-    "publishedAt": "2026-12-11T20:00:20.000Z"
-  },
-  {
-    "id": "167856fceba6c53e",
-    "title": "Manchester City vs Chelsea: Premier League – teams, prediction, lineups",
-    "summary": "Manchester City entertain Chelsea in the Premier League on Saturday with both sides hoping to stay in title race.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/11/manchester-city-vs-chelsea-premier-league-teams-prediction-lineups?traffic_source=rss",
-    "publishedAt": "2026-12-11T19:49:18.000Z"
   }
 ]
