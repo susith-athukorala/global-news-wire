@@ -1,5 +1,59 @@
 [
   {
+    "id": "93e9f6cf8a0085b0",
+    "title": "Investigation after hundreds of fish found dead",
+    "summary": "The Environment Agency says there has been recent third party repair work to the watercourse.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqzjrlpzm9lro",
+    "publishedAt": "2026-12-12T15:02:22.000Z"
+  },
+  {
+    "id": "9d1590d36cdf1165",
+    "title": "Death Valley gleams as an ancient lake reappears after record rainfall",
+    "summary": "A historical deluge has restored Lake Manly and transformed the dry and cracked salt flats into a silvery mirror.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly",
+    "publishedAt": "2026-12-12T15:00:37.000Z"
+  },
+  {
+    "id": "48cf0d48111ad49c",
+    "title": "Nationwide protests take place after far right takes power in German state",
+    "summary": "Protesters are gathering in 40 locations across Germany after Tuesday’s election of the first governor from a far-right party since the Nazi era, organizers say.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/nationwide-protests-place-after-takes-power-german-state-138870606",
+    "publishedAt": "2026-12-12T14:59:03.000Z"
+  },
+  {
+    "id": "510d8a23370379e5",
+    "title": "Catalan separatist leader returns to Spain after nine years in exile",
+    "summary": "Carles Puigdemont reiterates call for an independent Catalonia as he is greeted by thousands of supporters.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile",
+    "publishedAt": "2026-12-12T14:52:36.000Z"
+  },
+  {
+    "id": "5d17619421f5b614",
+    "title": "Iraq denies it is seeking to buy Russian S-400 air defences",
+    "summary": "Baghdad says reports 'unfounded' after US President Trump suggests Iraq is 'looking at' buying the systems from Turkiye.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/12/iraq-denies-it-is-seeking-to-buy-russian-s-400-air-defences?traffic_source=rss",
+    "publishedAt": "2026-12-12T14:39:43.000Z"
+  },
+  {
+    "id": "9d593318a0df0c52",
+    "title": "Incoming Los Angeles mayor appoints all-women leadership team",
+    "summary": "Nithya Raman named seven women to senior roles in her administration, including leaders overseeing homelessness policies and housing development.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/12/nithya-raman-los-angeles-mayor-women-team",
+    "publishedAt": "2026-12-12T14:30:37.000Z"
+  },
+  {
     "id": "943b14898200995a",
     "title": "Man arrested on suspicion of trying to kidnap three-year-old girl in south London",
     "summary": "The 24-year-old was detained under Mental Health Act after CCTV footage showed man trying to abduct child in Streatham.",
@@ -7,6 +61,24 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/uk-news/2026/dec/12/man-arrested-on-suspicion-of-trying-to-kidnap-three-year-old-girl-in-south-london",
     "publishedAt": "2026-12-12T13:56:21.000Z"
+  },
+  {
+    "id": "14e5890bea498c51",
+    "title": "UK downplays China’s suggestions of new military ties: What that means",
+    "summary": "Several pain points remain between the two despite former Prime Minister Keir Starmer's efforts to mend ties.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/12/uk-downplays-chinas-claims-of-new-military-ties-what-that-means?traffic_source=rss",
+    "publishedAt": "2026-12-12T13:51:50.000Z"
+  },
+  {
+    "id": "866da6cd02501f8f",
+    "title": "‘Sense of betrayal’ for some Sikhs as Canada seeks to improve India ties",
+    "summary": "Indo-Canadians in Surrey renew debate over the security and the safety of people who criticise the Indian government.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/12/sense-of-betrayal-for-some-sikhs-as-canada-seeks-to-improve-india-ties?traffic_source=rss",
+    "publishedAt": "2026-12-12T13:42:38.000Z"
   },
   {
     "id": "e1db0515f286bd26",
@@ -1276,77 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/education/2026/dec/11/a-level-gcse-exams-multiple-choice-questions",
     "publishedAt": "2026-12-11T17:30:11.000Z"
-  },
-  {
-    "id": "2e8203642270a381",
-    "title": "Pentagon blocked by US appeals court from punishing Senator Mark Kelly",
-    "summary": "The ruling reinforces free-speech protections for retired US military personnel who criticise government policy.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/11/pentagon-blocked-by-us-appeals-court-from-punishing-senator-mark-kelly?traffic_source=rss",
-    "publishedAt": "2026-12-11T17:28:49.000Z"
-  },
-  {
-    "id": "eb009fafec90c2e4",
-    "title": "Germany’s Christian Democrats vote to expel member for taking role under AfD state leader",
-    "summary": "Friedrich Merz’s party seek to exclude Mike Mohring after Ulrich Siegmund appointed him state secretary.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader",
-    "publishedAt": "2026-12-11T17:26:22.000Z"
-  },
-  {
-    "id": "488e04c8a41835e4",
-    "title": "AI risks need checking before tech is deployed, not after | Letters",
-    "summary": "Readers respond to articles on the threats posed by artificial intelligence systems and the urgent need for regulation.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/11/ai-risks-need-checking-before-tech-is-deployed-not-after",
-    "publishedAt": "2026-12-11T17:23:54.000Z"
-  },
-  {
-    "id": "3f3ae69c66a0ba34",
-    "title": "UK watchdog opens probe into BDO audits of Manchester City",
-    "summary": "BDO LLP's ‌audits of Man ​City and four individual accountants investigated by UK's ⁠Financial Reporting Council.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/11/uk-watchdog-opens-probe-into-bdo-audits-of-manchester-city?traffic_source=rss",
-    "publishedAt": "2026-12-11T17:22:09.000Z"
-  },
-  {
-    "id": "43b970d993f7ba25",
-    "title": "Chelsea’s Alonso speaks to Palmer, Rogers over reported hotel incident",
-    "summary": "British media reports alleged police were called to London venue where Cole Palmer and Morgan Rogers were in attendance.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/11/chelseas-alonso-speaks-to-palmer-rogers-over-reported-hotel-incident?traffic_source=rss",
-    "publishedAt": "2026-12-11T17:21:30.000Z"
-  },
-  {
-    "id": "8d20747ed8e669fa",
-    "title": "Human Rights Watch urges probe into alleged war crimes in Ethiopia’s Tigray",
-    "summary": "Rights group says Ethiopian army's shelling of Alamata and Maichew killed and wounded at least 62 civilians.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/11/human-rights-watch-urges-probe-into-alleged-war-crimes-in-ethiopias-tigray?traffic_source=rss",
-    "publishedAt": "2026-12-11T17:20:13.000Z"
-  },
-  {
-    "id": "8e5982917112e117",
-    "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-    "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
-    "publishedAt": "2026-12-11T17:19:25.000Z"
-  },
-  {
-    "id": "18ca3fc77453d2c6",
-    "title": "After Ocasio-Cortez passes on White House, what do US progressives do now?",
-    "summary": "The search for the movement’s new standard-bearer is under way as the 2028 presidential election prepares to kick off.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/11/after-ocasio-cortez-passes-on-white-house-what-do-us-progressives-do-now?traffic_source=rss",
-    "publishedAt": "2026-12-11T17:15:39.000Z"
   }
 ]
