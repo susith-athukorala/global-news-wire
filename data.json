@@ -1,5 +1,23 @@
 [
   {
+    "id": "5eaccf4616465f9f",
+    "title": "Senate passes funding bill to avert US government shutdown",
+    "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
+    "publishedAt": "2026-12-12T02:16:56.000Z"
+  },
+  {
+    "id": "d0eacf57ee187420",
+    "title": "Ryanair confirms data breach affecting 500,000 customers",
+    "summary": "Irish airline claims no payment details exposed, as other businesses report similar cyberattack incidents.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss",
+    "publishedAt": "2026-12-12T02:05:27.000Z"
+  },
+  {
     "id": "d42a7a73a6a23a31",
     "title": "I tried to lower my biological age by 10 years in 10 weeks - here's how",
     "summary": "Join the BBC's Chloe Hayward as she finds out if she can hack the ageing process.",
@@ -927,6 +945,15 @@
     "publishedAt": "2026-12-11T13:29:19.000Z"
   },
   {
+    "id": "6fee060e586018aa",
+    "title": "Prince Harry's and Meghan's passports leaked in data breach",
+    "summary": "The UK has said it is urgently investigating a potential breach of British nationals' data including Prince Harry's passport.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-12/passport-data-may-have-been-breached/107491686",
+    "publishedAt": "2026-12-11T13:25:17.000Z"
+  },
+  {
     "id": "42f81f969b7814ec",
     "title": "Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power",
     "summary": "The continued violence increases concern that change of Israeli leadership unlikely to improve situation on the ground.",
@@ -1321,32 +1348,5 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/11/nx-s1-6067990/annual-respiratory-virus-season-is-here",
     "publishedAt": "2026-12-11T09:38:22.000Z"
-  },
-  {
-    "id": "b3bc03832a9b0044",
-    "title": "Tropical cyclone in Indian Ocean makes meteorological history",
-    "summary": "Bertrand sets record after intensifying in close proximity to equator despite Coriolis effect. Plus, abnormal heat in Asia.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
-    "publishedAt": "2026-12-11T09:37:53.000Z"
-  },
-  {
-    "id": "c9b90ec25ea82d34",
-    "title": "Riverbank hero finds pulling up invasive plants 'extremely satisfying'",
-    "summary": "Nick Cheales, from Peebles, has cleared away huge swathes of Himalayan balsam along the River Tweed.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c38x028kqwvno",
-    "publishedAt": "2026-12-11T09:28:48.000Z"
-  },
-  {
-    "id": "4308240d4ad72609",
-    "title": "Infantino’s presidency rival Tashima says FIFA faces ‘final crossroads’",
-    "summary": "Kozo Tashima expresses concern for FIFA's future should president Gianni Infantino be re-elected in the March election.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/11/infantinos-presidency-rival-tashima-says-fifa-facing-final-crossroads?traffic_source=rss",
-    "publishedAt": "2026-12-11T09:21:52.000Z"
   }
 ]
