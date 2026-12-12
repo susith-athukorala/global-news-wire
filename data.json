@@ -1,5 +1,23 @@
 [
   {
+    "id": "e091a590d48c1d04",
+    "title": "Judge declines to release 15-year-old girl involved in fatal subway attack of Jacky Jie Cai Liang",
+    "summary": "She stands accused for jumping a turnstile to board the train without paying, menacing and attempted assault.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/11/girl-custody-jacky-jie-cai-liang-attack",
+    "publishedAt": "2026-12-12T01:03:36.000Z"
+  },
+  {
+    "id": "f1c33b68d397ae59",
+    "title": "Tech Now",
+    "summary": "Adrienne Murray is in Finland to see how tech is helping reindeer herders.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/iplayer/episode/m0035nh5",
+    "publishedAt": "2026-12-12T01:00:00.000Z"
+  },
+  {
     "id": "7e414b3717425969",
     "title": "Outdated 'no water' advice for surgery patients scrapped by NHS",
     "summary": "Rather than stopping all fluid intake two hours before surgery, most patients will now be allowed to sip water right up to going under the knife, say new guidelines.",
@@ -25,6 +43,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13?traffic_source=rss",
     "publishedAt": "2026-12-12T00:00:40.000Z"
+  },
+  {
+    "id": "a9007e0d148aca81",
+    "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+    "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
+    "publishedAt": "2026-12-11T23:53:09.000Z"
   },
   {
     "id": "2df64c822a8117bf",
@@ -124,6 +151,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
     "publishedAt": "2026-12-11T21:17:05.000Z"
+  },
+  {
+    "id": "dcf952aa9d583ea0",
+    "title": "Eisenkot under pressure after forming coalition government",
+    "summary": "New Israeli Prime Minister Gadi Eisenkot has had a busy first day in the job but is already under pressure to deliver on election promises.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-12/gadi-eisenkot-first-day-as-prime-minister-israel/107492216",
+    "publishedAt": "2026-12-11T21:09:34.000Z"
   },
   {
     "id": "693dbb411250cdea",
@@ -277,6 +313,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/business/2026/dec/11/fraudster-jailed-alse-identities-creditors",
     "publishedAt": "2026-12-11T18:56:54.000Z"
+  },
+  {
+    "id": "61fd6cb69ae461c2",
+    "title": "Eritreans flee to the mountains as military call-up intensifies",
+    "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo",
+    "publishedAt": "2026-12-11T18:56:18.000Z"
   },
   {
     "id": "12eea4284da79bd1",
@@ -1303,50 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/11/crocodile-ancestor-cat-idaho-discovery",
     "publishedAt": "2026-12-11T09:00:10.000Z"
-  },
-  {
-    "id": "9ceb50dcb2dc906c",
-    "title": "Indonesia elects new vice-president in a sign of reconfiguring power",
-    "summary": "Indonesia's Agriculture Minister Andi Amran Sulaiman has been selected as the country's new vice-president. President Prabowo Subianto had hand-picked the candidates, both considered his key allies.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-11/indonesia-vice-president-andi-amran-sulaiman-elected/107491458",
-    "publishedAt": "2026-12-11T08:59:47.000Z"
-  },
-  {
-    "id": "3e2ada25346ae6e8",
-    "title": "BAE Systems wins £3.9bn deal with RAF weeks after revealing job cut plans",
-    "summary": "Wes Streeting says firm’s 10-year MoD contract helps to make ‘war less likely’ as Europe faces increased threats.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/11/bae-systems-wins-deal-with-raf-weeks-after-revealing-job-cut-plans",
-    "publishedAt": "2026-12-11T08:53:06.000Z"
-  },
-  {
-    "id": "d271ff26aa693f7f",
-    "title": "Escaped tiger in India evades capture despite being hit by tranquiliser dart",
-    "summary": "Authorities in Tamil Nadu say male tiger that broke out of zoo enclosure fled into thick forest after dodging pursuers.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart",
-    "publishedAt": "2026-12-11T08:36:51.000Z"
-  },
-  {
-    "id": "3bff4e5e0b863324",
-    "title": "UK urgently investigating claims passport details of royals and ex-PMs have been exposed",
-    "summary": "Security researcher says he gained access to information of world leaders and royals including Harry and Meghan.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed",
-    "publishedAt": "2026-12-11T08:34:21.000Z"
-  },
-  {
-    "id": "b427393c530e2c22",
-    "title": "Battle against armed gangs leaves Haitian neighbourhood under siege",
-    "summary": "Residents are trapped in Port-au-Prince's Carrefour as troops battle armed gangs.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege?traffic_source=rss",
-    "publishedAt": "2026-12-11T08:27:52.000Z"
   }
 ]
