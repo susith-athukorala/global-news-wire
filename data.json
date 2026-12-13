@@ -1,5 +1,41 @@
 [
   {
+    "id": "279a38f376d01ccc",
+    "title": "'We called it our morning coffee': The deadly rise of cocaine in everyday life",
+    "summary": "Cocaine deaths now outstrip those related to heroin, with drug charities warning people are underestimating the risks.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqde1jzkkw5wo",
+    "publishedAt": "2026-12-13T01:08:30.000Z"
+  },
+  {
+    "id": "8e85ab275f6246ca",
+    "title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+    "summary": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o",
+    "publishedAt": "2026-12-13T00:33:20.000Z"
+  },
+  {
+    "id": "1e0b39001831ee1c",
+    "title": "Israelis hold rival rallies for and against Eisenkot’s new government",
+    "summary": "Thousands-strong demonstrations take place at the end of Gadi Eisenkot's second full day as Israel's new prime minister.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government?traffic_source=rss",
+    "publishedAt": "2026-12-13T00:28:53.000Z"
+  },
+  {
+    "id": "19066ac437df8a1e",
+    "title": "Brother of security guard killed at Milwaukee mosque: ‘That was my baby’",
+    "summary": "Ismael, whose last name was not given, says volunteer David Alston ‘was the best version of me’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-mosque-security-guard-killed",
+    "publishedAt": "2026-12-13T00:16:43.000Z"
+  },
+  {
     "id": "49e6629375f81773",
     "title": "Baby boy delivered by C-section after mother killed in Israeli air strike",
     "summary": "An infant was delivered by emergency caesarean at a Gaza hospital overnight after the child's parents were killed in an Israeli air strike, according to a doctor at the hospital.",
@@ -484,6 +520,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/12/iraq-denies-it-is-seeking-to-buy-russian-s-400-air-defences?traffic_source=rss",
     "publishedAt": "2026-12-12T14:39:43.000Z"
+  },
+  {
+    "id": "a57576368fbcc306",
+    "title": "Belgian government collapses as PM resigns over budget deadlock",
+    "summary": "Belgium's royal palace has confirmed Bart De Wever tendered his resignation over budget negotiations.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-13/belgium-prime-minister-resigns-over-budget-deadlock/107493428",
+    "publishedAt": "2026-12-12T14:32:20.000Z"
   },
   {
     "id": "9d593318a0df0c52",
@@ -1303,50 +1348,5 @@
     "source": "ABC Australia",
     "link": "https://www.abc.net.au/news/2026-12-12/indonesia-investigates-skin-boosters-from-south-korea/107425988",
     "publishedAt": "2026-12-12T04:02:06.000Z"
-  },
-  {
-    "id": "ae3f0d9ec9f271ce",
-    "title": "Milwaukee mosque shooting: What to know about gunman",
-    "summary": "US media identify 19-year-old shooter as Kaiden Fitterer, citing law enforcement officials.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss",
-    "publishedAt": "2026-12-12T03:41:25.000Z"
-  },
-  {
-    "id": "bf67330278220a46",
-    "title": "Anthony Joshua defeats Tyson Fury by decision in a heavyweight boxing fight",
-    "summary": "Joshua beat Fury 114-114, 116-112 and 116-112 to win the vacant WBA belt and become a three-time world champion.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/12/anthony-joshua-defeats-tyson-fury-by-decision-in-a-heavyweight-boxing-fight?traffic_source=rss",
-    "publishedAt": "2026-12-12T03:37:10.000Z"
-  },
-  {
-    "id": "035b81dd1d332d58",
-    "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
-    "summary": "Peter Obi races for president with a fractured movement and a country under economic strain.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o",
-    "publishedAt": "2026-12-12T03:26:49.000Z"
-  },
-  {
-    "id": "485471e41fc548fa",
-    "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
-    "summary": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
-    "publishedAt": "2026-12-12T03:13:27.000Z"
-  },
-  {
-    "id": "5eaccf4616465f9f",
-    "title": "Senate passes funding bill to avert US government shutdown",
-    "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
-    "publishedAt": "2026-12-12T02:16:56.000Z"
   }
 ]
