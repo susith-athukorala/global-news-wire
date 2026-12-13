@@ -1,5 +1,32 @@
 [
   {
+    "id": "11511bed15dc0232",
+    "title": "For 120 runners, a spin through an IKEA store in London becomes a real marathon",
+    "summary": "A unique marathon is taking place at an IKEA store in London.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/120-runners-spin-ikea-store-london-real-marathon-138882883",
+    "publishedAt": "2026-12-13T08:13:05.000Z"
+  },
+  {
+    "id": "ff579b3b28c330f8",
+    "title": "Belgian museum celebrates cats past and present for a purr-fect weekend getaway",
+    "summary": "At Catland, a new museum near Brussels, visitors can see an ancient cat mummy, look up at a feline take on the Sistine Chapel ceiling and watch live cats roam the gardens.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/belgian-museum-celebrates-cats-past-present-purr-fect-138882782",
+    "publishedAt": "2026-12-13T08:11:40.000Z"
+  },
+  {
+    "id": "acf5e59b66788628",
+    "title": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
+    "summary": "Russian president invited by Trump to attend in person but declines the offer while Ukrainian leader is not invited.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss",
+    "publishedAt": "2026-12-13T08:07:36.000Z"
+  },
+  {
     "id": "ea40201db2d4160d",
     "title": "'Everything seems to be three times dearer' - how to keep Christmas affordable",
     "summary": "Charities say families with limited budgets are being creative and finding cheaper alternatives.",
@@ -45,6 +72,15 @@
     "publishedAt": "2026-12-13T06:59:45.000Z"
   },
   {
+    "id": "b31ebd440d6859da",
+    "title": "What we know about the deadly Serbia factory blast",
+    "summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 11 people and injured hundreds.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo",
+    "publishedAt": "2026-12-13T06:34:05.000Z"
+  },
+  {
     "id": "51cf7bf44bf0b1f3",
     "title": "Adding folic acid to bread flour could 'save lives,' says dad of boy with spina bifida",
     "summary": "The law is being introduced across the UK after the Westminster government's independent advisory body recommended the move.",
@@ -61,6 +97,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cm2kl2xwp589o",
     "publishedAt": "2026-12-13T06:17:47.000Z"
+  },
+  {
+    "id": "099f066c60033e22",
+    "title": "Palace warning over Andrew bankers' North Korea links",
+    "summary": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo",
+    "publishedAt": "2026-12-13T06:01:25.000Z"
   },
   {
     "id": "dda466e341cf806c",
@@ -214,6 +259,24 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/new-law-bans-japanese-princess-becoming-empress-fans-138879845",
     "publishedAt": "2026-12-13T01:50:25.000Z"
+  },
+  {
+    "id": "7e6d0a9328898f57",
+    "title": "How to keep your parcels safe from thieves ahead of Christmas",
+    "summary": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo",
+    "publishedAt": "2026-12-13T01:30:35.000Z"
+  },
+  {
+    "id": "f491471e62611851",
+    "title": "Huge blast at Serbian explosives factory kills at least 11 people",
+    "summary": "More than 1,700 injured after explosion rips through homes in industrial area near Belgrade.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+    "publishedAt": "2026-12-13T01:18:17.000Z"
   },
   {
     "id": "c0c10bf194a7032b",
@@ -1285,68 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/sport/2026/dec/12/cardiff-the-big-winner-of-joshua-fury-fight-despite-anticlimactic-showdown",
     "publishedAt": "2026-12-12T09:18:27.000Z"
-  },
-  {
-    "id": "3e1f12fe6d9e3a70",
-    "title": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
-    "summary": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured hundreds, damaged houses and forced evacuations.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
-    "publishedAt": "2026-12-12T09:18:01.000Z"
-  },
-  {
-    "id": "dc49e433f109f452",
-    "title": "Free kids' Christmas events at 'challenging time'",
-    "summary": "Lincolnshire County Council is hoping to expand a scheme for children who get free school meals.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqx2wd0rxzjlo",
-    "publishedAt": "2026-12-12T09:17:46.000Z"
-  },
-  {
-    "id": "8814c8174444e19c",
-    "title": "Houthis cut Taiz communications: What’s happening in Yemen’s besieged city?",
-    "summary": "Government forces say they have repelled attacks on several fronts as the siege of the city enters its 70th day.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city?traffic_source=rss",
-    "publishedAt": "2026-12-12T09:13:31.000Z"
-  },
-  {
-    "id": "2a9d5841d75425c8",
-    "title": "Food bank fears closure could lead to shoplifting",
-    "summary": "Rising demand and falling donations put increasing pressure on food banks across East Yorkshire.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6regp77nw8ro",
-    "publishedAt": "2026-12-12T09:07:35.000Z"
-  },
-  {
-    "id": "05b3784a55aecd5f",
-    "title": "Want to read the next big thing? The indie trailblazers publishing the most exciting new writers",
-    "summary": "Small presses run on a shoestring are winning prizes, selling TV rights and getting books on the school curriculum. What’s their secret – and which are their top hits of the year?",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/books/2026/dec/12/want-to-read-the-next-big-thing-the-indie-trailblazers-publishing-the-most-exciting-new-writers",
-    "publishedAt": "2026-12-12T09:00:30.000Z"
-  },
-  {
-    "id": "1233d06e8e3c2a80",
-    "title": "The Guardian charity telethon 2026: speak to our journalists and donate",
-    "summary": "Call 020 3353 4368 to make a donation to our climate emergency appeal and talk to some of our best-known journalists.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/society/2026/dec/12/the-guardian-charity-telethon-2026-speak-to-our-journalists-and-donate",
-    "publishedAt": "2026-12-12T08:45:39.000Z"
-  },
-  {
-    "id": "124f8ea983a4e7ef",
-    "title": "Axolotls to pythons: UK tenants ask landlords to house increasingly exotic pets",
-    "summary": "Introduction of Renters’ Rights Act in May has given tenants a stronger hand when asking to keep animals.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/money/2026/dec/12/axolotls-pythons-uk-tenants-landlords-exotic-pets-animals",
-    "publishedAt": "2026-12-12T08:38:36.000Z"
   }
 ]
