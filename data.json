@@ -1,5 +1,68 @@
 [
   {
+    "id": "ea40201db2d4160d",
+    "title": "'Everything seems to be three times dearer' - how to keep Christmas affordable",
+    "summary": "Charities say families with limited budgets are being creative and finding cheaper alternatives.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ckjwj413jdv5o",
+    "publishedAt": "2026-12-13T07:12:23.000Z"
+  },
+  {
+    "id": "99e218aad0ae2972",
+    "title": "Delivery driver tells of 'vulnerable' and 'stressful' conditions for women",
+    "summary": "One driver describes feeling \"vulnerable\" and \"stressed\" as a study reveals some even face sexual harassment.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmx201qxzx4yo",
+    "publishedAt": "2026-12-13T07:11:04.000Z"
+  },
+  {
+    "id": "2f687e3438751bf2",
+    "title": "Download with care: fake mobile apps can cost you dear",
+    "summary": "Icons in Google Play Store are faked to resemble Roblox, PayPal or Netflix – and the scam is often aimed at children.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/13/download-fake-google-play-store-apps-cost-scam-roblox-paypal-netflix",
+    "publishedAt": "2026-12-13T07:00:01.000Z"
+  },
+  {
+    "id": "3f130b7a62b44213",
+    "title": "‘I feel such despair’: public sector pensions stopped without warning amid admin chaos",
+    "summary": "Former civil servants and teachers forced to live with no income or facing homelessness after transfer of schemes.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/13/civil-service-teachers-pensions-schemes-admin-income-capita",
+    "publishedAt": "2026-12-13T07:00:00.000Z"
+  },
+  {
+    "id": "9ee3bac18334f012",
+    "title": "Escaped tiger captured in India after eight-day search",
+    "summary": "Rescuers tranquilised the tiger with a dart gun after using drones, elephants and live bait to track it down.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search?traffic_source=rss",
+    "publishedAt": "2026-12-13T06:59:45.000Z"
+  },
+  {
+    "id": "51cf7bf44bf0b1f3",
+    "title": "Adding folic acid to bread flour could 'save lives,' says dad of boy with spina bifida",
+    "summary": "The law is being introduced across the UK after the Westminster government's independent advisory body recommended the move.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqkg5xx2w82zo",
+    "publishedAt": "2026-12-13T06:27:44.000Z"
+  },
+  {
+    "id": "2c469b1c472bbc52",
+    "title": "Too few applying for £350 heating subsidy, says MP",
+    "summary": "Steffan Aquarone says Norfolk County Council needs to ensure more households receive the funding.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm2kl2xwp589o",
+    "publishedAt": "2026-12-13T06:17:47.000Z"
+  },
+  {
     "id": "dda466e341cf806c",
     "title": "Can Europe create a rival to Elon Musk’s Starlink?",
     "summary": "Brussels faces numerous obstacles to its plan for a ‘sovereign’ rival to deliver mobile services and military communications.",
@@ -187,6 +250,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government?traffic_source=rss",
     "publishedAt": "2026-12-13T00:28:53.000Z"
+  },
+  {
+    "id": "4029173bcdf8be57",
+    "title": "The hunt for missing flight MH370 is back on - but would finding it solve the mystery?",
+    "summary": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o",
+    "publishedAt": "2026-12-13T00:27:57.000Z"
   },
   {
     "id": "19066ac437df8a1e",
@@ -484,6 +556,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss",
     "publishedAt": "2026-12-12T18:12:54.000Z"
+  },
+  {
+    "id": "2c478171d6803197",
+    "title": "With a shot at the presidency, why did AOC pick the Senate?",
+    "summary": "The announcement that Alexandria Ocasio-Cortez will run for the Senate has blown the competition for Democratic presidential candidate wide open. So who will lead the party into 2028?",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-13/aoc-senate-what-now-for-democrats/107484262",
+    "publishedAt": "2026-12-12T18:00:00.000Z"
   },
   {
     "id": "52daaa19838bd5ec",
@@ -1260,93 +1341,12 @@
     "publishedAt": "2026-12-12T08:45:39.000Z"
   },
   {
-    "id": "fc77ef01375e68c3",
-    "title": "‘A last gasp before the AI banking apocalypse’: our architecture critic on JP Morgan’s plan to erect the biggest pyramid on Earth",
-    "summary": "The colossal tower, to be designed by Foster + Partners, means one thing: that London will happily bend over for giant banks. But we all know what happened to the ancient Aztecs and Egyptians.",
+    "id": "124f8ea983a4e7ef",
+    "title": "Axolotls to pythons: UK tenants ask landlords to house increasingly exotic pets",
+    "summary": "Introduction of Renters’ Rights Act in May has given tenants a stronger hand when asking to keep animals.",
     "category": "Economy",
     "source": "The Guardian",
-    "link": "https://www.theguardian.com/artanddesign/2026/dec/12/jp-morgan-pyramid-canary-wharf-london-norman-foster-partners",
-    "publishedAt": "2026-12-12T08:00:28.000Z"
-  },
-  {
-    "id": "fceb573fb566498c",
-    "title": "Narendra Modi praises ‘new momentum’ in India-Canada ties during stadium speech to thousands",
-    "summary": "The Indian PM spoke to more than 15,000 supporters in Toronto, calling Mark Carney a ‘visionary’ leader.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/12/narendra-modi-praises-new-momentum-in-india-canada-ties-during-stadium-speech-to-thousands",
-    "publishedAt": "2026-12-12T07:53:30.000Z"
-  },
-  {
-    "id": "bbb5d97a15df2c4f",
-    "title": "US Senate passes bill to avert government shutdown, sending it to Trump",
-    "summary": "The bill extends funding for federal agencies through March 19, when Democrats will control both the House and Senate.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss",
-    "publishedAt": "2026-12-12T07:47:21.000Z"
-  },
-  {
-    "id": "f491471e62611851",
-    "title": "Huge blast at Serbian explosives factory injures hundreds and rips through industrial area",
-    "summary": "Firefighters work to stop fire from spreading after explosion near Belgrade.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
-    "publishedAt": "2026-12-12T07:45:14.000Z"
-  },
-  {
-    "id": "606b0a48b7f6444e",
-    "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
-    "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o",
-    "publishedAt": "2026-12-12T07:42:08.000Z"
-  },
-  {
-    "id": "b3ba71866abc52f4",
-    "title": "Mass casualties feared as huge blast rips through Serbian explosives factory",
-    "summary": "At least 11 people have been killed and 1,600 injured after a blast ripped through an explosives factory in Serbia, prompting evacuations and fears of a mass casualty event.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070",
-    "publishedAt": "2026-12-12T07:25:47.000Z"
-  },
-  {
-    "id": "70de2c08d5f6d886",
-    "title": "Lego owner set to take over UK theme park giant",
-    "summary": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo",
-    "publishedAt": "2026-12-12T07:25:38.000Z"
-  },
-  {
-    "id": "e15f7939a1cb8636",
-    "title": "Hezbollah supporters close Beirut roads overnight before planned march",
-    "summary": "Standoff with the Lebanese government continues as protesters clash with security forces.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march?traffic_source=rss",
-    "publishedAt": "2026-12-12T07:21:53.000Z"
-  },
-  {
-    "id": "2df64c822a8117bf",
-    "title": "Rare bats get £260,000 home renovation to protect species",
-    "summary": "A stone building and an old cottage are being renovated to make them better homes for rare bats.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo",
-    "publishedAt": "2026-12-12T07:12:44.000Z"
-  },
-  {
-    "id": "1d33d441b036d0cc",
-    "title": "I watched my son suffocate in a hospital bed as a tumour blocked his airway - the NHS needs to change",
-    "summary": "Michael died aged 26 after a scan showing the tumour blocking his airway was not analysed quickly enough.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6m2ljdnyde8o",
-    "publishedAt": "2026-12-12T07:07:20.000Z"
+    "link": "https://www.theguardian.com/money/2026/dec/12/axolotls-pythons-uk-tenants-landlords-exotic-pets-animals",
+    "publishedAt": "2026-12-12T08:38:36.000Z"
   }
 ]
