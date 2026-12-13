@@ -1,5 +1,50 @@
 [
   {
+    "id": "dda466e341cf806c",
+    "title": "Can Europe create a rival to Elon Musk’s Starlink?",
+    "summary": "Brussels faces numerous obstacles to its plan for a ‘sovereign’ rival to deliver mobile services and military communications.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/13/can-europe-create-satellite-rival-to-elon-musk-starlink",
+    "publishedAt": "2026-12-13T06:00:05.000Z"
+  },
+  {
+    "id": "fd2a1dcc2351715c",
+    "title": "The four key items in Andy Burnham’s bulging in-tray",
+    "summary": "The BBC licence fee, net zero, the care system and EU relations top the prime minister’s priority list.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/global/2026/dec/13/the-four-key-items-in-andy-burnhams-bulging-in-tray",
+    "publishedAt": "2026-12-13T06:00:05.000Z"
+  },
+  {
+    "id": "e732edbfef184c18",
+    "title": "South Africa’s poorest pupils still learning under asbestos roofs",
+    "summary": "A decade after a deadline to replace unsafe schools, children in poor communities remain at risk.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/13/south-africas-poorest-pupils-still-learning-under-asbestos-roofs?traffic_source=rss",
+    "publishedAt": "2026-12-13T05:51:02.000Z"
+  },
+  {
+    "id": "ade800c1db4251bb",
+    "title": "Young Kenyans find hope and a sense of belonging at a gospel street party",
+    "summary": "In downtown Nairobi, a unique gospel street party is drawing thousands of young Kenyans.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/young-kenyans-find-hope-sense-belonging-gospel-street-138882215",
+    "publishedAt": "2026-12-13T05:35:07.000Z"
+  },
+  {
+    "id": "8e66b199918439c4",
+    "title": "Why did the emu dad and dozens of chicks cross the road in this remote Australian town?",
+    "summary": "Denham residents in Western Australia are used to seeing the birds but this father’s parental responsibilities go above and beyond.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/13/emu-dad-and-dozens-of-chicks-cross-the-road-remote-western-australia-town",
+    "publishedAt": "2026-12-13T05:28:50.000Z"
+  },
+  {
     "id": "2d64d152b2eed117",
     "title": "Rescuers capture an elusive tiger after a frustrating 8-day search in southern India",
     "summary": "Officials have safely captured an escaped tiger in the capital of India’s southern Tamil Nadu state.",
@@ -7,6 +52,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/rescuers-capture-elusive-tiger-after-frustrating-8-day-138881509",
     "publishedAt": "2026-12-13T05:05:05.000Z"
+  },
+  {
+    "id": "ca761eea8cd03a1d",
+    "title": "French right-wing mayor to hold first major presidential campaign rally",
+    "summary": "Cannes Mayor David Lisnard positions himself as an alternative to the far-right Le Pen and the hard-left Melenchon.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/13/french-right-wing-mayor-to-hold-first-major-presidential-campaign-rally?traffic_source=rss",
+    "publishedAt": "2026-12-13T04:59:58.000Z"
   },
   {
     "id": "d9124c20c65bec57",
@@ -981,6 +1035,15 @@
     "publishedAt": "2026-12-12T11:40:51.000Z"
   },
   {
+    "id": "f4edb62ed4a10a64",
+    "title": "Huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+    "summary": "A massive explosion at an explosives factory near Belgrade has caused fatalities and injured over 1,000 people.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/huge-blast-serbian-explosives-factory-injures-forcing-evacuations-138867034",
+    "publishedAt": "2026-12-12T11:30:21.000Z"
+  },
+  {
     "id": "a64b714eb3d23ab9",
     "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
     "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
@@ -1285,68 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c6m2ljdnyde8o",
     "publishedAt": "2026-12-12T07:07:20.000Z"
-  },
-  {
-    "id": "3cd11f1db23dc3a2",
-    "title": "Recycling centre looking to make Christmas more affordable",
-    "summary": "Two containers have been filled with donated toys, and families can also bring their own to swap.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c65y1zlv5l9eo",
-    "publishedAt": "2026-12-12T07:05:58.000Z"
-  },
-  {
-    "id": "8bbd983450ba242b",
-    "title": "Mechanics warn social media DIY car repairs can be dangerous",
-    "summary": "Garage owners report increase in DIY repairs as drivers turn to social media for advice.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cjg46ed35p1do",
-    "publishedAt": "2026-12-12T07:05:38.000Z"
-  },
-  {
-    "id": "8fbefbc16d3ec0d9",
-    "title": "Use of bee-killing pesticides in UK being approved ‘in secret’, campaigners say",
-    "summary": "Wildlife Trusts call for transparency and raise alarm over gaps in Labour’s plans for ‘complete ban’ on neonicotinoids.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/12/bee-killing-pesticides-uk-being-approved-wildlife-trusts",
-    "publishedAt": "2026-12-12T07:00:30.000Z"
-  },
-  {
-    "id": "124f8ea983a4e7ef",
-    "title": "Axolotls to pythons: UK tenants ask landlords to house increasingly exotic pets",
-    "summary": "Introduction of Renters’ Rights Act in May has given tenants a stronger hand when asking to keep animals.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/money/2026/dec/12/axolotls-pythons-uk-tenants-landlords-exotic-pets-animals",
-    "publishedAt": "2026-12-12T07:00:29.000Z"
-  },
-  {
-    "id": "30a4f944494984c8",
-    "title": "Teacher who depicted Sunak and Braverman as coconuts cleared of misconduct",
-    "summary": "Exclusive: Marieha Hussain, who held up placard at pro-Palestine rally, describes proceedings against her as cruel.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/education/2026/dec/12/teacher-depicted-rishi-sunak-suella-braverman-coconuts-cleared-misconduct",
-    "publishedAt": "2026-12-12T07:00:28.000Z"
-  },
-  {
-    "id": "85e5317a48bc355e",
-    "title": "Palestinian basketball player Musa killed in Israeli attack on Gaza",
-    "summary": "Musa Khaled Musa, who had represented Palestine, was killed in an attack on the Maghazi refugee camp in central Gaza.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza?traffic_source=rss",
-    "publishedAt": "2026-12-12T06:59:50.000Z"
-  },
-  {
-    "id": "f03b6c5af879a6c4",
-    "title": "Deported from Malaysia, 1,450 Myanmar nationals arrive in Yangon",
-    "summary": "UNHCR and rights groups have warned that returnees face serious risks, including persecution.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/12/deported-from-malaysia-1450-myanmar-nationals-arrive-in-yangon?traffic_source=rss",
-    "publishedAt": "2026-12-12T06:57:58.000Z"
   }
 ]
