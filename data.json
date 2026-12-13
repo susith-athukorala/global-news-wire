@@ -1,5 +1,23 @@
 [
   {
+    "id": "834bf748861341a6",
+    "title": "Bank of England expected to raise interest rates for second month in row",
+    "summary": "Decision amid concerns about entrenched inflation comes as households also face steep rise in energy bills.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row",
+    "publishedAt": "2026-12-13T15:00:07.000Z"
+  },
+  {
+    "id": "c47aaf8789a7f648",
+    "title": "AI keeps stranding hikers in the wilderness: ‘Talk to a human’",
+    "summary": "Search and rescue personnel worldwide are responding to incidents where people planned using chatbots – and got stuck.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers",
+    "publishedAt": "2026-12-13T15:00:07.000Z"
+  },
+  {
     "id": "3a32ce52d45c5086",
     "title": "'Human suffering is not a weapon': Israel's new foreign minsiter wants a reset",
     "summary": "Israel's new foreign minister is vowing the country's new government will reset its relationship with the world, insisting the \"suffering\" of Palestinians in Gaza does not make Israel any safer.",
@@ -7,6 +25,24 @@
     "source": "ABC Australia",
     "link": "https://www.abc.net.au/news/2026-12-14/israel-foreign-minister-yair-lapid-speech-palestinian-suffering/107494684",
     "publishedAt": "2026-12-13T14:30:05.000Z"
+  },
+  {
+    "id": "4c217374c3e95bb4",
+    "title": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
+    "summary": "The new prime minister campaigned on delivering an independent inquiry, which his predecessor Netanyahu had resisted.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss",
+    "publishedAt": "2026-12-13T14:13:37.000Z"
+  },
+  {
+    "id": "0add0d5f71d8c38d",
+    "title": "Why Japan’s male-only royal succession rules are sparking protests",
+    "summary": "A new law keeps Japan's throne male-only and rules out the emperor's only child.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/13/why-japans-male-only-royal-succession-rules-are-sparking-protests?traffic_source=rss",
+    "publishedAt": "2026-12-13T14:12:06.000Z"
   },
   {
     "id": "4f5ebeee77d7bfb5",
@@ -1312,41 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-dawa-mosque-shooting",
     "publishedAt": "2026-12-12T15:26:45.000Z"
-  },
-  {
-    "id": "93e9f6cf8a0085b0",
-    "title": "Investigation after hundreds of fish found dead",
-    "summary": "The Environment Agency says there has been recent third party repair work to the watercourse.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqzjrlpzm9lro",
-    "publishedAt": "2026-12-12T15:02:22.000Z"
-  },
-  {
-    "id": "9d1590d36cdf1165",
-    "title": "Death Valley gleams as an ancient lake reappears after record rainfall",
-    "summary": "A historical deluge has restored Lake Manly and transformed the dry and cracked salt flats into a silvery mirror.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly",
-    "publishedAt": "2026-12-12T15:00:37.000Z"
-  },
-  {
-    "id": "48cf0d48111ad49c",
-    "title": "Nationwide protests take place after far right takes power in German state",
-    "summary": "Protesters are gathering in 40 locations across Germany after Tuesday’s election of the first governor from a far-right party since the Nazi era, organizers say.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/nationwide-protests-place-after-takes-power-german-state-138870606",
-    "publishedAt": "2026-12-12T14:59:03.000Z"
-  },
-  {
-    "id": "510d8a23370379e5",
-    "title": "Catalan separatist leader returns to Spain after nine years in exile",
-    "summary": "Carles Puigdemont reiterates call for an independent Catalonia as he is greeted by thousands of supporters.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile",
-    "publishedAt": "2026-12-12T14:52:36.000Z"
   }
 ]
