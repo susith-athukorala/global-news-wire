@@ -1,5 +1,32 @@
 [
   {
+    "id": "786b05ba6ee08d4e",
+    "title": "‘She gave me the confidence to stand up and be strong’: Gisèle Pelicot and Joanne Young meet for first time",
+    "summary": "Women both survived being drugged by their husbands being before sexually abused by different men multiple times.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/dec/14/gisele-pelicot-joanne-young-meet-first-time",
+    "publishedAt": "2026-12-14T19:49:12.000Z"
+  },
+  {
+    "id": "b665a74f8990f247",
+    "title": "UK has new plans to defend UK and Nato from Russian attack, defence chief says",
+    "summary": "Sir Rich Knighton reveals ‘war-fighting readiness’ plans as it emerges Kremlin hackers had tried to attack British electricity network.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says",
+    "publishedAt": "2026-12-14T19:46:47.000Z"
+  },
+  {
+    "id": "e13aaddb06dc3802",
+    "title": "New environment minister appointed to tackle climate change",
+    "summary": "Sera Evans, MS for Afan Ogwr Rhondda, will lead the work in adapting to climate change.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o",
+    "publishedAt": "2026-12-14T19:30:30.000Z"
+  },
+  {
     "id": "aade57fc43ac8973",
     "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
     "summary": "Chief Raoni Metuktire became a global symbol of the fight to protect the Amazon and Indigenous rights over decades of advocacy.",
@@ -621,6 +648,24 @@
     "publishedAt": "2026-12-14T12:36:25.000Z"
   },
   {
+    "id": "48bc6a712c97b33b",
+    "title": "Strong earthquake in northwest China kills at least 62 as rescuers search in freezing temperatures",
+    "summary": "State media are reporting that a strong earthquake has struck a rural area of northwestern China, toppling houses made of stone, killing at least 62 people, and trapping dozens more under the rubble in freezing temperatures.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/strong-earthquake-northwest-china-kills-39-138894863",
+    "publishedAt": "2026-12-14T12:34:15.000Z"
+  },
+  {
+    "id": "57787548e9386804",
+    "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+    "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o",
+    "publishedAt": "2026-12-14T12:31:22.000Z"
+  },
+  {
     "id": "cc3ed3a3b3bd0f31",
     "title": "Myanmar genocide ruling sparks German row with ICJ over arms supplies to Israel",
     "summary": "Berlin says ‘abrupt’ change in how countries can be found in breach of duty to prevent genocide exposes it to legal claims over Gaza.",
@@ -655,6 +700,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/14/first-thing-g20-leaders-threat-ai-putin-miami-summit",
     "publishedAt": "2026-12-14T12:23:22.000Z"
+  },
+  {
+    "id": "7c908faa74318b00",
+    "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+    "summary": "Dozens trapped under rubble after 5.4-magnitude quake in Gansu province.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+    "publishedAt": "2026-12-14T12:09:25.000Z"
   },
   {
     "id": "e774f016073e703c",
@@ -1294,59 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
     "publishedAt": "2026-12-14T05:35:32.000Z"
-  },
-  {
-    "id": "29451a333d11bf80",
-    "title": "G20 Miami summit: Who’s attending, who’s not and what’s on the agenda?",
-    "summary": "Trump hosts world leaders amid controversy over excluded countries and international institutions.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda?traffic_source=rss",
-    "publishedAt": "2026-12-14T05:31:51.000Z"
-  },
-  {
-    "id": "8cffc90707b8403c",
-    "title": "Somalia's national airline takes off again after 35 years on the ground",
-    "summary": "Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do",
-    "publishedAt": "2026-12-14T05:18:43.000Z"
-  },
-  {
-    "id": "f0268fd0442f01df",
-    "title": "Trump to host new Israeli PM in Florida next week",
-    "summary": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o",
-    "publishedAt": "2026-12-14T05:17:58.000Z"
-  },
-  {
-    "id": "30e0c28c816b8c48",
-    "title": "‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses",
-    "summary": "Exclusive: David Shoebridge rejects Labor’s mooted copyright reforms, potentially dooming artificial intelligence plans.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks",
-    "publishedAt": "2026-12-14T05:10:05.000Z"
-  },
-  {
-    "id": "63a335b33e0737cc",
-    "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
-    "summary": "Campaigners highlight plight of political prisoners and abuse of migrant labour before security summit in Brussels.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
-    "publishedAt": "2026-12-14T05:00:27.000Z"
-  },
-  {
-    "id": "aace06ef95fcb1ba",
-    "title": "UK house prices could fall by 1% in 2027, Rightmove says",
-    "summary": "New seller asking prices fell by 2.9% this month to £353,791 compared with November – largest monthly drop since 2012.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/14/uk-house-prices-could-fall-2027-rightmove-says",
-    "publishedAt": "2026-12-14T05:00:27.000Z"
   }
 ]
