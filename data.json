@@ -1,5 +1,104 @@
 [
   {
+    "id": "42c282c330397982",
+    "title": "AJ Bell latest firm hit by suspected cyber attack",
+    "summary": "The investment firm says it has \"identified a security incident\" and is contacting affected customers.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o",
+    "publishedAt": "2026-12-14T13:05:23.000Z"
+  },
+  {
+    "id": "05b419535a4d7f8e",
+    "title": "Testing finds microplastics in every water sample from Chesapeake Bay",
+    "summary": "Research team conducted tests and found microplastic pollution throughout bay and its rivers and streams.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/14/microplastics-chesapeake-bay",
+    "publishedAt": "2026-12-14T13:00:52.000Z"
+  },
+  {
+    "id": "bd16d75cf62fd590",
+    "title": "Manchester residents to be at heart of city’s discussions on reparations",
+    "summary": "City council last month formally acknowledged role enslavement and colonialism played in city’s development.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/news/2026/dec/14/manchester-residents-to-be-at-heart-of-citys-discussions-on-reparations",
+    "publishedAt": "2026-12-14T12:45:55.000Z"
+  },
+  {
+    "id": "f45654c719f0146b",
+    "title": "AJ Bell investment platform says customers’ data accessed in cyber-attack",
+    "summary": "Hacking of firm, which says assets or investments remain secure, follows incident at Hargreaves Lansdown.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown",
+    "publishedAt": "2026-12-14T12:45:01.000Z"
+  },
+  {
+    "id": "4ccdb49a694653ac",
+    "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+    "summary": "Three years after Hamas launched attacks from Gaza, Israel's new Prime Minister Gadi Eisenkot has launched a long-delayed independent investigation into the country's intelligence failures.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+    "publishedAt": "2026-12-14T12:42:40.000Z"
+  },
+  {
+    "id": "9380da492ecd34de",
+    "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
+    "summary": "Sunday's attacks come days after Colombian President Abelardo de la Espriella said his helicopter was targeted in a drone strike last week.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do",
+    "publishedAt": "2026-12-14T12:38:03.000Z"
+  },
+  {
+    "id": "a5e7c3e7d3caf0e4",
+    "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+    "summary": "Sir Richard Knighton tells the BBC the UK faces increased threats from Russia but it is \"very clear\" Putin wants to avoid a war with Nato.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo",
+    "publishedAt": "2026-12-14T12:36:25.000Z"
+  },
+  {
+    "id": "cc3ed3a3b3bd0f31",
+    "title": "Myanmar genocide ruling sparks German row with ICJ over arms supplies to Israel",
+    "summary": "Berlin says ‘abrupt’ change in how countries can be found in breach of duty to prevent genocide exposes it to legal claims over Gaza.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/14/myanmar-genocide-ruling-sparks-german-row-with-icj-over-arms-supplies-to-israel",
+    "publishedAt": "2026-12-14T12:26:24.000Z"
+  },
+  {
+    "id": "883fee124b372d4e",
+    "title": "Rob Reiner’s son Jake says parents did not argue with his brother Nick before their killing",
+    "summary": "On first anniversary of parents’ death, Jake says reported argument at Conan O’Brien’s party ‘didn’t happen’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/film/2026/dec/14/rob-reiner-son-jake-nick-conan-obrien",
+    "publishedAt": "2026-12-14T12:25:52.000Z"
+  },
+  {
+    "id": "1ea4175b44928249",
+    "title": "Pope Leo announces his first new cardinals, adding 7 new 'princes' of the church",
+    "summary": "Pope Leo XIV has announced his first new cardinals.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/pope-leo-xiv-announces-new-cardinals-adding-7-138883566",
+    "publishedAt": "2026-12-14T12:24:07.000Z"
+  },
+  {
+    "id": "f53cab4ea936f0eb",
+    "title": "G20 leaders warn tech CEOs of AI threat as Putin prepares to address Miami summit | First Thing",
+    "summary": "Risk of AI cyber-attacks is high on agenda in meeting that Russian president will address via video link. Plus, seven great video games to play with your children this Christmas.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/14/first-thing-g20-leaders-threat-ai-putin-miami-summit",
+    "publishedAt": "2026-12-14T12:23:22.000Z"
+  },
+  {
     "id": "e774f016073e703c",
     "title": "Japanese court hands 'Luffy' robbery ringleader a death sentence",
     "summary": "A Japanese court has sentenced a ringleader of a crime group to death for leading a series of violent robberies.",
@@ -288,6 +387,15 @@
     "publishedAt": "2026-12-14T09:04:32.000Z"
   },
   {
+    "id": "cd15a9d055305fdf",
+    "title": "Trump's Florida G20 summit begins Monday with some notable absences",
+    "summary": "The Saudi Crown Prince is missing this year's summit. Russian President Vladimir Putin will only attend virtually, while Trump has barred South Africa's President Cyril Ramaphosa.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit",
+    "publishedAt": "2026-12-14T09:03:21.000Z"
+  },
+  {
     "id": "c193f942c6a597f6",
     "title": "Trump to host G20 global summit in Doral",
     "summary": "President Trump is set to host the G20 global gathering at his Doral resort, where he will also meet for the fourth and final time this year with Chinese leader Xi Jinping {shee jeen peeng}.",
@@ -331,6 +439,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/14/even-the-dead-are-not-safe-from-settlers-as-palestinian-cemeteries-attacked?traffic_source=rss",
     "publishedAt": "2026-12-14T08:34:18.000Z"
+  },
+  {
+    "id": "6bde7fd7817bd91c",
+    "title": "Geminid meteor shower peaks in one of the most active displays of the year",
+    "summary": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o",
+    "publishedAt": "2026-12-14T08:12:34.000Z"
   },
   {
     "id": "d531d5532603b0e6",
@@ -1231,122 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/thefilter-us/2026/dec/13/best-stocking-stuffers-small-gifts",
     "publishedAt": "2026-12-13T17:33:15.000Z"
-  },
-  {
-    "id": "5a1dca970500e283",
-    "title": "Somalia relaunches national airline after 35-year absence from the skies",
-    "summary": "Somalia seeks to boost its economy and strengthen ties with its diaspora as its airline enters a competitive market.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss",
-    "publishedAt": "2026-12-13T16:58:28.000Z"
-  },
-  {
-    "id": "b1cde6c15d2aa71d",
-    "title": "France’s Greens vote to back Melenchon for president",
-    "summary": "Green leader Marine Tondelier withdraws from presidential race, throws support behind Melenchon to defeat far right.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president?traffic_source=rss",
-    "publishedAt": "2026-12-13T16:47:06.000Z"
-  },
-  {
-    "id": "bfe10ec91354d135",
-    "title": "Buckingham Palace issued warning after Andrew’s ‘money man’ visited North Korea",
-    "summary": "Revelation about dealings between David Rowland and Kim Jong-un in 2011 comes as former prince also faces scrutiny over links to Colonel Gaddafi.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/13/buckingham-palace-issued-warning-former-prince-andrew-money-man-north-korea",
-    "publishedAt": "2026-12-13T16:45:03.000Z"
-  },
-  {
-    "id": "da85d2812578bfc2",
-    "title": "TV actor Lee Majors dies aged 87",
-    "summary": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o",
-    "publishedAt": "2026-12-13T16:43:12.000Z"
-  },
-  {
-    "id": "e90830a27b1f72cb",
-    "title": "Israel FM Lapid says violent West Bank settlers are ‘terrorists’",
-    "summary": "The foreign minister also denied Israeli apartheid, genocide and the establishment of a Palestinian state.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are?traffic_source=rss",
-    "publishedAt": "2026-12-13T16:39:22.000Z"
-  },
-  {
-    "id": "7bc9d2c57872732d",
-    "title": "Mamdani calls out ‘normalization of bigotry’ in wake of Milwaukee mosque shooting",
-    "summary": "New York City mayor says prominent Republican figures have created a ‘permission structure’ for violence towards Muslims.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/13/mamdani-milwaukee-mosque-shooting",
-    "publishedAt": "2026-12-13T16:32:15.000Z"
-  },
-  {
-    "id": "816f82f11427fae3",
-    "title": "Fighters loyal to former state president take control of the Somali city of Baidoa",
-    "summary": "Fighters loyal to the former president of Somalia’s South West state have taken control of Baidoa, the state’s interim capital.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/fighters-loyal-former-state-president-control-somali-city-138886133",
-    "publishedAt": "2026-12-13T16:18:08.000Z"
-  },
-  {
-    "id": "3f6af86e166d8f46",
-    "title": "Separate drone attacks in Colombia kill 6 soldiers and wound 9 others",
-    "summary": "Colombia’s army says two separate attacks involving drones carrying explosives have killed six soldiers and wounded another nine.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/separate-drone-attacks-colombia-kill-6-soldiers-wound-138886804",
-    "publishedAt": "2026-12-13T16:18:07.000Z"
-  },
-  {
-    "id": "d852333fccefbdd8",
-    "title": "Arsenal end winless run to take charge at the top of Premier League",
-    "summary": "Premier League champions end six-match winless streak in all competitions with 4-1 home football win over Bournemouth.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/13/arsenal-end-winless-run-to-take-charge-at-the-top-of-premier-league?traffic_source=rss",
-    "publishedAt": "2026-12-13T16:17:44.000Z"
-  },
-  {
-    "id": "953fae74064e43ab",
-    "title": "Israeli forces kill Palestinian girl as deadly attacks continue in Gaza",
-    "summary": "Three Palestinians killed in a strike on a tent as Israeli attacks continue despite a year-old 'ceasefire'.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza?traffic_source=rss",
-    "publishedAt": "2026-12-13T16:07:42.000Z"
-  },
-  {
-    "id": "22d37a26528ed5fa",
-    "title": "Six Colombian soldiers killed in attack near Venezuelan border",
-    "summary": "President Abelardo de la Espriella vows to pursue those responsible as violence by armed groups escalates.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border?traffic_source=rss",
-    "publishedAt": "2026-12-13T16:00:03.000Z"
-  },
-  {
-    "id": "14e0eeef4fd4487b",
-    "title": "Benjamin Netanyahu endorses violent, racist Israeli anti-government protest",
-    "summary": "Police in Tel Aviv injured as group attack journalists and threaten Palestinian-Israeli politician.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
-    "publishedAt": "2026-12-13T15:54:54.000Z"
-  },
-  {
-    "id": "892a9c7ca9afe82f",
-    "title": "Plan for 1m datacenters in space would come at ‘significant cost’ to humans and environment",
-    "summary": "FCC approved SpaceX Starmind network with no environmental review because space is not US territory.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say",
-    "publishedAt": "2026-12-13T15:54:09.000Z"
   }
 ]
