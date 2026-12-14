@@ -1,5 +1,77 @@
 [
   {
+    "id": "63a335b33e0737cc",
+    "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
+    "summary": "Campaigners highlight plight of political prisoners and abuse of migrant labour before security summit in Brussels.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
+    "publishedAt": "2026-12-14T05:00:27.000Z"
+  },
+  {
+    "id": "aace06ef95fcb1ba",
+    "title": "UK house prices could fall by 1% in 2027, Rightmove says",
+    "summary": "New seller asking prices fell by 2.9% this month to £353,791 compared with November – largest monthly drop since 2012.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/14/uk-house-prices-could-fall-2027-rightmove-says",
+    "publishedAt": "2026-12-14T05:00:27.000Z"
+  },
+  {
+    "id": "39640beb6981e4e0",
+    "title": "UK-made munition apparently used in deadly Saudi airstrike on Yemen",
+    "summary": "Houthis release video of recovery of remnant experts say is from Paveway IV guidance system made by Raytheon UK.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
+    "publishedAt": "2026-12-14T05:00:25.000Z"
+  },
+  {
+    "id": "81ba4f0fc4339eed",
+    "title": "Patrolled by wolves and grazed by bison: a walk in Europe’s last primeval forest",
+    "summary": "Poland’s Białowieża Forest is a reminder of the wildwood that once stretched across the continent – and so precious that parts are closed to all but scientists.",
+    "category": "Science",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/14/poland-biaowieza-europe-last-primeval-forest-wildwood-aoe",
+    "publishedAt": "2026-12-14T05:00:24.000Z"
+  },
+  {
+    "id": "7c908faa74318b00",
+    "title": "China earthquake kills at least 39 as rescuers race to find survivors in sub-zero temperatures",
+    "summary": "The magnitude 5.4 tremor in Gansu province injured at least 90 people and left 41 reportedly trapped under collapsed buildings.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+    "publishedAt": "2026-12-14T04:56:11.000Z"
+  },
+  {
+    "id": "14b937b280ea72c9",
+    "title": "Anthropic boss says 'we don't know how' AI models work",
+    "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo",
+    "publishedAt": "2026-12-14T04:45:19.000Z"
+  },
+  {
+    "id": "418abccb60e1e113",
+    "title": "‘An insult’: traditional owners not told about plan to rename K’gari to ‘Fraser Island (K’gari)’",
+    "summary": "Queensland government argues K’gari is ‘confusing’ and proposes renaming island just three years after it was given traditional name.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/14/kgari-fraser-island-name-change-traditional-owners-queensland-tourism-ntwnfb",
+    "publishedAt": "2026-12-14T04:27:28.000Z"
+  },
+  {
+    "id": "fa7ab97afdb915d1",
+    "title": "Woman, 32, allegedly linked to Islamic State granted bail in Sydney",
+    "summary": "Court hears Janai Samarra Safar, arrested in May after returning to Australia from Syria, had ‘long rejected’ extremism and violence.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/14/janai-samarra-safar-granted-bail-australia-alleged-isis-links-syria-ntwnfb",
+    "publishedAt": "2026-12-14T04:22:26.000Z"
+  },
+  {
     "id": "57787548e9386804",
     "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
     "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
@@ -232,6 +304,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o",
     "publishedAt": "2026-12-13T23:34:11.000Z"
+  },
+  {
+    "id": "dc3ebd8268577bf0",
+    "title": "Australia Post data advertised for sale on dark web for $US15,000",
+    "summary": "The stolen Australia Post database of more than 5 million customer records is being advertised for sale on the dark web for $US15,000.",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-14/australia-post-data-for-sale-on-dark-web/107490980",
+    "publishedAt": "2026-12-13T23:22:24.000Z"
   },
   {
     "id": "b23e951d32647b04",
@@ -1267,86 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/ckjwj413jdv5o",
     "publishedAt": "2026-12-13T07:12:23.000Z"
-  },
-  {
-    "id": "99e218aad0ae2972",
-    "title": "Delivery driver tells of 'vulnerable' and 'stressful' conditions for women",
-    "summary": "One driver describes feeling \"vulnerable\" and \"stressed\" as a study reveals some even face sexual harassment.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmx201qxzx4yo",
-    "publishedAt": "2026-12-13T07:11:04.000Z"
-  },
-  {
-    "id": "2f687e3438751bf2",
-    "title": "Download with care: fake mobile apps can cost you dear",
-    "summary": "Icons in Google Play Store are faked to resemble Roblox, PayPal or Netflix – and the scam is often aimed at children.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/13/download-fake-google-play-store-apps-cost-scam-roblox-paypal-netflix",
-    "publishedAt": "2026-12-13T07:00:01.000Z"
-  },
-  {
-    "id": "3f130b7a62b44213",
-    "title": "‘I feel such despair’: public sector pensions stopped without warning amid admin chaos",
-    "summary": "Former civil servants and teachers forced to live with no income or facing homelessness after transfer of schemes.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/13/civil-service-teachers-pensions-schemes-admin-income-capita",
-    "publishedAt": "2026-12-13T07:00:00.000Z"
-  },
-  {
-    "id": "9ee3bac18334f012",
-    "title": "Escaped tiger captured in India after eight-day search",
-    "summary": "Rescuers tranquilised the tiger with a dart gun after using drones, elephants and live bait to track it down.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search?traffic_source=rss",
-    "publishedAt": "2026-12-13T06:59:45.000Z"
-  },
-  {
-    "id": "37da9c69d5b907e1",
-    "title": "Israelis hold rival rallies over Eisenkot's government, 30 arrested in Tel Aviv",
-    "summary": "Israeli police arrest 30 people blocking Tel Aviv's main highway as they protest against the new government of Gadi Eisenkot, while a pro-government rally expresses relief at the end of Benjamin Netanyahu's time in office.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-13/israel-reallies-eisenkot-netanyahu-tel-aviv-arrests/107494256",
-    "publishedAt": "2026-12-13T06:57:15.000Z"
-  },
-  {
-    "id": "cddc1aab26ca3714",
-    "title": "Woolworths warns of pre-Christmas produce ‘gaps’ as fallout from cyber-attacks continues",
-    "summary": "South-east Queensland, Adelaide and inner Melbourne are worst-hit areas for supply disruptions.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
-    "publishedAt": "2026-12-13T06:43:25.000Z"
-  },
-  {
-    "id": "b31ebd440d6859da",
-    "title": "What we know about the deadly Serbia factory blast",
-    "summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 11 people and injured hundreds.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo",
-    "publishedAt": "2026-12-13T06:34:05.000Z"
-  },
-  {
-    "id": "51cf7bf44bf0b1f3",
-    "title": "Adding folic acid to bread flour could 'save lives,' says dad of boy with spina bifida",
-    "summary": "The law is being introduced across the UK after the Westminster government's independent advisory body recommended the move.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqkg5xx2w82zo",
-    "publishedAt": "2026-12-13T06:27:44.000Z"
-  },
-  {
-    "id": "2c469b1c472bbc52",
-    "title": "Too few applying for £350 heating subsidy, says MP",
-    "summary": "Steffan Aquarone says Norfolk County Council needs to ensure more households receive the funding.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm2kl2xwp589o",
-    "publishedAt": "2026-12-13T06:17:47.000Z"
   }
 ]
