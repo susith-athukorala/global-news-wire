@@ -1,5 +1,104 @@
 [
   {
+    "id": "178fb66e039bedb6",
+    "title": "Milan’s ‘Last Supper’ museum adds tickets and upgrades protections for Leonardo’s famed mural",
+    "summary": "Leonardo da Vinci’s “The Last Supper” will receive enhanced protection from environmental threats.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/milans-supper-museum-adds-tickets-upgrades-protections-leonardos-138905174",
+    "publishedAt": "2026-12-14T15:03:56.000Z"
+  },
+  {
+    "id": "805e5fd317b8139a",
+    "title": "Experts warn against pausing weight-loss jabs over Christmas",
+    "summary": "Interrupting treatment could increase appetite, trigger weight regain and complicate restarting medication.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/science/2026/dec/14/experts-warn-against-pausing-weight-loss-jabs-over-christmas",
+    "publishedAt": "2026-12-14T15:02:51.000Z"
+  },
+  {
+    "id": "604efc74468cbedf",
+    "title": "‘Agency’ named as Merriam-Webster’s word of the year amid unease over AI",
+    "summary": "Merriam-Webster’s editor at large says the word speaks to a ‘fundamental understanding of what it means to be human’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/14/merriam-webster-dictionary-word-of-the-year",
+    "publishedAt": "2026-12-14T14:41:21.000Z"
+  },
+  {
+    "id": "abec11411cffe3ea",
+    "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
+    "summary": "Attack took place in Padilla amid wave of violence challenging Colombian president’s rightwing government.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
+    "publishedAt": "2026-12-14T14:34:54.000Z"
+  },
+  {
+    "id": "49994921fe47bbe2",
+    "title": "Cosmic ray neutron sensors sound like sci-fi. They're real and a boon to humans",
+    "summary": "This emerging technology can measure soil moisture — a tremendous benefit when it comes to recovery from wildfires and raising crops in a drought.",
+    "category": "Health",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/14/nx-s1-6019128/water-drought-climate-change-cosmic-ray-neutron-sensors",
+    "publishedAt": "2026-12-14T14:33:06.000Z"
+  },
+  {
+    "id": "7493cfb6be93bfbe",
+    "title": "Abuse of children by grooming gangs ‘still happening’, says inquiry chair",
+    "summary": "Anne Longfield says severity and scale of abuse across England and Wales is ‘shocking’ despite previous inquiries, reviews and recommendations.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/14/abuse-children-grooming-gangs-still-happening-says-inquiry-chair-anne-longfield-england-wales",
+    "publishedAt": "2026-12-14T14:32:07.000Z"
+  },
+  {
+    "id": "25e6f5b52a5a799e",
+    "title": "Entire Oklahoma police force resigns after outrage over 70-year-old woman’s arrest",
+    "summary": "Community outraged after video shows police officer tasing and pepper-spraying a woman during traffic stop in Howe.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/14/oklahoma-police-force-resigns-howe",
+    "publishedAt": "2026-12-14T14:25:19.000Z"
+  },
+  {
+    "id": "61bb4b3ae5bc81eb",
+    "title": "After Milwaukee: Why censoring violent manifestos can stop copycat attacks",
+    "summary": "Experts said it was beneficial to restrict the spread of violent manifestos - hateful writing can radicalise people.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news-analysis/2026/12/14/after-milwaukee-censoring-violent-manifestos-could-stop-copycat-attacks?traffic_source=rss",
+    "publishedAt": "2026-12-14T14:18:48.000Z"
+  },
+  {
+    "id": "0d6bc94b11ad3ba5",
+    "title": "Serbia blast is latest at a European arms factory: What’s going on?",
+    "summary": "Spate of fires and explosions at European arms factories raises concerns over sabotage.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/14/serbia-blast-is-latest-at-a-european-arms-factory-whats-going-on?traffic_source=rss",
+    "publishedAt": "2026-12-14T14:16:43.000Z"
+  },
+  {
+    "id": "8282b5421a6279ac",
+    "title": "Australians turn to independent grocers as cyber-attack on Woolworths continues to bite",
+    "summary": "Cattle farmers ‘are the ones that are going to be bearing the brunt’ of the backlog in meat supply chain, NSW online meat retailer says.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/14/australians-turn-to-independent-grocers-as-cyber-attack-on-woolworths-continues-to-bite",
+    "publishedAt": "2026-12-14T14:12:53.000Z"
+  },
+  {
+    "id": "11ade33775f54350",
+    "title": "Israel’s new government approves inquiry into 7 October 2023 attacks",
+    "summary": "Decision means leadership of former PM Benjamin Netanyahu will come under intense scrutiny.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
+    "publishedAt": "2026-12-14T14:07:45.000Z"
+  },
+  {
     "id": "7875cfdce503efac",
     "title": "Journey drummer Deen Castronovo, 62, dies after performance in Arizona",
     "summary": "Musician had recently announced he would be leaving the band to focus on health concerns and family.",
@@ -232,6 +331,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/lifeandstyle/2026/dec/14/paris-hilton-sexually-explicit-deepfakes",
     "publishedAt": "2026-12-14T12:00:52.000Z"
+  },
+  {
+    "id": "064e9515f2d56f62",
+    "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
+    "summary": "Tech CEOs seek to reassure global powers ahead of Miami summit, amid concern over AI-supercharged cyber-attacks.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
+    "publishedAt": "2026-12-14T12:00:22.000Z"
   },
   {
     "id": "6fae484ea9336832",
@@ -1240,113 +1348,5 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit",
     "publishedAt": "2026-12-13T22:01:49.000Z"
-  },
-  {
-    "id": "4ad7460ac2e3a74a",
-    "title": "Explosions and bombs in Rome stoke fear of criminal turf war in Italy's capital",
-    "summary": "A wave of homemade bombings is shaking Rome's working-class neighborhoods, raising fears of a turf war among rival crime groups and exposing deeper social problems fueling the violence.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/13/nx-s1-6070533/explosions-and-bombs-in-rome-stoke-fear-of-criminal-turf-war-in-italys-capital",
-    "publishedAt": "2026-12-13T22:01:47.000Z"
-  },
-  {
-    "id": "2e979788323db423",
-    "title": "Indonesia military helicopter crash kills six soldiers, injures another",
-    "summary": "Preliminary information indicates the helicopter deployed to support a training exercise.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/13/indonesia-military-helicopter-crash-kills-six-soldiers-injures-another?traffic_source=rss",
-    "publishedAt": "2026-12-13T22:00:35.000Z"
-  },
-  {
-    "id": "45903aa4ceda1ad0",
-    "title": "Andy Burnham rules out possibility of Netflix ‘top-up’ tax to fund BBC",
-    "summary": "PM says he is committed to principle of a licence fee paid by users, and ‘prepared to be unpopular’, but that rumours of extra levy are false.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/media/2026/dec/13/andy-burnham-rules-out-possibility-of-netflix-top-up-tax-to-fund-bbc",
-    "publishedAt": "2026-12-13T22:00:15.000Z"
-  },
-  {
-    "id": "cf2d376c2ea98206",
-    "title": "Crystal Palace beat Manchester United 2-1 in Premier League relegation spar",
-    "summary": "Bottom-of-the-table Crystal Palace move level on points with Man United in latest shock for Premier League giants.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/13/crystal-palace-beat-manchester-united-2-1-in-premier-league-relegation-spar?traffic_source=rss",
-    "publishedAt": "2026-12-13T21:29:51.000Z"
-  },
-  {
-    "id": "e262a81854be7ba9",
-    "title": "Australia marks first Hanukkah attack anniversary as fear and trauma linger for Jews",
-    "summary": "On the first anniversary of a shooting massacre during a Hanukkah celebration at Sydney's Bondi Beach, memorial events were scheduled to unfold Monday under armed police guard.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/australia-marks-hanukkah-attack-anniversary-fear-trauma-linger-138890280",
-    "publishedAt": "2026-12-13T21:06:15.000Z"
-  },
-  {
-    "id": "51794b157542f8d5",
-    "title": "Burnham discussed football regulator with Man City executives at 2023 meeting",
-    "summary": "PM says ‘nobody puts ideas in my head’ as he offers new detail on engagements while mayor of Greater Manchester.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/football/2026/dec/13/andy-burnham-discussed-football-regulator-manchester-city-executives-2023-meeting",
-    "publishedAt": "2026-12-13T21:00:14.000Z"
-  },
-  {
-    "id": "1b1c0f16adc942f0",
-    "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-    "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o",
-    "publishedAt": "2026-12-13T20:59:41.000Z"
-  },
-  {
-    "id": "a2e257d45009c488",
-    "title": "French right-wing presidential candidate draws 15,000 people in first rally",
-    "summary": "Polls have shown David Lisnard rising in popularity as he promotes himself as 'the best antidote to the extemes'.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/13/french-right-wing-presidential-candidate-draws-15000-people-in-first-rally?traffic_source=rss",
-    "publishedAt": "2026-12-13T20:43:26.000Z"
-  },
-  {
-    "id": "a794c8e264a24714",
-    "title": "US judge blocks Trump’s plans to redevelop East Potomac golf course",
-    "summary": "The order is the latest hurdle to the US president's efforts to reimagine the capital through construction projects.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/13/us-judge-blocks-trumps-plans-to-redevelop-east-potomac-golf-course?traffic_source=rss",
-    "publishedAt": "2026-12-13T20:30:08.000Z"
-  },
-  {
-    "id": "b4b99f26ad89e1f6",
-    "title": "Journey drummer Deen Castronovo dies aged 62",
-    "summary": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo",
-    "publishedAt": "2026-12-13T20:10:42.000Z"
-  },
-  {
-    "id": "53590e002e043421",
-    "title": "Burnham hopes to confront Putin over Ukraine at G20 summit",
-    "summary": "UK prime minister says he wants to ‘stay in the room’ and call for a ceasefire when Russian leader joins by video link.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit",
-    "publishedAt": "2026-12-13T20:00:12.000Z"
-  },
-  {
-    "id": "a84c201b8997325f",
-    "title": "Egypt releases two of six detained Matsadaash journalists",
-    "summary": "The trial for the six journalists was postponed to December 27, as they face maximum sentences of life imprisonment.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/13/egypt-releases-two-of-six-detained-matsadaash-journalists?traffic_source=rss",
-    "publishedAt": "2026-12-13T19:45:27.000Z"
   }
 ]
