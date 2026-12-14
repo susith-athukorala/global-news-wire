@@ -1,5 +1,104 @@
 [
   {
+    "id": "4f97bb760a715ca3",
+    "title": "Virgin Media O2 owners’ £2bn bid for broadband firm Netomnia blocked by CMA",
+    "summary": "Takeover by Nexfibre would have created rival to BT-owned Openreach but watchdog says it could have led to higher prices.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/14/virgin-media-o2-nexfibre-bid-broadband-firm-netomnia-blocked-cma",
+    "publishedAt": "2026-12-14T10:03:54.000Z"
+  },
+  {
+    "id": "2bdd0f1734223091",
+    "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+    "summary": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+    "publishedAt": "2026-12-14T09:57:54.000Z"
+  },
+  {
+    "id": "1a1202e554d10f1a",
+    "title": "UK accuses Russia of cyberattack on energy sector",
+    "summary": "London sanctions a unit of Russia's intelligence service that is dedicated to cyber-operations in response.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
+    "publishedAt": "2026-12-14T09:54:45.000Z"
+  },
+  {
+    "id": "e02feedbdc682548",
+    "title": "China earthquake kills at least 61 : Why Gansu region is so vulnerable",
+    "summary": "Dozens of people are trapped in the rubble in freezing temperatures, with thousands of homes damaged.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss",
+    "publishedAt": "2026-12-14T09:53:22.000Z"
+  },
+  {
+    "id": "8f43d572051f16b6",
+    "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+    "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o",
+    "publishedAt": "2026-12-14T09:52:37.000Z"
+  },
+  {
+    "id": "bbd04a14557fcd2d",
+    "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+    "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o",
+    "publishedAt": "2026-12-14T09:52:15.000Z"
+  },
+  {
+    "id": "ac84cff5f1dbc302",
+    "title": "Russia likely to escalate attacks on Ukraine, avoid war with NATO: UK intelligence",
+    "summary": "British intelligence chiefs say Russia doesn’t want war with the West but is likely to escalate its war against Ukraine.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/russia-escalate-attacks-ukraine-avoid-war-nato-uk-138898979",
+    "publishedAt": "2026-12-14T09:50:30.000Z"
+  },
+  {
+    "id": "b0a7b517d190465f",
+    "title": "Israeli arms firms expand overseas factories to skirt boycotts, sanctions",
+    "summary": "Al Jazeera maps 54 foreign arrangements in 18 countries signed since the 2023 start of the genocidal war on Gaza.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/14/israeli-arms-firms-expand-overseas-factories-to-skirt-boycotts-sanctions?traffic_source=rss",
+    "publishedAt": "2026-12-14T09:46:51.000Z"
+  },
+  {
+    "id": "2d2ab7efcc302296",
+    "title": "China, Japan and South Korea bring competing interests to G20",
+    "summary": "What will be on the agenda as the East Asian nations with a combined GDP of more than $28 trillion attend the summit.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/14/china-japan-and-south-korea-bring-competing-interests-to-g20?traffic_source=rss",
+    "publishedAt": "2026-12-14T09:41:33.000Z"
+  },
+  {
+    "id": "f810ad083650d7f4",
+    "title": "Director of National Employment Law Project discusses hacking in several states",
+    "summary": "NPR's Michel Martin speaks with Michele Evermore of the National Employment Law Project about cyberattacks that disrupted unemployment, payroll and health insurance exchanges in several states.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/14/nx-s1-6074593/director-of-national-employment-law-project-discusses-hacking-in-several-states",
+    "publishedAt": "2026-12-14T09:22:35.000Z"
+  },
+  {
+    "id": "5bdf6aa887fc642b",
+    "title": "Pro-Hezbollah protesters block roads near Lebanon’s central bank",
+    "summary": "The Iran-backed group has organised nearly two weeks of rallies to keep up pressure on authorities over a weapons case.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
+    "publishedAt": "2026-12-14T09:20:39.000Z"
+  },
+  {
     "id": "5f8e6503cf2f5cf6",
     "title": "Meat grown from animal cells is showing up on menus. What is it?",
     "summary": "Cultivated meat — which is grown in the lab with no live animals — is entering some restaurants for consumption but also being met questions and in some cases opposition. But what is this stuff exactly?",
@@ -16,6 +115,15 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/14/nx-s1-6074590/palestinian-human-rights-lawyer-discusses-israels-new-government",
     "publishedAt": "2026-12-14T09:08:12.000Z"
+  },
+  {
+    "id": "a03ac84dd5e32ca5",
+    "title": "Aston Martin ends F1 deal with Ondas, US drone maker with links to Israel",
+    "summary": "Several Aston Martin staff members reportedly quit in protest after being asked to promote Ondas.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/14/aston-martin-ends-f1-deal-with-ondas-us-drone-maker-with-links-to-israel?traffic_source=rss",
+    "publishedAt": "2026-12-14T09:07:40.000Z"
   },
   {
     "id": "4d996ac43586fc1a",
@@ -43,6 +151,15 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-to-host-g20-global-summit-in-doral",
     "publishedAt": "2026-12-14T09:03:21.000Z"
+  },
+  {
+    "id": "b04081646ffa43f1",
+    "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
+    "summary": "Oil company says it expects to close transaction with UK-based Serica Energy by end of next year.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
+    "publishedAt": "2026-12-14T09:03:06.000Z"
   },
   {
     "id": "7138daeb69b53bb8",
@@ -79,6 +196,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/money/2026/dec/14/childhood-shape-attitude-to-money",
     "publishedAt": "2026-12-14T08:00:28.000Z"
+  },
+  {
+    "id": "3ad9cde29dcac45e",
+    "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+    "summary": "IndiGo said its systems had been restored and operations were returning to normal.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o",
+    "publishedAt": "2026-12-14T07:54:07.000Z"
   },
   {
     "id": "98c22f977fb02b49",
@@ -178,6 +304,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/money/2026/dec/14/lambeth-council-no-heating-or-hot-water-residents",
     "publishedAt": "2026-12-14T07:00:27.000Z"
+  },
+  {
+    "id": "88c80f0149c3152d",
+    "title": "Race to find survivors as dozens feared trapped in India coal mine",
+    "summary": "At least 40 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo",
+    "publishedAt": "2026-12-14T06:57:45.000Z"
   },
   {
     "id": "fdde75c13c836567",
@@ -601,6 +736,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/14/australia-remembers-bondi-beach-mass-shooting-a-year-after-tragedy?traffic_source=rss",
     "publishedAt": "2026-12-14T00:38:55.000Z"
+  },
+  {
+    "id": "7f222e3f1d934230",
+    "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
+    "summary": "Opposition arrests and tensions with the Catholic Church fuel fears for Zambia's democratic future.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/crz9dln5z720o",
+    "publishedAt": "2026-12-14T00:28:12.000Z"
   },
   {
     "id": "252707e76a0519a7",
@@ -1044,6 +1188,15 @@
     "publishedAt": "2026-12-13T16:00:03.000Z"
   },
   {
+    "id": "14e0eeef4fd4487b",
+    "title": "Benjamin Netanyahu endorses violent, racist Israeli anti-government protest",
+    "summary": "Police in Tel Aviv injured as group attack journalists and threaten Palestinian-Israeli politician.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
+    "publishedAt": "2026-12-13T15:54:54.000Z"
+  },
+  {
     "id": "3b9a13061e9fce32",
     "title": "Iran’s authorities defiant as US eyes squeezed Chinese oil exports",
     "summary": "China has reduced consumption and bought from other suppliers, but is expected to resume Iranian imports.",
@@ -1195,158 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/business/2026/dec/13/vitamin-valley-european-china-germany-switzerland-imports",
     "publishedAt": "2026-12-13T13:00:07.000Z"
-  },
-  {
-    "id": "892a9c7ca9afe82f",
-    "title": "Trump’s approval of 1m datacenters in space without environmental review is ‘reckless’, experts say",
-    "summary": "FCC approved SpaceX Starmind network with no environmental review because space is not US territory.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say",
-    "publishedAt": "2026-12-13T13:00:06.000Z"
-  },
-  {
-    "id": "1ea4175b44928249",
-    "title": "Pope Leo announces his first new cardinals, adding 7 new 'princes' of the church",
-    "summary": "Pope Leo XIV has announced his first new cardinals.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/pope-leo-xiv-announces-new-cardinals-adding-7-138883566",
-    "publishedAt": "2026-12-13T12:54:51.000Z"
-  },
-  {
-    "id": "6340987ec53979f3",
-    "title": "2 Sierra Leone schools educate deaf and blind students despite limited funding, in photos",
-    "summary": "In Sierra Leone’s capital, two schools stand side by side: one for children who are hard of hearing and the other for those who are visually impaired. Both facilities offer education for children and young people who often face discrimination and social exclusion.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/2-sierra-leone-schools-educate-deaf-blind-students-138883750",
-    "publishedAt": "2026-12-13T12:52:02.000Z"
-  },
-  {
-    "id": "d64c833a2478c9eb",
-    "title": "Rare species of spider found in Wales for the first time",
-    "summary": "A Rosser's sac spider has been found for the first time in Wales at Crymlyn Bog wetlands.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o",
-    "publishedAt": "2026-12-13T12:50:20.000Z"
-  },
-  {
-    "id": "6a303a26ebdb415d",
-    "title": "Public inquiry orders new analysis of graphic images of Afghans killed in SAS raids",
-    "summary": "Pictures that could help establish whether shootings were carried out in cold blood were never sent for forensic examination.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/13/public-inquiry-orders-analysis-images-of-afghans-killed-in-sas-raids",
-    "publishedAt": "2026-12-13T12:47:24.000Z"
-  },
-  {
-    "id": "5aded19a4e6ac0ac",
-    "title": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
-    "summary": "Naomi Whitehead becomes the first American to be named the world's oldest person in over a decade.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
-    "publishedAt": "2026-12-13T12:45:12.000Z"
-  },
-  {
-    "id": "46b21c1e4d50fde2",
-    "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
-    "summary": "Rescue operation continues as death toll rises to 13 and public is urged not to speculate about causes of explosion.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
-    "publishedAt": "2026-12-13T12:44:41.000Z"
-  },
-  {
-    "id": "091d808fe48a5b79",
-    "title": "How war is reshaping business, trade and the economy in Sudan",
-    "summary": "Companies in Sudan are struggling to do business in a country divided by war.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss",
-    "publishedAt": "2026-12-13T12:37:55.000Z"
-  },
-  {
-    "id": "1859108d7f7f973e",
-    "title": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to 'make a deal'",
-    "summary": "Ukrainian President Volodymyr Zelenskyy on Sunday warned Ukraine’s partners against welcoming Russia back onto the international stage while it tries to black out Ukraine in winter.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/zelenskyy-warns-partners-welcoming-russia-back-trump-presses-138883749",
-    "publishedAt": "2026-12-13T12:34:29.000Z"
-  },
-  {
-    "id": "5ef52f6c9d6559b8",
-    "title": "Serbia mourns as factory explosions death toll rises to 13",
-    "summary": "Three days of mourning begin after blasts near Belgrade also injure more than 1,700 people.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
-    "publishedAt": "2026-12-13T12:25:50.000Z"
-  },
-  {
-    "id": "5b78657a8cf64b43",
-    "title": "‘Sheer luck we’re still alive’: Serbia blast survivors recall shock, horror",
-    "summary": "Scenes of destruction mark kilometres around the blast site, as shaken communities wonder when they can return home.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/13/sheer-luck-were-still-alive-serbia-blast-survivors-recall-shock-horror?traffic_source=rss",
-    "publishedAt": "2026-12-13T12:25:07.000Z"
-  },
-  {
-    "id": "7189dde499e74a0e",
-    "title": "AI agents are inventing their own languages. Should humans worry?",
-    "summary": "A tech executive says AI agents are communicating in a language humans can't understand. NPR's Ayesha Rascoe speaks with MIT professor Jacob Andreas about \"neuralese.\"",
-    "category": "Technology",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/13/nx-s1-6071948/ai-agents-are-inventing-their-own-languages-should-humans-worry",
-    "publishedAt": "2026-12-13T12:15:49.000Z"
-  },
-  {
-    "id": "8132f1d6a4261672",
-    "title": "UNRWA's interim chief fights to keep the agency alive",
-    "summary": "UNRWA's new chief tells NPR the agency for Palestinian refugees must adapt to survive, as he faces criticism from within and challenges from outside.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/13/nx-s1-6070490/unrwas-interim-chief-fights-to-keep-the-agency-alive",
-    "publishedAt": "2026-12-13T12:15:46.000Z"
-  },
-  {
-    "id": "f02fca9e9b0c33a6",
-    "title": "Stonehenge will host weddings starting in 2027",
-    "summary": "Will Stonehenge be the newest destination wedding spot? NPR's Ayesha Rascoe talks with Jennifer Wexler of the charity English Heritage about newly-legal nuptials at the site.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/13/nx-s1-6070912/stonehenge-will-host-weddings-starting-in-2027",
-    "publishedAt": "2026-12-13T12:15:43.000Z"
-  },
-  {
-    "id": "42e46ff40fcceed3",
-    "title": "Dementia can spark psychiatric crises with few places to turn",
-    "summary": "Dementia causes memory problems but can also include psychiatric symptoms that endanger the patient or others. Healthcare systems aren't prepared to treat these complex, aging patients.",
-    "category": "Health",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/13/nx-s1-6035815/dementia-can-spark-psychiatric-crises-with-few-places-to-turn",
-    "publishedAt": "2026-12-13T12:15:40.000Z"
-  },
-  {
-    "id": "d30d3851cdbf2ceb",
-    "title": "Deported to a country she has no ties to, a longtime U.S. worker waits in limbo",
-    "summary": "The Supreme Court heard arguments on third-country removals on Dec 9. One of those deported was a nursing assistant with a work permit, who was picked up at work and sent in shackles to Cameroon, a country she is not from.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/13/nx-s1-6065814/deported-to-a-country-she-has-no-ties-to-a-longtime-u-s-worker-waits-in-limbo",
-    "publishedAt": "2026-12-13T12:15:37.000Z"
-  },
-  {
-    "id": "ad5be514f40fdb19",
-    "title": "Nigerian presidential candidate survives assassination attempt, party says",
-    "summary": "Former Vice President Atiku Abubakar is set to challenge President Bola Tinubu in January's election.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says?traffic_source=rss",
-    "publishedAt": "2026-12-13T12:12:04.000Z"
   }
 ]
