@@ -1,5 +1,104 @@
 [
   {
+    "id": "b3df49464b516369",
+    "title": "UK accuses Russia of launching major cyber-attack on energy sector",
+    "summary": "PM promises ‘robust response’ to first known attack of its kind against Britain by hacking group linked to FSB.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+    "publishedAt": "2026-12-14T07:00:28.000Z"
+  },
+  {
+    "id": "2a8078b1f2e394e6",
+    "title": "North Sea oil and gas drillers may be forced to fund carbon capture scheme",
+    "summary": "Ministers consider making firms pay for CO2 to be captured and stored underground to offset climate impact.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/14/north-sea-oil-gas-drillers-carbon-capture-scheme",
+    "publishedAt": "2026-12-14T07:00:28.000Z"
+  },
+  {
+    "id": "3dd1705082596f6e",
+    "title": "Lambeth council’s failings left us with no heating or hot water for months",
+    "summary": "Now it promises to do better for residents, but stays silent on the question of how.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/money/2026/dec/14/lambeth-council-no-heating-or-hot-water-residents",
+    "publishedAt": "2026-12-14T07:00:27.000Z"
+  },
+  {
+    "id": "fdde75c13c836567",
+    "title": "‘No personal remarks’: India’s cricket board warns after Gambhir outburst",
+    "summary": "BCCI sets out media guidelines for players and officials after Gautam Gambhir's attack on critics at news conference.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/14/no-personal-remarks-indias-cricket-board-warns-after-gambhir-outburst?traffic_source=rss",
+    "publishedAt": "2026-12-14T06:54:14.000Z"
+  },
+  {
+    "id": "f255bb4688b71a9c",
+    "title": "Nithya Raman sworn in as Los Angeles mayor",
+    "summary": "Raman says the US city is suffering from a 'crisis of spirit' and urges residents to 'raise your expectations'.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/14/nithya-raman-sworn-in-as-los-angeles-mayor?traffic_source=rss",
+    "publishedAt": "2026-12-14T06:50:00.000Z"
+  },
+  {
+    "id": "b0b0a72147b689fa",
+    "title": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
+    "summary": "A strong earthquake struck northwestern China early Monday, killing at least 61 people, according to state media. Rescuers searched for people trapped in the rubble in freezing temperatures.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+    "publishedAt": "2026-12-14T06:46:24.000Z"
+  },
+  {
+    "id": "d43e7311bf03941a",
+    "title": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi",
+    "summary": "",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/documents-show-vietnamese-authorities-approved-plans-920-million-138896585",
+    "publishedAt": "2026-12-14T06:42:00.000Z"
+  },
+  {
+    "id": "ab0bc4200bc548ac",
+    "title": "Serbia increases security at military facilities following deadly blasts, acting president says",
+    "summary": "Serbia has increased security at military and defense facilities after explosions at an explosives factory killed 14 people and injured over 1,700.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/serbia-increases-security-military-facilities-deadly-blasts-acting-138883091",
+    "publishedAt": "2026-12-14T06:41:55.000Z"
+  },
+  {
+    "id": "01946b653a5e28cd",
+    "title": "Former Canadian Prime Minister Paul Martin dies at 88",
+    "summary": "Former Canadian Prime Minister Paul Martin, who eliminated the country’s federal deficit as finance minister and helped create the Group of 20, has died.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/former-canadian-prime-minister-paul-martin-dies-88-138891988",
+    "publishedAt": "2026-12-14T06:41:04.000Z"
+  },
+  {
+    "id": "9b2e32c950b5e59e",
+    "title": "Christmas easier for families in need thanks to donations, charity says",
+    "summary": "A charity in Lancashire says they have collected more than 10,000 Christmas donations for children.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6p3exg2kqgzo",
+    "publishedAt": "2026-12-14T06:22:02.000Z"
+  },
+  {
+    "id": "5be1c39669ebb75a",
+    "title": "Is Meta down? Instagram, Facebook and WhatsApp outage reported by users in US and Australia",
+    "summary": "Thousands report issues accessing Meta social media platforms, according to outage tracker site Downdetector.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+    "publishedAt": "2026-12-14T06:19:29.000Z"
+  },
+  {
     "id": "9a4f97b986fa3d65",
     "title": "Violent political gangs in Kenya use TikTok to advertise their services",
     "summary": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are increasingly moving online, research finds.",
@@ -61,6 +160,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda?traffic_source=rss",
     "publishedAt": "2026-12-14T05:31:51.000Z"
+  },
+  {
+    "id": "f0268fd0442f01df",
+    "title": "Trump to host new Israeli PM in Florida next week",
+    "summary": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o",
+    "publishedAt": "2026-12-14T05:17:58.000Z"
   },
   {
     "id": "30e0c28c816b8c48",
@@ -1206,6 +1314,15 @@
     "publishedAt": "2026-12-13T10:53:09.000Z"
   },
   {
+    "id": "ff579b3b28c330f8",
+    "title": "Belgian museum celebrates cats past and present for a purr-fect weekend getaway",
+    "summary": "At Catland, a new museum near Brussels, visitors can see an ancient cat mummy, look up at a feline take on the Sistine Chapel ceiling and watch live cats roam the gardens.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/belgian-museum-celebrates-cats-past-present-purr-fect-138882782",
+    "publishedAt": "2026-12-13T10:52:38.000Z"
+  },
+  {
     "id": "df80001fd11a4c1a",
     "title": "France's Greens back Mélenchon in coalition deal for next presidential election",
     "summary": "France's Green party members have approved an electoral deal to support hard-leftist Jean-Luc M&eacute;lenchon in next year's presidential election.",
@@ -1231,122 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/13/chinese-refiner-says-oil-demand-has-peaked-what-it-means-for-gulf-others?traffic_source=rss",
     "publishedAt": "2026-12-13T10:42:33.000Z"
-  },
-  {
-    "id": "0e1899bf55249dd1",
-    "title": "UFC 335: Diego Lopes wins ‘BMF’ title with 58-second KO of Charles Oliveira",
-    "summary": "Lopes says he is 'in a good position' in the lightweight division after moving up from featherweight.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/13/ufc-335-diego-lopes-wins-bmf-title-with-58-second-ko-of-charles-oliveira?traffic_source=rss",
-    "publishedAt": "2026-12-13T10:39:11.000Z"
-  },
-  {
-    "id": "9a864c7871e89b76",
-    "title": "In occupied West Bank, Google Maps takes Palestinians to wall, checkpoints",
-    "summary": "Google Maps guides drivers to Israeli settlements but omits most checkpoints Palestinians face in occupied West Bank.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/13/in-occupied-west-bank-google-maps-takes-palestinians-to-wall-checkpoints?traffic_source=rss",
-    "publishedAt": "2026-12-13T10:33:18.000Z"
-  },
-  {
-    "id": "a513e565002e282e",
-    "title": "Trump sets a ‘back to basics’ approach for G20 summit",
-    "summary": "Some experts say the summit will be inconsequential because of the 'splintering of the world' by Trump's policies.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/13/trump-sets-a-back-to-basics-approach-for-g20-summit?traffic_source=rss",
-    "publishedAt": "2026-12-13T10:23:45.000Z"
-  },
-  {
-    "id": "2c933dbea734f898",
-    "title": "Massive screens and gen Z teens: how cinema came back from the brink",
-    "summary": "The Odyssey has packed out Imax cinemas, young audiences are on the rise, and the likes of Obsession and You Can See Everything have contributed to a return to pre-pandemic profits. But the movie industry is still wary – what’s going on?",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/film/2026/dec/13/cinema-box-office-odyssey-obsession-dune-three-avengers-doomsday-spider-man",
-    "publishedAt": "2026-12-13T10:00:01.000Z"
-  },
-  {
-    "id": "476976149b8bc56e",
-    "title": "Weight-loss drug patients seek treatment for ‘Ozempic breast’",
-    "summary": "Exclusive: Survey shows three in four cosmetic surgeons have treated women with breast changes after taking GLP-1 medication.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/science/2026/dec/13/weight-loss-drug-patients-mounjaro-surgery-ozempic-breast",
-    "publishedAt": "2026-12-13T10:00:00.000Z"
-  },
-  {
-    "id": "73c0733df2d7ee3e",
-    "title": "A nun accused a bishop of rape, questioned her faith -- and then found it anew",
-    "summary": "A court found the bishop innocent. Her order shunned her.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
-    "publishedAt": "2026-12-13T10:00:00.000Z"
-  },
-  {
-    "id": "2d64d152b2eed117",
-    "title": "Rescuers capture elusive tiger after frustrating 8-day search in southern India",
-    "summary": "Officials have safely captured an escaped tiger in the capital of India’s southern Tamil Nadu state.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/rescuers-capture-elusive-tiger-after-frustrating-8-day-138881509",
-    "publishedAt": "2026-12-13T09:33:54.000Z"
-  },
-  {
-    "id": "90f9cd88b9ba077d",
-    "title": "Australia’s Carey and Cummins dig in to draw ‘tough’ first New Zealand Test",
-    "summary": "Australia were on ⁠307 for 6 when the draw was called in the final session, with Carey on 60 and Cummins on 151-ball 16.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/13/australias-carey-and-cummins-dig-in-to-draw-tough-first-new-zealand-test?traffic_source=rss",
-    "publishedAt": "2026-12-13T09:33:25.000Z"
-  },
-  {
-    "id": "888f5eee5c61b675",
-    "title": "US rallies honour Chinese chef killed in NYC subway attack",
-    "summary": "Thousands of demonstrators have turned out to rallies, marches and vigils across the US to honour a Chinese immigrant killed in New York City in a crime that has sparked global outrage.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-13/us-rallies-honour-immigrant-jie-cai-liang-nyc-subway-attack/107494450",
-    "publishedAt": "2026-12-13T09:26:21.000Z"
-  },
-  {
-    "id": "4d73a8f8932e8030",
-    "title": "Australia’s Mitch Marsh quits lengthy IPL to play five-week PSL instead",
-    "summary": "Marsh, who was already retained by Lucknow Super Giants, cites family reasons for quitting the lucrative tournament.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/13/australias-mitch-marsh-quits-lengthy-ipl-to-play-5-week-psl-instead?traffic_source=rss",
-    "publishedAt": "2026-12-13T09:25:52.000Z"
-  },
-  {
-    "id": "014e5f9c214fb6d1",
-    "title": "New law bans Japanese princess from becoming empress, prompting protests",
-    "summary": "Admirers of Japan's beloved Princess Aiko have long hoped to see the only daughter of Emperor Naruhito and Empress Masako become empress someday. But a new law prevents that.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
-    "publishedAt": "2026-12-13T09:07:25.000Z"
-  },
-  {
-    "id": "d50623654663f14e",
-    "title": "UK and Denmark exploring youth mobility scheme to get round exclusion from EU deal",
-    "summary": "Young Britons face restrictions on studying in Denmark unless separate agreement is reached.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/13/uk-and-denmark-exploring-youth-mobility-scheme-to-get-round-exclusion-from-eu-deal",
-    "publishedAt": "2026-12-13T08:40:09.000Z"
-  },
-  {
-    "id": "9b785661ea619e1b",
-    "title": "US’s Vance tells CEOs that ‘era of globalism is over’",
-    "summary": "US vice president urges CEOs to share prosperity with workers, warns that economic inequality will lead to socialism.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over?traffic_source=rss",
-    "publishedAt": "2026-12-13T08:24:53.000Z"
   }
 ]
