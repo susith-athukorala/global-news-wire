@@ -1,5 +1,86 @@
 [
   {
+    "id": "98f4f39ec0113db4",
+    "title": "Colombia seeks to extradite suspects to US over alleged plot to kill president",
+    "summary": "Colombia's government plans to extradite at least four suspects to the U.S. over an alleged assassination attempt on President Abelardo de la Espriella.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/colombia-seeks-extradite-suspects-us-alleged-plot-kill-138907055",
+    "publishedAt": "2026-12-14T16:02:29.000Z"
+  },
+  {
+    "id": "769f0ae4ab3e7847",
+    "title": "UK must build more data centres to support AI, says ex-PM Blair",
+    "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo",
+    "publishedAt": "2026-12-14T15:57:56.000Z"
+  },
+  {
+    "id": "027e2941317af136",
+    "title": "SpaceX plan to buy Texas state park faces key hearing amid wildlife fears",
+    "summary": "Elon Musk-owned company wants land next to rocket launch site that is important to threatened shorebirds.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/14/spacex-texas-state-park-hearing-birds",
+    "publishedAt": "2026-12-14T15:47:29.000Z"
+  },
+  {
+    "id": "0404b0b036acca82",
+    "title": "Did Russia really try to hack the UK’s energy network, and how do we know?",
+    "summary": "Attributing a cyber-attack is highly complex, and one expert said deciding to do so was about ‘geopolitical posturing’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
+    "publishedAt": "2026-12-14T15:35:35.000Z"
+  },
+  {
+    "id": "05e73152bae44426",
+    "title": "Ivanka Trump says she is not interested in UN ambassador role after president floats idea",
+    "summary": "Donald Trump said he was ‘thinking’ about making his daughter or his wife, Melania, US ambassador to the UN.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/14/ivanka-trump-united-nations",
+    "publishedAt": "2026-12-14T15:32:36.000Z"
+  },
+  {
+    "id": "706d66852db4ad87",
+    "title": "Russia agrees additional holiday pause in hostilities against Ukraine",
+    "summary": "Moscow adds third holiday 'ceasefire' as US-backed pauses continue, but peace efforts remain stalled.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss",
+    "publishedAt": "2026-12-14T15:31:27.000Z"
+  },
+  {
+    "id": "1f3d3ce2e87ca46c",
+    "title": "Lupin actor Omar Sy fined over dog muzzle row with French rail worker",
+    "summary": "Paris court fines Netflix star €1,000 after argument broke out when he was told to muzzle his pet to board a train.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/14/lupin-actor-omar-sy-fined-dog-muzzle-row-french-rail-worker",
+    "publishedAt": "2026-12-14T15:22:48.000Z"
+  },
+  {
+    "id": "2c5a068ae09e3c6a",
+    "title": "Galliani elected president of crisis-hit Italian Football Federation",
+    "summary": "The 82-year-old former AC Milan executive set to grapple with Italy's ⁠⁠World Cup exile, alongside mounting club debts.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/14/galliani-elected-president-of-crisis-hit-italian-football-federation?traffic_source=rss",
+    "publishedAt": "2026-12-14T15:18:32.000Z"
+  },
+  {
+    "id": "9e5e36469239b93a",
+    "title": "School meals in Sudan become scarce, sparking fears about children’s health",
+    "summary": "Sudan has witnessed growing poverty, with tens of thousands of children going hungry.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/features/2026/12/14/school-meals-in-sudan-become-scarce-sparking-fears-about-childrens-health?traffic_source=rss",
+    "publishedAt": "2026-12-14T15:15:27.000Z"
+  },
+  {
     "id": "178fb66e039bedb6",
     "title": "Milan’s ‘Last Supper’ museum adds tickets and upgrades protections for Leonardo’s famed mural",
     "summary": "Leonardo da Vinci’s “The Last Supper” will receive enhanced protection from environmental threats.",
@@ -16,6 +97,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/science/2026/dec/14/experts-warn-against-pausing-weight-loss-jabs-over-christmas",
     "publishedAt": "2026-12-14T15:02:51.000Z"
+  },
+  {
+    "id": "258082e571f68823",
+    "title": "France’s Greens back Mélenchon: Can they reshape the 2027 presidential race?",
+    "summary": "The Greens' decision to back Mélenchon is not going to be a game-changer, analysts say.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/14/frances-greens-back-melenchon-can-they-reshape-the-2027-presidential-race?traffic_source=rss",
+    "publishedAt": "2026-12-14T14:50:52.000Z"
   },
   {
     "id": "604efc74468cbedf",
@@ -403,6 +493,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss",
     "publishedAt": "2026-12-14T11:05:12.000Z"
+  },
+  {
+    "id": "69d122c82fa13bcb",
+    "title": "Trump’s Baaja law will fast-track controversial gas pipeline projects",
+    "summary": "Climate advocates say the Bipartisan American Affordability and Jobs Act will make it easier to build US pipelines and potentially resurrect Keystone XL.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/14/baaja-law-gas-pipeline-permits",
+    "publishedAt": "2026-12-14T11:00:19.000Z"
   },
   {
     "id": "eb1c696c1bbda9f1",
@@ -999,6 +1098,15 @@
     "publishedAt": "2026-12-14T05:00:24.000Z"
   },
   {
+    "id": "e262a81854be7ba9",
+    "title": "Australia marks first Bondi attack anniversary as fear and trauma linger for Jews",
+    "summary": "On the first anniversary of a shooting massacre during a Hanukkah celebration at Sydney's Bondi Beach, memorial events were scheduled to unfold Monday under armed police guard.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/australia-marks-hanukkah-attack-anniversary-fear-trauma-linger-138890280",
+    "publishedAt": "2026-12-14T04:58:14.000Z"
+  },
+  {
     "id": "7c908faa74318b00",
     "title": "China earthquake kills at least 39 as rescuers race to find survivors in sub-zero temperatures",
     "summary": "The magnitude 5.4 tremor in Gansu province injured at least 90 people and left 41 reportedly trapped under collapsed buildings.",
@@ -1240,113 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/economy/2026/12/14/fears-of-an-ai-bubble-have-waned-but-not-gone-away-as-2027-nears?traffic_source=rss",
     "publishedAt": "2026-12-14T00:05:46.000Z"
-  },
-  {
-    "id": "bed1932839cb8ebe",
-    "title": "Woolworths suffers $180m hit after cyber-attack as supermarket warns of further losses",
-    "summary": "Online shopping remains offline after data breach forced company to suspend service a week ago.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
-    "publishedAt": "2026-12-14T00:01:50.000Z"
-  },
-  {
-    "id": "09b7666ef243f4fd",
-    "title": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
-    "summary": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo",
-    "publishedAt": "2026-12-14T00:01:45.000Z"
-  },
-  {
-    "id": "495627aa45e2ad3f",
-    "title": "Democrats choose Philadelphia to host the party's 2028 national convention",
-    "summary": "Democratic presidential pick will accept official nomination in city known as birthplace of American independence.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/13/philadelphia-democratic-national-convention-2028",
-    "publishedAt": "2026-12-13T23:55:24.000Z"
-  },
-  {
-    "id": "82212b1b79e37195",
-    "title": "Should India's bank customers be worried about their money?",
-    "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o",
-    "publishedAt": "2026-12-13T23:34:11.000Z"
-  },
-  {
-    "id": "dc3ebd8268577bf0",
-    "title": "Australia Post data advertised for sale on dark web for $US15,000",
-    "summary": "The stolen Australia Post database of more than 5 million customer records is being advertised for sale on the dark web for $US15,000.",
-    "category": "Economy",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-14/australia-post-data-for-sale-on-dark-web/107490980",
-    "publishedAt": "2026-12-13T23:22:24.000Z"
-  },
-  {
-    "id": "b23e951d32647b04",
-    "title": "Burnham rules out Scottish-style model for English social care system",
-    "summary": "PM says service ‘will be very much an English model’ as Casey report expected to say Scottish system inadequate.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/society/2026/dec/13/burnham-rules-out-scottish-style-model-for-english-social-care-system",
-    "publishedAt": "2026-12-13T22:30:15.000Z"
-  },
-  {
-    "id": "a5fc7fb940661943",
-    "title": "Why is Lula meeting Xi, Carney and Sheinbaum at Trump’s G20?",
-    "summary": "Brazil’s Lula has confirmed talks with China and a trilateral with Canada and Mexico, but no one-on-one set with Trump.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20?traffic_source=rss",
-    "publishedAt": "2026-12-13T22:29:02.000Z"
-  },
-  {
-    "id": "07fbbfa8d06d2603",
-    "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
-    "summary": "The tiger killed two people before being brought to the wildlife rescue center, according to Indian officials.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
-    "publishedAt": "2026-12-13T22:28:54.000Z"
-  },
-  {
-    "id": "af72f9870d1f5ea7",
-    "title": "We’ve tried everything to get off our phones. These 15 things work (and make great gifts)",
-    "summary": "Our favorite screen alternatives, including guided watercolor books, jigsaw puzzles and a Mexican cookbook.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/thefilter-us/2026/nov/20/best-analog-holiday-gift-ideas",
-    "publishedAt": "2026-12-13T22:15:47.000Z"
-  },
-  {
-    "id": "ccea47bfff4b4da6",
-    "title": "Democratic socialist Nithya Raman to be sworn in as Los Angeles mayor",
-    "summary": "Raman, a progressive, says her priorities will be California city’s homelessness crisis, housing costs and public safety.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/13/nithya-raman-los-angeles-mayor-swearing-in",
-    "publishedAt": "2026-12-13T22:06:06.000Z"
-  },
-  {
-    "id": "d3fc224329e705b2",
-    "title": "A return to Haiti's Hotel Oloffson",
-    "summary": "After gang violence and fire destroyed Haiti's iconic Hotel Oloffson, the man who ran it for nearly four decades returns to the ruins – and finds a reason for hope.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/13/nx-s1-6069754-e1/a-return-to-haitis-hotel-oloffson",
-    "publishedAt": "2026-12-13T22:01:53.000Z"
-  },
-  {
-    "id": "0ee8cfc6221901e5",
-    "title": "The era of globalism is over, says the Trump administration ahead of G20 summit",
-    "summary": "The Trump administration has set an assertive America First tone for the G20 summit this week, being held at the president's own golf course.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit",
-    "publishedAt": "2026-12-13T22:01:49.000Z"
   }
 ]
