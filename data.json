@@ -1,5 +1,77 @@
 [
   {
+    "id": "48e6183d02d0bceb",
+    "title": "Rogue pilot who dropped leaflets over Cuba located and arrested in Florida",
+    "summary": "Canadian pilot who crashed plane in the Everglades was arrested after reportedly causing disturbances in Davenport.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/14/pilot-leaflets-cuba-arrested-florida",
+    "publishedAt": "2026-12-14T23:05:40.000Z"
+  },
+  {
+    "id": "71d16927b79eb7c0",
+    "title": "Cyprus operation breaks up 48-million-euro crypto scam with 2,600 victims",
+    "summary": "French prosecutors say 2,600 victims have been identified in Europe but no arrests have been made so far.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/14/cyprus-operation-breaks-up-48-million-euro-crypto-scam-with-2600-victims?traffic_source=rss",
+    "publishedAt": "2026-12-14T23:01:09.000Z"
+  },
+  {
+    "id": "161909133cb6d026",
+    "title": "Caesareans under general anaesthetic 60% more likely in deprived areas",
+    "summary": "Study of 180,000 women in Scotland over a decade finds disparity across planned and unplanned caesarean births.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/dec/14/caesareans-under-general-anaesthetic-60-more-likely-in-deprived-areas",
+    "publishedAt": "2026-12-14T23:01:04.000Z"
+  },
+  {
+    "id": "5a466527d7d88795",
+    "title": "Morocco appoints first ambassador to Israel to deepen ties",
+    "summary": "Zineb Bentahila’s new role marks a step toward closer ties between the two countries days after Israel swore in a new government.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
+    "publishedAt": "2026-12-14T22:54:23.000Z"
+  },
+  {
+    "id": "3220c9975c95f314",
+    "title": "US Supreme Court declines to hear challenge to displaying Ten Commandments",
+    "summary": "Rights groups had hoped the high court would strike down state laws requiring schools to display religious texts.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/14/us-supreme-court-declines-to-hear-challenge-to-displaying-ten-commandments?traffic_source=rss",
+    "publishedAt": "2026-12-14T22:53:42.000Z"
+  },
+  {
+    "id": "a204ce0459465839",
+    "title": "Two people dead after hostage standoff and police shooting in San Francisco",
+    "summary": "Police, responding to reports of an assault, found a hostage situation and an active fire.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/14/san-francisco-hostage-shooting",
+    "publishedAt": "2026-12-14T22:40:10.000Z"
+  },
+  {
+    "id": "4626e2ead553fb13",
+    "title": "US lawmakers, advocates push for reforms to prevent military suicides",
+    "summary": "The US Navy has acknowledged 124 suicide attempts since the Iran war began, spurring questions about mental healthcare.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/14/us-lawmakers-advocates-push-for-reforms-to-prevent-military-suicides?traffic_source=rss",
+    "publishedAt": "2026-12-14T22:21:49.000Z"
+  },
+  {
+    "id": "5af76aeccd3223ea",
+    "title": "What are the powers of Israel’s new October 7 commission?",
+    "summary": "The inquiry announced by Prime Minister Gadi Eisenkot's government is due to have a broad scope and consequences.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission?traffic_source=rss",
+    "publishedAt": "2026-12-14T22:16:24.000Z"
+  },
+  {
     "id": "7a311444e8f40186",
     "title": "Eight states sue Trump administration over $1.1bn deal to cancel offshore wind lease",
     "summary": "Democratic-led states argue the agreement to pay German energy company RWE to abandon a project off New York’s coast violates federal law.",
@@ -250,6 +322,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes",
     "publishedAt": "2026-12-14T18:13:02.000Z"
+  },
+  {
+    "id": "3643f81adf3ae8a3",
+    "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+    "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o",
+    "publishedAt": "2026-12-14T18:06:30.000Z"
   },
   {
     "id": "ec81d24b3cfd8316",
@@ -1197,6 +1278,15 @@
     "publishedAt": "2026-12-14T09:02:28.000Z"
   },
   {
+    "id": "01946b653a5e28cd",
+    "title": "Former Canadian Prime Minister Paul Martin dies at 88",
+    "summary": "Former Canadian Prime Minister Paul Martin, who eliminated the country’s federal deficit as finance minister and helped create the Group of 20, has died.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/former-canadian-prime-minister-paul-martin-dies-88-138891988",
+    "publishedAt": "2026-12-14T08:50:14.000Z"
+  },
+  {
     "id": "fc1afaa038b616d8",
     "title": "Can you guess how oil, gold and the dollar moved in 2026?",
     "summary": "Economists predicted cheap oil, cooling inflation and rate cuts, but the US-Israel war on Iran delivered the opposite.",
@@ -1258,95 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/japanese-man-jailed-china-spying-heading-home-after-138898601",
     "publishedAt": "2026-12-14T07:46:07.000Z"
-  },
-  {
-    "id": "ca49b755018378d0",
-    "title": "‘Killing’ of students in farm marks another grim year for Indian Muslims",
-    "summary": "Deaths of two teenagers in Bihar state come amid a rise in anti-Muslim hate crimes and speech since Modi became PM.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/14/killing-of-students-in-farm-marks-another-grim-year-for-indian-muslims?traffic_source=rss",
-    "publishedAt": "2026-12-14T07:45:38.000Z"
-  },
-  {
-    "id": "84c2b6d8bbd89825",
-    "title": "Iran claims a drone attack on Kuwait’s Ali Al Salem airbase used by the US military",
-    "summary": "Kuwait came under drone attack early Monday.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/iran-claims-drone-attack-kuwaits-ali-al-salem-138898360",
-    "publishedAt": "2026-12-14T07:42:15.000Z"
-  },
-  {
-    "id": "8ff3cf494e0193d3",
-    "title": "How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK",
-    "summary": "Ongoing hybrid conflict involves what strategists call ‘sub-threshold’ acts, designed to create fear.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict",
-    "publishedAt": "2026-12-14T07:41:12.000Z"
-  },
-  {
-    "id": "b2a232c13efea9c3",
-    "title": "At least 50 trapped after Indian mine blast as carbon monoxide blocks rescuers",
-    "summary": "A deadly explosion has triggered a large-scale rescue operation involving India's air force as well as teams from the national ⁠disaster response agency.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-14/india-mine-blast-traps-miners-rescue-efforts/107498602",
-    "publishedAt": "2026-12-14T07:09:20.000Z"
-  },
-  {
-    "id": "e4057f9cf90fbca1",
-    "title": "Gina Rinehart pledges to triple donations to Advance ahead of January cap on political gifts",
-    "summary": "Australia’s richest woman aims to unseat Anthony Albanese in part through donations drive before electoral law changes.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/14/gina-rinehart-pledges-to-triple-donations-to-advance-before-political-gifts-cap-ntwnfb",
-    "publishedAt": "2026-12-14T07:07:25.000Z"
-  },
-  {
-    "id": "c46c649515fda396",
-    "title": "‘It’s an easy way to have fun’: young people lead the boom in board games",
-    "summary": "Under-25s are putting playing with friends and families at the heart of their social lives as they increasingly value real-world experiences.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/lifeandstyle/2026/dec/14/young-people-boom-board-games",
-    "publishedAt": "2026-12-14T07:00:29.000Z"
-  },
-  {
-    "id": "b3df49464b516369",
-    "title": "UK accuses Russia of launching major cyber-attack on energy sector",
-    "summary": "PM promises ‘robust response’ to first known attack of its kind against Britain by hacking group linked to FSB.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
-    "publishedAt": "2026-12-14T07:00:28.000Z"
-  },
-  {
-    "id": "2a8078b1f2e394e6",
-    "title": "North Sea oil and gas drillers may be forced to fund carbon capture scheme",
-    "summary": "Ministers consider making firms pay for CO2 to be captured and stored underground to offset climate impact.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/14/north-sea-oil-gas-drillers-carbon-capture-scheme",
-    "publishedAt": "2026-12-14T07:00:28.000Z"
-  },
-  {
-    "id": "3dd1705082596f6e",
-    "title": "Lambeth council’s failings left us with no heating or hot water for months",
-    "summary": "Now it promises to do better for residents, but stays silent on the question of how.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/money/2026/dec/14/lambeth-council-no-heating-or-hot-water-residents",
-    "publishedAt": "2026-12-14T07:00:27.000Z"
-  },
-  {
-    "id": "4d50d428c0dcdeeb",
-    "title": "The Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the kingdom's economy",
-    "summary": "Saudi Crown Prince Mohammed bin Salman is skipping the G20 summit this week in Miami because of troubles at home.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/saudi-crown-prince-missing-g20-florida-houthi-attacks-138897858",
-    "publishedAt": "2026-12-14T06:58:26.000Z"
   }
 ]
