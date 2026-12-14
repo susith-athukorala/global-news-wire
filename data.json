@@ -1,5 +1,32 @@
 [
   {
+    "id": "57787548e9386804",
+    "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+    "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o",
+    "publishedAt": "2026-12-14T03:42:45.000Z"
+  },
+  {
+    "id": "5fb00744d9abfb84",
+    "title": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
+    "summary": "Opposition says Australia is 'under cyber siege' as data of millions exposed in tsunami of hacks.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
+    "publishedAt": "2026-12-14T03:41:08.000Z"
+  },
+  {
+    "id": "48bc6a712c97b33b",
+    "title": "Strong earthquake in northwest China kills at least 39",
+    "summary": "Chinese state media reports that a strong earthquake that hit northwestern China’s Gansu province has killed at least 39 people and injured 88 others.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/strong-earthquake-northwest-china-kills-39-138894863",
+    "publishedAt": "2026-12-14T03:23:17.000Z"
+  },
+  {
     "id": "026f6a4f1e0ab18d",
     "title": "Earthquake in northwest China kills at least 39",
     "summary": "State media say the quake struck Gansu province at 5:13am local time, collapsing several homes and buildings.",
@@ -1107,6 +1134,15 @@
     "publishedAt": "2026-12-13T10:00:00.000Z"
   },
   {
+    "id": "2d64d152b2eed117",
+    "title": "Rescuers capture elusive tiger after frustrating 8-day search in southern India",
+    "summary": "Officials have safely captured an escaped tiger in the capital of India’s southern Tamil Nadu state.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/rescuers-capture-elusive-tiger-after-frustrating-8-day-138881509",
+    "publishedAt": "2026-12-13T09:33:54.000Z"
+  },
+  {
     "id": "90f9cd88b9ba077d",
     "title": "Australia’s Carey and Cummins dig in to draw ‘tough’ first New Zealand Test",
     "summary": "Australia were on ⁠307 for 6 when the draw was called in the final session, with Carey on 60 and Cummins on 151-ball 16.",
@@ -1312,41 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cm2kl2xwp589o",
     "publishedAt": "2026-12-13T06:17:47.000Z"
-  },
-  {
-    "id": "099f066c60033e22",
-    "title": "Palace warning over Andrew bankers' North Korea links",
-    "summary": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo",
-    "publishedAt": "2026-12-13T06:01:25.000Z"
-  },
-  {
-    "id": "dda466e341cf806c",
-    "title": "Can Europe create a rival to Elon Musk’s Starlink?",
-    "summary": "Brussels faces numerous obstacles to its plan for a ‘sovereign’ rival to deliver mobile services and military communications.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/13/can-europe-create-satellite-rival-to-elon-musk-starlink",
-    "publishedAt": "2026-12-13T06:00:05.000Z"
-  },
-  {
-    "id": "fd2a1dcc2351715c",
-    "title": "The four key items in Andy Burnham’s bulging in-tray",
-    "summary": "The BBC licence fee, net zero, the care system and EU relations top the prime minister’s priority list.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/global/2026/dec/13/the-four-key-items-in-andy-burnhams-bulging-in-tray",
-    "publishedAt": "2026-12-13T06:00:05.000Z"
-  },
-  {
-    "id": "e732edbfef184c18",
-    "title": "South Africa’s poorest pupils still learning under asbestos roofs",
-    "summary": "A decade after a deadline to replace unsafe schools, children in poor communities remain at risk.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/13/south-africas-poorest-pupils-still-learning-under-asbestos-roofs?traffic_source=rss",
-    "publishedAt": "2026-12-13T05:51:02.000Z"
   }
 ]
