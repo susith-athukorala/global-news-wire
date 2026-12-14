@@ -1,5 +1,32 @@
 [
   {
+    "id": "6ac36479ca49c7d6",
+    "title": "Mexico and the US push for an interim trade deal ahead of the G20 summit",
+    "summary": "Mexico and the United States are racing to reach an interim trade agreement to ease tensions caused by U.S. President Donald Trump’s tariff policies.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/mexico-us-push-interim-trade-deal-ahead-g20-138899350",
+    "publishedAt": "2026-12-14T10:50:21.000Z"
+  },
+  {
+    "id": "ceeb5f99aa5e4945",
+    "title": "Why has Iran struck Kuwait’s airbase again?",
+    "summary": "Tehran is targeting US military infrastructure to disrupt efforts to bypass its restrictions on Hormuz, experts say.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again?traffic_source=rss",
+    "publishedAt": "2026-12-14T10:38:50.000Z"
+  },
+  {
+    "id": "f0c34ee4f4f26db0",
+    "title": "Festive kayakers light up Copenhagen canals for annual St. Lucia parade",
+    "summary": "Hundreds of kayakers light up Copenhagen’s canals for an alternative St. Lucia parade, bringing brightness as days shorten and temperatures drop.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/festive-kayakers-light-copenhagen-canals-annual-st-lucia-138899169",
+    "publishedAt": "2026-12-14T10:34:03.000Z"
+  },
+  {
     "id": "4f97bb760a715ca3",
     "title": "Virgin Media O2 owners’ £2bn bid for broadband firm Netomnia blocked by CMA",
     "summary": "Takeover by Nexfibre would have created rival to BT-owned Openreach but watchdog says it could have led to higher prices.",
@@ -1197,6 +1224,15 @@
     "publishedAt": "2026-12-13T15:54:54.000Z"
   },
   {
+    "id": "892a9c7ca9afe82f",
+    "title": "Plan for 1m datacenters in space would come at ‘significant cost’ to humans and environment",
+    "summary": "FCC approved SpaceX Starmind network with no environmental review because space is not US territory.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say",
+    "publishedAt": "2026-12-13T15:54:09.000Z"
+  },
+  {
     "id": "3b9a13061e9fce32",
     "title": "Iran’s authorities defiant as US eyes squeezed Chinese oil exports",
     "summary": "China has reduced consumption and bought from other suppliers, but is expected to resume Iranian imports.",
@@ -1312,41 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o",
     "publishedAt": "2026-12-13T13:57:23.000Z"
-  },
-  {
-    "id": "600f65b1da643540",
-    "title": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
-    "summary": "Yemen's armed forces claim 68 attacks on Houthi positions in Taiz, on fourth day of fighting for control of city.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies?traffic_source=rss",
-    "publishedAt": "2026-12-13T13:54:56.000Z"
-  },
-  {
-    "id": "9c78cb09d1ef9ec4",
-    "title": "Mamelodi Sundowns vs PSG: All to know about the Intercontinental Cup final",
-    "summary": "South African side beat Brazil’s Palmeiras 5-4 on penalties to set up final with holders PSG.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/13/mamelodi-sundowns-vs-psg-all-to-know-about-the-intercontinental-cup-final?traffic_source=rss",
-    "publishedAt": "2026-12-13T13:10:21.000Z"
-  },
-  {
-    "id": "252c2539c30fdd3f",
-    "title": "Why Hezbollah explosives case triggered Beirut street protests and crisis",
-    "summary": "Hezbollah is worried the referral of the case is 'existential', analysts say.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis?traffic_source=rss",
-    "publishedAt": "2026-12-13T13:04:15.000Z"
-  },
-  {
-    "id": "872af457e154d36c",
-    "title": "‘Vitamin Valley’: the European firm taking a stand against Chinese dominance",
-    "summary": "China dominates global vitamin production squeezing our European producers.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/13/vitamin-valley-european-china-germany-switzerland-imports",
-    "publishedAt": "2026-12-13T13:00:07.000Z"
   }
 ]
