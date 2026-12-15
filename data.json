@@ -1,5 +1,32 @@
 [
   {
+    "id": "4714de01aa19e077",
+    "title": "US signs trade deals with Vietnam and India at G20",
+    "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o",
+    "publishedAt": "2026-12-15T04:05:57.000Z"
+  },
+  {
+    "id": "01b7789110272e1b",
+    "title": "Should Australia follow the UK’s lead and crack down on ‘headphone dodgers’ on public transport?",
+    "summary": "Andy Burnham is taking action and Australian public transport authorities are getting more complaints, but vanishingly few fines are issued.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/15/australia-uk-headphone-dodgers-public-transport",
+    "publishedAt": "2026-12-15T04:00:10.000Z"
+  },
+  {
+    "id": "27f9116968703d96",
+    "title": "IPL vs PSL: Last-minute player withdrawals, late signings, schedules, draft",
+    "summary": "Australia captain Mitchell Marsh's decision to quit the IPL and sign for the PSL has provoked heated debate.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/15/ipl-vs-psl-last-minute-player-withdrawals-late-signings-schedules-draft?traffic_source=rss",
+    "publishedAt": "2026-12-15T03:44:58.000Z"
+  },
+  {
     "id": "05d4810dee22d825",
     "title": "ICE officers say Bay Area arrests were approved with heart emojis, not warrants",
     "summary": "Agents testified they detained immigrants after vehicle stops based on supervisors’ heart reactions to ID photos in Microsoft Teams, with arrest orders sometimes issued later.",
@@ -7,6 +34,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/14/ice-bay-area-arrests-heart-emoji-warrants",
     "publishedAt": "2026-12-15T02:59:13.000Z"
+  },
+  {
+    "id": "0ee676b501f9d571",
+    "title": "OpenAI launches AI interface for controlling computer by voice",
+    "summary": "ChatGPT creator says Skydive works more than 10 times faster than its existing computer use capabilities.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss",
+    "publishedAt": "2026-12-15T02:58:24.000Z"
   },
   {
     "id": "691c64e4c54911f4",
@@ -720,6 +756,15 @@
     "publishedAt": "2026-12-14T16:13:50.000Z"
   },
   {
+    "id": "8f43d572051f16b6",
+    "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+    "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o",
+    "publishedAt": "2026-12-14T16:03:02.000Z"
+  },
+  {
     "id": "98f4f39ec0113db4",
     "title": "Colombia seeks to extradite suspects to US over alleged plot to kill president",
     "summary": "Colombia's government plans to extradite at least four suspects to the U.S. over an alleged assassination attempt on President Abelardo de la Espriella.",
@@ -781,6 +826,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/world/2026/dec/14/lupin-actor-omar-sy-fined-dog-muzzle-row-french-rail-worker",
     "publishedAt": "2026-12-14T15:22:48.000Z"
+  },
+  {
+    "id": "1e5915071c24822a",
+    "title": "New Israeli government announces inquiry into October 7 attacks",
+    "summary": "The inquiry will look into alleged intelligence and security failures that occurred in the lead-up to the October 7 attacks by Hamas, which claimed the lives of around 1,200 people in 2023.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-15/israel-government-approves-october-7-inquiry/107499382",
+    "publishedAt": "2026-12-14T15:22:09.000Z"
   },
   {
     "id": "2c5a068ae09e3c6a",
@@ -1062,6 +1116,15 @@
     "publishedAt": "2026-12-14T13:00:52.000Z"
   },
   {
+    "id": "bbd04a14557fcd2d",
+    "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+    "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o",
+    "publishedAt": "2026-12-14T12:53:07.000Z"
+  },
+  {
     "id": "bd16d75cf62fd590",
     "title": "Manchester residents to be at heart of city’s discussions on reparations",
     "summary": "City council last month formally acknowledged role enslavement and colonialism played in city’s development.",
@@ -1260,6 +1323,15 @@
     "publishedAt": "2026-12-14T11:44:39.000Z"
   },
   {
+    "id": "4f97bb760a715ca3",
+    "title": "Virgin owners’ £2bn plan for broadband rival to BT’s Openreach blocked",
+    "summary": "Nexfibre’s takeover of Netomnia could have led to higher prices and worse services, says CMA.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/14/virgin-media-o2-nexfibre-bid-broadband-firm-netomnia-blocked-cma",
+    "publishedAt": "2026-12-14T11:35:29.000Z"
+  },
+  {
     "id": "e03bacf0607c8e7d",
     "title": "Corleone to fine tourists who film themselves at graves of mafia bosses",
     "summary": "Mayor of Sicilian town immortalised in The Godfather says fines of up to €500 are to halt ‘macabre tourism’",
@@ -1276,77 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
     "publishedAt": "2026-12-14T11:20:45.000Z"
-  },
-  {
-    "id": "815415a781e76a75",
-    "title": "Israeli cabinet approves state inquiry into October 7 attack failures",
-    "summary": "The inquiry is expected to focus on decision-making in the years before the 2023 attack.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss",
-    "publishedAt": "2026-12-14T11:05:12.000Z"
-  },
-  {
-    "id": "69d122c82fa13bcb",
-    "title": "Trump’s Baaja law will fast-track controversial gas pipeline projects",
-    "summary": "Climate advocates say the Bipartisan American Affordability and Jobs Act will make it easier to build US pipelines and potentially resurrect Keystone XL.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/14/baaja-law-gas-pipeline-permits",
-    "publishedAt": "2026-12-14T11:00:19.000Z"
-  },
-  {
-    "id": "eb1c696c1bbda9f1",
-    "title": "King Mohammed welcomes first Israeli prime minister with Moroccan roots",
-    "summary": "Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c820q7g14q55o",
-    "publishedAt": "2026-12-14T10:55:44.000Z"
-  },
-  {
-    "id": "50a8b89c440eaeaf",
-    "title": "Fred Vasseur resigns as Ferrari Formula One team principal",
-    "summary": "Ferrari ‌finished second in the constructors' standings in 2026, nearly 200 points behind Mercedes.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/14/fred-vasseur-resigns-as-ferrari-formula-one-team-principal?traffic_source=rss",
-    "publishedAt": "2026-12-14T10:53:08.000Z"
-  },
-  {
-    "id": "6ac36479ca49c7d6",
-    "title": "Mexico and the US push for an interim trade deal ahead of the G20 summit",
-    "summary": "Mexico and the United States are racing to reach an interim trade agreement to ease tensions caused by U.S. President Donald Trump’s tariff policies.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/mexico-us-push-interim-trade-deal-ahead-g20-138899350",
-    "publishedAt": "2026-12-14T10:50:21.000Z"
-  },
-  {
-    "id": "bb74b99e4e319b23",
-    "title": "Bank of Japan finds in 'tankan' report that businesses are optimistic about the economy",
-    "summary": "Japan’s business optimism is growing, according to a closely watched quarterly survey by the Bank of Japan called “tankan.”",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/bank-japan-finds-tankan-report-businesses-optimistic-economy-138895198",
-    "publishedAt": "2026-12-14T10:42:13.000Z"
-  },
-  {
-    "id": "ceeb5f99aa5e4945",
-    "title": "Why has Iran struck Kuwait’s airbase again?",
-    "summary": "Tehran is targeting US military infrastructure to disrupt efforts to bypass its restrictions on Hormuz, experts say.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again?traffic_source=rss",
-    "publishedAt": "2026-12-14T10:38:50.000Z"
-  },
-  {
-    "id": "f0c34ee4f4f26db0",
-    "title": "Festive kayakers light up Copenhagen canals for annual St. Lucia parade",
-    "summary": "Hundreds of kayakers light up Copenhagen’s canals for an alternative St. Lucia parade, bringing brightness as days shorten and temperatures drop.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/festive-kayakers-light-copenhagen-canals-annual-st-lucia-138899169",
-    "publishedAt": "2026-12-14T10:34:03.000Z"
   }
 ]
