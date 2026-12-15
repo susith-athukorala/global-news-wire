@@ -1,5 +1,104 @@
 [
   {
+    "id": "cc7a801355dc2267",
+    "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+    "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko",
+    "publishedAt": "2026-12-15T18:12:59.000Z"
+  },
+  {
+    "id": "fe7805032b55c4c5",
+    "title": "Drone attack in southwestern Colombia injures at least 52",
+    "summary": "A drone attack on the Colombian town of Inz&aacute; has injured at least 52 people.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/drone-attack-southwestern-colombia-injures-52-138944423",
+    "publishedAt": "2026-12-15T18:08:37.000Z"
+  },
+  {
+    "id": "105344412428d3ec",
+    "title": "King Charles will invite Chinese premier to royal castle in Scotland, Burnham says",
+    "summary": "British Prime Minister Andy Burnham has announced that King Charles III will invite Chinese Premier Li Qiang to Balmoral Castle in January.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/king-charles-invite-chinese-premier-royal-castle-scotland-138945025",
+    "publishedAt": "2026-12-15T18:08:03.000Z"
+  },
+  {
+    "id": "e4ed10dc9ce77cfb",
+    "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+    "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo",
+    "publishedAt": "2026-12-15T18:02:43.000Z"
+  },
+  {
+    "id": "c12443ed80ffae31",
+    "title": "South East Water’s funding flop makes it clear: Burnham must define ‘public control’",
+    "summary": "Long list of unresolved questions, including on regulatory powers, is draining confidence from the debt market.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/15/south-east-waters-funding-flop-makes-it-clear-burnham-must-define-public-control",
+    "publishedAt": "2026-12-15T17:52:19.000Z"
+  },
+  {
+    "id": "4c9affce39ccfb0c",
+    "title": "Trump official who revoked visas charged with stealing passport database information",
+    "summary": "Joe Rittenhouse served as senior adviser at state department’s consular affairs bureau and allegedly stole records.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/15/state-department-joe-rittenhouse-charges-stealing",
+    "publishedAt": "2026-12-15T17:45:26.000Z"
+  },
+  {
+    "id": "15de15d8dcd0731d",
+    "title": "Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row",
+    "summary": "Downing St criticises Boris Johnson for suggesting decision rows back on UK policy over Russia’s invasion of Ukraine.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat",
+    "publishedAt": "2026-12-15T17:42:51.000Z"
+  },
+  {
+    "id": "6183d2dd7a707d25",
+    "title": "UN decries Haiti raids that killed nearly 300 people",
+    "summary": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo",
+    "publishedAt": "2026-12-15T17:32:27.000Z"
+  },
+  {
+    "id": "031f62f590889a69",
+    "title": "Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years",
+    "summary": "Species once numbered in the hundreds of thousands and found in western Canada and Alaska is now globally extinct.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
+    "publishedAt": "2026-12-15T17:31:49.000Z"
+  },
+  {
+    "id": "4703e6b0c780a95b",
+    "title": "Fernandes, Rashford ‘not good enough’ to be at Man United, says Rooney",
+    "summary": "Former Manchester United forward Wayne Rooney brands the current football squad 'an absolute embarrassment'.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/15/fernandes-rashford-not-good-enough-to-be-at-man-united-says-rooney?traffic_source=rss",
+    "publishedAt": "2026-12-15T17:29:35.000Z"
+  },
+  {
+    "id": "18c689ab8519e91b",
+    "title": "France proposes social media ban for children",
+    "summary": "Macron welcomes a European Commission decision allowing Paris to move ahead with restrictions for under-15s.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/15/france-proposes-social-media-ban-for-children?traffic_source=rss",
+    "publishedAt": "2026-12-15T17:25:50.000Z"
+  },
+  {
     "id": "3e268951cce1bbdc",
     "title": "BP predicts fossil fuel demand will rise into 2030s as it refocuses on production",
     "summary": "Strategy from new CEO Meg O’Neill seeks ‘almost double’ returns of existing investment to drive debt reduction plan.",
@@ -864,6 +963,15 @@
     "publishedAt": "2026-12-15T10:28:24.000Z"
   },
   {
+    "id": "9cfe54e076a7c60c",
+    "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+    "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko",
+    "publishedAt": "2026-12-15T10:24:52.000Z"
+  },
+  {
     "id": "7b66539569151fed",
     "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
     "summary": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
@@ -1240,113 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/money/2026/dec/15/short-dated-gilts-uk-savers-government-bonds-pay-less-tax-interest",
     "publishedAt": "2026-12-15T07:00:14.000Z"
-  },
-  {
-    "id": "4f05b1b71cfc4f47",
-    "title": "Why do Royal Mail’s postboxes keep disappearing?",
-    "summary": "We covered how one village had a sudden removal – now more boxes seem to have gone across Britain.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/money/2026/dec/15/why-do-royal-mails-postboxes-keep-disappearing",
-    "publishedAt": "2026-12-15T07:00:14.000Z"
-  },
-  {
-    "id": "71cf5f18707070f4",
-    "title": "North Korea to take 'decisive' steps toward bolstering nuclear forces at meeting",
-    "summary": "North Korea says it will adopt “decisive” steps toward strengthening its nuclear capability at an upcoming year-end political conference to cope with what it calls growing hostilities by the U.S. and its allies.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/north-korea-decisive-steps-bolstering-nuclear-forces-upcoming-138925631",
-    "publishedAt": "2026-12-15T06:50:19.000Z"
-  },
-  {
-    "id": "178fb66e039bedb6",
-    "title": "Tickets to see Leonardo’s ‘Last Supper’ will be easier to get and pricier",
-    "summary": "Leonardo da Vinci’s “The Last Supper” is getting conservation upgrades and more visitors under the Grande Brera's stewardship.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/milans-supper-museum-adds-tickets-upgrades-protections-leonardos-138905174",
-    "publishedAt": "2026-12-15T06:50:19.000Z"
-  },
-  {
-    "id": "f2ffbb0c47d2f0e5",
-    "title": "Moise Kouame and Lleyton Hewitt’s son Cruz handed Australian Open wildcards",
-    "summary": "Tennis legend Serena Williams and Australian veteran Nick Kyrgios are likely to get two of the remaining five wildcards.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/15/moise-kouame-and-lleyton-hewitts-son-cruz-handed-australian-open-wildcards?traffic_source=rss",
-    "publishedAt": "2026-12-15T06:36:33.000Z"
-  },
-  {
-    "id": "e925fbe508afc02b",
-    "title": "Victoria police ‘not equipped’ to act against CFMEU, Big Build inquiry hears, as Mick Gatto returns",
-    "summary": "‘Gone are the days where police are brought in as strike-breakers,’ assistant police commissioner Mark Galliott tells royal commission.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/15/cfmeu-big-build-royal-commission-victoria-police-mick-gatto-tshirt-ntwnfb",
-    "publishedAt": "2026-12-15T06:34:15.000Z"
-  },
-  {
-    "id": "ca66fa5d9ce7cf1c",
-    "title": "Venezuela's Delcy Rodríguez announces pardons for more than 1,000 people",
-    "summary": "Venezuela has started releasing some prisoners after acting President Delcy Rodr&iacute;guez issued pardons for over 1,000 people charged with or convicted of political acts.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/venezuelas-delcy-rodrguez-announces-pardons-1000-people-138926506",
-    "publishedAt": "2026-12-15T06:18:14.000Z"
-  },
-  {
-    "id": "fee1da62293de9fd",
-    "title": "First area opens in nature reserve expansion project",
-    "summary": "Paxton Pits visitors can now explore additional footpaths, bird hides and viewpoints.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c8vg2yey0dvko",
-    "publishedAt": "2026-12-15T06:11:26.000Z"
-  },
-  {
-    "id": "a04c1f2b9fa74ef4",
-    "title": "Staff at aviation body Iata seek inquiry into alleged bullying and poor working conditions",
-    "summary": "Employees write letter after Guardian reported that ex-boss was being investigated over relationship with female colleague.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/15/iata-staff-inquiry-alleged-poor-working-conditions",
-    "publishedAt": "2026-12-15T06:00:15.000Z"
-  },
-  {
-    "id": "002c3392aab030dd",
-    "title": "Letting children taste alcohol linked to greater risk of unsupervised drinking later on",
-    "summary": "Children given sip of alcohol before age of 13 more likely to drink without parental permission in adolescence, study finds.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/society/2026/dec/15/letting-children-taste-alcohol-greater-risk-unsupervised-drinking-later-study",
-    "publishedAt": "2026-12-15T06:00:15.000Z"
-  },
-  {
-    "id": "7110d02af40818b6",
-    "title": "Saxony-Anhalt’s far-right government moves to exit German public broadcaster",
-    "summary": "AfD hopes withdrawal from ‘woke, manipulative’ regional MDR could be repeated across Germany.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/15/saxony-anhalts-far-right-government-moves-to-exit-german-public-broadcaster",
-    "publishedAt": "2026-12-15T06:00:14.000Z"
-  },
-  {
-    "id": "847d7009e4f8c6d9",
-    "title": "Burnham urged to hold Covid-style briefing on scale of climate crisis",
-    "summary": "Seventy-five MPs tell PM that expert-led briefing is best way to explain threat and encourage public to act.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/15/calls-for-burnham-covid-style-briefing-climate-crisis",
-    "publishedAt": "2026-12-15T06:00:14.000Z"
-  },
-  {
-    "id": "17ee7d3ab6aa23e9",
-    "title": "Iran arrests militant hijab advocate in crackdown on perceived extremists",
-    "summary": "Mehri Talebi Darestani detained after growing criticism of government as leaders seek to sustain wartime consensus.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/15/iran-arrests-militant-hijab-advocate-in-crackdown-on-perceived-extremists",
-    "publishedAt": "2026-12-15T06:00:12.000Z"
   }
 ]
