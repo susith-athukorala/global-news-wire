@@ -1,5 +1,32 @@
 [
   {
+    "id": "0adf2a781f2481dd",
+    "title": "Food and Drug Administration approves first blood-draw cancer-screening test",
+    "summary": "But experts caution that Galleri test missed 60% of cancers, gave false positives and should not replace other screenings.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/15/blood-cancer-screening-fda",
+    "publishedAt": "2026-12-15T23:03:14.000Z"
+  },
+  {
+    "id": "9d238c6b2a63cf2b",
+    "title": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?",
+    "summary": "Kazakhstan, Uzbekistan and Turkiye have joined a US-backed corridor that bypasses Russia and Iran.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss",
+    "publishedAt": "2026-12-15T22:40:47.000Z"
+  },
+  {
+    "id": "ccf0d22153c85df0",
+    "title": "Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20?",
+    "summary": "Reversing a decision from his first term, Trump says at the G20 that Ankara will get F-35s and F-16s 'quickly'.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20?traffic_source=rss",
+    "publishedAt": "2026-12-15T22:23:41.000Z"
+  },
+  {
     "id": "dd912c3a24157ecb",
     "title": "Why Israel's new commission will look at the years before and after the Oct. 7 attack",
     "summary": "NPR's Scott Detrow talks with Yossi Mekelberg, senior consulting fellow at Chatham House, about what Israel's commission investigating security failures around the Hamas attack may mean for Netanyahu.",
@@ -1321,32 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/15/trump-administration-orr-unaccompanied-immigrant-children-custody",
     "publishedAt": "2026-12-15T10:00:18.000Z"
-  },
-  {
-    "id": "3bb02d178252539f",
-    "title": "The best exercise bikes for home workouts, spin and getting sweaty, tested",
-    "summary": "Our fitness expert clocked up the indoor miles on 13 exercise bikes, from simple studio machines to gym-quality kit, to find the ones worth the floor space.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/thefilter/2026/jan/09/best-exercise-bike-uk",
-    "publishedAt": "2026-12-15T10:00:12.000Z"
-  },
-  {
-    "id": "92bbff822e365efe",
-    "title": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
-    "summary": "Trump Media, which runs Truth Social, is merging with a nuclear fusion company called TAE Technologies. It's a deal that not many – in Wall Street or in nuclear fusion – seem to understand.",
-    "category": "Science",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion",
-    "publishedAt": "2026-12-15T10:00:00.000Z"
-  },
-  {
-    "id": "a10aed2a3e1e2b8a",
-    "title": "How Indiana businesses got Republicans and Democrats to tackle hospital prices",
-    "summary": "Pushed by business leaders struggling with healthcare costs, Indiana enacted a law that threatens the tax-exempt status of large hospital systems that don't meet price limits set by the state.",
-    "category": "Health",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana",
-    "publishedAt": "2026-12-15T10:00:00.000Z"
   }
 ]
