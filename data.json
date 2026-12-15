@@ -1,5 +1,122 @@
 [
   {
+    "id": "7385a1cf845bd3e0",
+    "title": "St Helens killer who kept victim’s body in freezer found guilty of murder",
+    "summary": "George Gordon, 65, convicted at Liverpool crown court of murdering his friend Delia McInerney, 62, in April 2023.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/15/st-helens-murder-george-gordon-guilty",
+    "publishedAt": "2026-12-15T12:09:24.000Z"
+  },
+  {
+    "id": "9b6b970ebf7df2f5",
+    "title": "First Thing: European leaders rebuke Putin at G20 summit criticised for enriching Trump",
+    "summary": "US president faces scrutiny over use of properties to host international gathering. Plus, the AI agents that cannot resist playing retro computer games.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/15/first-thing-european-leaders-rebuke-putin-at-g20-summit-criticised-for-enriching-trump",
+    "publishedAt": "2026-12-15T12:03:45.000Z"
+  },
+  {
+    "id": "10ee51eac62efa80",
+    "title": "Lawsuit claims nine deaths in California’s deadliest avalanche were preventable",
+    "summary": "Family of one of the nine skiers killed in February alleges guides ignored avalanche warnings and dismissed requests to take a safer route or delay departure.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/15/california-avalanche-nine-deaths-lawsuit",
+    "publishedAt": "2026-12-15T12:00:09.000Z"
+  },
+  {
+    "id": "100147875f1e2c8c",
+    "title": "NHS doctor ‘failed’ by UK visa rules as wife remains stuck in Gaza",
+    "summary": "Ahmad Alborno’s wife cannot join him in UK because of requirement for impossible-to-obtain biometric data.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/15/nhs-doctor-failed-by-uk-visa-rules-wife-stuck-gaza",
+    "publishedAt": "2026-12-15T12:00:07.000Z"
+  },
+  {
+    "id": "5ce23a9feee7ecba",
+    "title": "Biggest prisoner swap of the Russia-Ukraine war is expected to take place in Belarus",
+    "summary": "Ukrainian prisoners have been flown to Belarus and are heading to the border.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/biggest-prisoner-swap-russia-ukraine-war-expected-place-138933195",
+    "publishedAt": "2026-12-15T11:58:54.000Z"
+  },
+  {
+    "id": "2db910fce58ff601",
+    "title": "Trump and Xi set to meet for fourth time this year: Is a deal any closer?",
+    "summary": "Regular meetings have kept a trade war at bay, but analysts say the disputes behind it are no closer to being solved.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer?traffic_source=rss",
+    "publishedAt": "2026-12-15T11:48:47.000Z"
+  },
+  {
+    "id": "748dbd938197430b",
+    "title": "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
+    "summary": "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\".",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o",
+    "publishedAt": "2026-12-15T11:43:25.000Z"
+  },
+  {
+    "id": "1e37cf0e1ee8aee9",
+    "title": "major childcare group funded criminal defence of paedophile staff member",
+    "summary": "Bright Horizons funded defence of two men accused of child sexual abuse in its US nurseries, including one later convicted of abusing a four-year-old boy.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/dec/15/childcare-nursery-group-bright-horizons-funded-criminal-defence-paedophile-staff-member",
+    "publishedAt": "2026-12-15T11:40:56.000Z"
+  },
+  {
+    "id": "ee6c8dac1aba96dd",
+    "title": "Who is Israel’s new deputy foreign minister, Devorah Sharifian Bachar?",
+    "summary": "Israel's new Iranian-born deputy foreign minister called for an end to the Islamic Republic in Persian-language media.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/15/who-is-israels-new-deputy-foreign-minister-devorah-sharifian-bachar?traffic_source=rss",
+    "publishedAt": "2026-12-15T11:38:48.000Z"
+  },
+  {
+    "id": "67bffff85c3dc595",
+    "title": "Aden: Between the Houthi threat and political disputes",
+    "summary": "The Yemeni government's main challenge in Aden is not the Houthi expansion but conflicting political projects.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news-analysis/2026/12/15/aden-between-the-houthi-threat-and-political-disputes?traffic_source=rss",
+    "publishedAt": "2026-12-15T11:36:36.000Z"
+  },
+  {
+    "id": "4b783b1d98726a5b",
+    "title": "Pope calls for ban on autonomous weapons and binding global rules on AI",
+    "summary": "Pope Leo XIV has called for a ban on all lethal autonomous weapons and for binding, verifiable international rules to govern artificial intelligence.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/pope-calls-ban-lethal-autonomous-weapons-binding-global-138934914",
+    "publishedAt": "2026-12-15T11:36:24.000Z"
+  },
+  {
+    "id": "6268705ec2975bf0",
+    "title": "Top court asks for Air India crash report to be submitted confidentially",
+    "summary": "Global standards on aircraft accident investigations require countries to make reports public.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo",
+    "publishedAt": "2026-12-15T11:29:12.000Z"
+  },
+  {
+    "id": "2921c93b6110529c",
+    "title": "Venezuela pardons more than 1,000 people detained over political protests",
+    "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo",
+    "publishedAt": "2026-12-15T11:21:45.000Z"
+  },
+  {
     "id": "0aa0ebe7558b7c4b",
     "title": "India to buy $500bn of US goods under trade deal: How did they get here?",
     "summary": "After months of tricky negotiations, New Delhi and Washington have reached an interim trade deal.",
@@ -7,6 +124,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here?traffic_source=rss",
     "publishedAt": "2026-12-15T11:15:33.000Z"
+  },
+  {
+    "id": "78cb16c24fb67bbc",
+    "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
+    "summary": "Exclusive: Nobel prize winner raises issue amid growing concerns over technology’s use in cyber-attacks and biological weapons.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence",
+    "publishedAt": "2026-12-15T11:11:55.000Z"
   },
   {
     "id": "686b78989e6ea37e",
@@ -25,6 +151,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo",
     "publishedAt": "2026-12-15T11:10:17.000Z"
+  },
+  {
+    "id": "144036530df2f8db",
+    "title": "US star Dionne Warwick, 86, announces retirement from performing",
+    "summary": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo",
+    "publishedAt": "2026-12-15T11:08:09.000Z"
   },
   {
     "id": "54446b7a07d13d52",
@@ -990,6 +1125,15 @@
     "publishedAt": "2026-12-14T23:01:04.000Z"
   },
   {
+    "id": "8d340e50a2ed9d8c",
+    "title": "Burnham ramps up warnings on threat of ‘catastrophic’ AI event as he sets out case for G20 deal",
+    "summary": "PM hopes to finalise deal on international safeguards when UK hosts G20 next year but says getting US and China onboard will be ‘challenge’",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
+    "publishedAt": "2026-12-14T22:54:36.000Z"
+  },
+  {
     "id": "5a466527d7d88795",
     "title": "Morocco appoints first ambassador to Israel to deepen ties",
     "summary": "Zineb Bentahila’s new role marks a step toward closer ties between the two countries days after Israel swore in a new government.",
@@ -1204,149 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says",
     "publishedAt": "2026-12-14T19:46:47.000Z"
-  },
-  {
-    "id": "e13aaddb06dc3802",
-    "title": "New environment minister appointed to tackle climate change",
-    "summary": "Sera Evans, MS for Afan Ogwr Rhondda, will lead the work in adapting to climate change.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o",
-    "publishedAt": "2026-12-14T19:30:30.000Z"
-  },
-  {
-    "id": "ba9788eac3ff2658",
-    "title": "Putin denies Ukraine war an invasion on call to G20 summit",
-    "summary": "World leaders including Prime Minister Anthony Albanese are forced to sit silently as Russian President Vladimir Putin defends his invasion of Ukraine in a speech delivered via video link.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-15/vladimir-putin-defends-ukraine-war-at-g20-summit-via-video/107499870",
-    "publishedAt": "2026-12-14T19:26:33.000Z"
-  },
-  {
-    "id": "126852c39df6bb53",
-    "title": "Vietnam's account of Australian man's detention 'full of lies', wife says",
-    "summary": "Vietnam has \"firmly and categorically\" rejected allegations it abducted Melbourne pro-democracy campaigner Hiep Tran from Cambodia and bundled him across the border in September.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-15/vietnam-rejects-allegations-it-abducted-hiep-tran/107499390",
-    "publishedAt": "2026-12-14T19:07:01.000Z"
-  },
-  {
-    "id": "aade57fc43ac8973",
-    "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
-    "summary": "Chief Raoni Metuktire became a global symbol of the fight to protect the Amazon and Indigenous rights over decades of advocacy.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
-    "publishedAt": "2026-12-14T19:04:49.000Z"
-  },
-  {
-    "id": "cd3a26c1c1f332de",
-    "title": "The question for Burnham after BP’s exit: how many barrels do you want from the North Sea? | Nils Pratley",
-    "summary": "Despite the politics around the area’s oil and gas production, there are still other companies capable of managing it.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/14/andy-burnham-bp-oil-gas-north-sea",
-    "publishedAt": "2026-12-14T19:04:35.000Z"
-  },
-  {
-    "id": "f0bd3227d125be7d",
-    "title": "Instagram, Facebook, WhatsApp restored after a widespread outage hit users",
-    "summary": "Over 40,000 Meta users reported issues on Downdetector during the Monday outage, spanning multiple platforms.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users?traffic_source=rss",
-    "publishedAt": "2026-12-14T19:00:56.000Z"
-  },
-  {
-    "id": "0ac710b9d4be550a",
-    "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
-    "summary": "OPEC chief tells Al Jazeera organisation dismisses forecast that oil demand will drop in 2027.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais?traffic_source=rss",
-    "publishedAt": "2026-12-14T18:51:56.000Z"
-  },
-  {
-    "id": "e652d099260c3458",
-    "title": "Thirteen killed in Colombia’s Cauca region amid wave of attacks",
-    "summary": "President Abelardo de la Espriella accused two trucks of men of carrying out a predawn shooting in the province Cauca.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks?traffic_source=rss",
-    "publishedAt": "2026-12-14T18:51:45.000Z"
-  },
-  {
-    "id": "4d85919c7de514db",
-    "title": "South East Water shelves cash plan as investors balk at regulatory uncertainty",
-    "summary": "Despite offer of unusually high rate of interest, struggling company unable to raise the £250m it was seeking.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/14/south-east-water-shelves-cash-plan-as-investors-balk-at-regulatory-uncertainty",
-    "publishedAt": "2026-12-14T18:50:08.000Z"
-  },
-  {
-    "id": "2b89322e003f101f",
-    "title": "EU imposes new sanctions on Iran citing supermarket hacks",
-    "summary": "Brussels sanctions IRGC's 'offensive cyber unit' Shahid Kaveh for attacks that sparked fires and wasted food.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks?traffic_source=rss",
-    "publishedAt": "2026-12-14T18:44:48.000Z"
-  },
-  {
-    "id": "028fd6da3b1d26ae",
-    "title": "Ex-Labour MP’s face ‘turned evil’ before allegedly groping colleague, court hears",
-    "summary": "Conor McGinn, 42, is accused of sexual assault of parliamentary worker in private members’ club in 2022.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/14/ex-labour-mps-face-turned-evil-before-allegedly-groping-colleague-court-hears",
-    "publishedAt": "2026-12-14T18:42:40.000Z"
-  },
-  {
-    "id": "89aafbf3f43a8b73",
-    "title": "Amazon leader Raoni Metuktire, a fierce defender of Indigenous lands, dies at 94",
-    "summary": "Raoni Metuktire, the Amazonian leader known for resisting encroachment on Indigenous lands and fighting deforestation, has passed away in Brazil at an estimated age of 94, according to the Raoni Institute.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/amazon-leader-raoni-metuktire-fierce-defender-indigenous-lands-138914575",
-    "publishedAt": "2026-12-14T18:37:30.000Z"
-  },
-  {
-    "id": "3208c177b4edc2e4",
-    "title": "Microsoft outages cancel flights in India and disrupt range of services in Europe",
-    "summary": "Issues affected Word, Teams, Powerpoint and Outlook in Europe while India’s largest airline cancelled 287 flights.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services",
-    "publishedAt": "2026-12-14T18:26:54.000Z"
-  },
-  {
-    "id": "64b884e7edda97cf",
-    "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-    "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo",
-    "publishedAt": "2026-12-14T18:17:42.000Z"
-  },
-  {
-    "id": "b340848fb019ad6b",
-    "title": "Storks and kingfishers to feature on redesigned euro banknotes",
-    "summary": "Wildlife-themed design wins European Central Bank contest, with new notes expected by 2031.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes",
-    "publishedAt": "2026-12-14T18:13:02.000Z"
-  },
-  {
-    "id": "3643f81adf3ae8a3",
-    "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
-    "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o",
-    "publishedAt": "2026-12-14T18:06:30.000Z"
   }
 ]
