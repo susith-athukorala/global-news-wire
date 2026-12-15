@@ -1,5 +1,86 @@
 [
   {
+    "id": "fee1da62293de9fd",
+    "title": "First area opens in nature reserve expansion project",
+    "summary": "Paxton Pits visitors can now explore additional footpaths, bird hides and viewpoints.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c8vg2yey0dvko",
+    "publishedAt": "2026-12-15T06:11:26.000Z"
+  },
+  {
+    "id": "a04c1f2b9fa74ef4",
+    "title": "Staff at aviation body Iata seek inquiry into alleged bullying and poor working conditions",
+    "summary": "Employees write letter after Guardian reported that ex-boss was being investigated over relationship with female colleague.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/15/iata-staff-inquiry-alleged-poor-working-conditions",
+    "publishedAt": "2026-12-15T06:00:15.000Z"
+  },
+  {
+    "id": "002c3392aab030dd",
+    "title": "Letting children taste alcohol linked to greater risk of unsupervised drinking later on",
+    "summary": "Children given sip of alcohol before age of 13 more likely to drink without parental permission in adolescence, study finds.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/dec/15/letting-children-taste-alcohol-greater-risk-unsupervised-drinking-later-study",
+    "publishedAt": "2026-12-15T06:00:15.000Z"
+  },
+  {
+    "id": "7110d02af40818b6",
+    "title": "Saxony-Anhalt’s far-right government moves to exit German public broadcaster",
+    "summary": "AfD hopes withdrawal from ‘woke, manipulative’ regional MDR could be repeated across Germany.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/15/saxony-anhalts-far-right-government-moves-to-exit-german-public-broadcaster",
+    "publishedAt": "2026-12-15T06:00:14.000Z"
+  },
+  {
+    "id": "847d7009e4f8c6d9",
+    "title": "Burnham urged to hold Covid-style briefing on scale of climate crisis",
+    "summary": "Seventy-five MPs tell PM that expert-led briefing is best way to explain threat and encourage public to act.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/15/calls-for-burnham-covid-style-briefing-climate-crisis",
+    "publishedAt": "2026-12-15T06:00:14.000Z"
+  },
+  {
+    "id": "17ee7d3ab6aa23e9",
+    "title": "Iran arrests militant hijab advocate in crackdown on perceived extremists",
+    "summary": "Mehri Talebi Darestani detained after growing criticism of government as leaders seek to sustain wartime consensus.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/15/iran-arrests-militant-hijab-advocate-in-crackdown-on-perceived-extremists",
+    "publishedAt": "2026-12-15T06:00:12.000Z"
+  },
+  {
+    "id": "b02d26599a809c99",
+    "title": "Graphic texts from Alan Jones were banter between friends, broadcaster’s defence tells court",
+    "summary": "The 85-year-old’s barrister argued a message from Jones was taken out of context, and that he was replying to a sexually suggestive text.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/15/alan-jones-trial-court-text-messages-banter-ntwnfb",
+    "publishedAt": "2026-12-15T05:28:47.000Z"
+  },
+  {
+    "id": "b003244bda1821b3",
+    "title": "Colombia plans to extradite four suspects to US over plot against president",
+    "summary": "Authorities say the suspects belong to a rebel group Washington designated as a 'terrorist organisation' in 2021.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/15/colombia-plans-to-extradite-four-suspects-to-us-over-plot-against-president?traffic_source=rss",
+    "publishedAt": "2026-12-15T05:14:38.000Z"
+  },
+  {
+    "id": "6786fae788abb334",
+    "title": "Pakistani Kashmir protest ends, but apparent calm masks lingering tensions",
+    "summary": "Analysts say the latest understanding may have contained unrest without addressing the grievances that drive it.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news-analysis/2026/12/15/pakistani-kashmir-protest-ends-but-apparent-calm-masks-lingering-tensions?traffic_source=rss",
+    "publishedAt": "2026-12-15T05:07:48.000Z"
+  },
+  {
     "id": "26f856692a89591f",
     "title": "Equality watchdog to take no action against Greens over ‘Zionism is racism’ motion",
     "summary": "EHRC says party in England and Wales has given sufficient assurances about implications of policy.",
@@ -396,6 +477,15 @@
     "publishedAt": "2026-12-14T22:16:24.000Z"
   },
   {
+    "id": "de244eda2c12cb4b",
+    "title": "Woolworths warns of 'difficult few days' ahead as suppliers lose products",
+    "summary": "Supermarket giant Woolworths says supply gaps have extended to metro Sydney and greater Melbourne, causing shortages of meat, groceries, fruit and vegetables.",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-15/woolworths-supply-gap-grocery-shortages/107500080",
+    "publishedAt": "2026-12-14T22:15:14.000Z"
+  },
+  {
     "id": "7a311444e8f40186",
     "title": "Eight states sue Trump administration over $1.1bn deal to cancel offshore wind lease",
     "summary": "Democratic-led states argue the agreement to pay German energy company RWE to abandon a project off New York’s coast violates federal law.",
@@ -547,6 +637,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o",
     "publishedAt": "2026-12-14T19:30:30.000Z"
+  },
+  {
+    "id": "126852c39df6bb53",
+    "title": "Vietnam's account of Australian man's detention 'full of lies', wife says",
+    "summary": "Vietnam has \"firmly and categorically\" rejected allegations it abducted Melbourne pro-democracy campaigner Hiep Tran from Cambodia and bundled him across the border in September.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-15/vietnam-rejects-allegations-it-abducted-hiep-tran/107499390",
+    "publishedAt": "2026-12-14T19:07:01.000Z"
   },
   {
     "id": "aade57fc43ac8973",
@@ -1249,104 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/strong-earthquake-northwest-china-kills-39-138894863",
     "publishedAt": "2026-12-14T12:34:15.000Z"
-  },
-  {
-    "id": "57787548e9386804",
-    "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-    "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o",
-    "publishedAt": "2026-12-14T12:31:22.000Z"
-  },
-  {
-    "id": "cc3ed3a3b3bd0f31",
-    "title": "Myanmar genocide ruling sparks German row with ICJ over arms supplies to Israel",
-    "summary": "Berlin says ‘abrupt’ change in how countries can be found in breach of duty to prevent genocide exposes it to legal claims over Gaza.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/14/myanmar-genocide-ruling-sparks-german-row-with-icj-over-arms-supplies-to-israel",
-    "publishedAt": "2026-12-14T12:26:24.000Z"
-  },
-  {
-    "id": "883fee124b372d4e",
-    "title": "Rob Reiner’s son Jake says parents did not argue with his brother Nick before their killing",
-    "summary": "On first anniversary of parents’ death, Jake says reported argument at Conan O’Brien’s party ‘didn’t happen’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/film/2026/dec/14/rob-reiner-son-jake-nick-conan-obrien",
-    "publishedAt": "2026-12-14T12:25:52.000Z"
-  },
-  {
-    "id": "1ea4175b44928249",
-    "title": "Pope Leo announces his first new cardinals, adding 7 new 'princes' of the church",
-    "summary": "Pope Leo XIV has announced his first new cardinals.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/pope-leo-xiv-announces-new-cardinals-adding-7-138883566",
-    "publishedAt": "2026-12-14T12:24:07.000Z"
-  },
-  {
-    "id": "f53cab4ea936f0eb",
-    "title": "G20 leaders warn tech CEOs of AI threat as Putin prepares to address Miami summit | First Thing",
-    "summary": "Risk of AI cyber-attacks is high on agenda in meeting that Russian president will address via video link. Plus, seven great video games to play with your children this Christmas.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/14/first-thing-g20-leaders-threat-ai-putin-miami-summit",
-    "publishedAt": "2026-12-14T12:23:22.000Z"
-  },
-  {
-    "id": "7c908faa74318b00",
-    "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
-    "summary": "Dozens trapped under rubble after 5.4-magnitude quake in Gansu province.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
-    "publishedAt": "2026-12-14T12:09:25.000Z"
-  },
-  {
-    "id": "e774f016073e703c",
-    "title": "Japanese court hands 'Luffy' robbery ringleader a death sentence",
-    "summary": "A Japanese court has sentenced a ringleader of a crime group to death for leading a series of violent robberies.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/japanese-court-hands-luffy-robbery-ringleader-death-sentence-138900897",
-    "publishedAt": "2026-12-14T12:02:37.000Z"
-  },
-  {
-    "id": "8eb2df5802c66474",
-    "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
-    "summary": "World leaders are expected to talk about key issues, including artificial intelligence, at the summit. And, today's hearing comes after Trump attempted to fire Cook over mortgage fraud allegations.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
-    "publishedAt": "2026-12-14T12:02:02.000Z"
-  },
-  {
-    "id": "6a752d016cc5a9d0",
-    "title": "‘It was abuse’: Paris Hilton leads charge against pornographic deepfakes",
-    "summary": "The 45-year-old has recently joined lawmakers on Capitol Hill to urge Congress to pass bipartisan Defiance Act.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/lifeandstyle/2026/dec/14/paris-hilton-sexually-explicit-deepfakes",
-    "publishedAt": "2026-12-14T12:00:52.000Z"
-  },
-  {
-    "id": "064e9515f2d56f62",
-    "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
-    "summary": "Tech CEOs seek to reassure global powers ahead of Miami summit, amid concern over AI-supercharged cyber-attacks.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
-    "publishedAt": "2026-12-14T12:00:22.000Z"
-  },
-  {
-    "id": "6fae484ea9336832",
-    "title": "Lebanon judge summons former PM, dozens others over Beirut port blast",
-    "summary": "Judge Tarek Bitar has issued summonses for ex-prime minister Hassan Diab and others.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast?traffic_source=rss",
-    "publishedAt": "2026-12-14T11:58:35.000Z"
   }
 ]
