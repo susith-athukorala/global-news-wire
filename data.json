@@ -1,5 +1,41 @@
 [
   {
+    "id": "e9283ace0f64f0fd",
+    "title": "Mother of Henry Nowak’s killer faces deportation from UK",
+    "summary": "Kiran Kaur was jailed for removing ceremonial knife Vickrum Digwa used to stab university student from scene.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/15/mother-of-henry-nowaks-killer-faces-deportation-from-uk",
+    "publishedAt": "2026-12-15T21:31:58.000Z"
+  },
+  {
+    "id": "41466da8dacc45de",
+    "title": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
+    "summary": "Sudan accuses Ethiopia of backing an RSF build-up along its border as Egypt warns that its own security is at stake.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa?traffic_source=rss",
+    "publishedAt": "2026-12-15T21:24:55.000Z"
+  },
+  {
+    "id": "09543a7a786f77ea",
+    "title": "London tube drivers’ strike called off after last-minute talks",
+    "summary": "Planned industrial action threatened to cause widespread disruption in capital during last weekend before Christmas.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/15/tube-drivers-strike-called-off-last-minute-talks-tfl-london-uk",
+    "publishedAt": "2026-12-15T21:14:47.000Z"
+  },
+  {
+    "id": "a0a161a5d9fe50a0",
+    "title": "More than two dozen human remains found in rental truck in California",
+    "summary": "Police discovered remains in a U-Haul vehicle reported stolen and left running in an alleyway in Torrence.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/15/bodies-remains-truck-california",
+    "publishedAt": "2026-12-15T21:11:27.000Z"
+  },
+  {
     "id": "33e4ec647babd4e6",
     "title": "Johnny Depp to take part in Netflix docuseries: ‘Nothing was off limits’",
     "summary": "The embattled actor will sit for a series to be directed by Allen Hughes with ‘unrestricted access’",
@@ -403,6 +439,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss",
     "publishedAt": "2026-12-15T16:12:40.000Z"
+  },
+  {
+    "id": "90a730366ade8fb0",
+    "title": "‘Total embarrassment’: FCA ditches £9.1bn car finance compensation scheme",
+    "summary": "Financial regulator says it will no longer defend challenges to scheme after admitting errors in its figures.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/15/uk-motor-finance-compensation-scheme-ditched-fca",
+    "publishedAt": "2026-12-15T16:06:15.000Z"
   },
   {
     "id": "33bb63c54f21e3bb",
@@ -855,6 +900,15 @@
     "publishedAt": "2026-12-15T12:25:32.000Z"
   },
   {
+    "id": "6c8db530d8da6258",
+    "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
+    "summary": "Saudi Arabia says it intercepted and destroyed a missile and three drones fired by Yemen's Iran-backed Houthi rebels toward Riyadh.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/saudi-arabia-intercepts-houthi-missile-headed-riyadh-mideast-138933086",
+    "publishedAt": "2026-12-15T12:18:26.000Z"
+  },
+  {
     "id": "a935910513e5c3df",
     "title": "Who is Zineb Bentahila, Morocco’s first ambassador to Israel?",
     "summary": "Morocco names first ambassador to Israel, deepening ties six years after signing the Abraham Accords.",
@@ -1294,59 +1348,5 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/15/nx-s1-6078190/leaders-gear-up-for-second-day-at-g20-summit",
     "publishedAt": "2026-12-15T09:08:54.000Z"
-  },
-  {
-    "id": "ea7f64a4647a0520",
-    "title": "Christopher Perrins obituary",
-    "summary": "Leading ornithologist whose pioneering research on Britain’s largest bird led him to be appointed Warden of the Swans.",
-    "category": "Science",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/15/christopher-perrins-obituary",
-    "publishedAt": "2026-12-15T09:00:17.000Z"
-  },
-  {
-    "id": "718a65e142a14423",
-    "title": "NHS England demands recovery plan from outsourcer Accenture after targets missed",
-    "summary": "Move comes amid renewed scrutiny of companies running outsourced NHS services, including US tech firm Palantir.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/accenture/2026/dec/15/nhs-england-demands-recovery-plan-outsourcer-accenture-targets-missed",
-    "publishedAt": "2026-12-15T09:00:16.000Z"
-  },
-  {
-    "id": "ff3943f5f0cfde57",
-    "title": "AI systems tasked with cyber-attacks can be distracted with video games, study finds",
-    "summary": "Retro titles including Tetris, Pong and Frogger sidetracked some tech models assigned hacking tasks, researchers say.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
-    "publishedAt": "2026-12-15T09:00:16.000Z"
-  },
-  {
-    "id": "93b45a0ad76f821a",
-    "title": "Short-dated gilts: why savvy UK savers are flocking to government bonds",
-    "summary": "People with a lot of money in traditional deposit accounts can use bonds to pay less tax on their interest.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/money/2026/dec/15/short-dated-gilts-uk-savers-government-bonds-pay-less-tax-interest",
-    "publishedAt": "2026-12-15T08:56:01.000Z"
-  },
-  {
-    "id": "f67929f94c1eff2c",
-    "title": "It’s tweakmas: wealthy shoppers head for Botox in Harrods while Christmas shopping",
-    "summary": "Affluent shoppers splashing out up to £12,000 on treatments at department stores during festive spending sprees.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/lifeandstyle/2026/dec/15/aesthetic-clinics-luxury-retailers-department-stores-surge-pre-festive-treatments",
-    "publishedAt": "2026-12-15T08:53:15.000Z"
-  },
-  {
-    "id": "dc3104116bcff4b6",
-    "title": "Victorian Greens vow to be ‘people’s opposition’ as they celebrate eclipsing Labor at home of labour movement",
-    "summary": "New opposition leader Ellen Sandell tells hundreds gathered at Trades Hall the Liberal government has shown its ‘true colours’ already.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/15/victorian-greens-vow-to-be-peoples-opposition-as-they-celebrate-eclipsing-labor-at-home-of-labour-movement",
-    "publishedAt": "2026-12-15T08:51:50.000Z"
   }
 ]
