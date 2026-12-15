@@ -1,5 +1,50 @@
 [
   {
+    "id": "b15269911eddec2d",
+    "title": "Snail are selective with their shell adornments",
+    "summary": "Certain sea snails adorn their shells with other objects, from urchin spines to bits of shell from other species — and they do so more selectively than researchers once thought.",
+    "category": "Science",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/14/nx-s1-6071962/snail-are-selective-with-their-shell-adornments",
+    "publishedAt": "2026-12-15T00:08:58.000Z"
+  },
+  {
+    "id": "6e60644c312b9735",
+    "title": "Will the Nvidia scandal help rival chip makers?",
+    "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o",
+    "publishedAt": "2026-12-15T00:03:13.000Z"
+  },
+  {
+    "id": "ee5283950ec42de4",
+    "title": "Piers Morgan: Milwaukee gunman who cited me in mosque attack was ‘sick, delusional loner’",
+    "summary": "Presenter responds to reports that Kaiden Fitterer had cited him as inspiration before deadly shooting.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/media/2026/dec/14/piers-morgan-milwaukee-gunman-who-cited-me-in-mosque-attack-was-sick-delusional-loner",
+    "publishedAt": "2026-12-14T23:38:24.000Z"
+  },
+  {
+    "id": "054bcb5bc7f8ee32",
+    "title": "Judge tosses Trump’s classified leak case against ex-FBI head James Comey",
+    "summary": "Comey has denounced the case as an abuse of power, while Trump has pledged to refile the charges.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss",
+    "publishedAt": "2026-12-14T23:33:57.000Z"
+  },
+  {
+    "id": "a737a0f260b4ad55",
+    "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+    "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo",
+    "publishedAt": "2026-12-14T23:27:58.000Z"
+  },
+  {
     "id": "48e6183d02d0bceb",
     "title": "Rogue pilot who dropped leaflets over Cuba located and arrested in Florida",
     "summary": "Canadian pilot who crashed plane in the Everglades was arrested after reportedly causing disturbances in Davenport.",
@@ -1278,6 +1323,15 @@
     "publishedAt": "2026-12-14T09:02:28.000Z"
   },
   {
+    "id": "84c2b6d8bbd89825",
+    "title": "Iran claims a drone attack on a Kuwaiti air base used by the US military",
+    "summary": "Kuwait came under drone attack early Monday.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/iran-claims-drone-attack-kuwaits-ali-al-salem-138898360",
+    "publishedAt": "2026-12-14T08:50:17.000Z"
+  },
+  {
     "id": "01946b653a5e28cd",
     "title": "Former Canadian Prime Minister Paul Martin dies at 88",
     "summary": "Former Canadian Prime Minister Paul Martin, who eliminated the country’s federal deficit as finance minister and helped create the Group of 20, has died.",
@@ -1294,59 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/14/can-you-guess-how-oil-gold-and-the-dollar-moved-in-2026?traffic_source=rss",
     "publishedAt": "2026-12-14T08:44:45.000Z"
-  },
-  {
-    "id": "e2d1f4719a90fd5d",
-    "title": "Even the dead are not safe from settlers as Palestinian cemeteries attacked",
-    "summary": "Settlers are attacking Palestinian graves and cemeteries in the occupied West Bank.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/14/even-the-dead-are-not-safe-from-settlers-as-palestinian-cemeteries-attacked?traffic_source=rss",
-    "publishedAt": "2026-12-14T08:34:18.000Z"
-  },
-  {
-    "id": "6bde7fd7817bd91c",
-    "title": "Geminid meteor shower peaks in one of the most active displays of the year",
-    "summary": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o",
-    "publishedAt": "2026-12-14T08:12:34.000Z"
-  },
-  {
-    "id": "d531d5532603b0e6",
-    "title": "‘I can’t spend cash, just in case’: how your childhood can shape your attitude to money",
-    "summary": "Readers tell us how their experiences with money when very young affected the rest of their lives.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/money/2026/dec/14/childhood-shape-attitude-to-money",
-    "publishedAt": "2026-12-14T08:00:28.000Z"
-  },
-  {
-    "id": "3ad9cde29dcac45e",
-    "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
-    "summary": "IndiGo said its systems had been restored and operations were returning to normal.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o",
-    "publishedAt": "2026-12-14T07:54:07.000Z"
-  },
-  {
-    "id": "98c22f977fb02b49",
-    "title": "Group of MPs urge Mahmood to review Prince Harry security arrangements",
-    "summary": "Home secretary is asked to intervene after Duke of Sussex is told he and family do not qualify for police protection.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/14/prince-harry-security-mps-shabana-mahmood",
-    "publishedAt": "2026-12-14T07:50:21.000Z"
-  },
-  {
-    "id": "5e5872d4b3dd16e4",
-    "title": "A Japanese man who was jailed by China for spying is heading home after serving his sentence",
-    "summary": "Japan's ambassador to China says that Japanese man who was convicted of espionage in China has been released and returned to his country.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/japanese-man-jailed-china-spying-heading-home-after-138898601",
-    "publishedAt": "2026-12-14T07:46:07.000Z"
   }
 ]
