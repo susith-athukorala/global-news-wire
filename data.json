@@ -1,5 +1,77 @@
 [
   {
+    "id": "7c9359b52411aa51",
+    "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+    "summary": "Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/cyberattack-leaves-shelves-empty-halts-online-shopping-australias-138931969",
+    "publishedAt": "2026-12-15T07:15:48.000Z"
+  },
+  {
+    "id": "8a6ed9cdef246352",
+    "title": "India coal mine explosion kills 2 people and leaves at least 53 workers trapped",
+    "summary": "A powerful explosion at an underground coal mine in India’s eastern state of West Bengal has killed two people and left at least 53 workers trapped.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/india-coal-mine-explosion-kills-2-people-leaves-138896871",
+    "publishedAt": "2026-12-15T07:09:52.000Z"
+  },
+  {
+    "id": "f67929f94c1eff2c",
+    "title": "It’s tweakmas: aesthetic clinics at luxury retailers report surge in pre-festive work",
+    "summary": "Exclusive: Affluent spending thousands on Botox or other treatments while Christmas shopping at stores such as Harrods.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/lifeandstyle/2026/dec/15/aesthetic-clinics-luxury-retailers-department-stores-surge-pre-festive-treatments",
+    "publishedAt": "2026-12-15T07:00:16.000Z"
+  },
+  {
+    "id": "676e348d5149329f",
+    "title": "University’s first ‘micro-qualification’ graduates: ‘This sort of thing isn’t usually for us’",
+    "summary": "Eleven women complete skills course taught in part of Bristol where few usually go on to higher education.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/education/2026/dec/15/bristol-university-micro-qualification-graduates",
+    "publishedAt": "2026-12-15T07:00:15.000Z"
+  },
+  {
+    "id": "93b45a0ad76f821a",
+    "title": "Short-dated gilts: why savvy UK savers are flocking to government bonds",
+    "summary": "People with a lot of money in traditional deposit accounts can use bonds to pay less tax on their interest.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/money/2026/dec/15/short-dated-gilts-uk-savers-government-bonds-pay-less-tax-interest",
+    "publishedAt": "2026-12-15T07:00:14.000Z"
+  },
+  {
+    "id": "4f05b1b71cfc4f47",
+    "title": "Why do Royal Mail’s postboxes keep disappearing?",
+    "summary": "We covered how one village had a sudden removal – now more boxes seem to have gone across Britain.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/money/2026/dec/15/why-do-royal-mails-postboxes-keep-disappearing",
+    "publishedAt": "2026-12-15T07:00:14.000Z"
+  },
+  {
+    "id": "f2ffbb0c47d2f0e5",
+    "title": "Moise Kouame and Lleyton Hewitt’s son Cruz handed Australian Open wildcards",
+    "summary": "Tennis legend Serena Williams and Australian veteran Nick Kyrgios are likely to get two of the remaining five wildcards.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/15/moise-kouame-and-lleyton-hewitts-son-cruz-handed-australian-open-wildcards?traffic_source=rss",
+    "publishedAt": "2026-12-15T06:36:33.000Z"
+  },
+  {
+    "id": "e925fbe508afc02b",
+    "title": "Victoria police ‘not equipped’ to act against CFMEU, Big Build inquiry hears, as Mick Gatto returns",
+    "summary": "‘Gone are the days where police are brought in as strike-breakers,’ assistant police commissioner Mark Galliott tells royal commission.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/15/cfmeu-big-build-royal-commission-victoria-police-mick-gatto-tshirt-ntwnfb",
+    "publishedAt": "2026-12-15T06:34:15.000Z"
+  },
+  {
     "id": "fee1da62293de9fd",
     "title": "First area opens in nature reserve expansion project",
     "summary": "Paxton Pits visitors can now explore additional footpaths, bird hides and viewpoints.",
@@ -52,6 +124,24 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/world/2026/dec/15/iran-arrests-militant-hijab-advocate-in-crackdown-on-perceived-extremists",
     "publishedAt": "2026-12-15T06:00:12.000Z"
+  },
+  {
+    "id": "9e42b3699bc8c69f",
+    "title": "Legendary investor Warren Buffett’s will revealed",
+    "summary": "American billionaire leaves $160m to his wife and children and bequeaths most of his fortune to charity.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/15/legendary-investor-warren-buffetts-will-revealed?traffic_source=rss",
+    "publishedAt": "2026-12-15T05:58:40.000Z"
+  },
+  {
+    "id": "81177c87d11f01d7",
+    "title": "G20 summit opens with leaders divided on Ukraine war, international trade",
+    "summary": "Trade disputes, Ukraine war, and AI regulations dominate discussions as G20 leaders gather for their annual summit.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss",
+    "publishedAt": "2026-12-15T05:57:44.000Z"
   },
   {
     "id": "b02d26599a809c99",
@@ -223,6 +313,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo",
     "publishedAt": "2026-12-15T02:18:29.000Z"
+  },
+  {
+    "id": "801ad3a2c576d25d",
+    "title": "Judge throws out classified leak case against former FBI boss James Comey",
+    "summary": "The criminal case was the third filed by the Department of Justice against Comey, a prominent critic of Trump. The president says it will be refiled.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o",
+    "publishedAt": "2026-12-15T02:06:56.000Z"
   },
   {
     "id": "735e98b82615f62d",
@@ -486,6 +585,15 @@
     "publishedAt": "2026-12-14T22:15:14.000Z"
   },
   {
+    "id": "f245953f05841c8a",
+    "title": "UK electric vehicle sales target to be cut by government",
+    "summary": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o",
+    "publishedAt": "2026-12-14T22:02:39.000Z"
+  },
+  {
     "id": "7a311444e8f40186",
     "title": "Eight states sue Trump administration over $1.1bn deal to cancel offshore wind lease",
     "summary": "Democratic-led states argue the agreement to pay German energy company RWE to abandon a project off New York’s coast violates federal law.",
@@ -637,6 +745,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o",
     "publishedAt": "2026-12-14T19:30:30.000Z"
+  },
+  {
+    "id": "ba9788eac3ff2658",
+    "title": "Putin denies Ukraine war an invasion on call to G20 summit",
+    "summary": "World leaders including Prime Minister Anthony Albanese are forced to sit silently as Russian President Vladimir Putin defends his invasion of Ukraine in a speech delivered via video link.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-15/vladimir-putin-defends-ukraine-war-at-g20-summit-via-video/107499870",
+    "publishedAt": "2026-12-14T19:26:33.000Z"
   },
   {
     "id": "126852c39df6bb53",
@@ -1231,122 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/14/irans-supreme-leader-rejects-top-clerical-rank-amid-power-consolidation?traffic_source=rss",
     "publishedAt": "2026-12-14T13:44:44.000Z"
-  },
-  {
-    "id": "9a4f97b986fa3d65",
-    "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
-    "summary": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
-    "publishedAt": "2026-12-14T13:33:39.000Z"
-  },
-  {
-    "id": "c2e2ee0d5ad46ee9",
-    "title": "Half of UK’s restaurants and pubs cut or freeze Christmas menu prices to tempt customers",
-    "summary": "Study shows under-pressure chains reducing prices and turning to novel offers such as ‘Breakfast with Santa’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/14/half-of-uk-restaurants-and-pubs-cut-or-freeze-christmas-menu-prices-to-tempt-customers",
-    "publishedAt": "2026-12-14T13:31:00.000Z"
-  },
-  {
-    "id": "1b656c1e8f4a766c",
-    "title": "Manchester City lawyer David Pannick confident of winning appeal as hearing begins",
-    "summary": "Manchester City’s leading lawyer, David Pannick, said he was confident the club would win their appeal against the verdict that they breached Premier League financial rules as he arrived for the hearing on Monday.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/football/2026/dec/14/manchester-city-lawyer-lord-pannick-confident-appeal-premier-league-verdict",
-    "publishedAt": "2026-12-14T13:11:53.000Z"
-  },
-  {
-    "id": "42c282c330397982",
-    "title": "AJ Bell latest firm hit by suspected cyber attack",
-    "summary": "The investment firm says it has \"identified a security incident\" and is contacting affected customers.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o",
-    "publishedAt": "2026-12-14T13:05:23.000Z"
-  },
-  {
-    "id": "05b419535a4d7f8e",
-    "title": "Testing finds microplastics in every water sample from Chesapeake Bay",
-    "summary": "Research team conducted tests and found microplastic pollution throughout bay and its rivers and streams.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/14/microplastics-chesapeake-bay",
-    "publishedAt": "2026-12-14T13:00:52.000Z"
-  },
-  {
-    "id": "bbd04a14557fcd2d",
-    "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-    "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o",
-    "publishedAt": "2026-12-14T12:53:07.000Z"
-  },
-  {
-    "id": "bd16d75cf62fd590",
-    "title": "Manchester residents to be at heart of city’s discussions on reparations",
-    "summary": "City council last month formally acknowledged role enslavement and colonialism played in city’s development.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/news/2026/dec/14/manchester-residents-to-be-at-heart-of-citys-discussions-on-reparations",
-    "publishedAt": "2026-12-14T12:45:55.000Z"
-  },
-  {
-    "id": "f45654c719f0146b",
-    "title": "AJ Bell investment platform says customers’ data accessed in cyber-attack",
-    "summary": "Hacking of firm, which says assets or investments remain secure, follows incident at Hargreaves Lansdown.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown",
-    "publishedAt": "2026-12-14T12:45:01.000Z"
-  },
-  {
-    "id": "4ccdb49a694653ac",
-    "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
-    "summary": "Three years after Hamas launched attacks from Gaza, Israel's new Prime Minister Gadi Eisenkot has launched a long-delayed independent investigation into the country's intelligence failures.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
-    "publishedAt": "2026-12-14T12:42:40.000Z"
-  },
-  {
-    "id": "9380da492ecd34de",
-    "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
-    "summary": "Sunday's attacks come days after Colombian President Abelardo de la Espriella said his helicopter was targeted in a drone strike last week.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do",
-    "publishedAt": "2026-12-14T12:38:03.000Z"
-  },
-  {
-    "id": "a5e7c3e7d3caf0e4",
-    "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
-    "summary": "Sir Richard Knighton tells the BBC the UK faces increased threats from Russia but it is \"very clear\" Putin wants to avoid a war with Nato.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo",
-    "publishedAt": "2026-12-14T12:36:25.000Z"
-  },
-  {
-    "id": "ac84cff5f1dbc302",
-    "title": "Russia likely to escalate attacks on Ukraine, avoid war with NATO: UK intelligence",
-    "summary": "British intelligence chiefs say Russia doesn’t want war with the West but is likely to escalate its war against Ukraine.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/russia-escalate-attacks-ukraine-avoid-war-nato-uk-138898979",
-    "publishedAt": "2026-12-14T12:34:27.000Z"
-  },
-  {
-    "id": "48bc6a712c97b33b",
-    "title": "Strong earthquake in northwest China kills at least 62 as rescuers search in freezing temperatures",
-    "summary": "State media are reporting that a strong earthquake has struck a rural area of northwestern China, toppling houses made of stone, killing at least 62 people, and trapping dozens more under the rubble in freezing temperatures.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/strong-earthquake-northwest-china-kills-39-138894863",
-    "publishedAt": "2026-12-14T12:34:15.000Z"
   }
 ]
