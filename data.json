@@ -1,5 +1,77 @@
 [
   {
+    "id": "a737a0f260b4ad55",
+    "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+    "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo",
+    "publishedAt": "2026-12-15T15:06:25.000Z"
+  },
+  {
+    "id": "f75bae335eb9722a",
+    "title": "Guardian telethon helps push charity appeal donations beyond £250,000",
+    "summary": "Readers call team of journalists with donations to help poorer communities devastated by floods, drought and fires.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/dec/15/guardian-telethon-charity-appeal-donations",
+    "publishedAt": "2026-12-15T15:01:38.000Z"
+  },
+  {
+    "id": "18531e9a6ba71cb5",
+    "title": "California court indicates it may block commutation of more than 500 death sentences",
+    "summary": "Chief justice gives governor Gavin Newsom until Friday to submit additional details as proposal is one vote short.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/15/california-supreme-court-death-sentence-commutations",
+    "publishedAt": "2026-12-15T14:58:05.000Z"
+  },
+  {
+    "id": "a372542bf1da082f",
+    "title": "£9.1bn car finance compensation scheme scrapped: what happens with payouts?",
+    "summary": "What UK drivers should do after the FCA abandoned its scheme, and whether they will get paid less as a result.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/15/car-finance-compensation-scheme-payouts-drivers-fca",
+    "publishedAt": "2026-12-15T14:53:37.000Z"
+  },
+  {
+    "id": "4b45e83da3d35f95",
+    "title": "Germany’s first far-right state leader vows to open office to oversee mass deportations",
+    "summary": "Saxony-Anhalt premier Ulrich Siegmund also promises compulsory work for asylum seekers in inaugural address to state parliament.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/15/afd-state-leader-office-mass-deportations",
+    "publishedAt": "2026-12-15T14:46:27.000Z"
+  },
+  {
+    "id": "9f16523ae9925f88",
+    "title": "Burnham will be baffled by ‘strategic defeat’ row about Russia. It has been the Whitehall line for years",
+    "summary": "His comments, criticised by Boris Johnson, echoes those of MI6 head this month and top Nato commander in October.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/15/burnham-strategic-defeat-russia-row-boris-johnson-mi6-nato",
+    "publishedAt": "2026-12-15T14:31:26.000Z"
+  },
+  {
+    "id": "382a3ecf5eb94c37",
+    "title": "Radio 4 names Clare Balding as new host of Desert Island Discs",
+    "summary": "Presenter of BBC show Ramblings says ‘it’s time to swap my walking boots for flip-flops’ as she succeeds Lauren Laverne.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/tv-and-radio/2026/dec/15/radio-4-names-clare-balding-new-host-desert-island-discs",
+    "publishedAt": "2026-12-15T14:31:00.000Z"
+  },
+  {
+    "id": "4fea7eb806abaacf",
+    "title": "Teams race to rescue at least 50 trapped miners after India coalmine blast",
+    "summary": "Rescuers are navigating deep tunnels filled with toxic gas as relatives of missing miners clash with police.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/15/india-coalmine-explosion-miners-trapped-chinakuri-mine",
+    "publishedAt": "2026-12-15T14:29:54.000Z"
+  },
+  {
     "id": "9f16fcf29bcee20c",
     "title": "Iran hardliners upset after sidelined reformist Khatami calls for change",
     "summary": "Former President Mohammad Khatami believes people are ‘exhausted’, but the Islamic Republic must remain in power.",
@@ -126,6 +198,15 @@
     "publishedAt": "2026-12-15T13:46:22.000Z"
   },
   {
+    "id": "d1d1256062efd2b7",
+    "title": "Sudanese military drone strikes on a paramilitary camp in Darfur kill at least 160, officials say",
+    "summary": "Sudanese officials say that military drone strikes hit a paramilitary camp in Sudan’s western region of Darfur and killed at least 160 fighters.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/sudanese-military-drone-strikes-paramilitary-camp-darfur-kill-138936541",
+    "publishedAt": "2026-12-15T13:38:54.000Z"
+  },
+  {
     "id": "3331ec35101a347d",
     "title": "Germany’s far-right governor lays out plans on migrants and media",
     "summary": "Germany's first far-right governor since World War II has announced plans to encourage migrants to leave and require asylum-seekers to work.",
@@ -133,6 +214,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/germanys-governor-lays-plans-migrants-media-gender-inclusive-138937322",
     "publishedAt": "2026-12-15T13:38:30.000Z"
+  },
+  {
+    "id": "f245953f05841c8a",
+    "title": "UK electric vehicle sales target to be cut by government",
+    "summary": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o",
+    "publishedAt": "2026-12-15T13:31:51.000Z"
   },
   {
     "id": "56ce82c4ff785fb5",
@@ -223,6 +313,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/15/christa-pike-execution-drugs-independent-testing",
     "publishedAt": "2026-12-15T12:58:24.000Z"
+  },
+  {
+    "id": "125ecdcb8343c103",
+    "title": "Three people injured after planes clip tails at JFK airport in New York",
+    "summary": "Authorities say three people received minor injuries and that the airport is running as normal.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o",
+    "publishedAt": "2026-12-15T12:51:18.000Z"
   },
   {
     "id": "7f14d93131776333",
@@ -1249,104 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs",
     "publishedAt": "2026-12-15T00:58:30.000Z"
-  },
-  {
-    "id": "9f9897192c9e3ae3",
-    "title": "'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items",
-    "summary": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo",
-    "publishedAt": "2026-12-15T00:55:35.000Z"
-  },
-  {
-    "id": "9dc6065fc14819fb",
-    "title": "Social care failings enough to make blood boil, says government review",
-    "summary": "Interim report from Casey Commission reveals devastating failures in England's care system and calls for radical overhaul.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo",
-    "publishedAt": "2026-12-15T00:41:44.000Z"
-  },
-  {
-    "id": "a6ab4b6a60a51511",
-    "title": "Delcy Rodriguez announces Venezuela’s ‘largest’ presidential pardon",
-    "summary": "Rodriguez's interim government has come under pressure from the US and opposition groups to release political prisoners.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon?traffic_source=rss",
-    "publishedAt": "2026-12-15T00:41:35.000Z"
-  },
-  {
-    "id": "758cbdbf09a3736c",
-    "title": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
-    "summary": "Locals welcome Independent Planning Commission decision to reject Bowdens silver project due to potential for ‘irreversible adverse health effects’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
-    "publishedAt": "2026-12-15T00:39:41.000Z"
-  },
-  {
-    "id": "34c2e139dfb47b8d",
-    "title": "Warren Buffett’s will sets aside millions for his longtime employees",
-    "summary": "Billionaire leaves millions to family, assistant and CFO, and $100,000 for Berkshire Hathaway workers of six months or more.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details",
-    "publishedAt": "2026-12-15T00:34:43.000Z"
-  },
-  {
-    "id": "f0b95e3d4223f472",
-    "title": "How India became the world's 'protest capital'",
-    "summary": "India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo",
-    "publishedAt": "2026-12-15T00:31:52.000Z"
-  },
-  {
-    "id": "61fb466e33dbe51e",
-    "title": "Town's police force resigns after 70-year-old woman tasered in traffic stop",
-    "summary": "A tiny Oklahoma town is grappling with the fallout after an elderly woman was pepper-sprayed and tasered.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o",
-    "publishedAt": "2026-12-15T00:25:06.000Z"
-  },
-  {
-    "id": "b15269911eddec2d",
-    "title": "Snail are selective with their shell adornments",
-    "summary": "Certain sea snails adorn their shells with other objects, from urchin spines to bits of shell from other species — and they do so more selectively than researchers once thought.",
-    "category": "Science",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/14/nx-s1-6071962/snail-are-selective-with-their-shell-adornments",
-    "publishedAt": "2026-12-15T00:08:58.000Z"
-  },
-  {
-    "id": "6e60644c312b9735",
-    "title": "Will the Nvidia scandal help rival chip makers?",
-    "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o",
-    "publishedAt": "2026-12-15T00:03:13.000Z"
-  },
-  {
-    "id": "ee5283950ec42de4",
-    "title": "Piers Morgan: Milwaukee gunman who cited me in mosque attack was ‘sick, delusional loner’",
-    "summary": "Presenter responds to reports that Kaiden Fitterer had cited him as inspiration before deadly shooting.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/media/2026/dec/14/piers-morgan-milwaukee-gunman-who-cited-me-in-mosque-attack-was-sick-delusional-loner",
-    "publishedAt": "2026-12-14T23:38:24.000Z"
-  },
-  {
-    "id": "054bcb5bc7f8ee32",
-    "title": "Judge tosses Trump’s classified leak case against ex-FBI head James Comey",
-    "summary": "Comey has denounced the case as an abuse of power, while Trump has pledged to refile the charges.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss",
-    "publishedAt": "2026-12-14T23:33:57.000Z"
   }
 ]
