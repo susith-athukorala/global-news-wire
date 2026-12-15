@@ -1,5 +1,95 @@
 [
   {
+    "id": "31057f7381b2c01f",
+    "title": "Credit union closes as members' savings returned",
+    "summary": "Nearly 400 members will have money returned after Medway Credit Union stopped trading.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6d913j8y0vdo",
+    "publishedAt": "2026-12-15T20:12:06.000Z"
+  },
+  {
+    "id": "a371eb1fd773ecbc",
+    "title": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
+    "summary": "Jesus Ochoa, a Customs and Border Protection agent, shot the Minneapolis nurse nearly a year ago.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
+    "publishedAt": "2026-12-15T19:50:49.000Z"
+  },
+  {
+    "id": "b7e6b0ee8e40e1fb",
+    "title": "US House Democrats lay out plan to renew Epstein investigation next year",
+    "summary": "The 'roadmap' outlines how Congress might obtain and release roughly 2.5 million pages of unreleased Epstein files.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/15/us-house-democrats-lay-out-plan-to-renew-epstein-investigation-next-year?traffic_source=rss",
+    "publishedAt": "2026-12-15T19:47:40.000Z"
+  },
+  {
+    "id": "40c43688a7a4cff8",
+    "title": "Indigenous leader Chief Raoni’s body transported to Amazon village for traditional burial",
+    "summary": "The body of Indigenous leader Raoni Metuktire was being taken Tuesday to his family’s Amazonian village for traditional funeral rites and burial, a day after he died at an estimated age of 94.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/indigenous-leader-chief-raonis-body-transported-amazon-village-138945929",
+    "publishedAt": "2026-12-15T19:43:34.000Z"
+  },
+  {
+    "id": "c3a1c538d996890a",
+    "title": "UN rights chief denounces killings in anti-gang offensive as thousands of Haitians flee",
+    "summary": "The U.N. said at least 297 people were killed and 150 others injured this month as Haitian and foreign forces stepped up their offensive against gangs in Carrefour, a key corridor just west of Haiti’s capital, Port-au-Prince.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/rights-chief-denounces-killings-anti-gang-offensive-thousands-138948099",
+    "publishedAt": "2026-12-15T19:43:25.000Z"
+  },
+  {
+    "id": "89ef488b9b9aed76",
+    "title": "Colombia's president expels Cuban diplomats as tensions between both countries escalate",
+    "summary": "Colombian President Abelardo de la Espriella says Cuba’s ambassador and aides must leave the country by 6 p.m. local time.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/colombias-president-expels-cuban-diplomats-tensions-countries-escalate-138949943",
+    "publishedAt": "2026-12-15T19:41:56.000Z"
+  },
+  {
+    "id": "59e97f1a68243846",
+    "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+    "summary": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo",
+    "publishedAt": "2026-12-15T19:32:53.000Z"
+  },
+  {
+    "id": "6f37a740fb6f33fd",
+    "title": "Privately prescribed cannabis may be riskier than illicit drug, UK advisers warn",
+    "summary": "Government review raises concerns over strength of products, prescribing practices and lack of evidence of effectiveness.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/dec/15/privately-prescribed-cannabis-risk-illicit-drug-advisers-warn",
+    "publishedAt": "2026-12-15T19:24:45.000Z"
+  },
+  {
+    "id": "1f8a09de448ba710",
+    "title": "Trump scrambles to get G20 summit back on track after Lavrov controversy",
+    "summary": "Photo of Marco Rubio and JD Vance bantering with Russian foreign minister Sergei Lavrov at summit sparks criticisms.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
+    "publishedAt": "2026-12-15T19:16:15.000Z"
+  },
+  {
+    "id": "58664e62237c1ad2",
+    "title": "Tiny metal boxes, maggots in food: inside ‘torture’ at Alligator Alcatraz immigration jail",
+    "summary": "Senator Jon Ossoff investigated the Florida detention facility for 10 months, reporting on ‘severe rights abuses’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/15/alligator-alcatraz-jail-ossoff-investigation",
+    "publishedAt": "2026-12-15T19:15:53.000Z"
+  },
+  {
     "id": "9508af48cb0dcca4",
     "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
     "summary": "FBI agent George Piro spent six months in Iraq with Saddam. His memoir paints a portrait of a complicated man who wrote poetry and was afraid of flying — and also committed crimes against humanity.",
@@ -7,6 +97,15 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
     "publishedAt": "2026-12-15T19:10:20.000Z"
+  },
+  {
+    "id": "ab89a91fa418de58",
+    "title": "Trump to sit for deposition in BBC defamation lawsuit starting January 19",
+    "summary": "The US president is seeking $10bn in damages over a documentary about the January 6, 2021 attack on the US Capitol.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/15/trump-to-sit-for-deposition-in-bbc-defamation-lawsuit-starting-january-19?traffic_source=rss",
+    "publishedAt": "2026-12-15T19:10:18.000Z"
   },
   {
     "id": "0f8d02f3842cdfac",
@@ -1170,6 +1269,24 @@
     "publishedAt": "2026-12-15T09:00:16.000Z"
   },
   {
+    "id": "93b45a0ad76f821a",
+    "title": "Short-dated gilts: why savvy UK savers are flocking to government bonds",
+    "summary": "People with a lot of money in traditional deposit accounts can use bonds to pay less tax on their interest.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/money/2026/dec/15/short-dated-gilts-uk-savers-government-bonds-pay-less-tax-interest",
+    "publishedAt": "2026-12-15T08:56:01.000Z"
+  },
+  {
+    "id": "f67929f94c1eff2c",
+    "title": "It’s tweakmas: wealthy shoppers head for Botox in Harrods while Christmas shopping",
+    "summary": "Affluent shoppers splashing out up to £12,000 on treatments at department stores during festive spending sprees.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/lifeandstyle/2026/dec/15/aesthetic-clinics-luxury-retailers-department-stores-surge-pre-festive-treatments",
+    "publishedAt": "2026-12-15T08:53:15.000Z"
+  },
+  {
     "id": "dc3104116bcff4b6",
     "title": "Victorian Greens vow to be ‘people’s opposition’ as they celebrate eclipsing Labor at home of labour movement",
     "summary": "New opposition leader Ellen Sandell tells hundreds gathered at Trades Hall the Liberal government has shown its ‘true colours’ already.",
@@ -1231,122 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/business/2026/dec/15/astrazeneca-buy-us-obesity-drugmaker-rhythm-pharmaceuticals",
     "publishedAt": "2026-12-15T08:24:43.000Z"
-  },
-  {
-    "id": "186f37038ef42a92",
-    "title": "A fake job offer led a couple into the world of Southeast Asia's scam compounds",
-    "summary": "Thousands of people are lured into Southeast Asia's scam compounds through fake job offers. A Thai couple tells NPR how they were trafficked to Cambodia and forced to help launder money from online fraud.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/15/nx-s1-6079597/a-fake-job-offer-asia-scam-compounds",
-    "publishedAt": "2026-12-15T08:21:29.000Z"
-  },
-  {
-    "id": "25bc040ec0bc4260",
-    "title": "Sudan’s army bombs RSF military headquarters in Nyala",
-    "summary": "A senior army source says at least 150 RSF members were killed in the attack late on Monday.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala?traffic_source=rss",
-    "publishedAt": "2026-12-15T08:20:16.000Z"
-  },
-  {
-    "id": "c40f59408327272c",
-    "title": "Car finance compensation scheme abandoned after watchdog errors",
-    "summary": "Drivers will now have to go to individual lenders to get compensation instead of a central scheme.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo",
-    "publishedAt": "2026-12-15T08:16:28.000Z"
-  },
-  {
-    "id": "a2c35b45a7fb4c25",
-    "title": "Pay growth fails to outstrip price rises for first time in more than three years",
-    "summary": "Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c65y150d1n3go",
-    "publishedAt": "2026-12-15T08:03:51.000Z"
-  },
-  {
-    "id": "24cc0d39098d798b",
-    "title": "How is embattled Hezbollah’s regional role evolving as protests hit Beirut?",
-    "summary": "Analysts say Hezbollah is still active in Yemen and Syria, though its regional relations have evolved with developments.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/features/2026/12/15/how-is-embattled-hezbollahs-regional-role-evolving-as-protests-hit-beirut?traffic_source=rss",
-    "publishedAt": "2026-12-15T08:00:12.000Z"
-  },
-  {
-    "id": "158640d8aea63d06",
-    "title": "Dangerous AI incident could be weeks aways, warns PM",
-    "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o",
-    "publishedAt": "2026-12-15T07:53:54.000Z"
-  },
-  {
-    "id": "b22adef4339567c0",
-    "title": "Hope and anguish as Indian miners remain trapped since Sunday",
-    "summary": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o",
-    "publishedAt": "2026-12-15T07:53:41.000Z"
-  },
-  {
-    "id": "f748468908b2b098",
-    "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
-    "summary": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo",
-    "publishedAt": "2026-12-15T07:53:08.000Z"
-  },
-  {
-    "id": "67ad93da03eeab98",
-    "title": "People displaced by deadly earthquake in northwest China face freezing temperatures",
-    "summary": "Thousands of people displaced by a deadly earthquake in northwestern China are facing freezing temperatures as authorities rush relief supplies to the area.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/people-displaced-deadly-earthquake-northwest-china-face-freezing-138930780",
-    "publishedAt": "2026-12-15T07:42:28.000Z"
-  },
-  {
-    "id": "f25c52d81c2b8516",
-    "title": "UK wage growth grinds to halt and unemployment rises",
-    "summary": "Data comes in week Bank of England is expected to raise interest rates to combat rising inflation.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates",
-    "publishedAt": "2026-12-15T07:35:48.000Z"
-  },
-  {
-    "id": "a37d98de63fe5c6b",
-    "title": "Burnham plans to embed AI across UK public services and economy",
-    "summary": "NHS, schools and councils would use technology more widely under 10-year plan that also seeks to ensure human oversight.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
-    "publishedAt": "2026-12-15T07:33:37.000Z"
-  },
-  {
-    "id": "4ae01a9c28a32f44",
-    "title": "How Simi Garewal’s chatshow changed celebrity interviews in India",
-    "summary": "Long before social media gave fans access to celebrities’ lives, Garewal asked the biggest stars, from Rekha to Ratan Tata, questions that most wouldn’t.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/14/how-simi-garewals-chatshow-changed-celebrity-interviews-in-india",
-    "publishedAt": "2026-12-15T07:30:14.000Z"
-  },
-  {
-    "id": "7c9359b52411aa51",
-    "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
-    "summary": "Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/cyberattack-leaves-shelves-empty-halts-online-shopping-australias-138931969",
-    "publishedAt": "2026-12-15T07:15:48.000Z"
   }
 ]
