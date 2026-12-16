@@ -1,5 +1,23 @@
 [
   {
+    "id": "f9dc272c2b374f9d",
+    "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+    "summary": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo",
+    "publishedAt": "2026-12-16T10:05:00.000Z"
+  },
+  {
+    "id": "9632286c019d02aa",
+    "title": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
+    "summary": "Revelations expected to raise further questions over ability to lead world’s most valuable AI chip company.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
+    "publishedAt": "2026-12-16T09:47:16.000Z"
+  },
+  {
     "id": "2a7e3e585288e086",
     "title": "Japan’s yen continues slide, nearing low that triggered intervention",
     "summary": "Currency sinks below 162 per dollar, close to 40-year low that prompted joint US-Japanese response.",
@@ -106,6 +124,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/south-korea-north-korea-launched-unidentified-projectile-sea-138966204",
     "publishedAt": "2026-12-16T08:16:28.000Z"
+  },
+  {
+    "id": "5ce23a9feee7ecba",
+    "title": "Russia and Ukraine say major prisoner swap is underway, exchanging 500 from each side",
+    "summary": "Russia and Ukraine say they have exchanged at least 500 prisoners of war from each side, in the first stage of a large-scale swap that was negotiated at U.S.-mediated talks last month.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/biggest-prisoner-swap-russia-ukraine-war-expected-place-138933195",
+    "publishedAt": "2026-12-16T08:10:14.000Z"
   },
   {
     "id": "582abeb584dba2d8",
@@ -1321,32 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko",
     "publishedAt": "2026-12-15T16:49:17.000Z"
-  },
-  {
-    "id": "56355b5a8cc20f9d",
-    "title": "Europe votes to develop independent astronaut programme",
-    "summary": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go",
-    "publishedAt": "2026-12-15T16:49:01.000Z"
-  },
-  {
-    "id": "c40f59408327272c",
-    "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-    "summary": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo",
-    "publishedAt": "2026-12-15T16:46:39.000Z"
-  },
-  {
-    "id": "5b1159578fe2777f",
-    "title": "Canada, Brazil announce launch of bilateral free trade deal negotiations",
-    "summary": "Canada, Mexico and Brazil also launch new cooperation framework, as regional powers seek to diversify from US.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/15/canada-announces-free-trade-deal-negotiations-with-brazil?traffic_source=rss",
-    "publishedAt": "2026-12-15T16:43:49.000Z"
   }
 ]
