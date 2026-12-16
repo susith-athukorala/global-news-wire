@@ -1,5 +1,59 @@
 [
   {
+    "id": "d9443923fe83ab54",
+    "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
+    "summary": "Team behind 100 new AI-related signs hope they will give deaf people greater ability to discuss the technology.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
+    "publishedAt": "2026-12-16T11:08:31.000Z"
+  },
+  {
+    "id": "a3838441ba7b3cff",
+    "title": "New-gas powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+    "summary": "At least 130 new gas-fired power plants are planned to meet AI datacenters’ growing energy needs, potentially releasing 864m tons of greenhouse gas emissions a year.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+    "publishedAt": "2026-12-16T11:01:36.000Z"
+  },
+  {
+    "id": "c9c2f18fc6cf7158",
+    "title": "Democratic senators lend support to suit by Palestinians challenging military aid to Israel",
+    "summary": "Senators ask court to reject US bid to dismiss case that invokes Leahy law barring aid to foreign security forces that commit human rights violations.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/16/democratic-senators-palestinian-suit-military-aid-israel",
+    "publishedAt": "2026-12-16T11:00:37.000Z"
+  },
+  {
+    "id": "b6f262ae0ecbcafa",
+    "title": "Tuna sourced from fishery accused of forced labour should have ecolabel suspended, say campaigners",
+    "summary": "Unions and rights groups call on the UK’s Marine Stewardship Council to act, saying ‘a blue tick must never hide human rights abuses’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/16/msc-tuna-fishers-forced-labour-suspend-certification-unions-urge",
+    "publishedAt": "2026-12-16T11:00:36.000Z"
+  },
+  {
+    "id": "3329d84e836ee5a1",
+    "title": "‘Part of the job’: US snowplow driver carves 50-mile path to help baby get emergency care",
+    "summary": "Idaho snowplow driver clears path for ambulance to help infant get specialized emergency hospital care during storm.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/16/snowplow-emergency-care-baby",
+    "publishedAt": "2026-12-16T11:00:36.000Z"
+  },
+  {
+    "id": "e73420b23d218f4c",
+    "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims",
+    "summary": "Businessman accused by 12 more women of sexual abuse or predatory behaviour during 80s and 90s, which he denies.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/16/west-ham-co-owner-david-sullivan-sexual-misconduct-claims",
+    "publishedAt": "2026-12-16T10:28:35.000Z"
+  },
+  {
     "id": "f9dc272c2b374f9d",
     "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
     "summary": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
@@ -7,6 +61,33 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo",
     "publishedAt": "2026-12-16T10:05:00.000Z"
+  },
+  {
+    "id": "ab47309f435f52c8",
+    "title": "Tribal protesters demanding land and jobs storm India state parliament",
+    "summary": "Two-hour siege sees violence break out between protesters and police, prompting rebuke from opposition groups.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss",
+    "publishedAt": "2026-12-16T10:02:47.000Z"
+  },
+  {
+    "id": "278fd1edf73343fe",
+    "title": "Igor Dodik becomes PM of Bosnia’s Republika Srpska after father’s ouster",
+    "summary": "Republika Srpska’s parliament voted Dodik into office, two months after he claimed victory in a general election.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/16/igor-dodik-becomes-youngest-pm-of-bosnias-serbs-after-fathers-ouster?traffic_source=rss",
+    "publishedAt": "2026-12-16T10:01:50.000Z"
+  },
+  {
+    "id": "18a3c28a90b1bea3",
+    "title": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
+    "summary": "Prime Minister Andy Burnham has promised a 'robust' response to the cyberattack, allegedly carried out by Russia.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
+    "publishedAt": "2026-12-16T09:48:44.000Z"
   },
   {
     "id": "9632286c019d02aa",
@@ -1267,86 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/sports/2026/12/15/fernandes-rashford-not-good-enough-to-be-at-man-united-says-rooney?traffic_source=rss",
     "publishedAt": "2026-12-15T17:29:35.000Z"
-  },
-  {
-    "id": "18c689ab8519e91b",
-    "title": "France proposes social media ban for children",
-    "summary": "Macron welcomes a European Commission decision allowing Paris to move ahead with restrictions for under-15s.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/15/france-proposes-social-media-ban-for-children?traffic_source=rss",
-    "publishedAt": "2026-12-15T17:25:50.000Z"
-  },
-  {
-    "id": "3e268951cce1bbdc",
-    "title": "BP predicts fossil fuel demand will rise into 2030s as it refocuses on production",
-    "summary": "Strategy from new CEO Meg O’Neill seeks ‘almost double’ returns of existing investment to drive debt reduction plan.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
-    "publishedAt": "2026-12-15T17:08:34.000Z"
-  },
-  {
-    "id": "919728c71721a791",
-    "title": "Trump says Turkiye’s purchase of F-35s ‘all set to go’",
-    "summary": "The fighter jets will be 'delivered quickly', says US President Trump.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to-go?traffic_source=rss",
-    "publishedAt": "2026-12-15T17:08:03.000Z"
-  },
-  {
-    "id": "04df59c304019b4d",
-    "title": "Trump’s side hustles turn G20 into deal-making bazaar focused on US interests",
-    "summary": "Instead of joint communiques, multilateral declarations or policies, this summit was largely a commercial transaction.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/15/trump-side-hustles-turn-g20-deal-making-bazaar-us-interests",
-    "publishedAt": "2026-12-15T17:03:47.000Z"
-  },
-  {
-    "id": "db85c42b2fab6045",
-    "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-    "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go",
-    "publishedAt": "2026-12-15T17:02:38.000Z"
-  },
-  {
-    "id": "694ceb147646c118",
-    "title": "Deaths of mother and four children in Manchester arson attack probably preventable, coroner rules",
-    "summary": "Inquest told state agencies involved with Michelle Pearson and her family missed opportunities to intervene before fire.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/15/michelle-pearson-children-deaths-arson-manchester-probably-preventable-coroner",
-    "publishedAt": "2026-12-15T17:01:52.000Z"
-  },
-  {
-    "id": "85e21b23d1fe9db1",
-    "title": "Trump puts himself at the center of G20 in Miami",
-    "summary": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
-    "publishedAt": "2026-12-15T17:01:00.000Z"
-  },
-  {
-    "id": "9e97a2be805d931c",
-    "title": "UN rights chief decries death toll of nearly 300 in Haiti anti-gang drive",
-    "summary": "Anti-gang forces, including Salvadoran troops, may be failing to respect international human rights law: UN official.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive?traffic_source=rss",
-    "publishedAt": "2026-12-15T16:54:51.000Z"
-  },
-  {
-    "id": "36922cc80be7a46f",
-    "title": "Belgium confirms raids on houses linked to DR Congo president",
-    "summary": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko",
-    "publishedAt": "2026-12-15T16:49:17.000Z"
   }
 ]
