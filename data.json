@@ -1,5 +1,41 @@
 [
   {
+    "id": "25e32c3d61dafefa",
+    "title": "Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians",
+    "summary": "The shooting comes less than two weeks after separatists attacked a major mining project in the mineral-rich province.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss",
+    "publishedAt": "2026-12-16T01:56:16.000Z"
+  },
+  {
+    "id": "47b2df43169d32de",
+    "title": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
+    "summary": "First-ever government advisory follows surge in cyber-attacks on businesses and services in New Zealand and around the globe.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
+    "publishedAt": "2026-12-16T01:50:29.000Z"
+  },
+  {
+    "id": "36942628f1706e61",
+    "title": "Kunmanara (Betty) Muffler, renowned Indigenous artist, healer and activist, dies aged 82",
+    "summary": "As a child, Muffler was displaced by British nuclear testing at Maralinga. She began painting distinctive monochromatic paintings dedicated to healing Country in her seventies.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/artanddesign/2026/dec/16/kunmanara-betty-muffler-renowned-indigenous-artist-healer-and-activist-dies-aged-82",
+    "publishedAt": "2026-12-16T01:36:31.000Z"
+  },
+  {
+    "id": "c267e8a8b90b3d09",
+    "title": "Cuba to pardon more than 700 people",
+    "summary": "The Cuban government has announced plans to pardon 709 individuals as part of the Christmas holiday celebrations.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/cuba-pardon-700-people-unclear-people-imprisoned-political-138960157",
+    "publishedAt": "2026-12-16T01:20:13.000Z"
+  },
+  {
     "id": "53f28d5bcbda8bef",
     "title": "Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court",
     "summary": "Mahdawi, a Columbia University student, faces the 2nd US Circuit Court of Appeals as he fights deportation under Trump.",
@@ -7,6 +43,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/16/fighting-for-home-palestinian-activist-mohsen-mahdawi-returns-to-us-court?traffic_source=rss",
     "publishedAt": "2026-12-16T00:55:37.000Z"
+  },
+  {
+    "id": "5e287373e19acecc",
+    "title": "'Conflict of interest' questions hang over Trump's new trade deal",
+    "summary": "Vietnamese authorities confirm they approved a Trump Tower on Friday, local time, just before the country's president flew to the G20 summit in the United States.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-16/vietnam-us-trade-deal-follows-trump-tower-hanoi-approval/107501424",
+    "publishedAt": "2026-12-16T00:48:35.000Z"
   },
   {
     "id": "8dea9e5930817e77",
@@ -124,6 +169,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss",
     "publishedAt": "2026-12-15T22:40:47.000Z"
+  },
+  {
+    "id": "58511efe56668288",
+    "title": "Two planes clip tails on the ground at New York Airport",
+    "summary": "The Federal Aviation Authority is investigating if misty and rainy weather was a factor.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-16/planes-clip-tails-new-york-jfk-airport-on-ground/107504658",
+    "publishedAt": "2026-12-15T22:25:41.000Z"
   },
   {
     "id": "ccf0d22153c85df0",
@@ -855,6 +909,15 @@
     "publishedAt": "2026-12-15T14:31:00.000Z"
   },
   {
+    "id": "54446b7a07d13d52",
+    "title": "Car finance compensation scheme axed - how does it affect you?",
+    "summary": "Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo",
+    "publishedAt": "2026-12-15T14:30:22.000Z"
+  },
+  {
     "id": "4fea7eb806abaacf",
     "title": "Teams race to rescue at least 50 trapped miners after India coalmine blast",
     "summary": "Rescuers are navigating deep tunnels filled with toxic gas as relatives of missing miners clash with police.",
@@ -862,6 +925,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/world/2026/dec/15/india-coalmine-explosion-miners-trapped-chinakuri-mine",
     "publishedAt": "2026-12-15T14:29:54.000Z"
+  },
+  {
+    "id": "f90918d3a3edb527",
+    "title": "Net zero plan shows 'scale of the challenge' for Wales, says first minister",
+    "summary": "Wales \"cannot deliver net zero emissions\" without \"urgent, co-ordinated action\" and funding, FM says.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo",
+    "publishedAt": "2026-12-15T14:10:23.000Z"
   },
   {
     "id": "9f16fcf29bcee20c",
@@ -1276,77 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/15/who-is-israels-new-deputy-foreign-minister-devorah-sharifian-bachar?traffic_source=rss",
     "publishedAt": "2026-12-15T11:38:48.000Z"
-  },
-  {
-    "id": "67bffff85c3dc595",
-    "title": "Aden: Between the Houthi threat and political disputes",
-    "summary": "The Yemeni government's main challenge in Aden is not the Houthi expansion but conflicting political projects.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news-analysis/2026/12/15/aden-between-the-houthi-threat-and-political-disputes?traffic_source=rss",
-    "publishedAt": "2026-12-15T11:36:36.000Z"
-  },
-  {
-    "id": "4b783b1d98726a5b",
-    "title": "Pope calls for ban on autonomous weapons and binding global rules on AI",
-    "summary": "Pope Leo XIV has called for a ban on all lethal autonomous weapons and for binding, verifiable international rules to govern artificial intelligence.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/pope-calls-ban-lethal-autonomous-weapons-binding-global-138934914",
-    "publishedAt": "2026-12-15T11:36:24.000Z"
-  },
-  {
-    "id": "6268705ec2975bf0",
-    "title": "Top court asks for Air India crash report to be submitted confidentially",
-    "summary": "Global standards on aircraft accident investigations require countries to make reports public.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo",
-    "publishedAt": "2026-12-15T11:29:12.000Z"
-  },
-  {
-    "id": "2921c93b6110529c",
-    "title": "Venezuela pardons more than 1,000 people detained over political protests",
-    "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo",
-    "publishedAt": "2026-12-15T11:21:45.000Z"
-  },
-  {
-    "id": "0aa0ebe7558b7c4b",
-    "title": "India to buy $500bn of US goods under trade deal: How did they get here?",
-    "summary": "After months of tricky negotiations, New Delhi and Washington have reached an interim trade deal.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here?traffic_source=rss",
-    "publishedAt": "2026-12-15T11:15:33.000Z"
-  },
-  {
-    "id": "78cb16c24fb67bbc",
-    "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
-    "summary": "Exclusive: Nobel prize winner raises issue amid growing concerns over technology’s use in cyber-attacks and biological weapons.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence",
-    "publishedAt": "2026-12-15T11:11:55.000Z"
-  },
-  {
-    "id": "686b78989e6ea37e",
-    "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
-    "summary": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
-    "publishedAt": "2026-12-15T11:11:00.000Z"
-  },
-  {
-    "id": "19f1128f246711b4",
-    "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
-    "summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo",
-    "publishedAt": "2026-12-15T11:10:17.000Z"
   }
 ]
