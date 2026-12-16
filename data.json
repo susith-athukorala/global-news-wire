@@ -1,5 +1,104 @@
 [
   {
+    "id": "8e157356fc8a72ee",
+    "title": "Galaxy discovery casts light on how stars form",
+    "summary": "Researchers say the discovery means we can view gas with evidence of the universe's first explosions.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko",
+    "publishedAt": "2026-12-16T16:10:04.000Z"
+  },
+  {
+    "id": "967c508a1c3df124",
+    "title": "Supreme court to review $83m verdict that Trump defamed E Jean Carroll",
+    "summary": "Court says it will take up justice department petition that president enjoyed immunity for 2019 comments.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/16/e-jean-carroll-supreme-court-trump-review",
+    "publishedAt": "2026-12-16T16:03:46.000Z"
+  },
+  {
+    "id": "448443497d1a9acb",
+    "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+    "summary": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ckj05l606jggo",
+    "publishedAt": "2026-12-16T16:02:12.000Z"
+  },
+  {
+    "id": "1a9100c66d8deea4",
+    "title": "US states seek moratorium on AI development without safeguards",
+    "summary": "In lawsuit naming top AI companies, four states ask judge to halt AI development until regulations are put in place.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss",
+    "publishedAt": "2026-12-16T15:55:41.000Z"
+  },
+  {
+    "id": "b01dad648b379960",
+    "title": "Zimbabwe mine collapse death toll climbs to 9 as search ends",
+    "summary": "The death toll from a mine collapse in Zimbabwe has risen to nine after six more bodies were recovered.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/zimbabwe-mine-collapse-death-toll-climbs-9-search-138974738",
+    "publishedAt": "2026-12-16T15:51:17.000Z"
+  },
+  {
+    "id": "7d1fddaffc8b929e",
+    "title": "Thousands of Arab nomads expelled by Niger seek refuge in northeastern Nigeria",
+    "summary": "Thousands of Arab nomads have fled to northeastern Nigeria after Niger ordered their expulsion.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/thousands-arab-nomads-expelled-niger-seek-refuge-northeastern-138974739",
+    "publishedAt": "2026-12-16T15:51:16.000Z"
+  },
+  {
+    "id": "8d29e5a23061b10a",
+    "title": "Terrorist who plotted to behead soldier and attack royals jailed for 20 years",
+    "summary": "Ilyas Akhtar, 22, told police he travelled to Windsor in 2025 to ‘carry out a stabbing attack and a soldier beheading’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/16/terrorist-plot-behead-soldier-attack-royal-family-sentence",
+    "publishedAt": "2026-12-16T15:39:52.000Z"
+  },
+  {
+    "id": "0768ce21eddca72c",
+    "title": "New Mexico man fatally shot in front of daughter by ‘internet vigilante’ at park",
+    "summary": "Police say ‘vigilante’ targeted suspected pedophiles online and allegedly mistook gymnastics practice at park for sexual abuse.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/16/young-park-new-mexico-man-killed",
+    "publishedAt": "2026-12-16T15:38:04.000Z"
+  },
+  {
+    "id": "d4cd396cbbbf78d6",
+    "title": "​The environmental impact of the proposed datacentre boom is fuelling a fierce backlash",
+    "summary": "​Governments and tech companies are pushing for record expansion but people are demanding to have a say when the social and environmental costs are so high.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/16/the-environmental-impact-of-the-proposed-datacentre-boom-is-creating-a-fierce-backlash",
+    "publishedAt": "2026-12-16T15:25:41.000Z"
+  },
+  {
+    "id": "dcddb53370eff330",
+    "title": "Great Britain’s crisis-hit grid operator to scrap bonuses for bosses",
+    "summary": "Neso chair says top executives will not get payouts for this year after damning investigation into control room claims.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/16/great-britain-grid-operator-neseo-to-scrap-bosses-bonuses",
+    "publishedAt": "2026-12-16T15:25:05.000Z"
+  },
+  {
+    "id": "ead0df7eaaaac8e9",
+    "title": "The 16 best gifts for minimalists who don’t need more clutter – from a slim backpack to better bath towels",
+    "summary": "From a sleek laptop backpack to the only knife set you need, these gifts will replace inferior alternatives – and last for years.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/thefilter-us/2026/dec/02/best-holiday-gifts-ideas-minimalists",
+    "publishedAt": "2026-12-16T15:19:12.000Z"
+  },
+  {
     "id": "c53959c31cdf6ea8",
     "title": "Welsh health board criticised over ‘serious failings’ that contributed to two deaths",
     "summary": "Public services ombudsman report raises concerns over patient care at Betsi Cadwaladr University health board.",
@@ -52,6 +151,24 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/media/2026/dec/16/bbc-hq-to-move-out-of-london-as-part-of-major-overhaul-of-corporation",
     "publishedAt": "2026-12-16T15:02:01.000Z"
+  },
+  {
+    "id": "711e0adf2dfb583f",
+    "title": "Is 2026 the year games awards finally got political?",
+    "summary": "People in the creative industries are increasingly using awards shows to express political convictions. It’s no surprise that game developers also want to be heard.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/games/2026/dec/16/pushing-button-is-2026-the-year-games-awards-finally-got-political",
+    "publishedAt": "2026-12-16T15:00:41.000Z"
+  },
+  {
+    "id": "e51557f8cdbaed6e",
+    "title": "The best vacuum cleaners in the UK for hard floors, carpet and pet hair – tested",
+    "summary": "From handheld to corded, self-emptying to stick models, these are our resident cleaner’s favourite vacuums for a spotless home.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/thefilter/2026/feb/13/best-vacuum-cleaners-uk-tested",
+    "publishedAt": "2026-12-16T15:00:20.000Z"
   },
   {
     "id": "c78781238971dbe4",
@@ -963,6 +1080,15 @@
     "publishedAt": "2026-12-16T06:21:05.000Z"
   },
   {
+    "id": "786b149dcfc1d23b",
+    "title": "Woman fears contraceptive jab she had for 20 years could have caused her brain tumours",
+    "summary": "Michelle is one of hundreds of women joining legal action against Pfizer, which makes Depo-Provera.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cw7v2pe0yyrpo",
+    "publishedAt": "2026-12-16T06:14:06.000Z"
+  },
+  {
     "id": "4e9ce4a36c0a5d7a",
     "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
     "summary": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.",
@@ -1222,131 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
     "publishedAt": "2026-12-16T02:34:59.000Z"
-  },
-  {
-    "id": "95cf9e94f01b4ecb",
-    "title": "Iraqi PM al-Zaidi orders three Kataib Hezbollah-linked brigades to disband",
-    "summary": "Kataib Hezbollah-linked fighters given 72 hours to move to designated camps and report to government security unit.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband?traffic_source=rss",
-    "publishedAt": "2026-12-16T02:07:14.000Z"
-  },
-  {
-    "id": "25e32c3d61dafefa",
-    "title": "Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians",
-    "summary": "The shooting comes less than two weeks after separatists attacked a major mining project in the mineral-rich province.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss",
-    "publishedAt": "2026-12-16T01:56:16.000Z"
-  },
-  {
-    "id": "47b2df43169d32de",
-    "title": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
-    "summary": "First-ever government advisory follows surge in cyber-attacks on businesses and services in New Zealand and around the globe.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
-    "publishedAt": "2026-12-16T01:50:29.000Z"
-  },
-  {
-    "id": "36942628f1706e61",
-    "title": "Kunmanara (Betty) Muffler, renowned Indigenous artist, healer and activist, dies aged 82",
-    "summary": "As a child, Muffler was displaced by British nuclear testing at Maralinga. She began painting distinctive monochromatic paintings dedicated to healing Country in her seventies.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/artanddesign/2026/dec/16/kunmanara-betty-muffler-renowned-indigenous-artist-healer-and-activist-dies-aged-82",
-    "publishedAt": "2026-12-16T01:36:31.000Z"
-  },
-  {
-    "id": "c267e8a8b90b3d09",
-    "title": "Cuba to pardon more than 700 people",
-    "summary": "The Cuban government has announced plans to pardon 709 individuals as part of the Christmas holiday celebrations.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/cuba-pardon-700-people-unclear-people-imprisoned-political-138960157",
-    "publishedAt": "2026-12-16T01:20:13.000Z"
-  },
-  {
-    "id": "53f28d5bcbda8bef",
-    "title": "Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court",
-    "summary": "Mahdawi, a Columbia University student, faces the 2nd US Circuit Court of Appeals as he fights deportation under Trump.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/16/fighting-for-home-palestinian-activist-mohsen-mahdawi-returns-to-us-court?traffic_source=rss",
-    "publishedAt": "2026-12-16T00:55:37.000Z"
-  },
-  {
-    "id": "5e287373e19acecc",
-    "title": "'Conflict of interest' questions hang over Trump's new trade deal",
-    "summary": "Vietnamese authorities confirm they approved a Trump Tower on Friday, local time, just before the country's president flew to the G20 summit in the United States.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-16/vietnam-us-trade-deal-follows-trump-tower-hanoi-approval/107501424",
-    "publishedAt": "2026-12-16T00:48:35.000Z"
-  },
-  {
-    "id": "8dea9e5930817e77",
-    "title": "Trump's team argues US 'totally vulnerable to attack' without giant arch",
-    "summary": "The US Justice Department asks a federal appeals court to let work begin on the president's proposed arch in Washington DC, arguing the capital is \"vulnerable to attack\" without it.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-16/trump-washington-arch-appeal-security-claims/107501116",
-    "publishedAt": "2026-12-16T00:47:02.000Z"
-  },
-  {
-    "id": "98b0e4564a6697f4",
-    "title": "Charges filed over 2010 New Zealand mine explosion that killed 29, police say",
-    "summary": "New Zealand police have announced that one person will be extradited to face 29 counts of manslaughter for a deadly coal mine explosion.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/manslaughter-charges-filed-2010-new-zealand-mine-explosion-138959078",
-    "publishedAt": "2026-12-16T00:32:09.000Z"
-  },
-  {
-    "id": "b9afa9cfcba1d502",
-    "title": "Former Spanish interior minister sentenced to 12 years in corruption case",
-    "summary": "Jorge Fernandez Diaz and his deputy were convicted of revealing secrets, a cover-up and embezzling public funds.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case?traffic_source=rss",
-    "publishedAt": "2026-12-16T00:32:03.000Z"
-  },
-  {
-    "id": "51cc088e1f161bda",
-    "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
-    "summary": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo",
-    "publishedAt": "2026-12-16T00:25:42.000Z"
-  },
-  {
-    "id": "b7c8b6245c259598",
-    "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
-    "summary": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo",
-    "publishedAt": "2026-12-16T00:23:55.000Z"
-  },
-  {
-    "id": "f73fe744ccab5ff2",
-    "title": "Tesco plans grocery deliveries by drone",
-    "summary": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o",
-    "publishedAt": "2026-12-16T00:16:03.000Z"
-  },
-  {
-    "id": "676c1083e097b762",
-    "title": "‘Officer Grinch’: California drivers warned against decorating cars with Christmas lights",
-    "summary": "Highway patrol says festive displays can be mistaken for emergency vehicle lights, after a photo of a decorated van being pulled over sparked backlash online.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/15/california-drivers-christmas-lights-car-warning",
-    "publishedAt": "2026-12-16T00:15:35.000Z"
   }
 ]
