@@ -1,5 +1,41 @@
 [
   {
+    "id": "f73fe744ccab5ff2",
+    "title": "Tesco plans grocery deliveries by drone",
+    "summary": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o",
+    "publishedAt": "2026-12-16T00:16:03.000Z"
+  },
+  {
+    "id": "c9269260a4bbc03a",
+    "title": "Science has debunked the so-called 'curse of the drummer'",
+    "summary": "In the 1984 movie This Is Spinal Tap , the band's drummers die mysterious, premature deaths. Scientists took a look at whether the \"curse of the drummer\" holds up in real-world metal bands.",
+    "category": "Science",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/15/nx-s1-6075936/science-has-debunked-the-so-called-curse-of-the-drummer",
+    "publishedAt": "2026-12-16T00:01:38.000Z"
+  },
+  {
+    "id": "f9042e025da83e9b",
+    "title": "EU seeks ban on AI use to discipline, fire employees",
+    "summary": "Bloc is also proposing workers' right to 'disconnect' from jobs across the EU.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees?traffic_source=rss",
+    "publishedAt": "2026-12-15T23:29:56.000Z"
+  },
+  {
+    "id": "b419fb7c4f0331fc",
+    "title": "Ukraine, AI, energy security dominate final day of G20 discussions",
+    "summary": "Ukraine was a focus of the G20 summit despite being excluded from the two-day meeting of global leaders in Miami.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss",
+    "publishedAt": "2026-12-15T23:24:19.000Z"
+  },
+  {
     "id": "0adf2a781f2481dd",
     "title": "Food and Drug Administration approves first blood-draw cancer-screening test",
     "summary": "But experts caution that Galleri test missed 60% of cancers, gave false positives and should not replace other screenings.",
@@ -216,6 +252,15 @@
     "publishedAt": "2026-12-15T19:32:53.000Z"
   },
   {
+    "id": "3e385119785b5528",
+    "title": "UK ambassador called Trump 'more angry bird than lame duck' in memo to PM",
+    "summary": "Downing Street launches an inquiry into the leaking of Christian Turner's briefing note for UK PM Andy Burnham.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-16/uk-ambassador-trump-memo-leak-andy-burnham/107504594",
+    "publishedAt": "2026-12-15T19:30:00.000Z"
+  },
+  {
     "id": "6f37a740fb6f33fd",
     "title": "Privately prescribed cannabis may be riskier than illicit drug, UK advisers warn",
     "summary": "Government review raises concerns over strength of products, prescribing practices and lack of evidence of effectiveness.",
@@ -259,6 +304,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/15/trump-to-sit-for-deposition-in-bbc-defamation-lawsuit-starting-january-19?traffic_source=rss",
     "publishedAt": "2026-12-15T19:10:18.000Z"
+  },
+  {
+    "id": "81c79ca2b71932af",
+    "title": "'Handwashing videos' example of red tape burden, publican says",
+    "summary": "Small South Australian business owners say they are under increasing pressure to save every dollar they can with people spending less and a \"mountain of red tape\" to deal with.",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-16/red-tape-and-consumer-thrift-challenge-sa-small-business/107502974",
+    "publishedAt": "2026-12-15T19:08:54.000Z"
   },
   {
     "id": "0f8d02f3842cdfac",
@@ -684,6 +738,15 @@
     "publishedAt": "2026-12-15T14:53:37.000Z"
   },
   {
+    "id": "0135b576054360c2",
+    "title": "Israel and EU's top diplomats promise to repair strained relations",
+    "summary": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo",
+    "publishedAt": "2026-12-15T14:46:47.000Z"
+  },
+  {
     "id": "4b45e83da3d35f95",
     "title": "Germany’s first far-right state leader vows to open office to oversee mass deportations",
     "summary": "Saxony-Anhalt premier Ulrich Siegmund also promises compulsory work for asylum seekers in inaugural address to state parliament.",
@@ -981,6 +1044,15 @@
     "publishedAt": "2026-12-15T12:51:18.000Z"
   },
   {
+    "id": "67ad93da03eeab98",
+    "title": "People displaced by deadly earthquake in northwest China face freezing temperatures",
+    "summary": "Thousands of people displaced by a deadly earthquake in northwestern China are facing freezing temperatures as authorities rush relief supplies to the area.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/people-displaced-deadly-earthquake-northwest-china-face-freezing-138930780",
+    "publishedAt": "2026-12-15T12:50:21.000Z"
+  },
+  {
     "id": "7f14d93131776333",
     "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
     "summary": "Trump barred South Africa's President Cyril Ramaphosa from the summit after a dispute over race politics. And, a 17-year-old is facing second-degree murder charges for the fatal attack of Liang Jiecai.",
@@ -1276,77 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo",
     "publishedAt": "2026-12-15T10:53:57.000Z"
-  },
-  {
-    "id": "59b232b014736d56",
-    "title": "At least 50 miners trapped in an Indian coal mine 36 hours after blast",
-    "summary": "Rescue efforts intensify as teams face debris and toxic gases to save dozens of miners trapped in an Indian coal mine.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast?traffic_source=rss",
-    "publishedAt": "2026-12-15T10:53:25.000Z"
-  },
-  {
-    "id": "4d2ff53b61179a71",
-    "title": "Palestine Weekly: Eisenkot takes office, but few changes on the ground",
-    "summary": "Israel's new government has promised a break from the Netanyahu regime, but killings in Gaza continue.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/15/palestine-weekly-eisenkot-takes-office-but-few-changes-on-the-ground?traffic_source=rss",
-    "publishedAt": "2026-12-15T10:47:38.000Z"
-  },
-  {
-    "id": "65e4d1a25ceb1c31",
-    "title": "Palestine Action barrister appeals UK contempt of court charges",
-    "summary": "Menon is accused of violating a judge’s order when delivering a closing speech on behalf of a Palestine Action client.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/15/palestine-action-barrister-appeals-uk-contempt-of-court-charges?traffic_source=rss",
-    "publishedAt": "2026-12-15T10:28:24.000Z"
-  },
-  {
-    "id": "9cfe54e076a7c60c",
-    "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-    "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko",
-    "publishedAt": "2026-12-15T10:24:52.000Z"
-  },
-  {
-    "id": "7b66539569151fed",
-    "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-    "summary": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
-    "publishedAt": "2026-12-15T10:16:20.000Z"
-  },
-  {
-    "id": "38e43fe3871798b3",
-    "title": "Imane Khelif vs Elsa Hemat – boxing fight: Start time, venue, gender row",
-    "summary": "Algeria's first female boxing gold medallist returns to the ring after two years, looking to make a successful pro debut.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/15/imane-khelif-vs-elsa-hemat-boxing-fight-start-time-venue-gender-row?traffic_source=rss",
-    "publishedAt": "2026-12-15T10:16:19.000Z"
-  },
-  {
-    "id": "9dc6065fc14819fb",
-    "title": "'Pretty brutal' social care system needs radical reform, says Baroness Casey",
-    "summary": "The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo",
-    "publishedAt": "2026-12-15T10:02:22.000Z"
-  },
-  {
-    "id": "da36b576398426c7",
-    "title": "Unaccompanied immigrant children detained for exponentially longer periods under Trump 2.0",
-    "summary": "Exclusive: children spent six months on average in facilities at an estimated additional cost of $614m, report reveals.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/15/trump-administration-orr-unaccompanied-immigrant-children-custody",
-    "publishedAt": "2026-12-15T10:00:18.000Z"
   }
 ]
