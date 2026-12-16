@@ -1,5 +1,86 @@
 [
   {
+    "id": "98a75ca73b0f91a0",
+    "title": "Former Labour MP found guilty of sexually assaulting parliament staff member",
+    "summary": "Conor McGinn, who was MP for St Helens North, was accused of groping a woman at a London club in 2022.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/16/former-labour-mp-found-guilty-of-sexually-assaulting-parliament-staff-member",
+    "publishedAt": "2026-12-16T18:13:28.000Z"
+  },
+  {
+    "id": "021302964a5ce1b2",
+    "title": "Trump's embrace of Russia at G20 delivered Putin much-needed time",
+    "summary": "If a single issue — and individual — dominated the G20 meeting in Miami this week, it was the war in Ukraine and Russian President Vladimir Putin.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-17/putin-loomed-large-over-g20-despite-europe-s-outrage/107507738",
+    "publishedAt": "2026-12-16T18:00:00.000Z"
+  },
+  {
+    "id": "436aa59f40604c35",
+    "title": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies",
+    "summary": "Doctors at al-Shifa hospital had made a plea for the immediate transfer of the twins to a facility outside Gaza.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss",
+    "publishedAt": "2026-12-16T17:52:13.000Z"
+  },
+  {
+    "id": "a124ec0bf9c7643c",
+    "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+    "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o",
+    "publishedAt": "2026-12-16T17:45:34.000Z"
+  },
+  {
+    "id": "b75fafaec6e9558e",
+    "title": "Burnham to bring in laws to shine light on lobbying after Mandelson scandal",
+    "summary": "Exclusive: Government promises overhaul of system, saying register lacks detail of what lobbying has taken place.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-to-bring-in-laws-to-shine-light-on-lobbying-after-mandelson-scandal",
+    "publishedAt": "2026-12-16T17:32:12.000Z"
+  },
+  {
+    "id": "603bc64add7f1b3e",
+    "title": "US homebuilders’ confidence falls to 15-year low in warning for 2027 economy",
+    "summary": "NAHB says confidence is at lowest level since December 2011 due to ‘high mortgage rates and economic uncertainty’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls",
+    "publishedAt": "2026-12-16T17:28:12.000Z"
+  },
+  {
+    "id": "5b0624c3615f9552",
+    "title": "Swedish teacher fined for taping shut mouths of six-year-old pupils",
+    "summary": "Teacher was not justified in resorting to ‘humiliating violations’ because of high noise levels, court rules.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/16/sweden-teacher-fined-for-taping-shut-mouths-of-six-year-old-pupils",
+    "publishedAt": "2026-12-16T17:25:18.000Z"
+  },
+  {
+    "id": "8994b3f6d27293e5",
+    "title": "Calls for public inquiry over new maternity hospital delays",
+    "summary": "The project is now more than a decade overdue and will cost more than £100m.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6808zzn4n7xo",
+    "publishedAt": "2026-12-16T17:22:41.000Z"
+  },
+  {
+    "id": "2f2279d92d8c38e4",
+    "title": "Chipotle to ditch Teflon grills and cookware after social media backlash",
+    "summary": "Company announces it will replace cookware after video of employee using nonstick grill went viral amid Pfas concerns.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/16/chipotle-teflon-grills-pfas-forever-chemicals",
+    "publishedAt": "2026-12-16T17:17:05.000Z"
+  },
+  {
     "id": "07c0a7e1bf70aa6f",
     "title": "Burnham ready to cut public spending to fund 10-year plan as he warns of ‘tough decisions’",
     "summary": "PM says strategy will radically redraw UK’s energy system and essential services to reduce costs, but rules out tax cuts.",
@@ -756,6 +837,15 @@
     "publishedAt": "2026-12-16T10:02:47.000Z"
   },
   {
+    "id": "e4dc0e06a92228a7",
+    "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+    "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
+    "publishedAt": "2026-12-16T10:02:36.000Z"
+  },
+  {
     "id": "278fd1edf73343fe",
     "title": "Igor Dodik becomes PM of Bosnia’s Republika Srpska after father’s ouster",
     "summary": "Republika Srpska’s parliament voted Dodik into office, two months after he claimed victory in a general election.",
@@ -1258,95 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
     "publishedAt": "2026-12-16T05:55:59.000Z"
-  },
-  {
-    "id": "b72002520e90a5bb",
-    "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
-    "summary": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro",
-    "publishedAt": "2026-12-16T05:41:11.000Z"
-  },
-  {
-    "id": "ab84f88280bf595b",
-    "title": "Apple halts release of controversial watch features allowing users to record AI summaries of nearby conversations",
-    "summary": "‘Serious’ privacy concerns raised about features including Live Rewind, which allows transcripts of last 15 seconds of conversations to be saved.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/16/apple-watch-release-series-12-ultra-4-live-rewind-siri-summaries-transcripts-privacy",
-    "publishedAt": "2026-12-16T05:21:33.000Z"
-  },
-  {
-    "id": "46e1a2e345238cba",
-    "title": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
-    "summary": "Talks for the agreement started in 2007, but several disagreements led to their suspension and delay.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss",
-    "publishedAt": "2026-12-16T05:09:41.000Z"
-  },
-  {
-    "id": "7124128f85808a98",
-    "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
-    "summary": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
-    "publishedAt": "2026-12-16T05:06:20.000Z"
-  },
-  {
-    "id": "44841f3db81bb99d",
-    "title": "The man who smelled the world: could he transform our health and happiness?",
-    "summary": "Tuberculosis smells like beer, yellow fever like a butcher’s shop – and as you get older you gain a whiff of cucumber. Our understanding of olfaction could speed up diagnosis, says James Logan, and change how long and how well we live.",
-    "category": "Science",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/lifeandstyle/2026/dec/16/how-smell-could-transform-health-diagnosis-james-logan",
-    "publishedAt": "2026-12-16T05:00:31.000Z"
-  },
-  {
-    "id": "259b13dd6fe48d9a",
-    "title": "Why Europe’s protected areas are increasingly at risk of wildfire",
-    "summary": "Guardian analysis of fire maps and satellite imagery reveals how protected ecosystems across the continent are under threat from larger, more intense wildfires.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
-    "publishedAt": "2026-12-16T05:00:30.000Z"
-  },
-  {
-    "id": "02e74bd0e9bd2014",
-    "title": "Zebrafish study is warning about men’s fertility in climate crisis, say scientists",
-    "summary": "Male fish that share key DNA with humans can become sterile in heatwaves, researchers find.",
-    "category": "Science",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists",
-    "publishedAt": "2026-12-16T05:00:29.000Z"
-  },
-  {
-    "id": "2b9f5d9bacb4b0db",
-    "title": "Doomsday for Doomsday: Critics pan Marvel's Avengers reunion",
-    "summary": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o",
-    "publishedAt": "2026-12-16T04:54:22.000Z"
-  },
-  {
-    "id": "1e5aa2858a3e02cb",
-    "title": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
-    "summary": "UN has expressed concern over the high death toll in an ongoing offensive in Carrefour, west of Port-au-Prince.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss",
-    "publishedAt": "2026-12-16T04:49:01.000Z"
-  },
-  {
-    "id": "a207a829f5a8adc2",
-    "title": "Man faces 29 manslaughter charges over 2010 New Zealand mine disaster",
-    "summary": "Police seek extradition of unnamed suspect arrested abroad on Tuesday.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss",
-    "publishedAt": "2026-12-16T04:44:00.000Z"
   }
 ]
