@@ -1,5 +1,77 @@
 [
   {
+    "id": "76c1bc406dbd3f47",
+    "title": "Death toll climbs after India coal mine blast",
+    "summary": "Police in eastern India say seven more bodies were recovered from a coal mine hit by an explosion, raising the death toll to eight while dozens remained trapped underground.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/india-coal-mine-blast-toll-climbs-8-dozens-138965431",
+    "publishedAt": "2026-12-16T06:03:34.000Z"
+  },
+  {
+    "id": "a95665c6cec7d1da",
+    "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
+    "summary": "Speaking to reporters after the G20 summit in Miami, the UK prime minister warned there was potential for a catastrophic event to happen within weeks.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
+    "publishedAt": "2026-12-16T06:02:47.000Z"
+  },
+  {
+    "id": "6fa4f136ecd96c6e",
+    "title": "Share of pigs slaughtered using ‘cruel’ CO2 method nearly doubles since 2013",
+    "summary": "Calls for ban as figures show carbon dioxide was used in 93% of cases in England and Wales, despite method being discredited decades ago.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/16/pigs-animal-welfare-stun-carbon-dioxide-co2-slaughter-fsa",
+    "publishedAt": "2026-12-16T06:00:32.000Z"
+  },
+  {
+    "id": "0d466bb1eeba4639",
+    "title": "Burnham’s growth plans implausible without Heathrow expansion, says ex-NatWest chair",
+    "summary": "Exclusive: Sir Howard Davies urges PM to ‘grip these big infrastructure things’ and bring down welfare spending.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/16/burnham-growth-plan-implausible-without-heathrow-expansion-says-city-grandee",
+    "publishedAt": "2026-12-16T06:00:30.000Z"
+  },
+  {
+    "id": "2717d233c983fc34",
+    "title": "Government to propose mandatory £150 fee on all households to fund BBC",
+    "summary": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o",
+    "publishedAt": "2026-12-16T05:59:53.000Z"
+  },
+  {
+    "id": "b99fb1d7b3dfa791",
+    "title": "First Christmas on weight-loss jabs? Here's how to survive the food-filled season",
+    "summary": "Without food cravings, many say their focus shifts to family but others admit a Christmas with no indulgence can feel odd.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cr5y1vn46476o",
+    "publishedAt": "2026-12-16T05:56:05.000Z"
+  },
+  {
+    "id": "107786b0f1e0599d",
+    "title": "The key questions Lutnick could face over Nvidia scandal",
+    "summary": "Commerce Secretary Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on the company's chips and China.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
+    "publishedAt": "2026-12-16T05:55:59.000Z"
+  },
+  {
+    "id": "46e1a2e345238cba",
+    "title": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
+    "summary": "Talks for the agreement started in 2007, but several disagreements led to their suspension and delay.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss",
+    "publishedAt": "2026-12-16T05:09:41.000Z"
+  },
+  {
     "id": "7124128f85808a98",
     "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
     "summary": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing.",
@@ -34,6 +106,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists",
     "publishedAt": "2026-12-16T05:00:29.000Z"
+  },
+  {
+    "id": "2b9f5d9bacb4b0db",
+    "title": "Doomsday for Doomsday: Critics pan Marvel's Avengers reunion",
+    "summary": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o",
+    "publishedAt": "2026-12-16T04:54:22.000Z"
   },
   {
     "id": "1e5aa2858a3e02cb",
@@ -675,6 +756,15 @@
     "publishedAt": "2026-12-15T18:02:43.000Z"
   },
   {
+    "id": "fb4f87570a875f51",
+    "title": "Victoria set to turn back to gas for energy mix",
+    "summary": "Victoria's Labor government was all about electrification but the Coalition is now betting on gas.",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-16/victoria-scraps-vni-west-prioritising-gas-exploration-energy/107497364",
+    "publishedAt": "2026-12-15T18:00:00.000Z"
+  },
+  {
     "id": "c12443ed80ffae31",
     "title": "South East Water’s funding flop makes it clear: Burnham must define ‘public control’",
     "summary": "Long list of unresolved questions, including on regulatory powers, is draining confidence from the debt market.",
@@ -1258,95 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
     "publishedAt": "2026-12-15T13:29:26.000Z"
-  },
-  {
-    "id": "158640d8aea63d06",
-    "title": "Dangerous AI incident could be weeks away, warns PM",
-    "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o",
-    "publishedAt": "2026-12-15T13:21:46.000Z"
-  },
-  {
-    "id": "4cde3c77ce64791f",
-    "title": "Russia and Ukraine to swap 3,000 prisoners in largest exchange of war",
-    "summary": "The exchange will take place in Belarus on Tuesday and Wednesday, after the swap was agreed during talks in Abu Dhabi last month.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
-    "publishedAt": "2026-12-15T13:18:32.000Z"
-  },
-  {
-    "id": "5ba9d36202c15fd4",
-    "title": "US asks secretive terrorism court to deport Iraqi man accused of al-Qaida ties",
-    "summary": "Alien terrorist removal court convened for only second time in 30 years over man resident in Kentucky since 2009.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/15/secretive-terrorism-court-deport-iraqi-man",
-    "publishedAt": "2026-12-15T13:15:50.000Z"
-  },
-  {
-    "id": "00b8f1c1c77594d2",
-    "title": "Norway names World Cup chant ‘ro’ word of the year",
-    "summary": "Country’s language council says term, meaning ‘row!’, has acquired a new meaning far from water and boats.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/15/norway-world-cup-chant-ro-word-of-the-year",
-    "publishedAt": "2026-12-15T13:12:01.000Z"
-  },
-  {
-    "id": "eca2a7404f41dfc7",
-    "title": "Women’s World Cup ticket sales cross one-million mark in second window",
-    "summary": "The tournament opener between Brazil and New Zealand, as well as the final, at the Maracana Stadium, are sold out.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/15/womens-world-cup-ticket-sales-cross-one-million-mark-in-second-window?traffic_source=rss",
-    "publishedAt": "2026-12-15T13:08:28.000Z"
-  },
-  {
-    "id": "aa1632059ac23d4f",
-    "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
-    "summary": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6wy94d84533o",
-    "publishedAt": "2026-12-15T13:07:23.000Z"
-  },
-  {
-    "id": "92e179eadcec01bb",
-    "title": "Perth and Brisbane house prices plummet beyond Australia-wide decline as downturn accelerates, data shows",
-    "summary": "Cotality analysis shows capital cities with highest growth in 2025 most affected by combination of interest rate rises and property tax changes.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/16/perth-and-brisbane-house-prices-plummet-beyond-australia-wide-decline-as-downturn-accelerates-data-shows",
-    "publishedAt": "2026-12-15T13:01:08.000Z"
-  },
-  {
-    "id": "1f08388b0c54f0b1",
-    "title": "Is probability ruining my life? Chance would be a fine thing | Julia Carrie Wong",
-    "summary": "From prediction markets and LLMs to Spotify and p(doom), probability is everywhere – and I resent it.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/ng-interactive/2026/dec/15/prediction-markets-probability-ai-future",
-    "publishedAt": "2026-12-15T13:00:09.000Z"
-  },
-  {
-    "id": "1e0fc9153737144e",
-    "title": "New Israeli foreign minister says settler violence in West Bank ‘brings shame on us’",
-    "summary": "Yair Lapid, seeking to rebuild relations with EU, says Netanyahu government did not do enough to stop attacks.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
-    "publishedAt": "2026-12-15T12:59:25.000Z"
-  },
-  {
-    "id": "f107783a5e0a4ec4",
-    "title": "Christa Pike’s attorneys want execution drugs used on her tested independently",
-    "summary": "Lawyers for woman subjected to botched injection want Tennessee to preserve drugs and allow independent testing.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/15/christa-pike-execution-drugs-independent-testing",
-    "publishedAt": "2026-12-15T12:58:24.000Z"
   }
 ]
