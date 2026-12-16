@@ -1,5 +1,59 @@
 [
   {
+    "id": "294b6227c3bd3676",
+    "title": "FDA approves new cancer blood test",
+    "summary": "The Food and Drug Administration has approved a new kind of cancer test – one that screens for biomarkers in the blood and, if found, indicates where the disease likely originated in the body.",
+    "category": "Health",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6080114/fda-approves-new-cancer-blood-test",
+    "publishedAt": "2026-12-16T09:09:16.000Z"
+  },
+  {
+    "id": "87dee9f49b1e3e23",
+    "title": "Takeaways from Trump-Xi meeting at G20",
+    "summary": "NPR's Steve Inskeep speaks with Nicholas Burns, former U.S. ambassador to China, about President Trump's meeting with Chinese leader Xi Jinping on the sidelines of the G20 summit in Florida.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6079932/takeaways-from-trump-xi-meeting-at-g20",
+    "publishedAt": "2026-12-16T09:03:53.000Z"
+  },
+  {
+    "id": "c3f651c44a55a138",
+    "title": "Trump-hosted G20 summit wraps up",
+    "summary": "President Trump wrapped his time hosting the G20 summit at his Miami golf club with a press conference and dinner with China's president Xi.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6080000/trump-hosted-g20-summit-wraps-up",
+    "publishedAt": "2026-12-16T09:03:29.000Z"
+  },
+  {
+    "id": "91680ce970b4da35",
+    "title": "UK police let US investigate at least 38 alleged offences by military personnel",
+    "summary": "Allegations of rape, sexual assault and theft among those that were taken outside British justice system, police figures reveal.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/16/uk-police-us-military-38-alleged-offences",
+    "publishedAt": "2026-12-16T09:00:34.000Z"
+  },
+  {
+    "id": "1bdeff9c0e9a7e54",
+    "title": "Mapping the growing threats facing mosques across the US",
+    "summary": "Attacks and threats have more than doubled this year, most recently with a gunman killing a volunteer in Milwaukee.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/16/mapping-the-growing-threats-facing-mosques-across-the-us?traffic_source=rss",
+    "publishedAt": "2026-12-16T08:56:33.000Z"
+  },
+  {
+    "id": "df471f10f1fad5a4",
+    "title": "BT takeover of TalkTalk cleared by Lisa Nandy despite competition watchdog concerns",
+    "summary": "Culture secretary says risk to lives and economy ‘too serious to ignore’ amid fears broadband provider could collapse.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/16/bt-takeover-talktalk-cleared-lisa-nandy",
+    "publishedAt": "2026-12-16T08:31:18.000Z"
+  },
+  {
     "id": "72a80eb99d1e8455",
     "title": "South Korea says North Korea has launched an unidentified projectile toward the sea",
     "summary": "South Korea's military says North Korea has launched a projectile toward the sea.",
@@ -7,6 +61,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/south-korea-north-korea-launched-unidentified-projectile-sea-138966204",
     "publishedAt": "2026-12-16T08:16:28.000Z"
+  },
+  {
+    "id": "582abeb584dba2d8",
+    "title": "Be suspicious and change passwords: what to do if your data is caught in a hack",
+    "summary": "Criminals can circulate personal information for years and use them for different scams, so vigilance is key.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/16/what-to-do-if-your-data-is-caught-in-a-hack",
+    "publishedAt": "2026-12-16T08:00:33.000Z"
   },
   {
     "id": "8353dcf49c1feb21",
@@ -70,6 +133,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/anthrax-infected-hippo-meat-kills-5-people-sends-138965933",
     "publishedAt": "2026-12-16T07:17:22.000Z"
+  },
+  {
+    "id": "c4f2d529d43d1754",
+    "title": "US does not support ‘actions of Taiwan’s leadership’, China says after Trump meeting",
+    "summary": "The US and Chinese presidents wrap up a year of high-level meetings with a private dinner in Miami, with Donald Trump reportedly signalling a willingness to export more chips to China.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932",
+    "publishedAt": "2026-12-16T07:13:41.000Z"
   },
   {
     "id": "f88af615d78adb16",
@@ -252,6 +324,24 @@
     "publishedAt": "2026-12-16T06:00:32.000Z"
   },
   {
+    "id": "0b714dc22e8ef064",
+    "title": "‘A repository for knowledge’: rare Jurassic fossils from Dorset saved for UK",
+    "summary": "Exclusive: five museums secure collection of 81 specimens, some of which may have been discovered by pioneering fossil hunter Mary Anning.",
+    "category": "Science",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/science/2026/dec/16/rare-jurassic-fossils--dorset-saved-for-uk",
+    "publishedAt": "2026-12-16T06:00:31.000Z"
+  },
+  {
+    "id": "aa3d2bb9659bd348",
+    "title": "The plants with ingenious defences against butterfly eggs",
+    "summary": "Some aristolochia have developed a pre-emptive strike in the battle with leaf-devouring birdwing caterpillars.",
+    "category": "Science",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/science/2026/dec/16/plant-aristolochia-birdwing-butterfly-eggs-caterpillars",
+    "publishedAt": "2026-12-16T06:00:31.000Z"
+  },
+  {
     "id": "5ba4b0238f6b40c9",
     "title": "Betting on rage: the rogue gambling website making millions off toxic online content",
     "summary": "Crypto casino Rainbet operates with lax safety controls and risks money laundering, Guardian and SVT investigation suggests.",
@@ -295,6 +385,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
     "publishedAt": "2026-12-16T05:55:59.000Z"
+  },
+  {
+    "id": "ab84f88280bf595b",
+    "title": "Apple halts release of controversial watch features allowing users to record AI summaries of nearby conversations",
+    "summary": "‘Serious’ privacy concerns raised about features including Live Rewind, which allows transcripts of last 15 seconds of conversations to be saved.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/16/apple-watch-release-series-12-ultra-4-live-rewind-siri-summaries-transcripts-privacy",
+    "publishedAt": "2026-12-16T05:21:33.000Z"
   },
   {
     "id": "46e1a2e345238cba",
@@ -1249,104 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
     "publishedAt": "2026-12-15T16:18:17.000Z"
-  },
-  {
-    "id": "001d56974f42f0d7",
-    "title": "EU and Israel to reset ties as Kallas says new government ‘wants change’",
-    "summary": "Israel's foreign minister says the Eisenkot government will change policy towards the occupied West Bank.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss",
-    "publishedAt": "2026-12-15T16:12:40.000Z"
-  },
-  {
-    "id": "56ce82c4ff785fb5",
-    "title": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
-    "summary": "UK’s second biggest supermarket chain says breach linked to specialist site used to pre-order Christmas food.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
-    "publishedAt": "2026-12-15T16:08:57.000Z"
-  },
-  {
-    "id": "90a730366ade8fb0",
-    "title": "‘Total embarrassment’: FCA ditches £9.1bn car finance compensation scheme",
-    "summary": "Financial regulator says it will no longer defend challenges to scheme after admitting errors in its figures.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/15/uk-motor-finance-compensation-scheme-ditched-fca",
-    "publishedAt": "2026-12-15T16:06:15.000Z"
-  },
-  {
-    "id": "33bb63c54f21e3bb",
-    "title": "New York becomes second US city to ban surveillance pricing",
-    "summary": "New law prohibits companies from offering consumers different prices based on personal information.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/15/new-york-surveillance-pricing-ban",
-    "publishedAt": "2026-12-15T16:04:01.000Z"
-  },
-  {
-    "id": "28399fd9b1850e1a",
-    "title": "Families rethink festive spend as budgets tighten",
-    "summary": "Some businesses in Devon and Cornwall say they are seeing signs of customers tightening their belts.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqkgr59pvznjo",
-    "publishedAt": "2026-12-15T15:59:28.000Z"
-  },
-  {
-    "id": "3de6c2db2c2be83d",
-    "title": "More than 50 injured in explosion at concert in Colombia",
-    "summary": "The attack comes amid a surge in fighting between armed groups and Colombia’s new right-wing government.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss",
-    "publishedAt": "2026-12-15T15:53:26.000Z"
-  },
-  {
-    "id": "a5d44a6c0711224c",
-    "title": "Five tech predictions for 2026: which came true and which fell short?",
-    "summary": "Some predictions proved spot-on, while others fell flat as datacenters faced backlash, AI reshaped workplaces and self-driving cars hit roadblocks.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/global/2026/dec/14/2026-tech-predictions-right-wrong",
-    "publishedAt": "2026-12-15T15:47:23.000Z"
-  },
-  {
-    "id": "4d3b3440d0922f58",
-    "title": "Russia and Ukraine begin biggest prisoner-of-war exchange since Putin's invasion",
-    "summary": "Both sides begin an annual exchange that could free up to 1,700 prisoners of war, the largest since the Ukraine war began.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-16/russia-ukraine-prisoner-of-war-swap/107504314",
-    "publishedAt": "2026-12-15T15:40:31.000Z"
-  },
-  {
-    "id": "6b2254ce8159d212",
-    "title": "BBC faces further cuts under Andy Burnham’s funding plans, chair warns",
-    "summary": "Samir Shah signals more services could close as ministers prepare to announce plans for future of licence fee.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/media/2026/dec/15/bbc-further-cuts-under-andy-burnham-funding-plans-chair-warns",
-    "publishedAt": "2026-12-15T15:39:49.000Z"
-  },
-  {
-    "id": "25716db725db840f",
-    "title": "How Florida’s crackdown on CAIR could have consequences beyond US Muslims",
-    "summary": "Civil rights group forced to shut down in Florida after 'terrorism' designation, impact may not be limited to Muslims.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/15/how-floridas-crackdown-on-cair-could-have-consequences-beyond-us-muslims?traffic_source=rss",
-    "publishedAt": "2026-12-15T15:37:36.000Z"
-  },
-  {
-    "id": "283452d52a827c48",
-    "title": "Couple running unlicensed daycare arrested after baby fatally mauled by raccoon",
-    "summary": "Investigators found 13 other children younger than four in home, with only one adult supervising them.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/15/unlicensed-daycare-baby-mauled-raccoon",
-    "publishedAt": "2026-12-15T15:26:40.000Z"
   }
 ]
