@@ -1,5 +1,68 @@
 [
   {
+    "id": "eff64a165832b79b",
+    "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+    "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo",
+    "publishedAt": "2026-12-17T22:13:02.000Z"
+  },
+  {
+    "id": "ed078a1cffb0ba64",
+    "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+    "summary": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+    "publishedAt": "2026-12-17T22:09:22.000Z"
+  },
+  {
+    "id": "d8dcf0a7e0e2e279",
+    "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+    "summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+    "publishedAt": "2026-12-17T21:58:47.000Z"
+  },
+  {
+    "id": "dc30265060b8295b",
+    "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+    "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+    "publishedAt": "2026-12-17T21:51:52.000Z"
+  },
+  {
+    "id": "e9f54a5dd115d7d6",
+    "title": "Newsweek sues OpenAI, alleging copyright violations in training its models",
+    "summary": "OpenAI faces escalating legal challenges as Newsweek joins a wave of publishers filing copyright lawsuits.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss",
+    "publishedAt": "2026-12-17T21:46:18.000Z"
+  },
+  {
+    "id": "ef68c3cb1cccb121",
+    "title": "US Census shows lowest migration rate in 72 years amid deportation blitz",
+    "summary": "Analysts warn of long-term risks to US labour force and diversity amid historic dips in migration and sluggish growth.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
+    "publishedAt": "2026-12-17T21:18:33.000Z"
+  },
+  {
+    "id": "a447cae8cc55beb7",
+    "title": "‘We’ve lost honor’: acting FDA head grilled by staff on vaccines and peptides",
+    "summary": "Sara Brenner says measles is spreading ‘around the world, not just the US’ in response to question on US outbreak and vaccines.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/17/sara-brenner-fda-vaccines-measles-staff-meeting",
+    "publishedAt": "2026-12-17T21:11:18.000Z"
+  },
+  {
     "id": "057a6aa9049b7622",
     "title": "Talarico meets with Pope Leo at the Vatican and praises his leadership on migrants",
     "summary": "Texas Sen.-elect James Talarico says it was the “highest honor” to meet with Pope Leo XIV at the Vatican.",
@@ -25,6 +88,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/police-haiti-tout-victories-gangs-human-rights-concerns-139018852",
     "publishedAt": "2026-12-17T20:49:44.000Z"
+  },
+  {
+    "id": "b25508c93ebf5882",
+    "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+    "summary": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o",
+    "publishedAt": "2026-12-17T20:47:12.000Z"
   },
   {
     "id": "ecc2693decd4b590",
@@ -124,6 +196,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/society/2026/dec/17/uk-mosques-warned-to-stay-vigilant-after-emailed-bomb-threats",
     "publishedAt": "2026-12-17T20:01:31.000Z"
+  },
+  {
+    "id": "85cd6e597ffe1aff",
+    "title": "Republicans chastise Trump's commerce secretary over Nvidia scandal",
+    "summary": "Senators reject key parts of Howard Lutnick's testimony on AI chip smuggling, with one responding to his evidence by saying: \"Anybody with a brain above a single cell organism knows that's not true.\"",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-18/howard-lutnick-gives-evidence-at-nvidia-hearing-congress/107141342",
+    "publishedAt": "2026-12-17T19:55:36.000Z"
   },
   {
     "id": "6c9cd24994e193c7",
@@ -468,6 +549,15 @@
     "publishedAt": "2026-12-17T16:38:34.000Z"
   },
   {
+    "id": "196b59b0753e51f5",
+    "title": "Australian rescuer fears Pike River mining disaster repeat in India",
+    "summary": "At least 33 bodies have been recovered from the coal mine in West Bengal but the dangerous operation to retrieve miners still trapped underground continues.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-18/australian-fears-pike-river-mining-disaster-repeat-in-india/107514758",
+    "publishedAt": "2026-12-17T16:35:12.000Z"
+  },
+  {
     "id": "d764cb1952dca0db",
     "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
     "summary": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
@@ -565,6 +655,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/world/2026/dec/17/spanish-city-murcia-christmas-music-edict",
     "publishedAt": "2026-12-17T15:12:49.000Z"
+  },
+  {
+    "id": "3205ee5120369ac2",
+    "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+    "summary": "Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo Duterte.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+    "publishedAt": "2026-12-17T15:09:39.000Z"
   },
   {
     "id": "baf8652ce2098e68",
@@ -936,6 +1035,15 @@
     "publishedAt": "2026-12-17T12:17:34.000Z"
   },
   {
+    "id": "c195f8eefe062d29",
+    "title": "EU fines TikTok $3 billion over harmful addictive designs",
+    "summary": "The European Commission singled out TikTok design features such as the infinite scroll, auto play, short videos and highly personalised feeds.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-17/tiktok-fined-billions-by-eu-over-harmful-addictive-designs/107514502",
+    "publishedAt": "2026-12-17T12:15:34.000Z"
+  },
+  {
     "id": "0977c9c5ad6c8af5",
     "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
     "summary": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.",
@@ -1240,113 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o",
     "publishedAt": "2026-12-17T10:12:48.000Z"
-  },
-  {
-    "id": "b4eef7a5bff3f75a",
-    "title": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
-    "summary": "US lawmakers are scrutinising Lutnick's role in Nvidia chip export controls amid concerns over national security risks.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss",
-    "publishedAt": "2026-12-17T10:10:11.000Z"
-  },
-  {
-    "id": "b51c2479aadbe60f",
-    "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-    "summary": "UNDOF has monitored a buffer zone in Syria since 1974, but Israeli troops now hold positions inside it.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss",
-    "publishedAt": "2026-12-17T10:07:29.000Z"
-  },
-  {
-    "id": "8648e61c6537d01e",
-    "title": "A company has been hacked and my data has been stolen - what should I do?",
-    "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo",
-    "publishedAt": "2026-12-17T10:07:16.000Z"
-  },
-  {
-    "id": "3747fa1c1347ea5e",
-    "title": "'Walking soccer' keeps athletes on the field into old age",
-    "summary": "The sport, which has now caught on worldwide, is designed to reap all the benefits of soccer (the exercise, social connections, and fun) while minimizing the risk of injury.",
-    "category": "Health",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
-    "publishedAt": "2026-12-17T10:06:00.000Z"
-  },
-  {
-    "id": "286bd3afa92574ce",
-    "title": "Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001, files reveal",
-    "summary": "UK and US leaders learned of military action only after bombing began, newly declassified papers show.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives",
-    "publishedAt": "2026-12-17T10:00:10.000Z"
-  },
-  {
-    "id": "34d12a8eed5cc3f7",
-    "title": "Is the Simba Hybrid Pro mattress worth the hype? I slept on it for five months to find out",
-    "summary": "Simba’s premium mattress just got an upgrade. Here’s what impressed me – and what could be better.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/thefilter/2025/mar/23/simba-hybrid-pro-mattress-review",
-    "publishedAt": "2026-12-17T10:00:08.000Z"
-  },
-  {
-    "id": "d9bcdcf19ba94c10",
-    "title": "Commerce Secretary Howard Lutnick will testify to Senate amid Nvidia scandal",
-    "summary": "Lutnick will be questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.",
-    "category": "Technology",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
-    "publishedAt": "2026-12-17T10:00:00.000Z"
-  },
-  {
-    "id": "75d78a2d16e9be44",
-    "title": "Algeria rules out hosting AFCON 2028 or women’s tournament in blow to CAF",
-    "summary": "CAF faces an urgent race to secure a credible host and restore confidence in its tournament planning.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/17/algeria-rules-out-hosting-afcon-2028-or-womens-tournament-in-blow-to-caf?traffic_source=rss",
-    "publishedAt": "2026-12-17T09:59:35.000Z"
-  },
-  {
-    "id": "a0e6770ea85f3dee",
-    "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
-    "summary": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
-    "publishedAt": "2026-12-17T09:45:09.000Z"
-  },
-  {
-    "id": "e1b626177199ea2a",
-    "title": "Rising demand for charity's food and fuel vouchers",
-    "summary": "The charity Caring Cooks says an increasing number of working families are asking for support.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c59vwz90pwvlo",
-    "publishedAt": "2026-12-17T09:36:04.000Z"
-  },
-  {
-    "id": "8c4e731c48d0ba8e",
-    "title": "Seafood from popular fishing spots too contaminated to eat, doctors warn",
-    "summary": "Residents of Australia's largest defence city are being warned that seafood from some popular fishing spots is contaminated with PFAS.",
-    "category": "Economy",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-17/pfas-forever-chemicals-fish-warning-townsville-queensland/107510224",
-    "publishedAt": "2026-12-17T09:34:36.000Z"
-  },
-  {
-    "id": "e2c80e89e15c31c3",
-    "title": "Veto over FCA boss could protect against ‘dangerous’ Trump-style appointments, MP argues",
-    "summary": "Exclusive: Meg Hillier, chair of cross-party Treasury committee, cites need for backstop against politicised appointments by ‘mad’ governments.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/17/treasury-committee-demands-powers-to-veto-appointment-of-fca-chair",
-    "publishedAt": "2026-12-17T09:32:05.000Z"
   }
 ]
