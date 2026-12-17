@@ -1,5 +1,104 @@
 [
   {
+    "id": "020f255fa0ed7084",
+    "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+    "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo",
+    "publishedAt": "2026-12-17T00:10:30.000Z"
+  },
+  {
+    "id": "a641ac9f1faa94dc",
+    "title": "Interest rate vote on knife-edge ahead of decision",
+    "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
+    "publishedAt": "2026-12-17T00:07:29.000Z"
+  },
+  {
+    "id": "d84130de5c02da66",
+    "title": "Philippine Senate set to vote on impeaching Vice President Sara Duterte",
+    "summary": "Sara Duterte is accused of amassing unexplained wealth, and a conviction could end her hopes of becoming president.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
+    "publishedAt": "2026-12-16T23:58:38.000Z"
+  },
+  {
+    "id": "1a060f2aa0171f7c",
+    "title": "Oil tanker sunk, four crew missing after attack off Djibouti",
+    "summary": "UK maritime agency reports 'multiple casualties' but does not say who was behind the attack in the key waterway.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
+    "publishedAt": "2026-12-16T23:57:32.000Z"
+  },
+  {
+    "id": "6032a1f5196031bf",
+    "title": "Malian armed forces rescue 18 Chinese hostages abducted from mines",
+    "summary": "Bamako says the Chinese nationals working at mines in the country were targeted by outlaw groups.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss",
+    "publishedAt": "2026-12-16T23:52:44.000Z"
+  },
+  {
+    "id": "70fe992f87b9e7f5",
+    "title": "Cuba frees 700 prisoners as Trump turns up pressure",
+    "summary": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+    "publishedAt": "2026-12-16T23:35:16.000Z"
+  },
+  {
+    "id": "2d9840d4c45c451f",
+    "title": "Popular anti-flu drug does not improve survival of critically ill patients, study finds",
+    "summary": "Clinical trial to assess efficacy of Tamiflu in sickest patients finds it may cause harm.",
+    "category": "Science",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/science/2026/dec/16/tamiflu-influenza-flu-critically-ill-patients-study",
+    "publishedAt": "2026-12-16T23:30:57.000Z"
+  },
+  {
+    "id": "3929a8c830529cf4",
+    "title": "National Park Service announces visitors can now carry firearms in public federal buildings",
+    "summary": "Rule change is a further expansion of gun rights across national park system and in general under Trump administration.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/16/national-park-service-visitors-firearms",
+    "publishedAt": "2026-12-16T23:20:51.000Z"
+  },
+  {
+    "id": "b346186e49cdefc8",
+    "title": "Google will let parents, schools turn off AI in Search as part of $1 billion FTC deal",
+    "summary": "Google makes a deal with the FTC for a record-breaking $1 billion to settle charges on violating children's privacy law.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal",
+    "publishedAt": "2026-12-16T23:19:17.000Z"
+  },
+  {
+    "id": "e1dc75ad3e6b6f13",
+    "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
+    "summary": "Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
+    "publishedAt": "2026-12-16T23:09:10.000Z"
+  },
+  {
+    "id": "41fe7e8d50705df3",
+    "title": "Supreme court to consider whether New Jersey law limiting ammunition is legal",
+    "summary": "Case presents the court with another chance to address scope of gun rights, which it has broadened in other rulings.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/16/supreme-court-gun-righs-new-jersey-case",
+    "publishedAt": "2026-12-16T23:07:00.000Z"
+  },
+  {
     "id": "e881786ccef968dd",
     "title": "'Am I going to die?' boy, 9, asks mum after leukaemia diagnosis",
     "summary": "Ifan Williams came home from school with bruises before his leukaemia diagnosis.",
@@ -61,6 +160,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss",
     "publishedAt": "2026-12-16T22:38:57.000Z"
+  },
+  {
+    "id": "c8083396034ed02f",
+    "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+    "summary": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o",
+    "publishedAt": "2026-12-16T22:31:12.000Z"
   },
   {
     "id": "b961a13ed710a44a",
@@ -504,6 +612,15 @@
     "publishedAt": "2026-12-16T17:25:18.000Z"
   },
   {
+    "id": "3885659860c96f46",
+    "title": "Israeli strike on UN facility in Syria kills four peacekeepers",
+    "summary": "New Israeli PM Gadi Eisenkot has ordered an investigation after the military \"inadvertently\" hit a UN outpost.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-17/israel-hits-un-building-in-syria/107509646",
+    "publishedAt": "2026-12-16T17:24:39.000Z"
+  },
+  {
     "id": "8994b3f6d27293e5",
     "title": "Calls for public inquiry over new maternity hospital delays",
     "summary": "The project is now more than a decade overdue and will cost more than £100m.",
@@ -817,6 +934,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss",
     "publishedAt": "2026-12-16T14:50:41.000Z"
+  },
+  {
+    "id": "96638fe580d578b5",
+    "title": "Militants launch deadly attack in Pakistan days after killing an Australian",
+    "summary": "The same separatist militant group which struck the Barrick project site earlier this month has claimed responsibility for the latest attack which Pakistan's army says killed 10 civilians.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-17/militants-kill-civilians-in-pakistan-military-says/107509552",
+    "publishedAt": "2026-12-16T14:46:23.000Z"
   },
   {
     "id": "c15cad6f2dd8f59f",
@@ -1206,6 +1332,15 @@
     "publishedAt": "2026-12-16T12:02:01.000Z"
   },
   {
+    "id": "f9dc272c2b374f9d",
+    "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+    "summary": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo",
+    "publishedAt": "2026-12-16T12:01:59.000Z"
+  },
+  {
     "id": "2211ade8644b4545",
     "title": "Point-blank headshots and dead children: revelations from SAS Afghan killings inquiry so far",
     "summary": "Analysis of evidence so far points to widespread practice of apparent summary killings and sustained efforts to cover them up.",
@@ -1213,140 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/uk-news/2026/dec/16/point-blank-headshots-and-dead-children-revelations-from-sas-afghan-killings-inquiry-so-far",
     "publishedAt": "2026-12-16T12:00:39.000Z"
-  },
-  {
-    "id": "2820cd05f36c923c",
-    "title": "‘The counter-revolution in person’: the secretive rightwing US organization forging ties with Trump allies",
-    "summary": "Revealed: Delphica Society, the invitation-only club that stages lavish salons for the American far right, has invited pro-Trump Republicans to events as ‘special guests’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/16/delphica-society-right-wing-club-trump-republican-ties",
-    "publishedAt": "2026-12-16T12:00:38.000Z"
-  },
-  {
-    "id": "5fbb5861c3a502cb",
-    "title": "Igor Dodik, son of former president, elected prime minister to lead Bosnia's Serbs",
-    "summary": "Lawmakers in Bosnia and Herzegovina's Serb-majority region have elected Igor Dodik as prime minister.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/igor-dodik-son-former-president-elected-prime-minister-138966778",
-    "publishedAt": "2026-12-16T11:56:00.000Z"
-  },
-  {
-    "id": "ff8dffefef9b4502",
-    "title": "Kourtney Kardashian Barker’s gummy supplements brand sold for reported $1bn",
-    "summary": "Lemme, which the reality TV star co-founded in 2022, is bought by its German rival The Quality Group.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/16/kourtney-kardashian-barker-gummy-supplements-brand-lemme-sold-for-1bn",
-    "publishedAt": "2026-12-16T11:51:23.000Z"
-  },
-  {
-    "id": "b8e1746a99ed3b30",
-    "title": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
-    "summary": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
-    "publishedAt": "2026-12-16T11:36:02.000Z"
-  },
-  {
-    "id": "76c1bc406dbd3f47",
-    "title": "Death toll climbs after India coal mine blast",
-    "summary": "The death toll from a coal mine explosion in eastern India rose to 18 after rescuers found 10 more bodies.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/india-coal-mine-blast-toll-climbs-8-dozens-138965431",
-    "publishedAt": "2026-12-16T11:30:16.000Z"
-  },
-  {
-    "id": "df471f10f1fad5a4",
-    "title": "BT takeover of TalkTalk cleared by Lisa Nandy despite competition watchdog concerns",
-    "summary": "Culture secretary says risk to lives and economy ‘too serious to ignore’ amid fears broadband provider could collapse.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/16/bt-takeover-talktalk-cleared-lisa-nandy",
-    "publishedAt": "2026-12-16T11:23:28.000Z"
-  },
-  {
-    "id": "d3390d2174f12607",
-    "title": "In the Netherlands, you can find Christmas cheer deep underground",
-    "summary": "The Gemeentegrot in Valkenburg, Netherlands, hosts Europe's largest underground Christmas market.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/netherlands-find-christmas-cheer-deep-underground-138964802",
-    "publishedAt": "2026-12-16T11:22:22.000Z"
-  },
-  {
-    "id": "7e40d0f89950089d",
-    "title": "Jailing of former People’s party minister puts Spain’s likely PM on back foot",
-    "summary": "Jorge Fernández Díaz’s 12-year sentence for role in illegal police operation will embarrass party that has repeatedly accused outgoing PM of corruption.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/16/jailing-of-former-peoples-party-minister-puts-spains-likely-pm-on-back-foot",
-    "publishedAt": "2026-12-16T11:18:18.000Z"
-  },
-  {
-    "id": "d9443923fe83ab54",
-    "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
-    "summary": "Team behind 100 new AI-related signs hope they will give deaf people greater ability to discuss the technology.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
-    "publishedAt": "2026-12-16T11:08:31.000Z"
-  },
-  {
-    "id": "72a80eb99d1e8455",
-    "title": "South Korea says North Korea has launched an unidentified projectile toward the sea",
-    "summary": "The South Korean military says North Korea has launched a ballistic missile toward the sea.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/south-korea-north-korea-launched-unidentified-projectile-sea-138966204",
-    "publishedAt": "2026-12-16T11:06:22.000Z"
-  },
-  {
-    "id": "14286ea861659408",
-    "title": "Sudanese mothers despair as hungry children die in a country upended by war and drought",
-    "summary": "Darfur, the remote western region of Sudan, is suffering through one of the world’s most severe food crises.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/children-dying-hunger-sudan-war-drought-cuts-aid-138964829",
-    "publishedAt": "2026-12-16T11:06:15.000Z"
-  },
-  {
-    "id": "ca3978ef5d2572c6",
-    "title": "Woolworths says online shopping won’t return until 2027 as court injunction granted over ‘potentially impacted data’",
-    "summary": "In a statement to the ASX supermarket giant suggests DoorDash as alternative, as Australian federal police say ACT online crime reporting tool down.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
-    "publishedAt": "2026-12-16T11:02:10.000Z"
-  },
-  {
-    "id": "a3838441ba7b3cff",
-    "title": "New-gas powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
-    "summary": "At least 130 new gas-fired power plants are planned to meet AI datacenters’ growing energy needs, potentially releasing 864m tons of greenhouse gas emissions a year.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
-    "publishedAt": "2026-12-16T11:01:36.000Z"
-  },
-  {
-    "id": "c9c2f18fc6cf7158",
-    "title": "Democratic senators lend support to suit by Palestinians challenging military aid to Israel",
-    "summary": "Senators ask court to reject US bid to dismiss case that invokes Leahy law barring aid to foreign security forces that commit human rights violations.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/16/democratic-senators-palestinian-suit-military-aid-israel",
-    "publishedAt": "2026-12-16T11:00:37.000Z"
-  },
-  {
-    "id": "b6f262ae0ecbcafa",
-    "title": "Tuna sourced from fishery accused of forced labour should have ecolabel suspended, say campaigners",
-    "summary": "Unions and rights groups call on the UK’s Marine Stewardship Council to act, saying ‘a blue tick must never hide human rights abuses’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/16/msc-tuna-fishers-forced-labour-suspend-certification-unions-urge",
-    "publishedAt": "2026-12-16T11:00:36.000Z"
   }
 ]
