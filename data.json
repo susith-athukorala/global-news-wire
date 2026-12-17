@@ -1,5 +1,41 @@
 [
   {
+    "id": "b09908d544db1c30",
+    "title": "NHS warns 'critically low' blood stocks could lead to surgery cancellations",
+    "summary": "O negative, B negative and Ro blood types are in short supply with officials urging donors to book appointments.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ck8688q10nv7o",
+    "publishedAt": "2026-12-17T03:09:13.000Z"
+  },
+  {
+    "id": "b7862217bd52fba4",
+    "title": "Microsoft and Amazon join Trump's AI accord as tech boss warns of mounting cyber-attacks",
+    "summary": "It comes as Microsoft boss Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o",
+    "publishedAt": "2026-12-17T02:58:08.000Z"
+  },
+  {
+    "id": "ea8605098811b6ca",
+    "title": "Venezuelan shot by ICE sentenced to time served, faces deportation",
+    "summary": "Immigration lawyer says delivery driver will likely be transferred imminently into US immigration custody.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/17/venezuelan-shot-by-ice-sentenced-to-time-served-faces-deportation?traffic_source=rss",
+    "publishedAt": "2026-12-17T02:50:50.000Z"
+  },
+  {
+    "id": "366d682c428db30b",
+    "title": "France’s top court rejects Marine Le Pen’s graft case challenge",
+    "summary": "Presidential candidate says she is willing to campaign with a 'ball and chain' around her ankle.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss",
+    "publishedAt": "2026-12-17T02:30:51.000Z"
+  },
+  {
     "id": "4bb821d0931db83d",
     "title": "Vote by Philippine senators to oust or acquit VP Duterte will have impact",
     "summary": "Philippine senators will vote to acquit or convict Vice President Sara Duterte for alleged unexplained wealth in a cliff-hanger verdict that’s expected to be closely watched, including by Washington and Beijing.",
@@ -576,6 +612,15 @@
     "publishedAt": "2026-12-16T19:11:48.000Z"
   },
   {
+    "id": "0f0c0fb8ebca91a4",
+    "title": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
+    "summary": "Company to allow schools to use a version of Google Search without Gemini after accusations it forced AI on students.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
+    "publishedAt": "2026-12-16T19:09:31.000Z"
+  },
+  {
     "id": "fc37e56a111b13c1",
     "title": "A 'lone wolf' who plotted to behead King Charles III sentenced to 20 years",
     "summary": "A man who plotted the beheading of King Charles III and his family has been sentenced to 20 years in prison on terror charges.",
@@ -745,6 +790,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/business/2026/dec/16/under-our-plan-to-secure-thames-water-future-it-would-pay-all-of-its-fines",
     "publishedAt": "2026-12-16T17:49:10.000Z"
+  },
+  {
+    "id": "a9756921a0d450c4",
+    "title": "US states sue AI giants over 'high-risk' models",
+    "summary": "The attorneys-general of Rhode Island, Kentucky, New Hampshire and New Mexico are urging a court to force firms to take additional safety measures before releasing models.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-17/us-states-sue-ai-giants-over-high-risk-models/107509656",
+    "publishedAt": "2026-12-16T17:48:32.000Z"
   },
   {
     "id": "a124ec0bf9c7643c",
@@ -1294,59 +1348,5 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
     "publishedAt": "2026-12-16T13:58:16.000Z"
-  },
-  {
-    "id": "dba64e12b8b4ccfa",
-    "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
-    "summary": "States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
-    "publishedAt": "2026-12-16T13:43:32.000Z"
-  },
-  {
-    "id": "0c88cda8e4960433",
-    "title": "Far-right British activist avoids jail for harassing journalists",
-    "summary": "The anti-immigration activist known as Tommy Robinson, whose real name Stephen Yaxley-Lennon, was found guilty in October.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-17/tommy-robinson-sentenced-harassing-journalists/107509304",
-    "publishedAt": "2026-12-16T13:40:23.000Z"
-  },
-  {
-    "id": "a04661403a154910",
-    "title": "Zelenskyy seeks European backing to build a new missile defense system for Ukraine",
-    "summary": "Ukrainian President Volodymyr Zelenskyy has arrived in Paris for talks on European support for a new missile-defense system for Ukraine.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/zelenskyy-seeks-european-backing-build-new-missile-defense-138968032",
-    "publishedAt": "2026-12-16T13:38:20.000Z"
-  },
-  {
-    "id": "255ea578dc5411c5",
-    "title": "Meta launches changes for teens in US following $18bn settlement",
-    "summary": "Teens will be told to take screen breaks and parents will be able to partly control their feeds.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o",
-    "publishedAt": "2026-12-16T13:31:55.000Z"
-  },
-  {
-    "id": "17f86a221a18c343",
-    "title": "Rescuers continue searching site of Serbian arms factory blast as EU sends help",
-    "summary": "Serbian rescue teams searched Baric for a fifth straight day as the European Union sent help to the town.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/rescuers-continue-searching-site-serbian-arms-factory-blast-138969032",
-    "publishedAt": "2026-12-16T13:30:26.000Z"
-  },
-  {
-    "id": "552c0f052524bff6",
-    "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-    "summary": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro",
-    "publishedAt": "2026-12-16T13:27:46.000Z"
   }
 ]
