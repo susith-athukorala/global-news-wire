@@ -9,6 +9,15 @@
     "publishedAt": "2026-12-17T08:15:16.000Z"
   },
   {
+    "id": "8e6e151e05840ab7",
+    "title": "Nigeria hit by nationwide blackout after power grid collapse",
+    "summary": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo",
+    "publishedAt": "2026-12-17T08:13:32.000Z"
+  },
+  {
     "id": "255441da8423dcf2",
     "title": "Police make arrests over death of Japan military officer linked to hazing",
     "summary": "Japanese police have arrested one former member and four service members of Japan’s military in connection with the death of an army lieutenant in an unsanctioned off-base training that may have involved hazing.",
@@ -43,6 +52,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/sports/2026/12/17/fifa-confirms-all-six-host-countries-automatically-qualify-for-the-2030-world-cup?traffic_source=rss",
     "publishedAt": "2026-12-17T08:02:31.000Z"
+  },
+  {
+    "id": "1c1188bbd86a2159",
+    "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+    "summary": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o",
+    "publishedAt": "2026-12-17T07:58:48.000Z"
   },
   {
     "id": "b85500a59642722a",
@@ -313,6 +331,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/17/former-marine-extradited-to-us-over-china-pilot-training-allegations?traffic_source=rss",
     "publishedAt": "2026-12-17T04:47:38.000Z"
+  },
+  {
+    "id": "2ebf4e5b55e0b069",
+    "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+    "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
+    "publishedAt": "2026-12-17T04:43:02.000Z"
   },
   {
     "id": "80d49668544659f1",
@@ -936,6 +963,15 @@
     "publishedAt": "2026-12-16T20:21:28.000Z"
   },
   {
+    "id": "1095e6566eacb5aa",
+    "title": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+    "summary": "New Israeli PM orders investigation as Syrian government condemns ‘blatant attack’ on UN site.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+    "publishedAt": "2026-12-16T20:19:39.000Z"
+  },
+  {
     "id": "9ffb7e865d46456d",
     "title": "‘Best part was leaving’: AI-hyped Christmas winter wonderland leaves families cold",
     "summary": "Visitors to Polar Kingdom in Yorkshire say they were lured in by glossy ads only to find broken rides and ‘huge’ queues.",
@@ -1312,41 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/world/2026/dec/16/sweden-teacher-fined-for-taping-shut-mouths-of-six-year-old-pupils",
     "publishedAt": "2026-12-16T17:25:18.000Z"
-  },
-  {
-    "id": "3885659860c96f46",
-    "title": "Israeli strike on UN facility in Syria kills four peacekeepers",
-    "summary": "New Israeli PM Gadi Eisenkot has ordered an investigation after the military \"inadvertently\" hit a UN outpost.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-17/israel-hits-un-building-in-syria/107509646",
-    "publishedAt": "2026-12-16T17:24:39.000Z"
-  },
-  {
-    "id": "8994b3f6d27293e5",
-    "title": "Calls for public inquiry over new maternity hospital delays",
-    "summary": "The project is now more than a decade overdue and will cost more than £100m.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6808zzn4n7xo",
-    "publishedAt": "2026-12-16T17:22:41.000Z"
-  },
-  {
-    "id": "2f2279d92d8c38e4",
-    "title": "Chipotle to ditch Teflon grills and cookware after social media backlash",
-    "summary": "Company announces it will replace cookware after video of employee using nonstick grill went viral amid Pfas concerns.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/16/chipotle-teflon-grills-pfas-forever-chemicals",
-    "publishedAt": "2026-12-16T17:17:05.000Z"
-  },
-  {
-    "id": "46bea58caf21c0be",
-    "title": "They were laid off in the AI boom. But they’re still betting on tech",
-    "summary": "Tens of thousands of tech workers are reinventing themselves after companies laid them off to invest in AI.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers",
-    "publishedAt": "2026-12-16T17:00:49.000Z"
   }
 ]
