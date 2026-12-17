@@ -1,5 +1,149 @@
 [
   {
+    "id": "1b4a7e6318d02750",
+    "title": "EU Commission president visits Serbia after deadly factory blast",
+    "summary": "European Commission President Ursula von der Leyen is visiting Serbia, saying she wants to show European Union solidarity with the Balkan country after a series of blasts killed 14 people and injured more than 1,700 at an explosives factory.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/eu-commission-president-visits-serbia-after-deadly-factory-139003107",
+    "publishedAt": "2026-12-17T14:15:46.000Z"
+  },
+  {
+    "id": "534324911c15a3ed",
+    "title": "European Central Bank raises rates by a quarter point to contain inflation",
+    "summary": "The European Central Bank raised its benchmark interest rate by a quarter percentage point Thursday.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/european-central-bank-raises-rates-quarter-point-inflation-139002251",
+    "publishedAt": "2026-12-17T14:14:04.000Z"
+  },
+  {
+    "id": "1e4cb784edb2f29b",
+    "title": "The dads trading school-run hair nightmares for lessons in plaits",
+    "summary": "The Dad Do Club was created to help men learn how do to their daughters hair.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cw2030z0d75po",
+    "publishedAt": "2026-12-17T14:07:02.000Z"
+  },
+  {
+    "id": "7866a76924aca18d",
+    "title": "The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
+    "summary": "If cyber-attacks cause a major breakdown to services or disrupt electronic payments, the public will rightly ask why Labor didn’t better warn them.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/18/cyberattack-stockpile-labor-australia-uk-new-zealand",
+    "publishedAt": "2026-12-17T14:00:42.000Z"
+  },
+  {
+    "id": "dd59bb9586aabd45",
+    "title": "‘It’s a little bit scary’: AI clones are flooding the gaming market – and developers can’t keep up",
+    "summary": "Video game dupes are nothing new – but they’re surging thanks to AI, and sometimes even hitting the market before the original.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/games/2026/dec/18/ai-coding-video-game-clones-flooding-gaming-market-roblox-steam",
+    "publishedAt": "2026-12-17T14:00:42.000Z"
+  },
+  {
+    "id": "d5aa9375a5d4cb9e",
+    "title": "A disabled 13-year-old has been locked in a Brisbane house for 18 months. Queensland authorities have fought to keep him there",
+    "summary": "Child safety department says ‘restrictive practices’ necessary as Office of the Public Guardian argues boy’s treatment amounts to ‘executive detention’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/18/disabled-13-year-old-locked-in-brisbane-house-18-months-queensland-ntwnfb",
+    "publishedAt": "2026-12-17T14:00:41.000Z"
+  },
+  {
+    "id": "983c3c512a8d88d3",
+    "title": "US Forest Service buys vast Lake Tahoe plot in ‘landmark conservation’ deal",
+    "summary": "Move hailed by advocates who had rallied to save 7,539 acres of open space from developers to build luxury homes.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/17/us-forest-service-lake-tahoe-conservation-deal",
+    "publishedAt": "2026-12-17T14:00:41.000Z"
+  },
+  {
+    "id": "6a3f4f87b036dde6",
+    "title": "One Nation candidate donated $400,000 to his own Victorian election campaign but failed to win a seat",
+    "summary": "Exclusive: Transparency experts say Allan Doensen’s payments expose ‘massive loophole’ in state donation laws, which place no cap on candidates’ contributions to their own campaigns.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/18/one-nation-allan-doensen-donation-victorian-election-campaign-ntwnfb",
+    "publishedAt": "2026-12-17T14:00:40.000Z"
+  },
+  {
+    "id": "6670dfcf8af074e2",
+    "title": "Harvey Goldsmith, concert promoter behind Live Aid and hundreds of major events, dies aged 80",
+    "summary": "British promoter went from Brighton club nights to global stadiums, and brokered a series of major philanthropic events.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/music/2026/dec/17/harvey-goldsmith-concert-promoter-behind-live-aid-and-hundreds-of-major-events-dies-aged-80",
+    "publishedAt": "2026-12-17T13:58:14.000Z"
+  },
+  {
+    "id": "52cbca3f5492e287",
+    "title": "Pennsylvania records two more measles deaths as outbreak worsens",
+    "summary": "Latest fatalities, bringing state tally to 11, were in unvaccinated residents, with national death toll now 20.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/17/pennsylvania-measles-deaths",
+    "publishedAt": "2026-12-17T13:43:45.000Z"
+  },
+  {
+    "id": "222ba50f0e5de3fb",
+    "title": "Flu warning ahead of Christmas parties",
+    "summary": "Flu is continuing to circulate at high levels in England ahead of the busy festive season which can often drive a second spike in infections, the NHS has warned.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o",
+    "publishedAt": "2026-12-17T13:38:04.000Z"
+  },
+  {
+    "id": "fcb1ec913b066d28",
+    "title": "HSBC prevents AI agents from accessing customer accounts",
+    "summary": "Lender says autonomous assistants could ‘go astray’ and banking needs ‘safe route’ before it fully embraces technology.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+    "publishedAt": "2026-12-17T13:33:05.000Z"
+  },
+  {
+    "id": "c900f571d1f013ce",
+    "title": "Venezuela’s Nicolás Maduro returns to US court to press immunity claim",
+    "summary": "Deposed president and first lady Cilia Flores face Manhattan hearing on drug-trafficking and torture charges.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+    "publishedAt": "2026-12-17T13:24:54.000Z"
+  },
+  {
+    "id": "1cb4de7510337d76",
+    "title": "EU announces record $2bn fine against TikTok for ‘addictive design’",
+    "summary": "European Union says the 'landmark decision' sends a 'very, very strong signal to all online platforms'.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss",
+    "publishedAt": "2026-12-17T13:20:28.000Z"
+  },
+  {
+    "id": "6a383742a38d4db2",
+    "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
+    "summary": "European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect users.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+    "publishedAt": "2026-12-17T13:16:11.000Z"
+  },
+  {
+    "id": "5a3d5c80d1a46084",
+    "title": "‘Totally intact’ shipwreck found in Lake Superior after nearly 150 years",
+    "summary": "Cargo vessel Tom Boy, which sank in 1880, discovered upright on lakebed during search for downed jet plane.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/17/tom-boy-shipwreck-lake-superior",
+    "publishedAt": "2026-12-17T13:12:17.000Z"
+  },
+  {
     "id": "c4a1d21246b9174f",
     "title": "England's esports team crowned champions of Europe",
     "summary": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
@@ -756,6 +900,15 @@
     "publishedAt": "2026-12-17T07:29:23.000Z"
   },
   {
+    "id": "e881786ccef968dd",
+    "title": "'Am I going to die?' boy, 9, asks mum after leukaemia diagnosis",
+    "summary": "Ifan Williams came home from school with bruises before his leukaemia diagnosis.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c69w9zgpkq18o",
+    "publishedAt": "2026-12-17T07:25:12.000Z"
+  },
+  {
     "id": "c56275e149bbb799",
     "title": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships",
     "summary": "Vessels used in centuries-long wars between Russian and Ottoman empires ‘burned to ashes’ during airstrike.",
@@ -763,6 +916,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships",
     "publishedAt": "2026-12-17T07:00:07.000Z"
+  },
+  {
+    "id": "e1dc75ad3e6b6f13",
+    "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
+    "summary": "Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
+    "publishedAt": "2026-12-17T06:45:48.000Z"
   },
   {
     "id": "f45bcb021459504a",
@@ -862,6 +1024,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/17/where-does-maduros-trial-stand-and-is-he-immune-from-us-prosecution?traffic_source=rss",
     "publishedAt": "2026-12-17T05:59:54.000Z"
+  },
+  {
+    "id": "6b7a2657ca776994",
+    "title": "'We're essentially still kids': The young Scots facing homelessness",
+    "summary": "Youth homelessness in Scotland continues to rise. Two young people who experienced homelessness as teenagers shared how it affected their lives, relationships and futures.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmzx9npn0l52o",
+    "publishedAt": "2026-12-17T05:58:29.000Z"
   },
   {
     "id": "cb1ce8fc09b16828",
@@ -1177,176 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/australia-news/2026/dec/17/sam-wood-pleads-guilty-to-strangling-and-assaulting-his-wife-ntwnfb",
     "publishedAt": "2026-12-17T01:11:01.000Z"
-  },
-  {
-    "id": "4f7505bf77117b74",
-    "title": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
-    "summary": "Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
-    "publishedAt": "2026-12-17T01:02:48.000Z"
-  },
-  {
-    "id": "f6979a26cae37e22",
-    "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-    "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo",
-    "publishedAt": "2026-12-17T00:59:09.000Z"
-  },
-  {
-    "id": "69b48644aee10927",
-    "title": "2026 will be warmest year ever for UK, Met Office says",
-    "summary": "This year is expected to beat the record average annual temperature for the second year in a row.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo",
-    "publishedAt": "2026-12-17T00:51:09.000Z"
-  },
-  {
-    "id": "ec0d1688f1061621",
-    "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
-    "summary": "Who and what has been hacked, and how many companies have been affected? Everything we know so far as businesses including Woolworths and Bunnings targeted, along with multiple government agencies.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
-    "publishedAt": "2026-12-17T00:48:04.000Z"
-  },
-  {
-    "id": "0502493928438ff1",
-    "title": "Australia’s unemployment rate drops to 4.8%, reversing recent run of job losses",
-    "summary": "Australian Bureau of Statistics figures offer hope labour market has stabilised heading into the new year.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living",
-    "publishedAt": "2026-12-17T00:36:27.000Z"
-  },
-  {
-    "id": "3fe2897d9341659b",
-    "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
-    "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ck86824g8351o",
-    "publishedAt": "2026-12-17T00:30:57.000Z"
-  },
-  {
-    "id": "cf614d8c39a0075e",
-    "title": "US Supreme Court takes up New Jersey magazine cap in major gun-rights test",
-    "summary": "Justices of the high court have agreed to review the 10-round magazine limit after an appeals court struck it down.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss",
-    "publishedAt": "2026-12-17T00:24:05.000Z"
-  },
-  {
-    "id": "ef8cf483ec2f1719",
-    "title": "Beyoncé and beyond: RFU granted planning permission for more Twickenham concerts",
-    "summary": "The Rugby Football Union has been granted planning permission to host extra concerts at Twickenham by Richmond council, a move the governing body claims will futureproof the sport in England and enable its £660m overhaul of the stadium.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/sport/2026/dec/16/richmond-council-grants-rfu-planning-permission-more-twickenham-concerts-rugby-union",
-    "publishedAt": "2026-12-17T00:23:23.000Z"
-  },
-  {
-    "id": "468d0ec93efff492",
-    "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-    "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo",
-    "publishedAt": "2026-12-17T00:18:13.000Z"
-  },
-  {
-    "id": "020f255fa0ed7084",
-    "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-    "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo",
-    "publishedAt": "2026-12-17T00:10:30.000Z"
-  },
-  {
-    "id": "a641ac9f1faa94dc",
-    "title": "Interest rate vote on knife-edge ahead of decision",
-    "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
-    "publishedAt": "2026-12-17T00:07:29.000Z"
-  },
-  {
-    "id": "c7e6d77ba25cd727",
-    "title": "Blair wished to do business with Putin despite Chechen casualties, archives reveal",
-    "summary": "Two leaders first spoke in December 1999 when concerns over civilian victims of Russia’s war in Chechnya were growing.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives",
-    "publishedAt": "2026-12-17T00:01:58.000Z"
-  },
-  {
-    "id": "c94c6ca6e9303cd7",
-    "title": "Lower the bar for compensation for those wrongfully convicted, says Law Commission",
-    "summary": "Proposed changes set out ‘principled and humane response’ to miscarriages of justice including removal of caps on payments.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/law/2026/dec/17/compensation-wrongfully-convicted-law-commission",
-    "publishedAt": "2026-12-17T00:01:58.000Z"
-  },
-  {
-    "id": "6acb6f465ddcdc1a",
-    "title": "2026 likely to have been UK’s hottest year on record, Met Office says",
-    "summary": "Average mean temperature expected to be about 10.25C, beating record set last year.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
-    "publishedAt": "2026-12-17T00:01:58.000Z"
-  },
-  {
-    "id": "5ca8c353d1508dcc",
-    "title": "How Trump's tariffs are reshaping the Irish whiskey sales market",
-    "summary": "Irish whiskey has been a global success story over the past decade but the industry is now dealing with tougher times.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo",
-    "publishedAt": "2026-12-17T00:01:02.000Z"
-  },
-  {
-    "id": "d84130de5c02da66",
-    "title": "Philippine Senate set to vote on impeaching Vice President Sara Duterte",
-    "summary": "Sara Duterte is accused of amassing unexplained wealth, and a conviction could end her hopes of becoming president.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
-    "publishedAt": "2026-12-16T23:58:38.000Z"
-  },
-  {
-    "id": "1a060f2aa0171f7c",
-    "title": "Oil tanker sunk, four crew missing after attack off Djibouti",
-    "summary": "UK maritime agency reports 'multiple casualties' but does not say who was behind the attack in the key waterway.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
-    "publishedAt": "2026-12-16T23:57:32.000Z"
-  },
-  {
-    "id": "6032a1f5196031bf",
-    "title": "Malian armed forces rescue 18 Chinese hostages abducted from mines",
-    "summary": "Bamako says the Chinese nationals working at mines in the country were targeted by outlaw groups.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss",
-    "publishedAt": "2026-12-16T23:52:44.000Z"
-  },
-  {
-    "id": "70fe992f87b9e7f5",
-    "title": "Cuba frees 700 prisoners as Trump turns up pressure",
-    "summary": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
-    "publishedAt": "2026-12-16T23:35:16.000Z"
   }
 ]
