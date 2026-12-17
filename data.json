@@ -1,5 +1,122 @@
 [
   {
+    "id": "7accc93d5140cd9b",
+    "title": "Poundland saved in last-minute rescue deal",
+    "summary": "The discount retailer is rescued from administration, which had put more than 10,000 jobs at risk.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo",
+    "publishedAt": "2026-12-17T08:15:16.000Z"
+  },
+  {
+    "id": "255441da8423dcf2",
+    "title": "Police make arrests over death of Japan military officer linked to hazing",
+    "summary": "Japanese police have arrested one former member and four service members of Japan’s military in connection with the death of an army lieutenant in an unsanctioned off-base training that may have involved hazing.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/police-arrest-former-serving-members-japans-military-officers-138995570",
+    "publishedAt": "2026-12-17T08:11:52.000Z"
+  },
+  {
+    "id": "1b332055b2654125",
+    "title": "Andy Burnham has a 10-year plan to fix Britain but might not get a decade to enact it",
+    "summary": "British Prime Minister Andy Burnham is unveiling a 10-year plan to make the U_K_ \"fairer, more secure, and more hopeful.\"",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/andy-burnham-10-year-plan-fix-britain-decade-138996179",
+    "publishedAt": "2026-12-17T08:09:03.000Z"
+  },
+  {
+    "id": "3625304090603f13",
+    "title": "Poundland sold to little-known Blackburn property investor, saving 10,000 jobs",
+    "summary": "Salim Patel, who co-founded Adhan property group, buys budget chain’s 600 stores in UK and Ireland.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/17/poundland-sold-to-little-known-blackburn-property-investor-saving-10000-jobs",
+    "publishedAt": "2026-12-17T08:03:11.000Z"
+  },
+  {
+    "id": "e646c09f63fa49ac",
+    "title": "FIFA confirms all six host countries automatically qualify for the 2030 World Cup",
+    "summary": "Argentina, Paraguay and Uruguay qualify despite hosting only one game each.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/17/fifa-confirms-all-six-host-countries-automatically-qualify-for-the-2030-world-cup?traffic_source=rss",
+    "publishedAt": "2026-12-17T08:02:31.000Z"
+  },
+  {
+    "id": "b85500a59642722a",
+    "title": "Canada’s spy chief points to possible Iranian role in shootings at synagogues and US consulate",
+    "summary": "Canada’s spy chief is suggesting that Iran may be behind shootings targeting synagogues, Jewish businesses and the U.S. consulate in Toronto that police have linked to gun-for-hire networks.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/canadas-spy-chief-points-iranian-role-shootings-synagogues-138984420",
+    "publishedAt": "2026-12-17T07:52:17.000Z"
+  },
+  {
+    "id": "2f70b59c8a6cbb33",
+    "title": "Congo suspends French-language broadcaster over report on Belgian probe involving president’s family",
+    "summary": "Congo’s media regulator suspends the French-language broadcaster TV5 Monde for 78 days after it airs a report on a Belgian investigation involving President F&eacute;lix Tshisekedi’s family.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/congo-suspends-french-language-broadcaster-report-belgian-probe-138985636",
+    "publishedAt": "2026-12-17T07:51:41.000Z"
+  },
+  {
+    "id": "cf4ed85cf95bde03",
+    "title": "Argentina scraps presidential primaries, boosting Milei's reelection bid",
+    "summary": "Argentina’s Congress has handed President Javier Milei a major win, suspending next year’s presidential primaries.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/argentina-scraps-presidential-primaries-boosting-mileis-reelection-bid-138986054",
+    "publishedAt": "2026-12-17T07:46:34.000Z"
+  },
+  {
+    "id": "4105384de9a7edfa",
+    "title": "Israel’s new government is reversing some Netanyahu policies, hoping to ease its isolation",
+    "summary": "Israel's new government has reversed some of former Prime Minister Benjamin Netanyahu's most controversial policies, aiming to heal internal divides and ease the country's isolation.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/israels-new-government-reversing-netanyahu-policies-hoping-ease-138996148",
+    "publishedAt": "2026-12-17T07:38:06.000Z"
+  },
+  {
+    "id": "3b4186bc53c2fc96",
+    "title": "A rattling ball and constant shouts help guide players in a soccer game adapted for the blind",
+    "summary": "Egypt's Alexandria University hosted a soccer tournament this week using a ball fitted with noisemakers.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/rattling-ball-constant-shouts-guide-players-soccer-game-138997102",
+    "publishedAt": "2026-12-17T07:36:41.000Z"
+  },
+  {
+    "id": "59e18d85366308af",
+    "title": "Death toll rises to 33 in India coal mine explosion",
+    "summary": "Families of trapped miners wait anxiously near the site as rescue efforts face significant challenges.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion?traffic_source=rss",
+    "publishedAt": "2026-12-17T07:29:23.000Z"
+  },
+  {
+    "id": "c56275e149bbb799",
+    "title": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships",
+    "summary": "Vessels used in centuries-long wars between Russian and Ottoman empires ‘burned to ashes’ during airstrike.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships",
+    "publishedAt": "2026-12-17T07:00:07.000Z"
+  },
+  {
+    "id": "f45bcb021459504a",
+    "title": "Burnham to cap prices on long-distance train fares under 10-year plan",
+    "summary": "Free bus travel across England for 16- and 17-year-olds, more council housing and possible takeover of failing water firms also promised.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/17/price-cap-long-distance-train-fares-burnham-10-year-plan",
+    "publishedAt": "2026-12-17T06:44:18.000Z"
+  },
+  {
     "id": "80a71732e6e67722",
     "title": "Asian stock markets climb amid renewed faith in AI boom",
     "summary": "Taiwan leads rally as Asian markets follow gains on Wall Street.",
@@ -124,6 +241,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/australia-news/2026/dec/17/australian-net-migration-falls-lowest-in-four-years",
     "publishedAt": "2026-12-17T05:18:05.000Z"
+  },
+  {
+    "id": "baf8652ce2098e68",
+    "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+    "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o",
+    "publishedAt": "2026-12-17T05:13:55.000Z"
   },
   {
     "id": "7d42ae9da33517f3",
@@ -684,6 +810,15 @@
     "publishedAt": "2026-12-16T22:01:42.000Z"
   },
   {
+    "id": "50ec4f4d024fe49a",
+    "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+    "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo",
+    "publishedAt": "2026-12-16T21:50:42.000Z"
+  },
+  {
     "id": "468d0ec93efff492",
     "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
     "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
@@ -1213,140 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers",
     "publishedAt": "2026-12-16T17:00:49.000Z"
-  },
-  {
-    "id": "07c0a7e1bf70aa6f",
-    "title": "Burnham ready to cut public spending to fund 10-year plan as he warns of ‘tough decisions’",
-    "summary": "PM says strategy will radically redraw UK’s energy system and essential services to reduce costs, but rules out tax cuts.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-cut-spending-10-year-plan-tough-decisions",
-    "publishedAt": "2026-12-16T17:00:49.000Z"
-  },
-  {
-    "id": "1095e6566eacb5aa",
-    "title": "Israel ‘inadvertently’ kills two UN peacekeepers in strike in southern Syria",
-    "summary": "The Syrian government condemned the strike, calling it a ‘blatant attack’ on the UN site.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
-    "publishedAt": "2026-12-16T16:58:54.000Z"
-  },
-  {
-    "id": "5a2ac478eb0bcc8e",
-    "title": "Two arrested in fraud investigation at Evri",
-    "summary": "The arrests follow claims Evri defrauded couriers by manipulating how parcels were categorised.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo",
-    "publishedAt": "2026-12-16T16:53:13.000Z"
-  },
-  {
-    "id": "2ebf4e5b55e0b069",
-    "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
-    "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
-    "publishedAt": "2026-12-16T16:46:13.000Z"
-  },
-  {
-    "id": "7a602b40eb2a058c",
-    "title": "Bread products recalled in 12 US states over aluminum contamination fears",
-    "summary": "Flowers Foods issues voluntary recall of breads sold under eight brands including Dave’s Killer Bread and Nature’s Own.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/16/bread-recall-aluminum-contamination",
-    "publishedAt": "2026-12-16T16:37:58.000Z"
-  },
-  {
-    "id": "e2d4dbd682e92851",
-    "title": "A new maternity billing system starts Jan. 1 and it's no bundle of joy",
-    "summary": "For patients who are expecting a baby, the scheduled Jan. 1 switch to à la carte maternity care billing may result in more copayments and higher out-of-pocket costs.",
-    "category": "Health",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/16/nx-s1-6072178/health-insurance-pregnancy-birth-costs-affordability",
-    "publishedAt": "2026-12-16T16:32:04.000Z"
-  },
-  {
-    "id": "9c5d8e62c09c6777",
-    "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
-    "summary": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-    "publishedAt": "2026-12-16T16:31:39.000Z"
-  },
-  {
-    "id": "aad7830d080d4120",
-    "title": "International coalition appeals to church leaders to act on Palestine",
-    "summary": "The alliance, which includes more than 2,600 Catholic priests, has called for support for arms embargo on Israel.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/16/international-coalition-appeals-to-church-leaders-to-act-on-palestine?traffic_source=rss",
-    "publishedAt": "2026-12-16T16:14:11.000Z"
-  },
-  {
-    "id": "8e157356fc8a72ee",
-    "title": "Galaxy discovery casts light on how stars form",
-    "summary": "Researchers say the discovery means we can view gas with evidence of the universe's first explosions.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko",
-    "publishedAt": "2026-12-16T16:10:04.000Z"
-  },
-  {
-    "id": "c3bc46386a981517",
-    "title": "Nvidia CEO Jensen Huang 'acknowledged more affairs with foreigners'",
-    "summary": "The reinstated head of Nvidia is reported to have told a classified congressional hearing he had affairs with multiple women, in a move that could intensify pressure on him.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-17/jensen-huang-multiple-affairs-nvidia/107509628",
-    "publishedAt": "2026-12-16T16:08:26.000Z"
-  },
-  {
-    "id": "967c508a1c3df124",
-    "title": "Supreme court to review $83m verdict that Trump defamed E Jean Carroll",
-    "summary": "Court says it will take up justice department petition that president enjoyed immunity for 2019 comments.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/16/e-jean-carroll-supreme-court-trump-review",
-    "publishedAt": "2026-12-16T16:03:46.000Z"
-  },
-  {
-    "id": "448443497d1a9acb",
-    "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-    "summary": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ckj05l606jggo",
-    "publishedAt": "2026-12-16T16:02:12.000Z"
-  },
-  {
-    "id": "1a9100c66d8deea4",
-    "title": "US states seek moratorium on AI development without safeguards",
-    "summary": "In lawsuit naming top AI companies, four states ask judge to halt AI development until regulations are put in place.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss",
-    "publishedAt": "2026-12-16T15:55:41.000Z"
-  },
-  {
-    "id": "b01dad648b379960",
-    "title": "Zimbabwe mine collapse death toll climbs to 9 as search ends",
-    "summary": "The death toll from a mine collapse in Zimbabwe has risen to nine after six more bodies were recovered.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/zimbabwe-mine-collapse-death-toll-climbs-9-search-138974738",
-    "publishedAt": "2026-12-16T15:51:17.000Z"
-  },
-  {
-    "id": "7d1fddaffc8b929e",
-    "title": "Thousands of Arab nomads expelled by Niger seek refuge in northeastern Nigeria",
-    "summary": "Thousands of Arab nomads have fled to northeastern Nigeria after Niger ordered their expulsion.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/thousands-arab-nomads-expelled-niger-seek-refuge-northeastern-138974739",
-    "publishedAt": "2026-12-16T15:51:16.000Z"
   }
 ]
