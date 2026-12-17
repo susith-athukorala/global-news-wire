@@ -1,5 +1,77 @@
 [
   {
+    "id": "2ee5b77e099423a3",
+    "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+    "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
+    "publishedAt": "2026-12-17T11:04:38.000Z"
+  },
+  {
+    "id": "c7baabd21432f5ed",
+    "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
+    "summary": "Traditional beliefs sit alongside Christianity and other faiths, with widespread idea of deliverance from spiritual oppression and possession.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
+    "publishedAt": "2026-12-17T11:00:40.000Z"
+  },
+  {
+    "id": "dc4d4192a8d0db79",
+    "title": "US commerce secretary to face Senate questions over family ties to former firm with $1bn in Nvidia stock",
+    "summary": "Hearing follows a report alleging Howard Lutnick used his position to benefit Cantor Fitzgerald, now run by his sons, whose clients have financial ties to the chipmaker.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+    "publishedAt": "2026-12-17T11:00:40.000Z"
+  },
+  {
+    "id": "ec7c709a3d69790f",
+    "title": "US group of Republican lawyers is behind push to install Trump-aligned judges",
+    "summary": "Movement to elevate conservative judges by the Federalist Society has been inherited by another group – and tweaked.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/17/republican-push-trump-aligned-judges",
+    "publishedAt": "2026-12-17T11:00:39.000Z"
+  },
+  {
+    "id": "475d5299d731f3c0",
+    "title": "Anger in Kashmir as India appoints 5 unelected members to regional assembly",
+    "summary": "Critics condemn the move as New Delhi's attempt to blunt lawmaking powers of Muslim legislators in the disputed region.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/17/anger-in-kashmir-as-india-appoints-5-unelected-members-to-regional-assembly?traffic_source=rss",
+    "publishedAt": "2026-12-17T10:41:29.000Z"
+  },
+  {
+    "id": "f41a38dcce161924",
+    "title": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
+    "summary": "Eight-year-old Sidra waited eight months to receive treatment in Jordan but she returned without the battery or charger.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/17/gaza-girl-8-finally-got-a-bionic-hand-israel-seized-its-battery?traffic_source=rss",
+    "publishedAt": "2026-12-17T10:22:54.000Z"
+  },
+  {
+    "id": "37b6b4cd16054b9a",
+    "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+    "summary": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+    "publishedAt": "2026-12-17T10:22:33.000Z"
+  },
+  {
+    "id": "249115aabf48ee61",
+    "title": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
+    "summary": "Civilians have been the most impacted from the escalating violence near Taiz, especially young children.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
+    "publishedAt": "2026-12-17T10:20:38.000Z"
+  },
+  {
     "id": "b4eef7a5bff3f75a",
     "title": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
     "summary": "US lawmakers are scrutinising Lutnick's role in Nvidia chip export controls amid concerns over national security risks.",
@@ -34,6 +106,15 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
     "publishedAt": "2026-12-17T10:06:00.000Z"
+  },
+  {
+    "id": "286bd3afa92574ce",
+    "title": "Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001, files reveal",
+    "summary": "UK and US leaders learned of military action only after bombing began, newly declassified papers show.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives",
+    "publishedAt": "2026-12-17T10:00:10.000Z"
   },
   {
     "id": "34d12a8eed5cc3f7",
@@ -394,6 +475,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c69vzv4g1y7go",
     "publishedAt": "2026-12-17T06:09:28.000Z"
+  },
+  {
+    "id": "c0591a4b2bbdb6fa",
+    "title": "Former fighter pilot extradited from Australia to face charges in US",
+    "summary": "The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqlykk99401eo",
+    "publishedAt": "2026-12-17T06:05:08.000Z"
   },
   {
     "id": "0ba2cb0d484aa1b9",
@@ -1107,6 +1197,15 @@
     "publishedAt": "2026-12-16T21:33:08.000Z"
   },
   {
+    "id": "05e941e160b20d7f",
+    "title": "New BBC £150 licence fee plan for every household set out by culture secretary",
+    "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko",
+    "publishedAt": "2026-12-16T21:27:42.000Z"
+  },
+  {
     "id": "cefe6658d2053027",
     "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
     "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
@@ -1249,104 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/indigenous-leader-raoni-laid-rest-brazilian-amazon-village-138983820",
     "publishedAt": "2026-12-16T19:28:33.000Z"
-  },
-  {
-    "id": "bed0e4bfb2ed8248",
-    "title": "Pope in call with Israel president raises Gaza humanitarian crisis, settler violence",
-    "summary": "Pope Leo XIV has spoken with Israel's president to voice concern about the ongoing humanitarian crisis in the Gaza Strip and settler violence against Palestinians in the West Bank.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/pope-call-israel-president-raises-humanitarian-crisis-gaza-138978736",
-    "publishedAt": "2026-12-16T19:24:55.000Z"
-  },
-  {
-    "id": "15c4b74230eb4b13",
-    "title": "New York AG probes Nvidia board on CEO’s affair",
-    "summary": "AG Letitia James is investigating what Nvidia's board and leaders knew about Jensen Huang's extramarital affairs.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
-    "publishedAt": "2026-12-16T19:24:52.000Z"
-  },
-  {
-    "id": "c27cc511ef61fdb0",
-    "title": "The Range, Homebase and Wilko hit by cybersecurity incident",
-    "summary": "Shoppers at The Range advised to change their passwords after payment card details accessed, while homewares retailer Lakeland reports separate hack.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident",
-    "publishedAt": "2026-12-16T19:24:46.000Z"
-  },
-  {
-    "id": "22b03685735f145e",
-    "title": "Israel approves new settlement expansion in occupied West Bank",
-    "summary": "Eisenkot administration welcomes plan for construction of thousands of homes as council grants official status to three ‘outposts’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
-    "publishedAt": "2026-12-16T19:23:40.000Z"
-  },
-  {
-    "id": "b264c521e4fade78",
-    "title": "Congress urged to grill Musk over surge in hate speech on X after mosque attack",
-    "summary": "Gunman who killed one person in Milwaukee mosque hailed as ‘hero’, ‘patriot’ and ‘saint’ after assault, study says.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/16/musk-anti-muslim-posts-x",
-    "publishedAt": "2026-12-16T19:15:24.000Z"
-  },
-  {
-    "id": "56c13508f7da50dd",
-    "title": "What the 500m-year-old ‘penis worm’ reveals about the tree of life",
-    "summary": "Research brings fresh insights into Priapulus caudatus, which have kept their ancestral blueprint since the Cambrian explosion.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/science/2026/dec/16/what-the-500m-year-old-penis-worm-reveals-about-tree-of-life-research",
-    "publishedAt": "2026-12-16T19:11:48.000Z"
-  },
-  {
-    "id": "0f0c0fb8ebca91a4",
-    "title": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
-    "summary": "Company to allow schools to use a version of Google Search without Gemini after accusations it forced AI on students.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
-    "publishedAt": "2026-12-16T19:09:31.000Z"
-  },
-  {
-    "id": "fc37e56a111b13c1",
-    "title": "A 'lone wolf' who plotted to behead King Charles III sentenced to 20 years",
-    "summary": "A man who plotted the beheading of King Charles III and his family has been sentenced to 20 years in prison on terror charges.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/lone-wolf-plotted-behead-king-charles-iii-sentenced-138983228",
-    "publishedAt": "2026-12-16T19:05:26.000Z"
-  },
-  {
-    "id": "1bf204a1ee8d6430",
-    "title": "Senate Democrats push for ban on electric shock gloves bought by ICE",
-    "summary": "Gloves appear ordinary until officer presses a button, and electrodes produce painful shocks of up to 380 volts.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/16/senate-democrats-electric-shock-gloves-ban-ice",
-    "publishedAt": "2026-12-16T19:04:56.000Z"
-  },
-  {
-    "id": "3292557a0d55b586",
-    "title": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
-    "summary": "Investigators said the allegedly swiped trucks were loaded with merchandise and parked in truck yards.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
-    "publishedAt": "2026-12-16T18:58:28.000Z"
-  },
-  {
-    "id": "3b7545d4d01d2cf8",
-    "title": "US immigration agent charged over death of Alex Pretti still being sought",
-    "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no",
-    "publishedAt": "2026-12-16T18:53:22.000Z"
   }
 ]
