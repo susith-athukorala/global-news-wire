@@ -1,5 +1,140 @@
 [
   {
+    "id": "b4eef7a5bff3f75a",
+    "title": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
+    "summary": "US lawmakers are scrutinising Lutnick's role in Nvidia chip export controls amid concerns over national security risks.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss",
+    "publishedAt": "2026-12-17T10:10:11.000Z"
+  },
+  {
+    "id": "b51c2479aadbe60f",
+    "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+    "summary": "UNDOF has monitored a buffer zone in Syria since 1974, but Israeli troops now hold positions inside it.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss",
+    "publishedAt": "2026-12-17T10:07:29.000Z"
+  },
+  {
+    "id": "8648e61c6537d01e",
+    "title": "A company has been hacked and my data has been stolen - what should I do?",
+    "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo",
+    "publishedAt": "2026-12-17T10:07:16.000Z"
+  },
+  {
+    "id": "3747fa1c1347ea5e",
+    "title": "'Walking soccer' keeps athletes on the field into old age",
+    "summary": "The sport, which has now caught on worldwide, is designed to reap all the benefits of soccer (the exercise, social connections, and fun) while minimizing the risk of injury.",
+    "category": "Health",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
+    "publishedAt": "2026-12-17T10:06:00.000Z"
+  },
+  {
+    "id": "34d12a8eed5cc3f7",
+    "title": "Is the Simba Hybrid Pro mattress worth the hype? I slept on it for five months to find out",
+    "summary": "Simba’s premium mattress just got an upgrade. Here’s what impressed me – and what could be better.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/thefilter/2025/mar/23/simba-hybrid-pro-mattress-review",
+    "publishedAt": "2026-12-17T10:00:08.000Z"
+  },
+  {
+    "id": "d9bcdcf19ba94c10",
+    "title": "Commerce Secretary Howard Lutnick will testify to Senate amid Nvidia scandal",
+    "summary": "Lutnick will be questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+    "publishedAt": "2026-12-17T10:00:00.000Z"
+  },
+  {
+    "id": "75d78a2d16e9be44",
+    "title": "Algeria rules out hosting AFCON 2028 or women’s tournament in blow to CAF",
+    "summary": "CAF faces an urgent race to secure a credible host and restore confidence in its tournament planning.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/17/algeria-rules-out-hosting-afcon-2028-or-womens-tournament-in-blow-to-caf?traffic_source=rss",
+    "publishedAt": "2026-12-17T09:59:35.000Z"
+  },
+  {
+    "id": "a0e6770ea85f3dee",
+    "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
+    "summary": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
+    "publishedAt": "2026-12-17T09:45:09.000Z"
+  },
+  {
+    "id": "e1b626177199ea2a",
+    "title": "Rising demand for charity's food and fuel vouchers",
+    "summary": "The charity Caring Cooks says an increasing number of working families are asking for support.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c59vwz90pwvlo",
+    "publishedAt": "2026-12-17T09:36:04.000Z"
+  },
+  {
+    "id": "3205ee5120369ac2",
+    "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+    "summary": "Thousands of riot police deployed as opposing groups of demonstrators gather for verdict against daughter of Rodrigo Duterte.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+    "publishedAt": "2026-12-17T09:29:10.000Z"
+  },
+  {
+    "id": "b9c9848638b00cd7",
+    "title": "States sue AI firms",
+    "summary": "The attorneys general from four states are suing AI companies. Instead of damages, they're asking the court to set up regulation of AI models so they can't harm the public.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6081568/states-sue-ai-firms",
+    "publishedAt": "2026-12-17T09:26:05.000Z"
+  },
+  {
+    "id": "4393b9ac0f765b53",
+    "title": "U.S. life expectancy hits another all-time high",
+    "summary": "After falling during the COVID pandemic, life expectancy of the average American has continued to rebound and has now reached an all-time high, according to the latest federal statistics.",
+    "category": "Health",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6078156/u-s-life-expectancy-hits-another-all-time-high",
+    "publishedAt": "2026-12-17T09:24:27.000Z"
+  },
+  {
+    "id": "3b7e1775446b8560",
+    "title": "Trump vetoes Epstein files bill: What happens next?",
+    "summary": "If Congress can overturn Trump's veto, the bill will become law without the president's signature.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next?traffic_source=rss",
+    "publishedAt": "2026-12-17T09:22:55.000Z"
+  },
+  {
+    "id": "a7f362a13c372d1a",
+    "title": "Tobacco group Imperial Brands rejects £28.8bn offer from US and Japanese rivals",
+    "summary": "FTSE 100 firm tells investors that bid from Altria and Japan Tobacco ‘significantly undervalues’ company.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/17/tobacco-group-imperial-brands-rejects-offer-from-us-and-japanese-rivals",
+    "publishedAt": "2026-12-17T09:21:13.000Z"
+  },
+  {
+    "id": "39fc22df80017cb0",
+    "title": "Amid U.S. pressure, Cuba agrees to release over 700 prisoners",
+    "summary": "As U.S. pressure on Cuba intensifies and speculation grows about possible military action, Havana is making a diplomatic overture by agreeing to release more than 700 prisoners.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners",
+    "publishedAt": "2026-12-17T09:21:11.000Z"
+  },
+  {
     "id": "eeca543198245d8b",
     "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
     "summary": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
@@ -729,6 +864,15 @@
     "publishedAt": "2026-12-17T00:01:58.000Z"
   },
   {
+    "id": "5ca8c353d1508dcc",
+    "title": "How Trump's tariffs are reshaping the Irish whiskey sales market",
+    "summary": "Irish whiskey has been a global success story over the past decade but the industry is now dealing with tougher times.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo",
+    "publishedAt": "2026-12-17T00:01:02.000Z"
+  },
+  {
     "id": "d84130de5c02da66",
     "title": "Philippine Senate set to vote on impeaching Vice President Sara Duterte",
     "summary": "Sara Duterte is accused of amassing unexplained wealth, and a conviction could end her hopes of becoming president.",
@@ -1204,149 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no",
     "publishedAt": "2026-12-16T18:53:22.000Z"
-  },
-  {
-    "id": "9b68b840747f020d",
-    "title": "Veto, sign or stay silent? Trump faces deadline on new Epstein legislation",
-    "summary": "A bill that could compel the release of more Epstein documents will automatically become law if Trump does not act.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation?traffic_source=rss",
-    "publishedAt": "2026-12-16T18:46:44.000Z"
-  },
-  {
-    "id": "eb602488dfefb228",
-    "title": "Albanian fisher jailed for trying to smuggle 17 people into UK",
-    "summary": "Eno Gajda claimed he had been blackmailed by people-smuggling gang that offered him £10,000 to make Channel crossing.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/16/albanian-fisher-jailed-migrant-smuggling-channel-uk",
-    "publishedAt": "2026-12-16T18:46:24.000Z"
-  },
-  {
-    "id": "f69c07ea4fef6850",
-    "title": "BBC scrambles to work out if it will be better off with new £150 universal licence fee",
-    "summary": "BBC was cut out of final discussions and corporation is now drawing up projections about impact of proposals.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/media/2026/dec/16/bbc-calculates-better-off-new-funding-plans-licence-fee",
-    "publishedAt": "2026-12-16T18:42:04.000Z"
-  },
-  {
-    "id": "89e5c34f5b2b599d",
-    "title": "Meta planned to scan and destroy books to train AI systems, documents show",
-    "summary": "Tech company’s ‘destructive scanning’ project allegedly aimed to digitise as many as 20m books.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
-    "publishedAt": "2026-12-16T18:39:55.000Z"
-  },
-  {
-    "id": "d5c730bd5863a136",
-    "title": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
-    "summary": "When 26-year-old Carter Nelson's dad saw a problem with the classic 5-gallon bucket, Nelson, an entrepreneur in Minneapolis, got to work. He designed a new one — and now, social media can't get enough.",
-    "category": "Technology",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail",
-    "publishedAt": "2026-12-16T18:37:36.000Z"
-  },
-  {
-    "id": "909e08e5495fff16",
-    "title": "FCA chair backs chief executive after shock cancellation of £9.1bn compensation scheme",
-    "summary": "MPs question financial watchdog bosses after data error delays redress for drivers caught up in the car loan scandal.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/16/fca-chair-backs-chief-executive-data-error-leads-to-shock-cancellation-of-91bn-compensation-scheme",
-    "publishedAt": "2026-12-16T18:34:15.000Z"
-  },
-  {
-    "id": "7b96f502d1051089",
-    "title": "As costs rise, Britons worry Burnham’s 10-year-plan to focus heavily on AI",
-    "summary": "The PM will reveal his ‘Plan for Britain’ on Thursday.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss",
-    "publishedAt": "2026-12-16T18:31:27.000Z"
-  },
-  {
-    "id": "e36fae9cf0ce0212",
-    "title": "Pentagon declines to deny reports of troop buildup at Guantanamo Bay",
-    "summary": "The Trump administration is weighing a move that would send more US servicemembers to Cuba for 'training exercises'.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss",
-    "publishedAt": "2026-12-16T18:30:20.000Z"
-  },
-  {
-    "id": "3517e31fd7f5bf4d",
-    "title": "PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar",
-    "summary": "Ferran Torres and Quinten Ndjantou net in Paris-Saint Germain's 2-0 win over Mamelodi Sundowns of South Africa.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss",
-    "publishedAt": "2026-12-16T18:23:42.000Z"
-  },
-  {
-    "id": "05e941e160b20d7f",
-    "title": "New BBC licence fee plan for every household set out by Nandy",
-    "summary": "BBC director general Matt Brittin said the announcement brought \"clarity\" and welcomed the move to expand payments to all households.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko",
-    "publishedAt": "2026-12-16T18:20:26.000Z"
-  },
-  {
-    "id": "98a75ca73b0f91a0",
-    "title": "Former Labour MP found guilty of sexually assaulting parliament staff member",
-    "summary": "Conor McGinn, who was MP for St Helens North, was accused of groping a woman at a London club in 2022.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/16/former-labour-mp-found-guilty-of-sexually-assaulting-parliament-staff-member",
-    "publishedAt": "2026-12-16T18:13:28.000Z"
-  },
-  {
-    "id": "f12fed5d33932713",
-    "title": "How London’s foxes learned to outfox their country cousins and urban rivals",
-    "summary": "City residents are familiar with confident urban colonies – and now a study proves their resourcefulness and ingenuity.",
-    "category": "Science",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/16/how-londons-foxes-learned-to-outfox-their-country-cousins-and-urban-rivals",
-    "publishedAt": "2026-12-16T18:11:18.000Z"
-  },
-  {
-    "id": "f11395ccbe230f41",
-    "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
-    "summary": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo",
-    "publishedAt": "2026-12-16T18:10:29.000Z"
-  },
-  {
-    "id": "e10920c194891546",
-    "title": "At Al Shaab camp, the human cost of Yemen's war is laid bare",
-    "summary": "The ABC travels to the Al Shaab camp on the outskirts of Aden, where 180 displaced families face grave threats in a nation gripped by more than a decade of civil war.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-17/yemen-humanitarian-crisis-al-shaab-camp-aden/107485946",
-    "publishedAt": "2026-12-16T18:00:00.000Z"
-  },
-  {
-    "id": "f537d45f25f8d107",
-    "title": "US, Saudi interests circling major Australian gas producer sparks concern",
-    "summary": "A US-based firm has just become the majority shareholder of Santos, one of Australia's largest oil and gas companies, prompting warnings that a takeover may not be in the nation's interest.",
-    "category": "Economy",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-17/domestic-gas-fear-amid-santos-takeover-speculation/107498218",
-    "publishedAt": "2026-12-16T18:00:00.000Z"
-  },
-  {
-    "id": "021302964a5ce1b2",
-    "title": "Trump's embrace of Russia at G20 delivered Putin much-needed time",
-    "summary": "If a single issue — and individual — dominated the G20 meeting in Miami this week, it was the war in Ukraine and Russian President Vladimir Putin.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-17/putin-loomed-large-over-g20-despite-europe-s-outrage/107507738",
-    "publishedAt": "2026-12-16T18:00:00.000Z"
   }
 ]
