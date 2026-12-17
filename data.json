@@ -1,5 +1,23 @@
 [
   {
+    "id": "4936075320763fa6",
+    "title": "Victorian Labor accused of ‘learning nothing’ from election drubbing as members denied a say in picking new leader",
+    "summary": "Labor sources say former deputy premier Gabrielle Williams and St Albans MP Natalie Suleyman will be elected unopposed by the party’s caucus.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/17/victorian-labor-election-defeat-new-leadership-vote-uncontested",
+    "publishedAt": "2026-12-17T03:47:53.000Z"
+  },
+  {
+    "id": "9fd9c982169fb7ff",
+    "title": "BBC to be funded by all UK households under reduced TV licence fee",
+    "summary": "National Media Licence to cost 150 pounds ($192), replacing existing TV licence fee of 180 pounds ($230).",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee?traffic_source=rss",
+    "publishedAt": "2026-12-17T03:20:44.000Z"
+  },
+  {
     "id": "b09908d544db1c30",
     "title": "NHS warns 'critically low' blood stocks could lead to surgery cancellations",
     "summary": "O negative, B negative and Ro blood types are in short supply with officials urging donors to book appointments.",
@@ -34,6 +52,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss",
     "publishedAt": "2026-12-17T02:30:51.000Z"
+  },
+  {
+    "id": "25bff824c0e7ed32",
+    "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+    "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o",
+    "publishedAt": "2026-12-17T02:00:49.000Z"
   },
   {
     "id": "4bb821d0931db83d",
@@ -484,6 +511,15 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
     "publishedAt": "2026-12-16T20:51:51.000Z"
+  },
+  {
+    "id": "862fc1fd22c04801",
+    "title": "Inside the briefing given to Woolworths staff after cyber attack",
+    "summary": "Woolworths CEO Amanda Bardwell briefed 8,000 staff internally yesterday afternoon, saying the situation remained \"live and dynamic\".",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-17/woolworths-staff-briefed-by-boss-over-cyber-attack/107509074",
+    "publishedAt": "2026-12-16T20:50:38.000Z"
   },
   {
     "id": "2c6b93fc48f523cc",
@@ -1035,6 +1071,15 @@
     "publishedAt": "2026-12-16T15:30:33.000Z"
   },
   {
+    "id": "dba64e12b8b4ccfa",
+    "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
+    "summary": "States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety, comparing AI to nuclear weapons.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+    "publishedAt": "2026-12-16T15:25:57.000Z"
+  },
+  {
     "id": "d4cd396cbbbf78d6",
     "title": "​The environmental impact of the proposed datacentre boom is fuelling a fierce backlash",
     "summary": "​Governments and tech companies are pushing for record expansion but people are demanding to have a say when the social and environmental costs are so high.",
@@ -1303,50 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo",
     "publishedAt": "2026-12-16T14:08:06.000Z"
-  },
-  {
-    "id": "650c4195ac8c39ea",
-    "title": "Head of UK coastguard resigns following collapse of plan to strip rescue officers of pay",
-    "summary": "Virginia McVea’s departure from the Maritime and Coastguard Agency comes months after union members voted no confidence in her leadership.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/society/2026/dec/16/head-uk-coastguard-resigns-rescue-officers-pay",
-    "publishedAt": "2026-12-16T14:07:25.000Z"
-  },
-  {
-    "id": "2270ea74b56034c9",
-    "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
-    "summary": "Both Russia and Ukraine agree to three 48-hour ceasefires to take place this month and January.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
-    "publishedAt": "2026-12-16T14:04:07.000Z"
-  },
-  {
-    "id": "e9c0c5005bd45388",
-    "title": "Elevated metal levels found in blood tests of residents near NSW goldmine, sparking calls for investigation",
-    "summary": "Cadia community group says ‘we need to identify the source’ after voluntary tests find raised levels of nickel and molybdenum.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/17/elevated-metal-levels-found-in-blood-tests-of-residents-near-nsw-goldmine-sparking-calls-for-investigation",
-    "publishedAt": "2026-12-16T14:00:41.000Z"
-  },
-  {
-    "id": "a138870bb7c86a41",
-    "title": "Cost of giving: games and console prices rise by 20% in past year, ABS finds",
-    "summary": "Price of most categories of gifts rising at fraction of broader inflation – but for one big exception, driven by booming demand for memory chips.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/17/game-console-prices-rise-20-percent-abs-australia",
-    "publishedAt": "2026-12-16T14:00:40.000Z"
-  },
-  {
-    "id": "69735264d4f4540f",
-    "title": "Greetings from India's Himalayan village dotted with 'ghost houses'",
-    "summary": "In the Himalayas near India's border with China, clusters of concrete structures have sprung up that nobody lives in. The locals call them \"ghost houses.\"",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
-    "publishedAt": "2026-12-16T13:58:16.000Z"
   }
 ]
