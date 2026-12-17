@@ -1,5 +1,50 @@
 [
   {
+    "id": "69b48644aee10927",
+    "title": "2026 will be warmest year ever for UK, Met Office says",
+    "summary": "This year is expected to beat the record average annual temperature for the second year in a row.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo",
+    "publishedAt": "2026-12-17T00:51:09.000Z"
+  },
+  {
+    "id": "ec0d1688f1061621",
+    "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
+    "summary": "Who and what has been hacked, and how many companies have been affected? Everything we know so far as businesses including Woolworths and Bunnings targeted, along with multiple government agencies.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
+    "publishedAt": "2026-12-17T00:48:04.000Z"
+  },
+  {
+    "id": "0502493928438ff1",
+    "title": "Australia’s unemployment rate drops to 4.8%, reversing recent run of job losses",
+    "summary": "Australian Bureau of Statistics figures offer hope labour market has stabilised heading into the new year.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living",
+    "publishedAt": "2026-12-17T00:36:27.000Z"
+  },
+  {
+    "id": "3fe2897d9341659b",
+    "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+    "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ck86824g8351o",
+    "publishedAt": "2026-12-17T00:30:57.000Z"
+  },
+  {
+    "id": "cf614d8c39a0075e",
+    "title": "US Supreme Court takes up New Jersey magazine cap in major gun-rights test",
+    "summary": "Justices of the high court have agreed to review the 10-round magazine limit after an appeals court struck it down.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss",
+    "publishedAt": "2026-12-17T00:24:05.000Z"
+  },
+  {
     "id": "020f255fa0ed7084",
     "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
     "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
@@ -16,6 +61,33 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
     "publishedAt": "2026-12-17T00:07:29.000Z"
+  },
+  {
+    "id": "c7e6d77ba25cd727",
+    "title": "Blair wished to do business with Putin despite Chechen casualties, archives reveal",
+    "summary": "Two leaders first spoke in December 1999 when concerns over civilian victims of Russia’s war in Chechnya were growing.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives",
+    "publishedAt": "2026-12-17T00:01:58.000Z"
+  },
+  {
+    "id": "c94c6ca6e9303cd7",
+    "title": "Lower the bar for compensation for those wrongfully convicted, says Law Commission",
+    "summary": "Proposed changes set out ‘principled and humane response’ to miscarriages of justice including removal of caps on payments.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/law/2026/dec/17/compensation-wrongfully-convicted-law-commission",
+    "publishedAt": "2026-12-17T00:01:58.000Z"
+  },
+  {
+    "id": "6acb6f465ddcdc1a",
+    "title": "2026 likely to have been UK’s hottest year on record, Met Office says",
+    "summary": "Average mean temperature expected to be about 10.25C, beating record set last year.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
+    "publishedAt": "2026-12-17T00:01:58.000Z"
   },
   {
     "id": "d84130de5c02da66",
@@ -1026,6 +1098,15 @@
     "publishedAt": "2026-12-16T14:24:00.000Z"
   },
   {
+    "id": "b8e1746a99ed3b30",
+    "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+    "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
+    "publishedAt": "2026-12-16T14:22:58.000Z"
+  },
+  {
     "id": "d61c25ba5cc550cf",
     "title": "France's National Rally rejects call not to attend Auschwitz survivor tribute",
     "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
@@ -1267,86 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options?traffic_source=rss",
     "publishedAt": "2026-12-16T12:36:18.000Z"
-  },
-  {
-    "id": "a04661403a154910",
-    "title": "Zelenskyy seeks European backing to build a new missile defense system for Ukraine",
-    "summary": "Ukrainian President Volodymyr Zelenskyy has arrived in Paris for talks on European support for a new missile-defense system for Ukraine.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/zelenskyy-seeks-european-backing-build-new-missile-defense-138968032",
-    "publishedAt": "2026-12-16T12:34:40.000Z"
-  },
-  {
-    "id": "072763dac95ce9e3",
-    "title": "What is happening to UK prices?",
-    "summary": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo",
-    "publishedAt": "2026-12-16T12:28:25.000Z"
-  },
-  {
-    "id": "3a4d88ca5c6b923f",
-    "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
-    "summary": "This is the first time a federal agent has faced criminal charges for the killing of Alex Pretti. And, after the G20 summit ended, one leader stayed behind: China's president.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
-    "publishedAt": "2026-12-16T12:21:39.000Z"
-  },
-  {
-    "id": "77e425dba1ec86e5",
-    "title": "Anger after French far-right party says it will attend tribute to Holocaust survivor",
-    "summary": "Family of Ginette Kolinka threatens to boycott state event in her memory if Marine Le Pen’s National Rally takes part.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/16/french-far-right-tribute-holocaust-survivor-ginette-kolinka",
-    "publishedAt": "2026-12-16T12:14:12.000Z"
-  },
-  {
-    "id": "e75a1b7d803bc5ca",
-    "title": "Tunisia’s revolution: 16 years on, promises remain unfulfilled",
-    "summary": "Born in Sidi Bouzid, the Arab Spring transformed the region. But daily life for many Tunisians remains a struggle.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/16/tunisias-revolution-16-years-on-promises-remain-unfulfilled?traffic_source=rss",
-    "publishedAt": "2026-12-16T12:10:26.000Z"
-  },
-  {
-    "id": "79980c795f395832",
-    "title": "NZ residents told to stock three days of essentials amid cyber threats",
-    "summary": "New Zealanders have also been encouraged to have at least two different bank accounts following a spike in cybercrime across the globe.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-16/nz-uk-advise-three-day-stockpile-after-cyber-attacks/107508894",
-    "publishedAt": "2026-12-16T12:08:01.000Z"
-  },
-  {
-    "id": "fede2a2f8dbdfe61",
-    "title": "Tommy Robinson given suspended sentence for campaign of harassment against journalists",
-    "summary": "Far-right activist, whose real name is Stephen Yaxley-Lennon, sentenced after being found guilty of harassing two journalists.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/16/tommy-robinson-suspended-entence-harassment-journalists",
-    "publishedAt": "2026-12-16T12:02:01.000Z"
-  },
-  {
-    "id": "f9dc272c2b374f9d",
-    "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-    "summary": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo",
-    "publishedAt": "2026-12-16T12:01:59.000Z"
-  },
-  {
-    "id": "2211ade8644b4545",
-    "title": "Point-blank headshots and dead children: revelations from SAS Afghan killings inquiry so far",
-    "summary": "Analysis of evidence so far points to widespread practice of apparent summary killings and sustained efforts to cover them up.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/16/point-blank-headshots-and-dead-children-revelations-from-sas-afghan-killings-inquiry-so-far",
-    "publishedAt": "2026-12-16T12:00:39.000Z"
   }
 ]
