@@ -1,5 +1,104 @@
 [
   {
+    "id": "26c588d4c9cd9d26",
+    "title": "Rising food prices deepen pressure on families",
+    "summary": "Inflation remains at 3.6% but people in Coventry say they still need food banks to feed themselves.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6205rlzw8dyo",
+    "publishedAt": "2026-12-17T06:15:52.000Z"
+  },
+  {
+    "id": "b937ad05a5f5cf53",
+    "title": "'The moment I realised I couldn't feed my family'",
+    "summary": "Anti-poverty campaigners say food insecurity rates remain higher than pre-Covid 19 pandemic levels.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c69vzv4g1y7go",
+    "publishedAt": "2026-12-17T06:09:28.000Z"
+  },
+  {
+    "id": "0ba2cb0d484aa1b9",
+    "title": "Blair was advised to tell Sinn Féin he had ‘turned a blind eye’ to IRA activity, documents suggest",
+    "summary": "In newly released 2004 note PM is urged to tell Gerry Adams and Martin McGuinness ‘the game is up’ for paramilitaries.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/17/tony-blair-sinn-fein-blind-eye-ira-national-archives-gerry-adams-martin-mcguinness",
+    "publishedAt": "2026-12-17T06:01:05.000Z"
+  },
+  {
+    "id": "aeafcc2dd9148866",
+    "title": "‘Mini-fracked’ gas could power Yorkshire datacentre despite fracking ban",
+    "summary": "Permission granted for ‘proppant squeeze’ in West Newton despite local council voting unanimously against the plans.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/17/west-newton-yorkshire-datacentre-bitcoin-fracking-ban",
+    "publishedAt": "2026-12-17T06:00:06.000Z"
+  },
+  {
+    "id": "e2c80e89e15c31c3",
+    "title": "Treasury committee demands powers to veto appointment of FCA chair",
+    "summary": "Exclusive: Meg Hillier, chair of the cross-party group of MPs, cited need for backstop against political appointments by ‘mad, bad or dangerous governments’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/17/treasury-committee-demands-powers-to-veto-appointment-of-fca-chair",
+    "publishedAt": "2026-12-17T06:00:05.000Z"
+  },
+  {
+    "id": "cb1ce8fc09b16828",
+    "title": "Why are the Houthis targeting Yemen’s coastguard?",
+    "summary": "Over a decade of embargoes, blockades and naval raids have not been enough to cut the armed group's weapons supplies.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/17/why-are-the-houthis-targeting-yemens-coastguard?traffic_source=rss",
+    "publishedAt": "2026-12-17T05:40:54.000Z"
+  },
+  {
+    "id": "21956bd7a928de7e",
+    "title": "Italy’s family-run Beretta marks 500 years",
+    "summary": "Beretta, the world’s oldest gunmaker, celebrates its 500th anniversary this year.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/italys-family-run-beretta-marks-500-years-venetian-138996585",
+    "publishedAt": "2026-12-17T05:32:26.000Z"
+  },
+  {
+    "id": "6580e2b8d40c09ee",
+    "title": "Iraq’s al-Zaidi wins support with bid to tackle corruption and armed groups",
+    "summary": "Sworn in this year, 41-year-old PM is viewed by many as ambitious and capable, but political divisions cast a shadow.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/17/iraqs-al-zaidi-wins-support-with-bid-to-tackle-corruption-and-armed-groups?traffic_source=rss",
+    "publishedAt": "2026-12-17T05:31:23.000Z"
+  },
+  {
+    "id": "6387a03f2d7398e1",
+    "title": "US House rejects defense policy bill, raising prospect of its first-ever failure",
+    "summary": "NDAA that has passed every year since 1961 could fall foul of opposition to Iran war spending from Democrats and some Republicans.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/17/us-house-rejects-defense-policy-bill-raising-prospect-of-its-first-ever-failure",
+    "publishedAt": "2026-12-17T05:24:42.000Z"
+  },
+  {
+    "id": "03bf96df520bb87d",
+    "title": "Australian net migration figures fall to lowest point in four years",
+    "summary": "Net overseas migration could fall ‘even lower’ than Labor’s target of 245,000 this financial year, economists say.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/17/australian-net-migration-falls-lowest-in-four-years",
+    "publishedAt": "2026-12-17T05:18:05.000Z"
+  },
+  {
+    "id": "7d42ae9da33517f3",
+    "title": "Trump vetoes Epstein Bill minutes before midnight deadline",
+    "summary": "The bill would have allowed victims of Epstein the right to obtain full records about themselves, including FBI reports.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss",
+    "publishedAt": "2026-12-17T05:09:15.000Z"
+  },
+  {
     "id": "173b696c59b59b86",
     "title": "Trump vetoes Epstein files bill minutes before deadline",
     "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
@@ -7,6 +106,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
     "publishedAt": "2026-12-17T05:07:15.000Z"
+  },
+  {
+    "id": "9f350dc20889aa35",
+    "title": "California police recover $200m in stolen Nvidia chips in freeway chase",
+    "summary": "Police say they are investigating if cases of Nvidia chips going missing in California are related.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase?traffic_source=rss",
+    "publishedAt": "2026-12-17T05:01:19.000Z"
   },
   {
     "id": "d90b4616517f1c59",
@@ -684,6 +792,15 @@
     "publishedAt": "2026-12-16T19:24:52.000Z"
   },
   {
+    "id": "c27cc511ef61fdb0",
+    "title": "The Range, Homebase and Wilko hit by cybersecurity incident",
+    "summary": "Shoppers at The Range advised to change their passwords after payment card details accessed, while homewares retailer Lakeland reports separate hack.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident",
+    "publishedAt": "2026-12-16T19:24:46.000Z"
+  },
+  {
     "id": "22b03685735f145e",
     "title": "Israel approves new settlement expansion in occupied West Bank",
     "summary": "Eisenkot administration welcomes plan for construction of thousands of homes as council grants official status to three ‘outposts’",
@@ -864,6 +981,24 @@
     "publishedAt": "2026-12-16T18:10:29.000Z"
   },
   {
+    "id": "e10920c194891546",
+    "title": "At Al Shaab camp, the human cost of Yemen's war is laid bare",
+    "summary": "The ABC travels to the Al Shaab camp on the outskirts of Aden, where 180 displaced families face grave threats in a nation gripped by more than a decade of civil war.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-17/yemen-humanitarian-crisis-al-shaab-camp-aden/107485946",
+    "publishedAt": "2026-12-16T18:00:00.000Z"
+  },
+  {
+    "id": "f537d45f25f8d107",
+    "title": "US, Saudi interests circling major Australian gas producer sparks concern",
+    "summary": "A US-based firm has just become the majority shareholder of Santos, one of Australia's largest oil and gas companies, prompting warnings that a takeover may not be in the nation's interest.",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-17/domestic-gas-fear-amid-santos-takeover-speculation/107498218",
+    "publishedAt": "2026-12-16T18:00:00.000Z"
+  },
+  {
     "id": "021302964a5ce1b2",
     "title": "Trump's embrace of Russia at G20 delivered Putin much-needed time",
     "summary": "If a single issue — and individual — dominated the G20 meeting in Miami this week, it was the war in Ukraine and Russian President Vladimir Putin.",
@@ -898,6 +1033,15 @@
     "source": "ABC Australia",
     "link": "https://www.abc.net.au/news/2026-12-17/us-states-sue-ai-giants-over-high-risk-models/107509656",
     "publishedAt": "2026-12-16T17:48:32.000Z"
+  },
+  {
+    "id": "c304206753187dff",
+    "title": "Florida couple charged after pet raccoon kills baby at nursery",
+    "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo",
+    "publishedAt": "2026-12-16T17:46:06.000Z"
   },
   {
     "id": "a124ec0bf9c7643c",
@@ -1204,149 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo",
     "publishedAt": "2026-12-16T15:06:04.000Z"
-  },
-  {
-    "id": "ae94c54a9f921d11",
-    "title": "Two arrests in Leeds as Serious Fraud Office investigates courier firm Evri",
-    "summary": "Staff members are claimed to have categorised parcels incorrectly so drivers would be paid less for their delivery.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/16/two-arrests-leeds-serious-fraud-office-investigates-courier-firm-evri",
-    "publishedAt": "2026-12-16T15:05:14.000Z"
-  },
-  {
-    "id": "9da5eeb04d548556",
-    "title": "BBC will die without licence fee overhaul, says Lisa Nandy",
-    "summary": "Culture secretary confirms every household in UK will have to pay new cheaper TV licence fee.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/media/2026/dec/16/bbc-hq-to-move-out-of-london-as-part-of-major-overhaul-of-corporation",
-    "publishedAt": "2026-12-16T15:02:01.000Z"
-  },
-  {
-    "id": "711e0adf2dfb583f",
-    "title": "Is 2026 the year games awards finally got political?",
-    "summary": "People in the creative industries are increasingly using awards shows to express political convictions. It’s no surprise that game developers also want to be heard.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/games/2026/dec/16/pushing-button-is-2026-the-year-games-awards-finally-got-political",
-    "publishedAt": "2026-12-16T15:00:41.000Z"
-  },
-  {
-    "id": "e51557f8cdbaed6e",
-    "title": "The best vacuum cleaners in the UK for hard floors, carpet and pet hair – tested",
-    "summary": "From handheld to corded, self-emptying to stick models, these are our resident cleaner’s favourite vacuums for a spotless home.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/thefilter/2026/feb/13/best-vacuum-cleaners-uk-tested",
-    "publishedAt": "2026-12-16T15:00:20.000Z"
-  },
-  {
-    "id": "c78781238971dbe4",
-    "title": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
-    "summary": "A British court sentenced Robinson, whose real name is Stephen Yaxley-Lennon, for harassing two journalists.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term?traffic_source=rss",
-    "publishedAt": "2026-12-16T14:58:11.000Z"
-  },
-  {
-    "id": "9f2bd77a6e1923e9",
-    "title": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
-    "summary": "This is a breaking news story.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",
-    "publishedAt": "2026-12-16T14:53:16.000Z"
-  },
-  {
-    "id": "397d11caec7f081e",
-    "title": "Cuba announces pardons for 709 prisoners ahead of Christmas",
-    "summary": "Cuba announces pardons for 709 prisoners, citing health, behaviour and offence types ahead of Christmas celebrations.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss",
-    "publishedAt": "2026-12-16T14:50:41.000Z"
-  },
-  {
-    "id": "96638fe580d578b5",
-    "title": "Militants launch deadly attack in Pakistan days after killing an Australian",
-    "summary": "The same separatist militant group which struck the Barrick project site earlier this month has claimed responsibility for the latest attack which Pakistan's army says killed 10 civilians.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-17/militants-kill-civilians-in-pakistan-military-says/107509552",
-    "publishedAt": "2026-12-16T14:46:23.000Z"
-  },
-  {
-    "id": "c15cad6f2dd8f59f",
-    "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-    "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
-    "publishedAt": "2026-12-16T14:46:00.000Z"
-  },
-  {
-    "id": "e0c4ed43d5aac730",
-    "title": "Brazil’s Supreme Court upholds law that could reduce prison time for former President Bolsonaro",
-    "summary": "Brazil’s Supreme Court has upheld a law that could significantly reduce the prison sentence handed to former President Jair Bolsonaro for his role in an attempted coup.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/brazils-supreme-court-upholds-law-reduce-prison-time-138973995",
-    "publishedAt": "2026-12-16T14:44:55.000Z"
-  },
-  {
-    "id": "a364ebb9de3e8fb2",
-    "title": "High levels of ‘forever chemicals’ found in wake of 2025 Los Angeles wildfires",
-    "summary": "Samples from homes showed elevated levels of ‘potentially toxic’ Pfas, study by Harvard researchers finds.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/16/pfas-los-angeles-wildfires-harvard-study",
-    "publishedAt": "2026-12-16T14:42:15.000Z"
-  },
-  {
-    "id": "9c5d8e62c09c6777",
-    "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
-    "summary": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-    "publishedAt": "2026-12-16T14:40:45.000Z"
-  },
-  {
-    "id": "1b447fbcad8ea8a9",
-    "title": "Why has Australia sold half of its gold reserves?",
-    "summary": "Central bank reallocates $4.67bn from gold sales to strengthen currency reserves.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/16/why-has-australia-sold-half-of-its-gold-reserves?traffic_source=rss",
-    "publishedAt": "2026-12-16T14:34:41.000Z"
-  },
-  {
-    "id": "3caf20bffac5affa",
-    "title": "Some G20 leaders chose not to stay at Trump’s resort: Why that matters",
-    "summary": "Analysts say spending public funds in Trump's private venues 'creates undue influence opportunities'.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/16/some-g20-leaders-chose-not-to-stay-at-trumps-resort-why-that-matters?traffic_source=rss",
-    "publishedAt": "2026-12-16T14:34:16.000Z"
-  },
-  {
-    "id": "107786b0f1e0599d",
-    "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-    "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
-    "publishedAt": "2026-12-16T14:30:12.000Z"
-  },
-  {
-    "id": "78d167d89e35953d",
-    "title": "Satellite images show Houthis digging ‘trenches’ around Bab al-Mandeb",
-    "summary": "Southwest Yemen’s new fortifications suggest a strategy to dominate a key sea route and threaten vessels deep at sea.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/16/satellite-images-show-houthis-digging-trenches-around-bab-al-mandeb?traffic_source=rss",
-    "publishedAt": "2026-12-16T14:25:59.000Z"
   }
 ]
