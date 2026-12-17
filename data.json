@@ -1,5 +1,41 @@
 [
   {
+    "id": "e5070266b58fd47a",
+    "title": "'I panic at parties': How to cope with social anxiety at Christmas",
+    "summary": "While Christmas is often an exciting time, for those with social anxiety it can be stressful to navigate.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6d71p8139wwo",
+    "publishedAt": "2026-12-17T01:20:21.000Z"
+  },
+  {
+    "id": "eabc1dcdc9c48429",
+    "title": "Former US marines pilot Daniel Duggan extradited from Australia to US",
+    "summary": "Duggan, accused by the US of illegally training Chinese military pilots, is ‘on his way to the US’ according to his wife.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
+    "publishedAt": "2026-12-17T01:11:31.000Z"
+  },
+  {
+    "id": "b7eb037e68eab82f",
+    "title": "Sam Wood pleads guilty to strangling and assaulting wife Snezana",
+    "summary": "Former Bachelor star has been in custody since being charged with two domestic violence offences while the couple were on holiday in Noosa.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/17/sam-wood-pleads-guilty-to-strangling-and-assaulting-his-wife-ntwnfb",
+    "publishedAt": "2026-12-17T01:11:01.000Z"
+  },
+  {
+    "id": "4f7505bf77117b74",
+    "title": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
+    "summary": "Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
+    "publishedAt": "2026-12-17T01:02:48.000Z"
+  },
+  {
     "id": "69b48644aee10927",
     "title": "2026 will be warmest year ever for UK, Met Office says",
     "summary": "This year is expected to beat the record average annual temperature for the second year in a row.",
@@ -1215,6 +1251,15 @@
     "publishedAt": "2026-12-16T13:40:23.000Z"
   },
   {
+    "id": "a04661403a154910",
+    "title": "Zelenskyy seeks European backing to build a new missile defense system for Ukraine",
+    "summary": "Ukrainian President Volodymyr Zelenskyy has arrived in Paris for talks on European support for a new missile-defense system for Ukraine.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/zelenskyy-seeks-european-backing-build-new-missile-defense-138968032",
+    "publishedAt": "2026-12-16T13:38:20.000Z"
+  },
+  {
     "id": "255ea578dc5411c5",
     "title": "Meta launches changes for teens in US following $18bn settlement",
     "summary": "Teens will be told to take screen breaks and parents will be able to partly control their feeds.",
@@ -1303,50 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/16/modis-mega-diaspora-rallies-cause-backlash-over-conflict-of-interest?traffic_source=rss",
     "publishedAt": "2026-12-16T12:49:57.000Z"
-  },
-  {
-    "id": "17f86a221a18c343",
-    "title": "Rescuers continue searching site of Serbian arms factory blast as EU sends help",
-    "summary": "Serbian rescue teams searched Baric for a fifth straight day as the European Union sent help to the town.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/rescuers-continue-searching-site-serbian-arms-factory-blast-138969032",
-    "publishedAt": "2026-12-16T12:44:39.000Z"
-  },
-  {
-    "id": "07c2a113c52191e1",
-    "title": "Far-right British activist known as Tommy Robinson avoids jail over harrassment",
-    "summary": "Far-right British activist Tommy Robinson has avoided a jail sentence for harassing journalists.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/british-activist-tommy-robinson-avoids-jail-term-harassing-138967851",
-    "publishedAt": "2026-12-16T12:43:51.000Z"
-  },
-  {
-    "id": "b9cf08c3dd5b53bb",
-    "title": "‘Door closed forever’ for players who left IPL and joined rival PSL",
-    "summary": "Mitchell Marsh, Marco Jansen and Liam Livingstone face possible bans from Indian cricket, including from future IPL editions.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/16/door-closed-forever-for-players-who-left-ipl-and-joined-rival-psl?traffic_source=rss",
-    "publishedAt": "2026-12-16T12:40:50.000Z"
-  },
-  {
-    "id": "b4235184dba9af32",
-    "title": "Why cyber hacking is helping revive technology many thought obsolete",
-    "summary": "A family business is helping Kodak's return to the international microfilm market.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o",
-    "publishedAt": "2026-12-16T12:39:36.000Z"
-  },
-  {
-    "id": "91ceb669fa2d96a4",
-    "title": "Iran says it has begun to break the US naval blockade: What are its options?",
-    "summary": "Top security official says orders issued to armed forces to challenge US blockade amid mounting economic challenges.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options?traffic_source=rss",
-    "publishedAt": "2026-12-16T12:36:18.000Z"
   }
 ]
