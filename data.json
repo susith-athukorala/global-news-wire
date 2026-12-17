@@ -1,5 +1,50 @@
 [
   {
+    "id": "057a6aa9049b7622",
+    "title": "Talarico meets with Pope Leo at the Vatican and praises his leadership on migrants",
+    "summary": "Texas Sen.-elect James Talarico says it was the “highest honor” to meet with Pope Leo XIV at the Vatican.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/talarico-meets-pope-leo-vatican-praises-leadership-migrants-139018564",
+    "publishedAt": "2026-12-17T20:52:17.000Z"
+  },
+  {
+    "id": "ac0cd2faf344e2b4",
+    "title": "At least 13 killed by mudslide in Peruvian Andes",
+    "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o",
+    "publishedAt": "2026-12-17T20:51:07.000Z"
+  },
+  {
+    "id": "0840d96c4833ad2c",
+    "title": "Police in Haiti tout victories against gangs as human rights concerns escalate",
+    "summary": "Haiti’s National Police says it is pushing to retain control of communities where gangs have been ousted following recent attacks that the U.N. says have forced more than 30,000 people to flee.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/police-haiti-tout-victories-gangs-human-rights-concerns-139018852",
+    "publishedAt": "2026-12-17T20:49:44.000Z"
+  },
+  {
+    "id": "ecc2693decd4b590",
+    "title": "US deputy ambassador to UN departs, leaving looming leadership gap",
+    "summary": "Bruce's removal comes as Mike Waltz set to become White House press secretary, leaving a US leadership vacuum at the UN.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
+    "publishedAt": "2026-12-17T20:44:18.000Z"
+  },
+  {
+    "id": "f2af1bbb1067f3ce",
+    "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+    "summary": "UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+    "publishedAt": "2026-12-17T20:39:15.000Z"
+  },
+  {
     "id": "c66bfe60f30548a3",
     "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
     "summary": "Amnesty International's report examines how US military personnel were relocated from bases to hotels across the Gulf.",
@@ -1303,50 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/business/2026/dec/17/treasury-committee-demands-powers-to-veto-appointment-of-fca-chair",
     "publishedAt": "2026-12-17T09:32:05.000Z"
-  },
-  {
-    "id": "3205ee5120369ac2",
-    "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
-    "summary": "Thousands of riot police deployed as opposing groups of demonstrators gather for verdict against daughter of Rodrigo Duterte.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
-    "publishedAt": "2026-12-17T09:29:10.000Z"
-  },
-  {
-    "id": "7d26ee8af2455b2d",
-    "title": "Four states are suing AI giants. New Mexico's attorney general explains why",
-    "summary": "Four states are invoking longstanding law to address the risks of advanced AI. New Mexico Attorney General Raúl Torrez explains their legal strategy.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez",
-    "publishedAt": "2026-12-17T09:26:44.000Z"
-  },
-  {
-    "id": "b9c9848638b00cd7",
-    "title": "States sue AI firms",
-    "summary": "The attorneys general from four states are suing AI companies. Instead of damages, they're asking the court to set up regulation of AI models so they can't harm the public.",
-    "category": "Technology",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/17/nx-s1-6081568/states-sue-ai-firms",
-    "publishedAt": "2026-12-17T09:26:05.000Z"
-  },
-  {
-    "id": "4393b9ac0f765b53",
-    "title": "U.S. life expectancy hits another all-time high",
-    "summary": "After falling during the COVID pandemic, life expectancy of the average American has continued to rebound and has now reached an all-time high, according to the latest federal statistics.",
-    "category": "Health",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/17/nx-s1-6078156/u-s-life-expectancy-hits-another-all-time-high",
-    "publishedAt": "2026-12-17T09:24:27.000Z"
-  },
-  {
-    "id": "3b7e1775446b8560",
-    "title": "Trump vetoes Epstein files bill: What happens next?",
-    "summary": "If Congress can overturn Trump's veto, the bill will become law without the president's signature.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next?traffic_source=rss",
-    "publishedAt": "2026-12-17T09:22:55.000Z"
   }
 ]
