@@ -1,5 +1,68 @@
 [
   {
+    "id": "6e7e70787de1a9ce",
+    "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+    "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o",
+    "publishedAt": "2026-12-18T19:57:35.000Z"
+  },
+  {
+    "id": "26dcfbe3b6b841c9",
+    "title": "Hundreds attend funeral of Jacky Jie Cai Liang as family calls for love, not hate",
+    "summary": "Residents, elected officials and Liang’s family from China pay respects to chef killed by youths in subway attack.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/18/jacky-jie-cai-liang-funeral-new-york-city",
+    "publishedAt": "2026-12-18T19:47:34.000Z"
+  },
+  {
+    "id": "1f345144a9e4abed",
+    "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+    "summary": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+    "publishedAt": "2026-12-18T19:37:05.000Z"
+  },
+  {
+    "id": "17cdd019e530e24a",
+    "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+    "summary": "Flooding caused by the climate phenomenon has also displaced more than 30,000 households in Paraguay.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+    "publishedAt": "2026-12-18T19:23:13.000Z"
+  },
+  {
+    "id": "a6e3b2f07f5cd6fd",
+    "title": "Eleven former officials sue Trump administration for revoking security clearances",
+    "summary": "Officials, most of them senior ex-CIA officers, claim ‘adverse actions’ were undertaken solely for ‘political retribution’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/18/trump-administration-security-clearances-lawsuit",
+    "publishedAt": "2026-12-18T19:21:16.000Z"
+  },
+  {
+    "id": "ef4817c1bbcde764",
+    "title": "First-edition copy of Copernicus’s landmark 1543 book found 30 years after being stolen",
+    "summary": "On the Revolutions of the Heavenly Spheres recovered in London after allegedly being smuggled from Poland in 1998.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/books/2026/dec/18/copernicus-first-edition-book-found",
+    "publishedAt": "2026-12-18T19:16:22.000Z"
+  },
+  {
+    "id": "156d7bca4ddf3052",
+    "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+    "summary": "Film’s costume designer had said an outfit worn by Timothée Chalamet had been inspired by one belonging to the exiled Tibetan spiritual leader.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+    "publishedAt": "2026-12-18T19:13:43.000Z"
+  },
+  {
     "id": "a48e5ff9fbcaa61b",
     "title": "Welsh gender service review finds 10 out of 57 patients unsuitable for surgery",
     "summary": "Surgeries with the Welsh Gender Service were cancelled in August when NHS officials paused referrals.",
@@ -1285,68 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42?traffic_source=rss",
     "publishedAt": "2026-12-18T06:40:21.000Z"
-  },
-  {
-    "id": "e2ee978ad07ea405",
-    "title": "Everton crush Fleetwood Town’s League Cup dream to reach semifinals",
-    "summary": "Everton will face Man City in the last four as they seek to end a trophy drought stretching back more than 30 years.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/18/everton-league-cup-fleetwood-town-semifinals-barry-tarkowski?traffic_source=rss",
-    "publishedAt": "2026-12-18T06:21:35.000Z"
-  },
-  {
-    "id": "5cd3f9d0f94638e2",
-    "title": "Heath's restoration to 'cut fire and flood risk'",
-    "summary": "Works aim to store water in the landscape, capture carbon and increase vegetation and biodiversity.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cjx2rr0dr4qpo",
-    "publishedAt": "2026-12-18T06:15:31.000Z"
-  },
-  {
-    "id": "6d43fc69bd367373",
-    "title": "Volunteers claim secrecy is slowing nurdle clean up",
-    "summary": "Nurdle clean-up volunteers say they are not being told how decisions are made or how they can help.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqdj18kpj8rmo",
-    "publishedAt": "2026-12-18T06:10:03.000Z"
-  },
-  {
-    "id": "6df92eed6ff74bdd",
-    "title": "FIFA confirms Netflix wins US broadcasting rights for 2030, 2034 World Cups",
-    "summary": "Netflix wins US rights for the next two editions of the men's World Cup after a bidding war with broadcaster Fox.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/18/fifa-world-cup-2030-2034-netflix-broadcasting-rights-united-states-fox?traffic_source=rss",
-    "publishedAt": "2026-12-18T06:07:13.000Z"
-  },
-  {
-    "id": "8c14cf57ba61d4f3",
-    "title": "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
-    "summary": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po",
-    "publishedAt": "2026-12-18T06:03:26.000Z"
-  },
-  {
-    "id": "3b41bb72094c0d87",
-    "title": "Women urged not to stop contraception over brain tumour fears",
-    "summary": "The college has updated guidance on contraceptive methods containing progestogens after a small risk of rare brain tumour was identified.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw20xxpvxe7eo",
-    "publishedAt": "2026-12-18T06:00:49.000Z"
-  },
-  {
-    "id": "6ef56e4d176bb88b",
-    "title": "Woman experienced ‘hibernation-like’ state in winter for more than 30 years",
-    "summary": "Scientists investigate patient who became torpid every winter and displayed traits found in hibernating animals.",
-    "category": "Science",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-    "publishedAt": "2026-12-18T06:00:04.000Z"
   }
 ]
