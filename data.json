@@ -1,5 +1,77 @@
 [
   {
+    "id": "52b21c7294e5f24e",
+    "title": "Amazon versus Walmart – the race for faster delivery",
+    "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o",
+    "publishedAt": "2026-12-18T00:02:50.000Z"
+  },
+  {
+    "id": "33a215fccdfc79d0",
+    "title": "Why some cyclists run red lights - and what could stop them",
+    "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o",
+    "publishedAt": "2026-12-18T00:01:55.000Z"
+  },
+  {
+    "id": "dfac54dfc10a0734",
+    "title": "New climate fund approves first tranche of $84m for five countries",
+    "summary": "Funds for Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu meet less than 3 percent of demand, campaigners say.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
+    "publishedAt": "2026-12-17T23:59:52.000Z"
+  },
+  {
+    "id": "d9ea3e8ac3b9880b",
+    "title": "Louisiana immigrant detention center failed to provide prenatal care, federal watchdog finds",
+    "summary": "After surprise inspection, inspector general found pregnant detainees were not taken to OB-GYN for over two months.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/17/louisiana-immigration-jail-ice-pregnant-detainees",
+    "publishedAt": "2026-12-17T23:48:50.000Z"
+  },
+  {
+    "id": "0588d9fac0391e87",
+    "title": "LaGuardia traffic controllers not fired for leaving early on night of deadly crash, union says",
+    "summary": "Inspector general’s office said on Tuesday that the two air traffic controllers had been fired.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/17/laguardia-crash-air-traffic-controllers",
+    "publishedAt": "2026-12-17T23:38:32.000Z"
+  },
+  {
+    "id": "294177166c866036",
+    "title": "Why a military healthcare program is denying histotripsy, a new liver tumor treatment",
+    "summary": "The FDA has approved a non-invasive procedure to liquify liver tumors with high-frequency sound waves, called histotripsy. One patient who wanted it was denied.",
+    "category": "Health",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6078612/why-a-military-healthcare-program-is-denying-histotripsy-a-new-liver-tumor-treatment",
+    "publishedAt": "2026-12-17T23:28:53.000Z"
+  },
+  {
+    "id": "2ff195514452ab10",
+    "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+    "summary": "In an onstage interview, the Canadian leader warned it was possible to see 'urban centres and others being shut off'.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
+    "publishedAt": "2026-12-17T23:28:08.000Z"
+  },
+  {
+    "id": "ebaa8b10f334c13f",
+    "title": "EU fines TikTok $2 billion for 'addictive' design",
+    "summary": "The European Union has hit TikTok with the biggest fine ever under the bloc's digital services legislation.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6082695/eu-fines-tiktok-2-billion-for-addictive-design",
+    "publishedAt": "2026-12-17T23:24:30.000Z"
+  },
+  {
     "id": "cbd86ee74f12cf06",
     "title": "'We're tackling mental health, not crime': Why police want to stop answering these 999 calls",
     "summary": "Police Scotland says officers are spending too much time responding to mental health emergencies.",
@@ -511,6 +583,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/hungarian-lawmakers-question-jailed-orbn-era-central-bank-139011933",
     "publishedAt": "2026-12-17T17:30:03.000Z"
+  },
+  {
+    "id": "d2e7825697d8b5f1",
+    "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+    "summary": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo",
+    "publishedAt": "2026-12-17T17:26:57.000Z"
   },
   {
     "id": "4347bd9964164418",
@@ -1267,86 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o",
     "publishedAt": "2026-12-17T11:20:14.000Z"
-  },
-  {
-    "id": "c816b3ea66982d19",
-    "title": "Burnham promises to ‘build a more hopeful Britain’ by investing in young people",
-    "summary": "Prime minister says his 10-year plan aims to ‘take back control’ of country after decades of privatisation left people to struggle.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/17/burnham-promises-to-build-a-more-hopeful-britain-by-investing-in-young-people",
-    "publishedAt": "2026-12-17T11:17:07.000Z"
-  },
-  {
-    "id": "2ee5b77e099423a3",
-    "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-    "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
-    "publishedAt": "2026-12-17T11:04:38.000Z"
-  },
-  {
-    "id": "c7baabd21432f5ed",
-    "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
-    "summary": "Traditional beliefs sit alongside Christianity and other faiths, with widespread idea of deliverance from spiritual oppression and possession.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
-    "publishedAt": "2026-12-17T11:00:40.000Z"
-  },
-  {
-    "id": "dc4d4192a8d0db79",
-    "title": "US commerce secretary to face Senate questions over family ties to former firm with $1bn in Nvidia stock",
-    "summary": "Hearing follows a report alleging Howard Lutnick used his position to benefit Cantor Fitzgerald, now run by his sons, whose clients have financial ties to the chipmaker.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
-    "publishedAt": "2026-12-17T11:00:40.000Z"
-  },
-  {
-    "id": "ec7c709a3d69790f",
-    "title": "US group of Republican lawyers is behind push to install Trump-aligned judges",
-    "summary": "Movement to elevate conservative judges by the Federalist Society has been inherited by another group – and tweaked.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/17/republican-push-trump-aligned-judges",
-    "publishedAt": "2026-12-17T11:00:39.000Z"
-  },
-  {
-    "id": "619ef733a5301fd9",
-    "title": "What's in the new Epstein bill and why is Trump trying to block it?",
-    "summary": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro",
-    "publishedAt": "2026-12-17T10:59:20.000Z"
-  },
-  {
-    "id": "2dd1e85c7ddd2f23",
-    "title": "Police search Spain’s Vox party offices as part of EU probe into fraud",
-    "summary": "The far-right party is being investigated for alleged misappropriation of public funds and forgery.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss",
-    "publishedAt": "2026-12-17T10:58:02.000Z"
-  },
-  {
-    "id": "40ddd1620bdbf02e",
-    "title": "DR Congo hits back over Belgian probe into President Tshisekedi’s family",
-    "summary": "Kinshasa also suspends French broadcaster TV5Monde for 78 days over its reporting on the investigation.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family?traffic_source=rss",
-    "publishedAt": "2026-12-17T10:49:08.000Z"
-  },
-  {
-    "id": "475d5299d731f3c0",
-    "title": "Anger in Kashmir as India appoints 5 unelected members to regional assembly",
-    "summary": "Critics condemn the move as New Delhi's attempt to blunt lawmaking powers of Muslim legislators in the disputed region.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/17/anger-in-kashmir-as-india-appoints-5-unelected-members-to-regional-assembly?traffic_source=rss",
-    "publishedAt": "2026-12-17T10:41:29.000Z"
   }
 ]
