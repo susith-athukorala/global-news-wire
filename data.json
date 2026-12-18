@@ -1,5 +1,68 @@
 [
   {
+    "id": "82c8193e4bdcfec6",
+    "title": "Every day getting better, says blind BBC journalist after eyes surgically removed",
+    "summary": "Sean Dilley underwent a rare bilateral evisceration surgery earlier this month due to extreme pain.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cwdr117m45pvo",
+    "publishedAt": "2026-12-18T10:05:05.000Z"
+  },
+  {
+    "id": "144487ecfb5f749e",
+    "title": "Grand Theft Auto for the girls: why women are flocking to GTA VI",
+    "summary": "Grand Theft Auto VI has brought new players to the series in droves – and thanks largely to Lucia, the series’ first female protagonist, a lot of them are women.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/games/2026/dec/18/grand-theft-auto-for-the-girls-why-women-are-flocking-to-gta-vi",
+    "publishedAt": "2026-12-18T10:00:03.000Z"
+  },
+  {
+    "id": "565c5b81ebc38ea3",
+    "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
+    "summary": "Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could drag the country backwards.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
+    "publishedAt": "2026-12-18T10:00:00.000Z"
+  },
+  {
+    "id": "f952caf515021297",
+    "title": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
+    "summary": "Our readers are curious about all kinds of topics — take a look at the list of most viewed stories.",
+    "category": "Health",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
+    "publishedAt": "2026-12-18T10:00:00.000Z"
+  },
+  {
+    "id": "910c3f7d11ae5590",
+    "title": "Retail sales in Great Britain rise as Grand Theft Auto VI helps defy expected fall",
+    "summary": "Volume of goods rose 0.3% in November, despite food sales falling 1.1% as rush from stockpiling campaign petered out.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi",
+    "publishedAt": "2026-12-18T09:41:21.000Z"
+  },
+  {
+    "id": "74825e18385fdaa7",
+    "title": "In the country that renamed Christmas, what place is left for the Church?",
+    "summary": "In Uruguay, the Church retains a social role, even as its influence over public life and personal choices has waned.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/features/longform/2026/12/18/in-the-country-that-renamed-christmas-what-place-is-left-for-the-church?traffic_source=rss",
+    "publishedAt": "2026-12-18T09:34:04.000Z"
+  },
+  {
+    "id": "51c0248313526edf",
+    "title": "Right-wing pro-Netanyahu protests turn violent; Israel arrests 11",
+    "summary": "The former PM bears responsibility for 'rampant' post-election violence, says the new government.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
+    "publishedAt": "2026-12-18T09:12:12.000Z"
+  },
+  {
     "id": "9d7a0b213a61ffd1",
     "title": "Chef Jose Andres on needs in Gaza after a rare trip",
     "summary": "Chef Jose Andres makes rare trip into Gaza to visit World Central Kitchen facilities feeding thousands.",
@@ -25,6 +88,15 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/18/nx-s1-6077478/schools-are-rethinking-use-of-technology-in-schools-limiting-screen-time",
     "publishedAt": "2026-12-18T09:08:18.000Z"
+  },
+  {
+    "id": "2b873a4d21cc45ea",
+    "title": "British Prime Minister proposes abolishing the unelected House of Lords",
+    "summary": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of parliament with an elected \"Senate of the Nations and Regions.\"",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
+    "publishedAt": "2026-12-18T09:06:24.000Z"
   },
   {
     "id": "6136e7de51dc6b96",
@@ -1224,6 +1296,15 @@
     "publishedAt": "2026-12-17T18:49:22.000Z"
   },
   {
+    "id": "d52fbafa160ab048",
+    "title": "Smartphone guidance and free buses among steps to ‘reclaim childhood’ in Burnham 10-year plan",
+    "summary": "Mandatory sex education for 16- to 18-year-olds and drive to tackle violence against women and girls also in plan.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/17/smartphone-ban-and-free-buses-among-measures-in-burnhams-10-year-plan-to-reclaim-childhood",
+    "publishedAt": "2026-12-17T18:44:07.000Z"
+  },
+  {
     "id": "6fc4509a848c0bf9",
     "title": "Gaza baby delivered with shrapnel wounds remains in critical condition",
     "summary": "A baby delivered by emergency C-section in Gaza after his mother was killed in what local authorities said was an Israeli air strike remains in a critical condition in hospital, with fears he has suffered brain damage.",
@@ -1267,86 +1348,5 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
     "publishedAt": "2026-12-17T18:25:13.000Z"
-  },
-  {
-    "id": "dcb9ab9d7048e246",
-    "title": "BBC’s £500m cost-cutting drive will need to go further, say insiders",
-    "summary": "Sources say ‘significantly bigger’ savings will be required as board digests licence fee freeze and household levy.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/media/2026/dec/17/bbc-500m-cost-cutting-drive-licence-fee-freeze",
-    "publishedAt": "2026-12-17T18:22:46.000Z"
-  },
-  {
-    "id": "3f8ce03a83ae7694",
-    "title": "Qatar grant aims to ease Gaza’s fuel crisis",
-    "summary": "Doha will fund 2.7 million litres of fuel for Gaza, which faces severe energy shortages impacting medical care.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
-    "publishedAt": "2026-12-17T18:17:15.000Z"
-  },
-  {
-    "id": "c9bdc5eadc82da1b",
-    "title": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold",
-    "summary": "Iraq’s prime minister ordered disbandment of Iran-aligned brigades as government tries to centralise control.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss",
-    "publishedAt": "2026-12-17T18:07:28.000Z"
-  },
-  {
-    "id": "67798731ee410ae4",
-    "title": "World leaders warn of AI 'catastrophe' within months",
-    "summary": "The US rejected global AI guardrails but these world leaders are alarmed by the risks to humanity if the technology goes unregulated.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-18/global-leaders-on-ai-regulation-g20-summit-warnings/107510384",
-    "publishedAt": "2026-12-17T18:00:00.000Z"
-  },
-  {
-    "id": "fd11ffb435e2fe1a",
-    "title": "Australia's first known AI-assisted hack hit Coles harder than reported",
-    "summary": "A hacker who broke into multiple Coles systems last month likely used artificial intelligence to carry out a rapid cyber attack that caused more disruption than was publicly reported, the ABC can reveal.",
-    "category": "Economy",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394",
-    "publishedAt": "2026-12-17T18:00:00.000Z"
-  },
-  {
-    "id": "532101031e72775c",
-    "title": "Just say no to drugs in 35mm film canisters | Brief letters",
-    "summary": "Police caution | The smell of space | Drone deliveries? | Ofsted inspectors | Courier deliveries.",
-    "category": "Science",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/society/2026/dec/17/just-say-no-to-drugs-in-35mm-film-canisters",
-    "publishedAt": "2026-12-17T17:59:00.000Z"
-  },
-  {
-    "id": "80c54c5c054ef539",
-    "title": "A Paris trial targets French businessman over alleged Africa campaign corruption for port deals",
-    "summary": "A trial in Paris is spotlighting the business dealings of French billionaire Vincent Bollor&eacute;, who faces charges related to allegedly corrupting leaders in Togo and Guinea.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/paris-trial-targets-french-businessman-alleged-africa-campaign-139013481",
-    "publishedAt": "2026-12-17T17:57:17.000Z"
-  },
-  {
-    "id": "18f05905f7a876b3",
-    "title": "Macron honors Holocaust survivor Ginette Kolinka, urges France to fight antisemitism",
-    "summary": "French President Emmanuel Macron has paid tribute to Holocaust survivor Ginette Kolinka, who died last week at 101.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/macron-honors-holocaust-survivor-ginette-kolinka-urges-france-139005692",
-    "publishedAt": "2026-12-17T17:53:53.000Z"
-  },
-  {
-    "id": "c900f571d1f013ce",
-    "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
-    "summary": "Nicolás Maduro and wife Cilia Flores face Manhattan hearing on drug-trafficking and torture charges.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
-    "publishedAt": "2026-12-17T17:52:54.000Z"
   }
 ]
