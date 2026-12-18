@@ -1,5 +1,68 @@
 [
   {
+    "id": "0a2ed5945fe89ec9",
+    "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+    "summary": "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
+    "publishedAt": "2026-12-18T20:48:02.000Z"
+  },
+  {
+    "id": "3335c0ca92184477",
+    "title": "Drones, arms exports: What’s in Japan’s new national security strategy?",
+    "summary": "On Friday, Japan approved revisions to its security strategy documents, including a sharp increase in defence spending.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
+    "publishedAt": "2026-12-18T20:47:45.000Z"
+  },
+  {
+    "id": "4dbfa0b17ed4efe7",
+    "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
+    "summary": "Chad on 'the front line of the world's largest displacement crisis', UN Refugee Agency official warns.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
+    "publishedAt": "2026-12-18T20:47:38.000Z"
+  },
+  {
+    "id": "ebf7be036f742059",
+    "title": "DoJ charges five people in alleged scheme to sell US security clearances",
+    "summary": "Two US navy employees allegedly led a yearslong scheme selling high-level security clearances to over 1,000 people.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/18/us-security-clearance-scheme",
+    "publishedAt": "2026-12-18T20:30:41.000Z"
+  },
+  {
+    "id": "085f03d9c529f464",
+    "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+    "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o",
+    "publishedAt": "2026-12-18T20:23:54.000Z"
+  },
+  {
+    "id": "5e68c4bcf6576599",
+    "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+    "summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+    "publishedAt": "2026-12-18T20:06:26.000Z"
+  },
+  {
+    "id": "8a0dc16ff61cb757",
+    "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
+    "summary": "PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
+    "publishedAt": "2026-12-18T20:06:01.000Z"
+  },
+  {
     "id": "6e7e70787de1a9ce",
     "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
     "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
@@ -7,6 +70,24 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o",
     "publishedAt": "2026-12-18T19:57:35.000Z"
+  },
+  {
+    "id": "8156e0e03f1c5f2a",
+    "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+    "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo",
+    "publishedAt": "2026-12-18T19:55:02.000Z"
+  },
+  {
+    "id": "df6d998ff9234fd1",
+    "title": "Serbia raises death toll from arms factory explosions to 16 people",
+    "summary": "Searches continue as European experts assess whether evacuated residents can safely return home.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
+    "publishedAt": "2026-12-18T19:47:42.000Z"
   },
   {
     "id": "26dcfbe3b6b841c9",
@@ -1267,86 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/factory-blasts-major-disaster-4-years-serbia-139028668",
     "publishedAt": "2026-12-18T07:19:10.000Z"
-  },
-  {
-    "id": "80ce17f609cb9739",
-    "title": "How Italy managed $208 billion in pandemic recovery funds, by the numbers",
-    "summary": "Italy has received the largest share of special European Union funds for pandemic recovery.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/italy-managed-208-billion-pandemic-recovery-funds-numbers-139028944",
-    "publishedAt": "2026-12-18T07:18:42.000Z"
-  },
-  {
-    "id": "84ecc1776a5b7d00",
-    "title": "Le Pen's possible path to power in France includes tough choices for her personally. Here's why",
-    "summary": "Marine Le Pen faces a dilemma in her ongoing embezzlement case that could affect her presidential bid.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/le-pens-path-power-france-includes-tough-choices-139030161",
-    "publishedAt": "2026-12-18T07:16:40.000Z"
-  },
-  {
-    "id": "8444b6121ce43531",
-    "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-    "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
-    "publishedAt": "2026-12-18T07:06:04.000Z"
-  },
-  {
-    "id": "b24424d7cadfedfd",
-    "title": "Sara Duterte says she accepts verdict ousting her as Philippines Vice President",
-    "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo",
-    "publishedAt": "2026-12-18T07:05:36.000Z"
-  },
-  {
-    "id": "0d8a13b42e0ec049",
-    "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
-    "summary": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
-    "publishedAt": "2026-12-18T07:00:02.000Z"
-  },
-  {
-    "id": "f3af22ff9ea8e9c7",
-    "title": "Food insecurity is a serious and existential threat – but our governments are failing us",
-    "summary": "In this week’s newsletter: From cyber-attacks to extreme weather events, our food supply chains are at increasing risk of collapse. Our leaders are still woefully unprepared.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/17/food-insecurity-is-a-serious-and-existential-threat-but-our-governments-are-failing-us",
-    "publishedAt": "2026-12-18T07:00:02.000Z"
-  },
-  {
-    "id": "e1831b191a6eeb48",
-    "title": "How hype culture came for the humble hairbrush",
-    "summary": "From £365 Celine brushes to TikTok-famous La Bonne Brosse candy colour versions, the staple grooming tool has become a luxury accessory. But are these indulgences worth the money?",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/fashion/2026/dec/17/how-the-humble-hairbrush-became-the-new-luxury-status-symbol",
-    "publishedAt": "2026-12-18T07:00:01.000Z"
-  },
-  {
-    "id": "9b892bc6d0676b07",
-    "title": "Hundreds of files related to Joanna Howe are being investigated by Adelaide University, court told",
-    "summary": "Anti-abortion campaigner’s lawyer calls seven letters sent by university a ‘form of harassment’ as she continued action against employer in federal court.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/18/joanna-howe-adelaide-university-abortion-legal-action-fair-work-academic-freedom-ntwnfb",
-    "publishedAt": "2026-12-18T06:58:38.000Z"
-  },
-  {
-    "id": "131a5e9c10369726",
-    "title": "Death toll from India coal mine explosion rises to 42",
-    "summary": "Carbon monoxide levels in parts of the mine have exceeded 40 times the permissible limit.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42?traffic_source=rss",
-    "publishedAt": "2026-12-18T06:40:21.000Z"
   }
 ]
