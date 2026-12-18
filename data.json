@@ -1,5 +1,86 @@
 [
   {
+    "id": "ac0cd2faf344e2b4",
+    "title": "At least 21 killed by mudslide in Peruvian Andes",
+    "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o",
+    "publishedAt": "2026-12-18T17:01:26.000Z"
+  },
+  {
+    "id": "0952a6af727e016e",
+    "title": "Gadi Eisenkot accuses Israeli far-right of inciting racist violence after attacks on Palestinians",
+    "summary": "Prime minister points finger at predecessor and promises his government will crack down on the violence.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
+    "publishedAt": "2026-12-18T17:00:44.000Z"
+  },
+  {
+    "id": "cdd096fb1be84ed5",
+    "title": "Ranulph Fiennes’s wife has lasting power of attorney suspended",
+    "summary": "Judge says concerns raised by family and friends over 82-year-old explorer’s wellbeing justify further investigation.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/18/ranulph-fiennes-wife-power-of-attorney-suspended",
+    "publishedAt": "2026-12-18T16:58:07.000Z"
+  },
+  {
+    "id": "ee77a579d6067aee",
+    "title": "Health strategy to ensure women 'are listened to'",
+    "summary": "The strategy admits the area has not always been addressed well, but aims to give women better care.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmly77yjwxz2o",
+    "publishedAt": "2026-12-18T16:49:22.000Z"
+  },
+  {
+    "id": "2ac0b9d21d281a06",
+    "title": "US Senate passes multibillion-dollar farm bill and sends it to Trump’s desk",
+    "summary": "Farm, Food, and National Security Act is one of Congress’s last actions before Democrats take control in new year.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/18/us-senate-farm-bill",
+    "publishedAt": "2026-12-18T16:45:20.000Z"
+  },
+  {
+    "id": "06dc80f6e1b7c774",
+    "title": "Grenade attack in Colombian capital kills 1 and wounds 4 others",
+    "summary": "A grenade attack in the center of Colombia’s capital killed one person and wounded four others.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/grenade-attack-colombian-capital-kills-1-wounds-4-139039357",
+    "publishedAt": "2026-12-18T16:45:05.000Z"
+  },
+  {
+    "id": "9842163666aed057",
+    "title": "UK mosques warned to stay vigilant after bomb threats: What we know",
+    "summary": "Counterterrorism police said emails had “clearly been designed to cause great fear and alarm\".",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
+    "publishedAt": "2026-12-18T16:34:30.000Z"
+  },
+  {
+    "id": "a5e2d02b5d125cd9",
+    "title": "Indiana appeals court overturns 130-year sentence of man in teen murder case",
+    "summary": "Court overturns murder conviction and orders a new trial for Richard Allen who was accused of killing two teen girls.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/18/indiana-richard-allen-overturn-murder-conviction",
+    "publishedAt": "2026-12-18T16:16:41.000Z"
+  },
+  {
+    "id": "5b06d002efd753b9",
+    "title": "Christmas ‘panic weekend’ shopping expected to hit record £3.6bn in UK",
+    "summary": "Spending forecast to be 4% higher than final weekend before Christmas last year as fashion retailers slash prices.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/18/christmas-panic-weekend-shopping-sales-uk",
+    "publishedAt": "2026-12-18T16:07:13.000Z"
+  },
+  {
     "id": "200cb942b19b0716",
     "title": "Vinted investigates fraudulent ad that directed app users to scam website",
     "summary": "Users complain of having personal information harvested through link that appeared to be authorised by the platform.",
@@ -43,6 +124,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/death-toll-serbias-explosives-factory-blasts-rises-16-139038536",
     "publishedAt": "2026-12-18T15:38:30.000Z"
+  },
+  {
+    "id": "9597682970441ad1",
+    "title": "Prague shoppers snap up 'imperfect' Christmas trees from Czech forests",
+    "summary": "In the Czech Republic, Christmas tree shoppers in Prague now have an alternative to picture-perfect trees grown on farms.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/prague-shoppers-snap-imperfect-christmas-trees-czech-forests-139037431",
+    "publishedAt": "2026-12-18T15:35:02.000Z"
   },
   {
     "id": "5026cde3805838f1",
@@ -1258,95 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po",
     "publishedAt": "2026-12-18T03:13:59.000Z"
-  },
-  {
-    "id": "70b91d7aa5f1a9ae",
-    "title": "Zimbabwe’s diamond crisis leaves workers unpaid and families struggling",
-    "summary": "Unpaid wages and job losses expose the human cost of Zimbabwe's diamond crisis.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/18/zimbabwes-diamond-crisis-leaves-workers-unpaid-and-families-struggling?traffic_source=rss",
-    "publishedAt": "2026-12-18T03:11:46.000Z"
-  },
-  {
-    "id": "f4d9f72ef14ac188",
-    "title": "What’s the latest update on the Woolworths cyber-attack? And is Coles going to cope with a Christmas rush?",
-    "summary": "Online shopping at Woolworths is still down more than a week after a second hack at the Australian supermarket.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
-    "publishedAt": "2026-12-18T03:04:53.000Z"
-  },
-  {
-    "id": "a44f159fe95bba85",
-    "title": "Elizabeth Holmes seeks to vacate fraud conviction, alleging prosecutors concealed evidence",
-    "summary": "Theranos founder was sentenced to more than 11 years in prison for defrauding investors of her blood-testing firm.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/17/elizabeth-holmes-seeks-to-vacate-conviction",
-    "publishedAt": "2026-12-18T03:04:26.000Z"
-  },
-  {
-    "id": "0b438c3608f00638",
-    "title": "Gabrielle Williams elected Victorian Labor leader as party of just nine MPs seeks to rebuild",
-    "summary": "Former deputy premier takes on leadership after state election wipe-out as Natalie Suleyman named deputy leader.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/18/gabrielle-williams-elected-victorian-labor-leader-natalie-suleyman-deputy",
-    "publishedAt": "2026-12-18T03:02:25.000Z"
-  },
-  {
-    "id": "320adb5a8ffa87aa",
-    "title": "How do New York’s juvenile justice laws apply to the case of Jacky Liang?",
-    "summary": "Here is what to know about New York's juvenile justice laws and how they shape the cases of the three suspects.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/18/how-do-new-yorks-juvenile-justice-laws-apply-to-the-case-of-jacky-liang?traffic_source=rss",
-    "publishedAt": "2026-12-18T02:37:58.000Z"
-  },
-  {
-    "id": "a117356dbbab77f0",
-    "title": "Woman accused of shooting at Rihanna’s home sought advice from ChatGPT, court records show",
-    "summary": "Ivanna Ortiz, deemed mentally competent to stand trial, allegedly held a view that Rihanna was being led by Satan.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/music/2026/dec/17/rihanna-asap-rocky-home-shooting-chatgpt",
-    "publishedAt": "2026-12-18T02:19:12.000Z"
-  },
-  {
-    "id": "20635b0e48df2842",
-    "title": "Crypto thefts soar past $9bn to new high, researchers say",
-    "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o",
-    "publishedAt": "2026-12-18T02:13:28.000Z"
-  },
-  {
-    "id": "30acaaf7b4d7f8c6",
-    "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-    "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go",
-    "publishedAt": "2026-12-18T02:02:10.000Z"
-  },
-  {
-    "id": "3f736ff2a1f24154",
-    "title": "Argentinian court eases house arrest conditions for ex-President Kirchner",
-    "summary": "The ruling removes her ankle monitor and lifts visitor restrictions but keeps her six-year corruption sentence intact.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/18/argentinian-court-eases-house-arrest-conditions-for-ex-president-kirchner?traffic_source=rss",
-    "publishedAt": "2026-12-18T02:01:52.000Z"
-  },
-  {
-    "id": "0ba2b60064f907e3",
-    "title": "Justin Timberlake: I was abused as a toddler by daycare centre pastor",
-    "summary": "Pop singer and actor reveals alleged abuse in docu-series Timberlake, and also discusses much-scrutinised relationship with Britney Spears.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/music/2026/dec/18/justin-timberlake-i-was-abused-as-a-toddler-by-daycare-centre-pastor",
-    "publishedAt": "2026-12-18T02:00:54.000Z"
   }
 ]
