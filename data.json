@@ -1,5 +1,113 @@
 [
   {
+    "id": "2fbf291452e8e64a",
+    "title": "At least 14 migrants dead after dinghy strikes rocks off Italian island of Lampedusa",
+    "summary": "At least 14 migrants have died after their inflatable dinghy apparently struck rocks off the Italian island of Lampedusa, the Italian coast guard said Friday.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/14-migrants-dead-after-dinghy-strikes-rocks-off-139031633",
+    "publishedAt": "2026-12-18T11:06:51.000Z"
+  },
+  {
+    "id": "e6980b327cac0d7e",
+    "title": "RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it",
+    "summary": "Kennedy’s testimony about his 2019 trip is under investigation in the Senate. An examination of exclusively obtained records reveals the untold story of why he went there.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles",
+    "publishedAt": "2026-12-18T11:00:06.000Z"
+  },
+  {
+    "id": "842560b362b78497",
+    "title": "Hockey spectators who halted mass shooting awarded Carnegie medal",
+    "summary": "The three men tackled an attacker who had already shot five, including three fatally, at a Rhode Island ice rink.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/18/rhode-island-hockey-shooting-carnegie-medal",
+    "publishedAt": "2026-12-18T11:00:05.000Z"
+  },
+  {
+    "id": "917a8d243bb9b234",
+    "title": "Secretary-General António Guterres bids farewell to the U.N. 'deeply troubled'",
+    "summary": "António Guterres says he's \"deeply troubled by the state of our world,\" but keeps an \"abiding faith in the power of multilateralism,\" as he prepares to leave the job of U.N. chief at the end of the month.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
+    "publishedAt": "2026-12-18T11:00:00.000Z"
+  },
+  {
+    "id": "d14ee1d2d08d124e",
+    "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+    "summary": "A surge in tanker strikes and a US aircraft carrier kept at sea raise questions over how long the US can last.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
+    "publishedAt": "2026-12-18T10:35:35.000Z"
+  },
+  {
+    "id": "a4543183ef2fe110",
+    "title": "Ukraine strikes key bridge that connects Russia with Crimea",
+    "summary": "Kerch Bridge hit again as Russia says military air defences intercepted 341 Ukrainian drones overnight.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
+    "publishedAt": "2026-12-18T10:34:43.000Z"
+  },
+  {
+    "id": "d83eb5efb341a444",
+    "title": "Ukraine launches fresh strike on Kerch bridge linking annexed Crimea to Russia",
+    "summary": "Train traffic on railway section of the bridge suspended as Russian transport ministry describes ‘overnight attack’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+    "publishedAt": "2026-12-18T10:34:15.000Z"
+  },
+  {
+    "id": "5b0080ee08eb0061",
+    "title": "‘I want my brother back’: Families of missing Indian coal miners despair",
+    "summary": "Families remain in an agonising vigil behind a security barricade, as the death toll rises to 42 after blast.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair?traffic_source=rss",
+    "publishedAt": "2026-12-18T10:32:27.000Z"
+  },
+  {
+    "id": "774d274ed451f688",
+    "title": "UK car production slumps to lowest November level since 1952",
+    "summary": "Output fell to 52,176 vehicles and was partly due to parts shortage forcing temporary shutdown of Mini factory.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/18/uk-car-production-lowest-level-november-since-1952",
+    "publishedAt": "2026-12-18T10:25:41.000Z"
+  },
+  {
+    "id": "7c6b66f9bda54c93",
+    "title": "Parents criticise ‘unauthorised viewing’ of body of man killed by tiger in UK wildlife park",
+    "summary": "Revelation at Doncaster court comes after disclosure two medics attempted to access records of William Chapman.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/18/unauthorised-viewing-body-william-chapman-killed-tiger-uk-wildlife-park",
+    "publishedAt": "2026-12-18T10:19:26.000Z"
+  },
+  {
+    "id": "50dc5e0fc38b0d24",
+    "title": "Japan announces record defence spending as it tells citizens to prepare for conflict",
+    "summary": "New security plan cites China as ‘greatest strategic challenge’ amid rising tensions over Taiwan Strait.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict",
+    "publishedAt": "2026-12-18T10:14:12.000Z"
+  },
+  {
+    "id": "d17218678088fd01",
+    "title": "UK plans to abolish 700-year-old House of Lords: What happens next?",
+    "summary": "Labour leaders, as far back as the early 1900s, have sought to eliminate the unelected House of Lords.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next?traffic_source=rss",
+    "publishedAt": "2026-12-18T10:10:17.000Z"
+  },
+  {
     "id": "82c8193e4bdcfec6",
     "title": "Every day getting better, says blind BBC journalist after eyes surgically removed",
     "summary": "Sean Dilley underwent a rare bilateral evisceration surgery earlier this month due to extreme pain.",
@@ -1240,113 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss",
     "publishedAt": "2026-12-17T19:22:09.000Z"
-  },
-  {
-    "id": "3c96f6176c6c0819",
-    "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
-    "summary": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
-    "publishedAt": "2026-12-17T19:21:42.000Z"
-  },
-  {
-    "id": "7f50c6840a8bfaae",
-    "title": "Man found guilty of murdering Chloe Mitchell and hiding her remains in wheelie bins",
-    "summary": "Brandon Rainey faces life sentence after Belfast jury rejects diminished responsibility defence.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/17/man-found-guilty-of-murdering-woman-and-hiding-her-remains-in-wheelie-bins",
-    "publishedAt": "2026-12-17T19:20:34.000Z"
-  },
-  {
-    "id": "2ef78c2976d37675",
-    "title": "More people leaving US than arriving in reversal of historical immigration trend",
-    "summary": "US experienced negative immigration flow in year to July for first time since 1930, Census Bureau reports.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/17/us-immigration-negative-flow-population",
-    "publishedAt": "2026-12-17T19:19:09.000Z"
-  },
-  {
-    "id": "f00687d0dd1e7973",
-    "title": "US House votes to approve Chinese car ban, sends to Trump",
-    "summary": "The legislation allows the US to extend the ban on Chinese cars indefinitely on national security grounds.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
-    "publishedAt": "2026-12-17T19:16:08.000Z"
-  },
-  {
-    "id": "dc4d4192a8d0db79",
-    "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
-    "summary": "Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firm.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
-    "publishedAt": "2026-12-17T19:15:50.000Z"
-  },
-  {
-    "id": "5f35602713f64931",
-    "title": "With his blueprint for Britain, Burnham is turning left as Europe veers right",
-    "summary": "PM’s progressive 10-year plan represents a huge gamble that a bold, interventionist platform can unite the country.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/17/blueprint-for-britain-burnham-turning-left-europe-veers-right-10-year-plan",
-    "publishedAt": "2026-12-17T18:49:22.000Z"
-  },
-  {
-    "id": "d52fbafa160ab048",
-    "title": "Smartphone guidance and free buses among steps to ‘reclaim childhood’ in Burnham 10-year plan",
-    "summary": "Mandatory sex education for 16- to 18-year-olds and drive to tackle violence against women and girls also in plan.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/17/smartphone-ban-and-free-buses-among-measures-in-burnhams-10-year-plan-to-reclaim-childhood",
-    "publishedAt": "2026-12-17T18:44:07.000Z"
-  },
-  {
-    "id": "6fc4509a848c0bf9",
-    "title": "Gaza baby delivered with shrapnel wounds remains in critical condition",
-    "summary": "A baby delivered by emergency C-section in Gaza after his mother was killed in what local authorities said was an Israeli air strike remains in a critical condition in hospital, with fears he has suffered brain damage.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-18/baby-born-in-gaza-after-mother-s-death-in-critical-condition/107511100",
-    "publishedAt": "2026-12-17T18:39:28.000Z"
-  },
-  {
-    "id": "8d29b91c61b2bf4b",
-    "title": "Comedian Rhod Gilbert paid off my overdraft, says BBC's Elis James",
-    "summary": "The 58-year-old comedian says he is \"embracing life\" following his successful cancer treatment in Cardiff.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c8e3969k2r59o",
-    "publishedAt": "2026-12-17T18:31:52.000Z"
-  },
-  {
-    "id": "d8378a8818a1f898",
-    "title": "Labour is finally getting serious about cutting energy costs. About time too | Nils Pratley",
-    "summary": "Andy Burnham’s 10-year plan proposes big changes to how the UK electricity market works in what looks like a scaling back of clean energy ambitions.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/17/labour-cutting-energy-costs",
-    "publishedAt": "2026-12-17T18:29:37.000Z"
-  },
-  {
-    "id": "799db1da92491364",
-    "title": "‘We want life’: Tunisians rally against Saied on uprising anniversary",
-    "summary": "Protesters denounce political repression, rising living costs and deteriorating public services.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss",
-    "publishedAt": "2026-12-17T18:28:15.000Z"
-  },
-  {
-    "id": "3f07ba8b85f547df",
-    "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
-    "summary": "Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls.",
-    "category": "Technology",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
-    "publishedAt": "2026-12-17T18:25:13.000Z"
   }
 ]
