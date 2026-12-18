@@ -1,5 +1,149 @@
 [
   {
+    "id": "9852516724bf3f2a",
+    "title": "Museum corrects colonial-era records to recognise Indigenous Australian collectors",
+    "summary": "Southern Arrernte people, many of them women, collected rare animal specimens long credited to European telegraph operator.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/18/museum-corrects-colonial-era-records-to-recognise-indigenous-australian-collectors",
+    "publishedAt": "2026-12-18T08:00:04.000Z"
+  },
+  {
+    "id": "f1bbc44a7e92eed0",
+    "title": "Luigi Mangione to appear in Manhattan federal court for sentencing",
+    "summary": "Prosecutors ask for life sentence after Mangione pleaded guilty to fatally shooting UnitedHealthcare CEO in 2024.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
+    "publishedAt": "2026-12-18T08:00:03.000Z"
+  },
+  {
+    "id": "3cc25eb2fff8673c",
+    "title": "Qatar continuing mediation efforts between US and Iran, prime minister says",
+    "summary": "Doha has played key mediation role between Washington and Tehran in efforts to keep dialogue open and avoid escalation.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says?traffic_source=rss",
+    "publishedAt": "2026-12-18T07:57:35.000Z"
+  },
+  {
+    "id": "44c4ca3c60109878",
+    "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+    "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo",
+    "publishedAt": "2026-12-18T07:48:21.000Z"
+  },
+  {
+    "id": "1b6af5a801dd57e8",
+    "title": "What is the EU Civil Protection Mechanism activated for Serbia’s blast?",
+    "summary": "As European experts arrive in Serbia after deadly blasts, here’s how the EU disaster relief mechanism works.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/18/what-is-the-eu-civil-protection-mechanism-activated-for-serbias-blast?traffic_source=rss",
+    "publishedAt": "2026-12-18T07:47:21.000Z"
+  },
+  {
+    "id": "b3289cbcfac06e1d",
+    "title": "US’s Bessent says the dollar’s reign will endure. Why he’s probably right",
+    "summary": "The greenback still has no serious challenger, despite the efforts of Washington's rivals.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/18/uss-bessent-says-the-dollars-reign-will-endure-why-hes-probably-right?traffic_source=rss",
+    "publishedAt": "2026-12-18T07:41:40.000Z"
+  },
+  {
+    "id": "432a97e6189b84af",
+    "title": "Taiwan receives 3 more delayed US fighter jets",
+    "summary": "Taiwan's air force says it has received three more F-16V fighter jets from the U.S. with another three expected soon.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/taiwan-receives-3-delayed-us-fighter-jets-139028076",
+    "publishedAt": "2026-12-18T07:36:08.000Z"
+  },
+  {
+    "id": "a39a6a71f2531828",
+    "title": "Real Madrid advance to Copa del Rey last-16 as Vinicius Jr strikes",
+    "summary": "Los Blancos joined Barcelona, Atletico Madrid and defending champions Real Sociedad in the last 16 of the Spanish Cup.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/18/real-madrid-copa-del-rey-avila-vinicius-dumfries-espi-football?traffic_source=rss",
+    "publishedAt": "2026-12-18T07:31:21.000Z"
+  },
+  {
+    "id": "8a191d898fc3daa3",
+    "title": "‘Toughest battle of my life’: Helen Haines sends Christmas message to supporters after alleged attack",
+    "summary": "The federal member for Indi thanked emergency services and said she was ‘thankful to be alive’ after losing both her legs.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/18/mp-helen-haines-christmas-message-after-alleged-attack-ntwnfb",
+    "publishedAt": "2026-12-18T07:31:00.000Z"
+  },
+  {
+    "id": "9ad70d0ba10357a8",
+    "title": "Israel’s Defence Minister Lieberman to meet Board of Peace: How will it go?",
+    "summary": "Experts anticipate Israel's new government may show greater willingness to advance the stalled Gaza peace plan.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go?traffic_source=rss",
+    "publishedAt": "2026-12-18T07:30:34.000Z"
+  },
+  {
+    "id": "304adc077f9fda78",
+    "title": "Putin outlines plans to modernize Russia’s military and vows to meet war goals in Ukraine",
+    "summary": "Russian President Vladimir Putin has set ambitious goals for the country’s military modernization, pledging to build new nuclear-capable missiles, submarines and bombers, develop the broadband satellite network and expand the use of artificial intellig.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/putin-outlines-plans-modernize-russias-military-vows-meet-139012686",
+    "publishedAt": "2026-12-18T07:29:04.000Z"
+  },
+  {
+    "id": "87b123c6717316f6",
+    "title": "Malian army says it rescued 18 Chinese mining workers abducted by armed group",
+    "summary": "Mali's military says it has rescued 18 Chinese mining workers who were abducted by an armed group in the country's south.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/malian-army-rescued-18-chinese-mining-workers-abducted-139018080",
+    "publishedAt": "2026-12-18T07:27:52.000Z"
+  },
+  {
+    "id": "af291debe76d164c",
+    "title": "Israel says error in 'preventive firing' aimed at infiltration routes caused deadly Syria strike",
+    "summary": "Israel’s military said they were attempting to “disrupt infiltration routes” used by militants when a “firing error” compounded by weather and the mountainous terrain caused a shell to hit a U.N. facility in southern Syria instead.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/israel-error-preventive-firing-aimed-infiltration-routes-caused-139019334",
+    "publishedAt": "2026-12-18T07:27:03.000Z"
+  },
+  {
+    "id": "ebe84aae754a9386",
+    "title": "US military strike on boat in the Caribbean kills three people",
+    "summary": "A fourth such strike in three weeks, with the Trump administration having killed more than 250 people on vessels.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people?traffic_source=rss",
+    "publishedAt": "2026-12-18T07:23:53.000Z"
+  },
+  {
+    "id": "8f083db9e789f7e3",
+    "title": "What’s behind Pakistan’s claim of Indian, Afghan support for Baloch rebels?",
+    "summary": "Islamabad points to foreign interference, but questions remain over the evidence behind its claims.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news-analysis/2026/12/18/whats-behind-pakistans-claim-of-indian-afghan-support-for-baloch-rebels?traffic_source=rss",
+    "publishedAt": "2026-12-18T07:20:47.000Z"
+  },
+  {
+    "id": "80ce17f609cb9739",
+    "title": "How Italy managed $208 billion in pandemic recovery funds, by the numbers",
+    "summary": "Italy has received the largest share of special European Union funds for pandemic recovery.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/italy-managed-208-billion-pandemic-recovery-funds-numbers-139028944",
+    "publishedAt": "2026-12-18T07:18:42.000Z"
+  },
+  {
     "id": "84ecc1776a5b7d00",
     "title": "Le Pen's possible path to power in France includes tough choices for her personally. Here's why",
     "summary": "Marine Le Pen faces a dilemma in her ongoing embezzlement case that could affect her presidential bid.",
@@ -7,6 +151,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/le-pens-path-power-france-includes-tough-choices-139030161",
     "publishedAt": "2026-12-18T07:16:40.000Z"
+  },
+  {
+    "id": "b24424d7cadfedfd",
+    "title": "Sara Duterte says she accepts verdict ousting her as Philippines Vice President",
+    "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo",
+    "publishedAt": "2026-12-18T07:05:36.000Z"
   },
   {
     "id": "0d8a13b42e0ec049",
@@ -25,6 +178,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/environment/2026/dec/17/food-insecurity-is-a-serious-and-existential-threat-but-our-governments-are-failing-us",
     "publishedAt": "2026-12-18T07:00:02.000Z"
+  },
+  {
+    "id": "e1831b191a6eeb48",
+    "title": "How hype culture came for the humble hairbrush",
+    "summary": "From £365 Celine brushes to TikTok-famous La Bonne Brosse candy colour versions, the staple grooming tool has become a luxury accessory. But are these indulgences worth the money?",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/fashion/2026/dec/17/how-the-humble-hairbrush-became-the-new-luxury-status-symbol",
+    "publishedAt": "2026-12-18T07:00:01.000Z"
   },
   {
     "id": "9b892bc6d0676b07",
@@ -144,6 +306,15 @@
     "publishedAt": "2026-12-18T05:33:27.000Z"
   },
   {
+    "id": "055b7bf3dca6eae6",
+    "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+    "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno",
+    "publishedAt": "2026-12-18T05:18:13.000Z"
+  },
+  {
     "id": "77ff1b60b1d6367c",
     "title": "Europe’s far-right movements are gaining power. Can they work together?",
     "summary": "Far-right leaders gather in Rome but there are splits over Ukraine and EU budget.",
@@ -252,6 +423,15 @@
     "publishedAt": "2026-12-18T03:17:44.000Z"
   },
   {
+    "id": "7350172db60f4d70",
+    "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+    "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po",
+    "publishedAt": "2026-12-18T03:13:59.000Z"
+  },
+  {
     "id": "70b91d7aa5f1a9ae",
     "title": "Zimbabwe’s diamond crisis leaves workers unpaid and families struggling",
     "summary": "Unpaid wages and job losses expose the human cost of Zimbabwe's diamond crisis.",
@@ -358,6 +538,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
     "publishedAt": "2026-12-18T01:34:24.000Z"
+  },
+  {
+    "id": "a5ed7d39683ff951",
+    "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+    "summary": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o",
+    "publishedAt": "2026-12-18T01:30:09.000Z"
   },
   {
     "id": "18a695fb61bdd471",
@@ -538,6 +727,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cwz0kz2gglpeo",
     "publishedAt": "2026-12-17T23:13:15.000Z"
+  },
+  {
+    "id": "2330afbf26d61cca",
+    "title": "New York City moves to regulate Amazon deliveries as company threatens new fees",
+    "summary": "Bill would limit current practice of hiring outside delivery companies, providing stronger worker protections.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/17/nyc-amazon-delivery-bill-fees",
+    "publishedAt": "2026-12-17T23:08:01.000Z"
   },
   {
     "id": "8c14cf57ba61d4f3",
@@ -1150,203 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
     "publishedAt": "2026-12-17T16:51:48.000Z"
-  },
-  {
-    "id": "f4682d590ba58bcf",
-    "title": "Nigeria suffers nationwide blackout after grid collapses twice in 24 hours",
-    "summary": "Ageing infrastructure and under investment are causing recurring blackouts in Nigeria's power grid, experts say.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours?traffic_source=rss",
-    "publishedAt": "2026-12-17T16:50:34.000Z"
-  },
-  {
-    "id": "571fbe56950c815e",
-    "title": "Paul Ince charged with assaulting a police officer and motoring offences",
-    "summary": "The former England captain Paul Ince has been charged with assaulting a police officer and motoring offences. Ince is due to appear in court in February after officers stopped a car in the early hours of Wednesday, a spokesperson for Merseyside police said.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/17/paul-ince-charged-with-assaulting-a-police-officer-and-motoring-offences",
-    "publishedAt": "2026-12-17T16:47:36.000Z"
-  },
-  {
-    "id": "caea8ba69d7c69f4",
-    "title": "Landslide in Peru’s Andean region kills at least 13",
-    "summary": "Heavy rain linked to El Nino triggers deadly landslide in Peru, with four people missing and 194 displaced.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13?traffic_source=rss",
-    "publishedAt": "2026-12-17T16:43:08.000Z"
-  },
-  {
-    "id": "2e4e500de1abd52e",
-    "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
-    "summary": "Satellite firm signed major Arctic contract with Canadian government but PM said he had no role in decision.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
-    "publishedAt": "2026-12-17T16:38:44.000Z"
-  },
-  {
-    "id": "be369eb2d4e4a18c",
-    "title": "Five countries to receive first ever payouts from UN climate fund",
-    "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo",
-    "publishedAt": "2026-12-17T16:38:34.000Z"
-  },
-  {
-    "id": "196b59b0753e51f5",
-    "title": "Australian rescuer fears Pike River mining disaster repeat in India",
-    "summary": "At least 33 bodies have been recovered from the coal mine in West Bengal but the dangerous operation to retrieve miners still trapped underground continues.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-18/australian-fears-pike-river-mining-disaster-repeat-in-india/107514758",
-    "publishedAt": "2026-12-17T16:35:12.000Z"
-  },
-  {
-    "id": "d764cb1952dca0db",
-    "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-    "summary": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko",
-    "publishedAt": "2026-12-17T16:30:26.000Z"
-  },
-  {
-    "id": "4010a9edc5a95ab7",
-    "title": "Bank of England leaves interest rates on hold at 4%",
-    "summary": "MPC vote wrongfoots City predictions of rise and underlines fears over strength of UK economy.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
-    "publishedAt": "2026-12-17T16:19:44.000Z"
-  },
-  {
-    "id": "21bed021720df454",
-    "title": "Macron condemns Holocaust remarks of Le Pen’s father at ceremony for survivor",
-    "summary": "Ginette Kolinka, who died aged 101, was a ‘voice against oblivion’, French president tells tribute attended by National Rally.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/17/ginette-kolinka-holocaust-survivor-tribute-macron-national-rally",
-    "publishedAt": "2026-12-17T16:09:50.000Z"
-  },
-  {
-    "id": "2e16929e90596a9f",
-    "title": "Man who died with mix of drugs in system was in abusive relationship with NHS doctor, coroner told",
-    "summary": "Exclusive: Family of Luke Favaloro, 35, say they found no evidence of prescriptions of painkillers and sedatives listed in toxicology report.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/17/luke-favaloro-inquest-drugs-nhs-doctor-relationship",
-    "publishedAt": "2026-12-17T16:00:42.000Z"
-  },
-  {
-    "id": "92faf9e71e8cd359",
-    "title": "After taking abortion pills, most who go to the doctor want to be sure it worked",
-    "summary": "A new study challenges a key claim from anti-abortion rights advocates about follow-up care after telemedicine abortion access.",
-    "category": "Health",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher",
-    "publishedAt": "2026-12-17T16:00:00.000Z"
-  },
-  {
-    "id": "691d2b400a5a243a",
-    "title": "Sicily to offer €500 a month to stop young people leaving",
-    "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o",
-    "publishedAt": "2026-12-17T15:54:00.000Z"
-  },
-  {
-    "id": "4811e94dd90cebcc",
-    "title": "The store that lost its way: historic Paris emporium BHV facing collapse",
-    "summary": "Decision to let fast-fashion retailer Shein open outlet in store was ‘beginning of the end’ for many shoppers.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/17/bhv-facing-collapse-paris-france",
-    "publishedAt": "2026-12-17T15:49:29.000Z"
-  },
-  {
-    "id": "44d7f2abc7dd59ac",
-    "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
-    "summary": "Iran's 'new phase' hints at a strategic shift in managing maritime tensions in the oil-rich Gulf region.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss",
-    "publishedAt": "2026-12-17T15:43:36.000Z"
-  },
-  {
-    "id": "e4e37a29d2ee4296",
-    "title": "Tennessee woman fired over Charlie Kirk posts wins $400,000 settlement from state",
-    "summary": "Pam Owens was fired from her state government job after criticizing the late far-right commentator on social media.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/17/tennessee-woman-fired-charlie-kirk-posts-wins-settlement",
-    "publishedAt": "2026-12-17T15:41:17.000Z"
-  },
-  {
-    "id": "f34bdcb03d859495",
-    "title": "Failing water companies to become public-owned or not-for-profit, says Burnham",
-    "summary": "PM says sector in England and Wales will shift to ‘mixed market’ and decisions taken ‘on a case-by-case basis’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/17/failing-water-companies-public-owned-not-for-profit-burnham-10-year-plan",
-    "publishedAt": "2026-12-17T15:32:21.000Z"
-  },
-  {
-    "id": "b95c9d076cbf1a07",
-    "title": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
-    "summary": "Alice Huang and Kang Wei face potential indictment over billions of dollars worth of Nvidia AI chips smuggled to China.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss",
-    "publishedAt": "2026-12-17T15:30:49.000Z"
-  },
-  {
-    "id": "534324911c15a3ed",
-    "title": "European Central Bank raises rates by a quarter point to contain inflation",
-    "summary": "The European Central Bank raised its benchmark interest rate by a quarter percentage point Thursday.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/european-central-bank-raises-rates-quarter-point-inflation-139002251",
-    "publishedAt": "2026-12-17T15:22:25.000Z"
-  },
-  {
-    "id": "2c22103ac2bcd218",
-    "title": "Not so merrily on high: Spanish city’s ding-dong over Christmas music edict",
-    "summary": "Bars and restaurants relieved as Murcia council says order to play festive-themed tunes only a ‘preference’ – though some anti-noise campaigners fear street party ‘hellscape’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/17/spanish-city-murcia-christmas-music-edict",
-    "publishedAt": "2026-12-17T15:12:49.000Z"
-  },
-  {
-    "id": "3205ee5120369ac2",
-    "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
-    "summary": "Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo Duterte.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
-    "publishedAt": "2026-12-17T15:09:39.000Z"
-  },
-  {
-    "id": "baf8652ce2098e68",
-    "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-    "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o",
-    "publishedAt": "2026-12-17T14:55:05.000Z"
-  },
-  {
-    "id": "8f618e132c25bae5",
-    "title": "Image of Trump’s face on National Park Service annual pass to be replaced",
-    "summary": "Image of fire look-out tower at a Colorado national forest to replace photo of Trump on ‘America the Beautiful’ pass.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/17/national-park-service-trump-image-replaced",
-    "publishedAt": "2026-12-17T14:53:07.000Z"
   }
 ]
