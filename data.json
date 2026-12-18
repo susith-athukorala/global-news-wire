@@ -1,5 +1,59 @@
 [
   {
+    "id": "a97388f708b59a6c",
+    "title": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
+    "summary": "Luca Guadagnino's film shrewdly packages this AI tale as a tech-bro frat-house comedy — replete with coding, gaming, trash talk and testosterone.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
+    "publishedAt": "2026-12-18T14:01:47.000Z"
+  },
+  {
+    "id": "172f78a57eee363c",
+    "title": "007 will return - James Bond game sequel revealed to be in the works",
+    "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o",
+    "publishedAt": "2026-12-18T14:00:56.000Z"
+  },
+  {
+    "id": "a47d2052d71b04fc",
+    "title": "Burnham denies rift with King Charles over plan to replace House of Lords",
+    "summary": "U.K. Prime Minister Andy Burnham has denied opening up a rift with King Charles III over his plans to abolish the House of Lords.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/burnham-denies-rift-king-charles-iii-uk-leaders-139035192",
+    "publishedAt": "2026-12-18T14:00:44.000Z"
+  },
+  {
+    "id": "fdc91593f3925427",
+    "title": "‘We found an amazing Bond’: a sequel to 007 First Light is in development",
+    "summary": "After creating the best Bond game since GoldenEye and selling five million copies, IO Interactive is forging ahead with a followup.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development",
+    "publishedAt": "2026-12-18T14:00:10.000Z"
+  },
+  {
+    "id": "310f3a2ddff51af6",
+    "title": "Attempt to widen eligibility of Australia’s PBS subsidy for weight loss drug Wegovy rejected",
+    "summary": "Use of GLP-1 drugs to manage obesity will continue at Australians’ own cost as manufacturer calls decision ‘disappointing’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/science/2026/dec/19/glp-1-drugs-obesity-weight-loss-wegovy-rejected",
+    "publishedAt": "2026-12-18T14:00:08.000Z"
+  },
+  {
+    "id": "03ef7c31ae7c5db9",
+    "title": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
+    "summary": "Syria has pushed back on claims that the strike was a 'mistake', pointing to hundreds of recent Israeli incursions.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
+    "publishedAt": "2026-12-18T13:45:57.000Z"
+  },
+  {
     "id": "c6dacd8825f07aea",
     "title": "Anthropic paid UK staff £1.2m on average last year",
     "summary": "AI developer known for chatbot Claude spent £120.8m on its 103 employees based in Britain in 2025.",
@@ -7,6 +61,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
     "publishedAt": "2026-12-18T13:45:00.000Z"
+  },
+  {
+    "id": "8760d7e9a1263494",
+    "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
+    "summary": "Tehran has also warned it will act against any country supporting the US naval blockade of its ports.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
+    "publishedAt": "2026-12-18T13:38:16.000Z"
   },
   {
     "id": "bdb528d6d7212859",
@@ -304,6 +367,15 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
     "publishedAt": "2026-12-18T11:00:00.000Z"
+  },
+  {
+    "id": "dc30265060b8295b",
+    "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+    "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+    "publishedAt": "2026-12-18T10:44:25.000Z"
   },
   {
     "id": "d14ee1d2d08d124e",
@@ -1276,77 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/17/laguardia-crash-air-traffic-controllers",
     "publishedAt": "2026-12-17T23:38:32.000Z"
-  },
-  {
-    "id": "294177166c866036",
-    "title": "Why a military healthcare program is denying histotripsy, a new liver tumor treatment",
-    "summary": "The FDA has approved a non-invasive procedure to liquify liver tumors with high-frequency sound waves, called histotripsy. One patient who wanted it was denied.",
-    "category": "Health",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/17/nx-s1-6078612/why-a-military-healthcare-program-is-denying-histotripsy-a-new-liver-tumor-treatment",
-    "publishedAt": "2026-12-17T23:28:53.000Z"
-  },
-  {
-    "id": "2ff195514452ab10",
-    "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
-    "summary": "In an onstage interview, the Canadian leader warned it was possible to see 'urban centres and others being shut off'.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
-    "publishedAt": "2026-12-17T23:28:08.000Z"
-  },
-  {
-    "id": "ebaa8b10f334c13f",
-    "title": "EU fines TikTok $2 billion for 'addictive' design",
-    "summary": "The European Union has hit TikTok with the biggest fine ever under the bloc's digital services legislation.",
-    "category": "Technology",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/17/nx-s1-6082695/eu-fines-tiktok-2-billion-for-addictive-design",
-    "publishedAt": "2026-12-17T23:24:30.000Z"
-  },
-  {
-    "id": "e223a2c59c34ad6a",
-    "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-    "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
-    "publishedAt": "2026-12-17T23:22:33.000Z"
-  },
-  {
-    "id": "cbd86ee74f12cf06",
-    "title": "'We're tackling mental health, not crime': Why police want to stop answering these 999 calls",
-    "summary": "Police Scotland says officers are spending too much time responding to mental health emergencies.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cwz0kz2gglpeo",
-    "publishedAt": "2026-12-17T23:13:15.000Z"
-  },
-  {
-    "id": "2330afbf26d61cca",
-    "title": "New York City moves to regulate Amazon deliveries as company threatens new fees",
-    "summary": "Bill would limit current practice of hiring outside delivery companies, providing stronger worker protections.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/17/nyc-amazon-delivery-bill-fees",
-    "publishedAt": "2026-12-17T23:08:01.000Z"
-  },
-  {
-    "id": "8c14cf57ba61d4f3",
-    "title": "Plastic wet wipes ban begins in Wales despite legal limits on enforcement",
-    "summary": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po",
-    "publishedAt": "2026-12-17T22:52:38.000Z"
-  },
-  {
-    "id": "736b0697b28dd714",
-    "title": "Higher benefits for people who have paid into system under Burnham’s plan",
-    "summary": "Prime minister says those who lose jobs will get more than people who have never been in work in welfare shake-up.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan",
-    "publishedAt": "2026-12-17T22:52:16.000Z"
   }
 ]
