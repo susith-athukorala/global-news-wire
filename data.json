@@ -1,5 +1,77 @@
 [
   {
+    "id": "0db1542d20184837",
+    "title": "US government to extend Trump tariff refunds to small importers",
+    "summary": "Small importers previously excluded from the government's electronic tariff refund system will now be given access.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
+    "publishedAt": "2026-12-18T22:14:40.000Z"
+  },
+  {
+    "id": "7fde5c3513afd785",
+    "title": "And the award for passing the buck goes to … Howard Lutnick’s Nvidia testimony",
+    "summary": "The US commerce secretary’s pugnacious performance at a Senate panel may have pleased Trump but left critics cold.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/18/howard-lutnick-senate-testimony-analysis",
+    "publishedAt": "2026-12-18T21:54:43.000Z"
+  },
+  {
+    "id": "afd63938b7e626af",
+    "title": "Luigi Mangione sentenced to over 35 years after health exec killing",
+    "summary": "The case has fuelled a broader debate over public anger towards the US healthcare industry.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
+    "publishedAt": "2026-12-18T21:38:49.000Z"
+  },
+  {
+    "id": "1f7bd2307f7a3ee9",
+    "title": "Republicans nearly united in condemning Trump’s veto of second Epstein files bill",
+    "summary": "‘Disgust’ and ‘embarrassingly dumb’ among responses to president’s veto of latest bill forcing Epstein files release.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/18/republican-response-trump-epstein-files-transparency-act-ii",
+    "publishedAt": "2026-12-18T21:35:59.000Z"
+  },
+  {
+    "id": "4082f42032da5fe1",
+    "title": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
+    "summary": "Liang’s family and New York officials, including Mamdani, honoured the chef who died after a subway attack in November.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss",
+    "publishedAt": "2026-12-18T21:29:35.000Z"
+  },
+  {
+    "id": "f6cc4ff91524b2c5",
+    "title": "Gas bills to rise by £237 a year from January",
+    "summary": "Isle of Man Energy tariffs are due to go up 26.5% in the new year.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do",
+    "publishedAt": "2026-12-18T21:26:25.000Z"
+  },
+  {
+    "id": "9be027b41b6398be",
+    "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+    "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo",
+    "publishedAt": "2026-12-18T21:18:24.000Z"
+  },
+  {
+    "id": "5076528d686876e4",
+    "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
+    "summary": "Megaspeed Indonesia flagged for aiding 'users of concern', triggering restrictions on access to advanced US technology.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
+    "publishedAt": "2026-12-18T20:53:31.000Z"
+  },
+  {
     "id": "0a2ed5945fe89ec9",
     "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
     "summary": "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career.",
@@ -1170,6 +1242,15 @@
     "publishedAt": "2026-12-18T08:22:27.000Z"
   },
   {
+    "id": "0d8a13b42e0ec049",
+    "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+    "summary": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+    "publishedAt": "2026-12-18T08:22:11.000Z"
+  },
+  {
     "id": "9b7469a15d6dfcea",
     "title": "Victorian Liberal MP alleged to have groomed teenager sent on leave",
     "summary": "David Kitchen takes leave after Bayswater MP identifies himself as subject of police investigation, rejecting ‘defamatory’ allegations.",
@@ -1267,86 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/taiwan-receives-3-delayed-us-fighter-jets-139028076",
     "publishedAt": "2026-12-18T07:36:08.000Z"
-  },
-  {
-    "id": "a39a6a71f2531828",
-    "title": "Real Madrid advance to Copa del Rey last-16 as Vinicius Jr strikes",
-    "summary": "Los Blancos joined Barcelona, Atletico Madrid and defending champions Real Sociedad in the last 16 of the Spanish Cup.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/18/real-madrid-copa-del-rey-avila-vinicius-dumfries-espi-football?traffic_source=rss",
-    "publishedAt": "2026-12-18T07:31:21.000Z"
-  },
-  {
-    "id": "8a191d898fc3daa3",
-    "title": "‘Toughest battle of my life’: Helen Haines sends Christmas message to supporters after alleged attack",
-    "summary": "The federal member for Indi thanked emergency services and said she was ‘thankful to be alive’ after losing both her legs.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/18/mp-helen-haines-christmas-message-after-alleged-attack-ntwnfb",
-    "publishedAt": "2026-12-18T07:31:00.000Z"
-  },
-  {
-    "id": "9ad70d0ba10357a8",
-    "title": "Israel’s Defence Minister Lieberman to meet Board of Peace: How will it go?",
-    "summary": "Experts anticipate Israel's new government may show greater willingness to advance the stalled Gaza peace plan.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go?traffic_source=rss",
-    "publishedAt": "2026-12-18T07:30:34.000Z"
-  },
-  {
-    "id": "304adc077f9fda78",
-    "title": "Putin outlines plans to modernize Russia’s military and vows to meet war goals in Ukraine",
-    "summary": "Russian President Vladimir Putin has set ambitious goals for the country’s military modernization, pledging to build new nuclear-capable missiles, submarines and bombers, develop the broadband satellite network and expand the use of artificial intellig.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/putin-outlines-plans-modernize-russias-military-vows-meet-139012686",
-    "publishedAt": "2026-12-18T07:29:04.000Z"
-  },
-  {
-    "id": "87b123c6717316f6",
-    "title": "Malian army says it rescued 18 Chinese mining workers abducted by armed group",
-    "summary": "Mali's military says it has rescued 18 Chinese mining workers who were abducted by an armed group in the country's south.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/malian-army-rescued-18-chinese-mining-workers-abducted-139018080",
-    "publishedAt": "2026-12-18T07:27:52.000Z"
-  },
-  {
-    "id": "af291debe76d164c",
-    "title": "Israel says error in 'preventive firing' aimed at infiltration routes caused deadly Syria strike",
-    "summary": "Israel’s military said they were attempting to “disrupt infiltration routes” used by militants when a “firing error” compounded by weather and the mountainous terrain caused a shell to hit a U.N. facility in southern Syria instead.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/israel-error-preventive-firing-aimed-infiltration-routes-caused-139019334",
-    "publishedAt": "2026-12-18T07:27:03.000Z"
-  },
-  {
-    "id": "ebe84aae754a9386",
-    "title": "US military strike on boat in the Caribbean kills three people",
-    "summary": "A fourth such strike in three weeks, with the Trump administration having killed more than 250 people on vessels.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people?traffic_source=rss",
-    "publishedAt": "2026-12-18T07:23:53.000Z"
-  },
-  {
-    "id": "8f083db9e789f7e3",
-    "title": "What’s behind Pakistan’s claim of Indian, Afghan support for Baloch rebels?",
-    "summary": "Islamabad points to foreign interference, but questions remain over the evidence behind its claims.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news-analysis/2026/12/18/whats-behind-pakistans-claim-of-indian-afghan-support-for-baloch-rebels?traffic_source=rss",
-    "publishedAt": "2026-12-18T07:20:47.000Z"
-  },
-  {
-    "id": "e131e69b43529327",
-    "title": "Factory blasts come as third major disaster in 4 years in Serbia",
-    "summary": "Serbia faces another tragedy with massive explosions at a factory near its capital.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/factory-blasts-major-disaster-4-years-serbia-139028668",
-    "publishedAt": "2026-12-18T07:19:10.000Z"
   }
 ]
