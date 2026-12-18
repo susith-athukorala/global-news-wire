@@ -1,5 +1,50 @@
 [
   {
+    "id": "06e7d3c2ef452c30",
+    "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+    "summary": "The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+    "publishedAt": "2026-12-18T22:43:57.000Z"
+  },
+  {
+    "id": "dc112db3445e342c",
+    "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+    "summary": "The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
+    "publishedAt": "2026-12-18T22:41:40.000Z"
+  },
+  {
+    "id": "e1daf7c82ea463f4",
+    "title": "Scientists discover first new land mammal in the US for 88 years",
+    "summary": "Tiny shrew has probably been around since Pleistocene era, scientists say, and is thriving in Colorado mountains.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
+    "publishedAt": "2026-12-18T22:38:28.000Z"
+  },
+  {
+    "id": "a948348cf72907bd",
+    "title": "Australian of the Year Katherine Bennell-Pegg knocked back for mission to International Space Station",
+    "summary": "A serious mission for the first Australian flagged astronaut to the ISS would be ‘the STEM and productivity catalyst Australia most needs’, peak body says.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
+    "publishedAt": "2026-12-18T22:26:37.000Z"
+  },
+  {
+    "id": "8af077ce332d765c",
+    "title": "How UNESCO’s intangible heritage list became a political flashpoint",
+    "summary": "UNESCO set out to help communities pass down their traditions, but heritage listings routinely cause disputes.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss",
+    "publishedAt": "2026-12-18T22:21:51.000Z"
+  },
+  {
     "id": "0db1542d20184837",
     "title": "US government to extend Trump tariff refunds to small importers",
     "summary": "Small importers previously excluded from the government's electronic tariff refund system will now be given access.",
@@ -1303,50 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
     "publishedAt": "2026-12-18T08:00:03.000Z"
-  },
-  {
-    "id": "3cc25eb2fff8673c",
-    "title": "Qatar continuing mediation efforts between US and Iran, prime minister says",
-    "summary": "Doha has played key mediation role between Washington and Tehran in efforts to keep dialogue open and avoid escalation.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says?traffic_source=rss",
-    "publishedAt": "2026-12-18T07:57:35.000Z"
-  },
-  {
-    "id": "44c4ca3c60109878",
-    "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-    "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo",
-    "publishedAt": "2026-12-18T07:48:21.000Z"
-  },
-  {
-    "id": "1b6af5a801dd57e8",
-    "title": "What is the EU Civil Protection Mechanism activated for Serbia’s blast?",
-    "summary": "As European experts arrive in Serbia after deadly blasts, here’s how the EU disaster relief mechanism works.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/18/what-is-the-eu-civil-protection-mechanism-activated-for-serbias-blast?traffic_source=rss",
-    "publishedAt": "2026-12-18T07:47:21.000Z"
-  },
-  {
-    "id": "b3289cbcfac06e1d",
-    "title": "US’s Bessent says the dollar’s reign will endure. Why he’s probably right",
-    "summary": "The greenback still has no serious challenger, despite the efforts of Washington's rivals.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/18/uss-bessent-says-the-dollars-reign-will-endure-why-hes-probably-right?traffic_source=rss",
-    "publishedAt": "2026-12-18T07:41:40.000Z"
-  },
-  {
-    "id": "432a97e6189b84af",
-    "title": "Taiwan receives 3 more delayed US fighter jets",
-    "summary": "Taiwan's air force says it has received three more F-16V fighter jets from the U.S. with another three expected soon.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/taiwan-receives-3-delayed-us-fighter-jets-139028076",
-    "publishedAt": "2026-12-18T07:36:08.000Z"
   }
 ]
