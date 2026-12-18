@@ -1,5 +1,68 @@
 [
   {
+    "id": "c6dacd8825f07aea",
+    "title": "Anthropic paid UK staff £1.2m on average last year",
+    "summary": "AI developer known for chatbot Claude spent £120.8m on its 103 employees based in Britain in 2025.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+    "publishedAt": "2026-12-18T13:45:00.000Z"
+  },
+  {
+    "id": "bdb528d6d7212859",
+    "title": "Japan adopts security strategy calling for record spending and more military buildup",
+    "summary": "Japan on Friday adopted a new national security and defense strategy documents stressing the need to mobilize all resources, including manufacturing, technology and investment, to bolster weapons production and supply capability to help the country’s f.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/japan-adopts-security-strategy-calling-record-spending-military-139035195",
+    "publishedAt": "2026-12-18T13:36:05.000Z"
+  },
+  {
+    "id": "1808b2529be4e18b",
+    "title": "Cornwall pub that inspired Daphne du Maurier novel at threat of closure after customer complaint",
+    "summary": "The Jamaica Inn on Bodmin Moor, which gave its name to 1936 novel, to face hearing after accusation it contravened its licence.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/18/cornwall-pub-jamaica-inn-daphne-du-maurier-closure-threat-customer-complaint",
+    "publishedAt": "2026-12-18T13:35:55.000Z"
+  },
+  {
+    "id": "41e9a1d92c7a3959",
+    "title": "Germany approves sweeping intelligence overhaul",
+    "summary": "Germany's parliament has approved a measure to strengthen its intelligence services with new tools to counter terrorism, hacking attacks, and sabotage.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/germany-approves-sweeping-intelligence-overhaul-amid-rising-russian-139035014",
+    "publishedAt": "2026-12-18T13:31:14.000Z"
+  },
+  {
+    "id": "a925c36db8e2f211",
+    "title": "Free activities for families over Christmas",
+    "summary": "Almost 100 activities are on offer across Hull for free or at low cost for families.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmvg28n15nl4o",
+    "publishedAt": "2026-12-18T13:30:41.000Z"
+  },
+  {
+    "id": "1789787f5aaf4798",
+    "title": "Contractors accused of ‘construction cartel’ involving Ibiza trips and playing golf",
+    "summary": "Network manipulated more than 1,100 tenders for repairs including on schools and hospitals, CMA says in provisional findings.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/18/13-firms-accused-of-forming-cartel-to-rig-bids-uk-construction-projects-tenders-competition-watchdog-finds",
+    "publishedAt": "2026-12-18T13:27:31.000Z"
+  },
+  {
+    "id": "1673de9306ef6618",
+    "title": "Magnitude 7.2 quake shakes Japan",
+    "summary": "A powerful offshore quake registering a preliminary magnitude of 7.2 struck near Japan’s northern main island of Hokkaido, the meteorological agency said.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/quake-recording-magnitude-72-shakes-eastern-hokkaido-japans-139034695",
+    "publishedAt": "2026-12-18T13:25:29.000Z"
+  },
+  {
     "id": "3ab5adf2437dcdf8",
     "title": "Woman struggles to raise cash to keep elderly warm",
     "summary": "Samantha Taylor says more people are struggling this winter despite a fall in the money she raises.",
@@ -9,6 +72,24 @@
     "publishedAt": "2026-12-18T13:17:13.000Z"
   },
   {
+    "id": "25de0a9789f06349",
+    "title": "Innate expression or a trick for treats? Study investigates when ‘puppy-dog eyes’ develop",
+    "summary": "Scientists are looking for retrievers and their owners to take part in research into.",
+    "category": "Science",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/science/2026/dec/18/dogs-study-investigates-puppy-dog-eyes",
+    "publishedAt": "2026-12-18T13:10:16.000Z"
+  },
+  {
+    "id": "4cbfe7b063bc9524",
+    "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
+    "summary": "Amal Rifi, a 60-year-old mother of 12, was detained crossing into Gaza from Egypt to spend her last days with family.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
+    "publishedAt": "2026-12-18T13:06:17.000Z"
+  },
+  {
     "id": "6565ac6d0ee04563",
     "title": "Letter to Giorgia Meloni about poor state of Roman road in Spain goes viral",
     "summary": "Fed up with state of highway in Extremadura, local man sends tongue-in-cheek message to Italian PM.",
@@ -16,6 +97,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/world/2026/dec/18/letter-giorgia-meloni-roman-road-spain-goes-viral",
     "publishedAt": "2026-12-18T12:57:51.000Z"
+  },
+  {
+    "id": "6fcaad83a4bba18b",
+    "title": "Doctors fear AI could hurt patients, but they’re still training it",
+    "summary": "Through various new AI platforms, doctors are flocking to coach chatbots to give expert-approved responses, read scans and help diagnose disease.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
+    "publishedAt": "2026-12-18T12:51:48.000Z"
   },
   {
     "id": "a06d4e8977a61002",
@@ -1258,95 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan",
     "publishedAt": "2026-12-17T22:52:16.000Z"
-  },
-  {
-    "id": "eabc1dcdc9c48429",
-    "title": "Former US marines pilot Daniel Duggan accused of ‘profound betrayal’ as he is extradited from Australia",
-    "summary": "Duggan, accused by the US of illegally training Chinese military pilots, faces up to 65 years in prison.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
-    "publishedAt": "2026-12-17T22:51:33.000Z"
-  },
-  {
-    "id": "d1b98bc9dd4c72f1",
-    "title": "A gunman's mosque attack video went viral on X. Experts say years ago, it wouldn't have",
-    "summary": "A gunman's livestreamed video attacking a mosque in Milwaukee has been viewed millions of times on the platform X. It's raising concerns about the virality of such content, and failures to rein it in.",
-    "category": "Technology",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/17/nx-s1-6078565/a-gunmans-mosque-attack-video-went-viral-on-x-experts-say-years-ago-it-wouldnt-have",
-    "publishedAt": "2026-12-17T22:31:50.000Z"
-  },
-  {
-    "id": "eff64a165832b79b",
-    "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-    "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo",
-    "publishedAt": "2026-12-17T22:13:02.000Z"
-  },
-  {
-    "id": "ed078a1cffb0ba64",
-    "title": "The EU fines TikTok $2 billion over its 'addictive' design",
-    "summary": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
-    "publishedAt": "2026-12-17T22:09:22.000Z"
-  },
-  {
-    "id": "d8dcf0a7e0e2e279",
-    "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
-    "summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-    "publishedAt": "2026-12-17T21:58:47.000Z"
-  },
-  {
-    "id": "dc30265060b8295b",
-    "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-    "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
-    "publishedAt": "2026-12-17T21:51:52.000Z"
-  },
-  {
-    "id": "e9f54a5dd115d7d6",
-    "title": "Newsweek sues OpenAI, alleging copyright violations in training its models",
-    "summary": "OpenAI faces escalating legal challenges as Newsweek joins a wave of publishers filing copyright lawsuits.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss",
-    "publishedAt": "2026-12-17T21:46:18.000Z"
-  },
-  {
-    "id": "ef68c3cb1cccb121",
-    "title": "US Census shows lowest migration rate in 72 years amid deportation blitz",
-    "summary": "Analysts warn of long-term risks to US labour force and diversity amid historic dips in migration and sluggish growth.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
-    "publishedAt": "2026-12-17T21:18:33.000Z"
-  },
-  {
-    "id": "a447cae8cc55beb7",
-    "title": "‘We’ve lost honor’: acting FDA head grilled by staff on vaccines and peptides",
-    "summary": "Sara Brenner says measles is spreading ‘around the world, not just the US’ in response to question on US outbreak and vaccines.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/17/sara-brenner-fda-vaccines-measles-staff-meeting",
-    "publishedAt": "2026-12-17T21:11:18.000Z"
-  },
-  {
-    "id": "057a6aa9049b7622",
-    "title": "Talarico meets with Pope Leo at the Vatican and praises his leadership on migrants",
-    "summary": "Texas Sen.-elect James Talarico says it was the “highest honor” to meet with Pope Leo XIV at the Vatican.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/talarico-meets-pope-leo-vatican-praises-leadership-migrants-139018564",
-    "publishedAt": "2026-12-17T20:52:17.000Z"
   }
 ]
