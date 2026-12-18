@@ -1,5 +1,41 @@
 [
   {
+    "id": "c913e4bdc46644b2",
+    "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+    "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+    "publishedAt": "2026-12-18T00:32:48.000Z"
+  },
+  {
+    "id": "e5cb9ba096c68426",
+    "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
+    "summary": "Supermarket says ‘Christmas shopping experience may look different’ after Woolworths hack, as NAB says online banking issue unrelated to cyber-attacks on Australian businesses.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
+    "publishedAt": "2026-12-18T00:18:36.000Z"
+  },
+  {
+    "id": "27229284e6774406",
+    "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+    "summary": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo",
+    "publishedAt": "2026-12-18T00:17:57.000Z"
+  },
+  {
+    "id": "2766e05234a5056c",
+    "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+    "summary": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
+    "publishedAt": "2026-12-18T00:07:56.000Z"
+  },
+  {
     "id": "52b21c7294e5f24e",
     "title": "Amazon versus Walmart – the race for faster delivery",
     "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
@@ -25,6 +61,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
     "publishedAt": "2026-12-17T23:59:52.000Z"
+  },
+  {
+    "id": "921f8542f6d13763",
+    "title": "Flawed processes led to firearms licence being granted to Bondi beach shooter, royal commission finds",
+    "summary": "Virginia Bell’s report into antisemitism makes series of recommendations, including calls for all police forces to establish armed rapid-response capacity.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/18/royal-commission-report-bondi-antisemitism-ntwnfb",
+    "publishedAt": "2026-12-17T23:59:05.000Z"
   },
   {
     "id": "d9ea3e8ac3b9880b",
@@ -412,6 +457,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
     "publishedAt": "2026-12-17T19:16:08.000Z"
+  },
+  {
+    "id": "dc4d4192a8d0db79",
+    "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
+    "summary": "Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firm.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+    "publishedAt": "2026-12-17T19:15:50.000Z"
   },
   {
     "id": "5f35602713f64931",
@@ -900,6 +954,15 @@
     "publishedAt": "2026-12-17T14:04:59.000Z"
   },
   {
+    "id": "2ee5b77e099423a3",
+    "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+    "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
+    "publishedAt": "2026-12-17T14:03:48.000Z"
+  },
+  {
     "id": "7866a76924aca18d",
     "title": "The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
     "summary": "If cyber-attacks cause a major breakdown to services or disrupt electronic payments, the public will rightly ask why Labor didn’t better warn them.",
@@ -1285,68 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo",
     "publishedAt": "2026-12-17T11:41:37.000Z"
-  },
-  {
-    "id": "901592b8eee540ca",
-    "title": "Conman who murdered and dismembered friend jailed for at least 35 years",
-    "summary": "George Gordon, 65, murdered artist Delia McInerney, 62, and kept her body in freezer for almost three years.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/17/george-gordon-murder-sentence-delia-mcinerney-merseyside",
-    "publishedAt": "2026-12-17T11:28:24.000Z"
-  },
-  {
-    "id": "48888e87b41fb293",
-    "title": "EU hits TikTok hit with record 1.9 billion euro fine for breaching its digital rules",
-    "summary": "European Union digital regulators hit TikTok with a record 1.9 billion euro ($2 billion) fine on Thursday for addictive design features such as infinite scroll and autoplay that they say are harmful to users of the video-sharing platform, including man.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/eu-hits-tiktok-hit-record-19-billion-euro-138999375",
-    "publishedAt": "2026-12-17T11:26:07.000Z"
-  },
-  {
-    "id": "69e0086ba86da9c7",
-    "title": "Prosecutors search offices of Spain's Vox party as part of fraud investigation",
-    "summary": "European public prosecutors are searching the headquarters of Spain’s far-right Vox party as part of an investigation into possible fraud involving the European Union budget.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/european-prosecutors-search-offices-spains-vox-party-part-138998522",
-    "publishedAt": "2026-12-17T11:23:37.000Z"
-  },
-  {
-    "id": "daf5dfa24fe37b02",
-    "title": "EU prosecutors raid Madrid HQ of far-right Vox party amid fraud inquiry",
-    "summary": "Search comes as Vox seeks to form ruling coalition after successful election campaign focused on state corruption.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/17/eu-prosecutors-raid-vox-party-hq-inquiry-spain-madrid",
-    "publishedAt": "2026-12-17T11:23:09.000Z"
-  },
-  {
-    "id": "b5767b6830ff246f",
-    "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-    "summary": "Djibouti says the cause of the fire on the tanker Lilac is unknown, but a British maritime agency reports that it was hit by a projectile.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o",
-    "publishedAt": "2026-12-17T11:22:57.000Z"
-  },
-  {
-    "id": "a88e0000403b37ab",
-    "title": "European Union leaders rally behind Zelenskyy as the US moves closer to Putin",
-    "summary": "European Union leaders are showing strong support for Ukrainian President Volodymyr Zelenskyy.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/european-union-leaders-rally-zelenskyy-us-moves-closer-138998864",
-    "publishedAt": "2026-12-17T11:20:24.000Z"
-  },
-  {
-    "id": "a1d6a202cb3519e0",
-    "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-    "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o",
-    "publishedAt": "2026-12-17T11:20:14.000Z"
   }
 ]
