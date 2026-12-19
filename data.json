@@ -1,5 +1,32 @@
 [
   {
+    "id": "79a83412aa9663bb",
+    "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+    "summary": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo",
+    "publishedAt": "2026-12-19T01:58:10.000Z"
+  },
+  {
+    "id": "89d6c095e5e6e49d",
+    "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+    "summary": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+    "publishedAt": "2026-12-19T01:17:07.000Z"
+  },
+  {
+    "id": "2fed64932d463867",
+    "title": "Death toll from mudslide in Peruvian Andes rises to 21",
+    "summary": "Rescue teams are searching for 11 people still missing after a torrent of mud and rock swept through Huancavelica.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
+    "publishedAt": "2026-12-19T01:08:07.000Z"
+  },
+  {
     "id": "aedd05a08b1ef6f7",
     "title": "Hundreds in Gambia mark International Migrants Day",
     "summary": "Hundreds gathered in Gambia on Friday to commemorate International Migrants Day, honoring African migrants who died trying to reach Europe by sea.",
@@ -1215,6 +1242,15 @@
     "publishedAt": "2026-12-18T10:32:27.000Z"
   },
   {
+    "id": "5c629a005ca7441a",
+    "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
+    "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o",
+    "publishedAt": "2026-12-18T10:28:56.000Z"
+  },
+  {
     "id": "774d274ed451f688",
     "title": "UK car production slumps to lowest November level since 1952",
     "summary": "Output fell to 52,176 vehicles and was partly due to parts shortage forcing temporary shutdown of Mini factory.",
@@ -1312,41 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
     "publishedAt": "2026-12-18T09:12:12.000Z"
-  },
-  {
-    "id": "4bf5c4b516f2b4ba",
-    "title": "After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait'",
-    "summary": "World Central Kitchen founder José Andrés reflects on his latest visit to Gaza and what it will take to rebuild.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account",
-    "publishedAt": "2026-12-18T09:11:00.000Z"
-  },
-  {
-    "id": "9d7a0b213a61ffd1",
-    "title": "Chef Jose Andres on needs in Gaza after a rare trip",
-    "summary": "Chef Jose Andres makes rare trip into Gaza to visit World Central Kitchen facilities feeding thousands.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6083943/chef-jose-andres-on-needs-in-gaza-after-a-rare-trip",
-    "publishedAt": "2026-12-18T09:11:00.000Z"
-  },
-  {
-    "id": "eecbe723eb76712b",
-    "title": "How to manage stress over the holidays?",
-    "summary": "The holiday season can bring joy, and stress. Two psychologists offer advice for how to weather this time of the year.",
-    "category": "Health",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6045762/how-to-manage-stress-over-the-holidays",
-    "publishedAt": "2026-12-18T09:10:37.000Z"
-  },
-  {
-    "id": "f175f0c374e46236",
-    "title": "Schools are rethinking use of technology in schools, limiting screen time",
-    "summary": "School districts across the nation are starting to rethink technology in schools, swapping screens for hands-on learning.",
-    "category": "Technology",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6077478/schools-are-rethinking-use-of-technology-in-schools-limiting-screen-time",
-    "publishedAt": "2026-12-18T09:08:18.000Z"
   }
 ]
