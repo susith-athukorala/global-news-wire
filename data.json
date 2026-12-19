@@ -1,5 +1,59 @@
 [
   {
+    "id": "cd44af2e24e0e767",
+    "title": "The growing appeal of a handmade Christmas",
+    "summary": "This Christmas, more people are finding value in crafting gifts and decorations from scratch.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cw0k6zjv51v8o",
+    "publishedAt": "2026-12-19T07:15:33.000Z"
+  },
+  {
+    "id": "5c336fc557f34f6d",
+    "title": "Flat owners complain about 'unfair' service charges",
+    "summary": "Emma Green, 33, says she has been given a backdated bill of more than £4,000.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo",
+    "publishedAt": "2026-12-19T07:12:39.000Z"
+  },
+  {
+    "id": "a0625ec4e49a324f",
+    "title": "End of the line for extortionate fares? Passengers react to Burnham’s rail plans",
+    "summary": "On the London to Manchester service once favoured by the prime minister, travellers welcome the prospect of cheaper tickets but question who will foot the bill.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/money/2026/dec/19/andy-burnham-rail-fare-cap-passenger-reaction",
+    "publishedAt": "2026-12-19T07:00:32.000Z"
+  },
+  {
+    "id": "db63d76daf8c1838",
+    "title": "‘My son struggles to breathe’: Sudan’s displaced face medicine shortages",
+    "summary": "Charitable efforts in Sudan fund vital treatment as medicine prices rise 500% due to conflict and infrastructure damage.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/features/2026/12/19/my-son-struggles-to-breathe-sudans-displaced-face-medicine-shortages?traffic_source=rss",
+    "publishedAt": "2026-12-19T06:52:02.000Z"
+  },
+  {
+    "id": "8e77a7995db3ab28",
+    "title": "Hull City under investigation by regulator over stadium security disclosure",
+    "summary": "Hull, who play at the 25,000-capacity MKM Stadium, secured promotion to the Premier League last season.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league?traffic_source=rss",
+    "publishedAt": "2026-12-19T06:32:13.000Z"
+  },
+  {
+    "id": "f4598d29dd258611",
+    "title": "Who is David Lisnard, the Cannes mayor shaking up French presidential race?",
+    "summary": "His pledges to slash public spending and tighten immigration rules are drawing voters from France’s traditional right.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/19/who-is-david-lisnard-the-cannes-mayor-shaking-up-french-presidential-race?traffic_source=rss",
+    "publishedAt": "2026-12-19T06:19:27.000Z"
+  },
+  {
     "id": "2336d3dba4f10cfd",
     "title": "British man deported from Sweden ended up sleeping rough in UK",
     "summary": "Charles lived in Sweden for nearly a decade before he was forcibly separated from his wife and home.",
@@ -1071,6 +1125,15 @@
     "publishedAt": "2026-12-18T13:25:29.000Z"
   },
   {
+    "id": "d83eb5efb341a444",
+    "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+    "summary": "Train traffic temporarily halted on remaining span of bridge after parallel roadway was brought down last month.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+    "publishedAt": "2026-12-18T13:22:23.000Z"
+  },
+  {
     "id": "3ab5adf2437dcdf8",
     "title": "Woman struggles to raise cash to keep elderly warm",
     "summary": "Samantha Taylor says more people are struggling this winter despite a fall in the money she raises.",
@@ -1285,68 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro",
     "publishedAt": "2026-12-18T11:23:49.000Z"
-  },
-  {
-    "id": "705e8d6ab60b94ba",
-    "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
-    "summary": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
-    "publishedAt": "2026-12-18T11:17:06.000Z"
-  },
-  {
-    "id": "2fbf291452e8e64a",
-    "title": "At least 14 migrants dead after dinghy strikes rocks off Italian island of Lampedusa",
-    "summary": "At least 14 migrants have died after their inflatable dinghy apparently struck rocks off the Italian island of Lampedusa, the Italian coast guard said Friday.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/14-migrants-dead-after-dinghy-strikes-rocks-off-139031633",
-    "publishedAt": "2026-12-18T11:06:51.000Z"
-  },
-  {
-    "id": "e6980b327cac0d7e",
-    "title": "RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it",
-    "summary": "Kennedy’s testimony about his 2019 trip is under investigation in the Senate. An examination of exclusively obtained records reveals the untold story of why he went there.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles",
-    "publishedAt": "2026-12-18T11:00:06.000Z"
-  },
-  {
-    "id": "842560b362b78497",
-    "title": "Hockey spectators who halted mass shooting awarded Carnegie medal",
-    "summary": "The three men tackled an attacker who had already shot five, including three fatally, at a Rhode Island ice rink.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/18/rhode-island-hockey-shooting-carnegie-medal",
-    "publishedAt": "2026-12-18T11:00:05.000Z"
-  },
-  {
-    "id": "917a8d243bb9b234",
-    "title": "Secretary-General António Guterres bids farewell to the U.N. 'deeply troubled'",
-    "summary": "António Guterres says he's \"deeply troubled by the state of our world,\" but keeps an \"abiding faith in the power of multilateralism,\" as he prepares to leave the job of U.N. chief at the end of the month.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
-    "publishedAt": "2026-12-18T11:00:00.000Z"
-  },
-  {
-    "id": "dc30265060b8295b",
-    "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-    "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
-    "publishedAt": "2026-12-18T10:44:25.000Z"
-  },
-  {
-    "id": "d14ee1d2d08d124e",
-    "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
-    "summary": "A surge in tanker strikes and a US aircraft carrier kept at sea raise questions over how long the US can last.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
-    "publishedAt": "2026-12-18T10:35:35.000Z"
   }
 ]
