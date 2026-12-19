@@ -1,5 +1,23 @@
 [
   {
+    "id": "d1f9923c42da20ca",
+    "title": "Doctors could have saved my husband's life - but they let him die",
+    "summary": "Raymond Morris needed urgent bowel surgery but doctors decided not to operate.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo",
+    "publishedAt": "2026-12-19T22:01:06.000Z"
+  },
+  {
+    "id": "e6e1083deb2ca924",
+    "title": "Brazilian Supreme Court reduces sentences in pro-Bolsonaro 2023 riot convictions",
+    "summary": "A Brazilian Supreme Court justice has reduced sentences for dozens involved in a coup attempt by supporters of former President Jair Bolsonaro.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/brazilian-supreme-court-reduces-sentences-pro-bolsonaro-2023-139065423",
+    "publishedAt": "2026-12-19T21:31:01.000Z"
+  },
+  {
     "id": "b5963100d97bae5d",
     "title": "Three survivors rescued after US boat strike in Pacific",
     "summary": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.",
@@ -819,6 +837,15 @@
     "publishedAt": "2026-12-19T06:52:02.000Z"
   },
   {
+    "id": "17cdd019e530e24a",
+    "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+    "summary": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+    "publishedAt": "2026-12-19T06:49:56.000Z"
+  },
+  {
     "id": "8e77a7995db3ab28",
     "title": "Hull City under investigation by regulator over stadium security disclosure",
     "summary": "Hull, who play at the 25,000-capacity MKM Stadium, secured promotion to the Premier League last season.",
@@ -1321,32 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/18/us-security-clearance-scheme",
     "publishedAt": "2026-12-18T20:30:41.000Z"
-  },
-  {
-    "id": "085f03d9c529f464",
-    "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-    "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o",
-    "publishedAt": "2026-12-18T20:23:54.000Z"
-  },
-  {
-    "id": "5e68c4bcf6576599",
-    "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-    "summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-    "publishedAt": "2026-12-18T20:06:26.000Z"
-  },
-  {
-    "id": "8a0dc16ff61cb757",
-    "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
-    "summary": "PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
-    "publishedAt": "2026-12-18T20:06:01.000Z"
   }
 ]
