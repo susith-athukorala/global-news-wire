@@ -1,5 +1,59 @@
 [
   {
+    "id": "aedd05a08b1ef6f7",
+    "title": "Hundreds in Gambia mark International Migrants Day",
+    "summary": "Hundreds gathered in Gambia on Friday to commemorate International Migrants Day, honoring African migrants who died trying to reach Europe by sea.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/hundreds-gambia-mark-international-migrants-day-honoring-africans-139051184",
+    "publishedAt": "2026-12-19T01:04:32.000Z"
+  },
+  {
+    "id": "e044262168b5d498",
+    "title": "Tech Now",
+    "summary": "",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/iplayer/episode/m00362r5",
+    "publishedAt": "2026-12-19T01:00:00.000Z"
+  },
+  {
+    "id": "8f922c9706e37d08",
+    "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+    "summary": "Defendants receive 21 to 38 years in prison for starting wildfires that killed 138 people in 2024.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
+    "publishedAt": "2026-12-19T00:43:17.000Z"
+  },
+  {
+    "id": "0361950148fb3990",
+    "title": "‘Bibles, babies, borders and bullets’: Pete Hegseth sums up worldview in bizarre Turning Point speech",
+    "summary": "US defense secretary also took shots at trans rights and called university education ‘a scam’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/18/pete-hegseth-turning-point-speech",
+    "publishedAt": "2026-12-19T00:42:54.000Z"
+  },
+  {
+    "id": "abfd09879a93785b",
+    "title": "US soldier who won bet on Nicolás Maduro removal found guilty of wire fraud",
+    "summary": "The special forces soldier was acquitted on additional charges, including allegations he used insider knowledge to win $560,000 by betting on the Venezuelan leader's capture.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-19/us-soldier-guilty-of-wire-fraud-after-nicolas-maduro-bet/107519678",
+    "publishedAt": "2026-12-19T00:42:52.000Z"
+  },
+  {
+    "id": "fdb40df619005682",
+    "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+    "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cme36n37y96yo",
+    "publishedAt": "2026-12-19T00:28:59.000Z"
+  },
+  {
     "id": "77f765b466d373f1",
     "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
     "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
@@ -7,6 +61,24 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o",
     "publishedAt": "2026-12-19T00:12:39.000Z"
+  },
+  {
+    "id": "77c7909139540d2b",
+    "title": "Luigi Mangione’s sentencing marks end of two-year saga that shocked America",
+    "summary": "Mangione was sentenced to 35 years in prison for killing the UnitedHealthcare CEO, apologizing in court as Brian Thompson’s family spoke about the impact of his death.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson",
+    "publishedAt": "2026-12-19T00:05:56.000Z"
+  },
+  {
+    "id": "e90983414c28cefa",
+    "title": "A little boy's thank you letter takes this Indian film to Oscars",
+    "summary": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmde11wk203jo",
+    "publishedAt": "2026-12-19T00:01:55.000Z"
   },
   {
     "id": "9358f3df794c0620",
@@ -115,6 +187,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/18/howard-lutnick-senate-testimony-analysis",
     "publishedAt": "2026-12-18T21:54:43.000Z"
+  },
+  {
+    "id": "8aa683f14604d7f4",
+    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+    "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
+    "publishedAt": "2026-12-18T21:45:15.000Z"
   },
   {
     "id": "afd63938b7e626af",
@@ -1267,86 +1348,5 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/18/nx-s1-6077478/schools-are-rethinking-use-of-technology-in-schools-limiting-screen-time",
     "publishedAt": "2026-12-18T09:08:18.000Z"
-  },
-  {
-    "id": "2b873a4d21cc45ea",
-    "title": "British Prime Minister proposes abolishing the unelected House of Lords",
-    "summary": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of parliament with an elected \"Senate of the Nations and Regions.\"",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
-    "publishedAt": "2026-12-18T09:06:24.000Z"
-  },
-  {
-    "id": "6136e7de51dc6b96",
-    "title": "British Prime Minister proposes to abolish the House of Lords",
-    "summary": "British Prime Minister Andy Burnham is proposing to abolish the House of Lords and replace it with an elected Senate. Any changes must pass Parliament.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-to-abolish-the-house-of-lords",
-    "publishedAt": "2026-12-18T09:06:24.000Z"
-  },
-  {
-    "id": "e390ab9a344c7029",
-    "title": "UK immigration used child refugees’ images without consent to test AI age verification",
-    "summary": "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups say.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
-    "publishedAt": "2026-12-18T09:00:02.000Z"
-  },
-  {
-    "id": "b325546aaeb9577f",
-    "title": "UK senate would have 400 members, says PM as he vows to consult King Charles",
-    "summary": "PM says new upper chamber will retain ‘expertise’ of Lords as Tory leader claims plans are ‘half-baked’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/18/burnham-proposes-400-member-uk-senate-consult-king-charles-lords",
-    "publishedAt": "2026-12-18T08:52:43.000Z"
-  },
-  {
-    "id": "5c629a005ca7441a",
-    "title": "Grand Theft Auto VI release boosts UK retail sales",
-    "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o",
-    "publishedAt": "2026-12-18T08:45:54.000Z"
-  },
-  {
-    "id": "f67ff557f41b1897",
-    "title": "Japan hikes interest rates to highest level since 1995",
-    "summary": "Bank of Japan lifts key rate to 1.5 percent amid AI boom and higher energy costs.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss",
-    "publishedAt": "2026-12-18T08:44:43.000Z"
-  },
-  {
-    "id": "94afa3f9a0a60911",
-    "title": "Alan Jones can travel freely during months-long wait for verdict in indecent assault case, court hears",
-    "summary": "Broadcaster’s barrister concluded week-long closing statement on Friday, with judge to deliver decision on 31 March.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/18/alan-jones-trial-travel-verdict-indecent-assault-case-ntwnfb",
-    "publishedAt": "2026-12-18T08:30:13.000Z"
-  },
-  {
-    "id": "055b7bf3dca6eae6",
-    "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-    "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno",
-    "publishedAt": "2026-12-18T08:22:27.000Z"
-  },
-  {
-    "id": "0d8a13b42e0ec049",
-    "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
-    "summary": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
-    "publishedAt": "2026-12-18T08:22:11.000Z"
   }
 ]
