@@ -1,5 +1,68 @@
 [
   {
+    "id": "4eea6b67de16d06b",
+    "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+    "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po",
+    "publishedAt": "2026-12-19T13:01:23.000Z"
+  },
+  {
+    "id": "cd24f801044dfe10",
+    "title": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage",
+    "summary": "Olivier Janssens wants to build a ‘Monaco-Dubai’ for 30,000 people on an island of just 13,500, but residents of Nevis fear the Destiny project would be a ‘state within a state’, with its own criminal procedure and private security.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage",
+    "publishedAt": "2026-12-19T13:00:37.000Z"
+  },
+  {
+    "id": "60da2a91fc1e0a2e",
+    "title": "What the Iowa lead detonation reveals about misinformation and trust in the Trump age",
+    "summary": "The Trump administration’s politicized approach to crises fuels chaos and misinformation during critical moments.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/19/iowa-lead-bomb-analysis",
+    "publishedAt": "2026-12-19T13:00:36.000Z"
+  },
+  {
+    "id": "d649494d1d5d3cd5",
+    "title": "Jansen’s IPL exit left Punjab Kings ‘in the lurch’, says coach Ponting",
+    "summary": "South Africa's Jansen announced his decision to quit the IPL late last month despite being retained by Punjab.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss",
+    "publishedAt": "2026-12-19T12:58:43.000Z"
+  },
+  {
+    "id": "57fb70ec6f541382",
+    "title": "France deploys 70,000 police, imposes restrictions ahead of cost of living protests",
+    "summary": "Authorities have deployed 70,000 police officers across France in response to calls for new protests over the cost of living and other grievances.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/france-deploys-70000-police-imposes-restrictions-ahead-cost-139058120",
+    "publishedAt": "2026-12-19T12:50:28.000Z"
+  },
+  {
+    "id": "0a1d7c21adfec1f5",
+    "title": "Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US",
+    "summary": "Prime Minister al-Zaidi criticised for targeting Iran-backed groups as part of disarmament campaign amid US pressure.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss",
+    "publishedAt": "2026-12-19T12:35:33.000Z"
+  },
+  {
+    "id": "2ded4a5dae42cc88",
+    "title": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
+    "summary": "Nepal's FM, on a trip to Damascus and Tel Aviv, says those responsible for the deaths of four Nepalis must face justice.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
+    "publishedAt": "2026-12-19T12:27:30.000Z"
+  },
+  {
     "id": "df45eb822187c7c4",
     "title": "‘It’s me but not me’: can AI give good beauty advice?",
     "summary": "It’s low stakes, low judgment – and readily available. But can you trust makeover suggestions from Claude, ChatGPT and Gemini?",
@@ -864,6 +927,15 @@
     "publishedAt": "2026-12-18T19:21:16.000Z"
   },
   {
+    "id": "1673de9306ef6618",
+    "title": "Magnitude 7.2 quake shakes Japan",
+    "summary": "A powerful offshore quake with a magnitude of 7.2 has struck near Japan’s northern island of Hokkaido.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/quake-recording-magnitude-72-shakes-eastern-hokkaido-japans-139034695",
+    "publishedAt": "2026-12-18T19:19:12.000Z"
+  },
+  {
     "id": "ef4817c1bbcde764",
     "title": "First-edition copy of Copernicus’s landmark 1543 book found 30 years after being stolen",
     "summary": "On the Revolutions of the Heavenly Spheres recovered in London after allegedly being smuggled from Poland in 1998.",
@@ -1233,6 +1305,15 @@
     "publishedAt": "2026-12-18T14:58:45.000Z"
   },
   {
+    "id": "c6dacd8825f07aea",
+    "title": "Anthropic paid UK staff £1.2m on average last year",
+    "summary": "AI developer known for Claude assistant spent £120.8m on its 103 employees based in Britain in 2025.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+    "publishedAt": "2026-12-18T14:57:29.000Z"
+  },
+  {
     "id": "7395ebeae718b55e",
     "title": "Shipwreck off Italy’s Lampedusa kills at least 15 migrants",
     "summary": "Dinghy with 49 aboard set off from Libya before hitting rocks off the Italian island.",
@@ -1267,86 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd",
     "publishedAt": "2026-12-18T14:39:08.000Z"
-  },
-  {
-    "id": "04a4479cff3a668f",
-    "title": "Union accuses ministers of going back on plan to give BBC staff place on the board",
-    "summary": "The NUJ said the government had missed an opportunity to make the corporation more representative.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/media/2026/dec/18/union-accuses-ministers-of-going-back-on-plan-to-give-bbc-staff-place-on-the-board",
-    "publishedAt": "2026-12-18T14:26:02.000Z"
-  },
-  {
-    "id": "7074c1c9a8c12051",
-    "title": "Recent bans over lobbying rules puts behaviour of peers at heart of Lords debate",
-    "summary": "Peers are free to earn income from other roles and there is concern conflicts of interest are not properly regulated.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/18/bans-lobbying-rules-behaviour-peers-heart-of-lords-debate",
-    "publishedAt": "2026-12-18T14:23:03.000Z"
-  },
-  {
-    "id": "2eb47d57bc8db3e6",
-    "title": "Liverpool vs Tottenham Hotspur: Premier League – Predictions, teams, form",
-    "summary": "Fresh off reaching the League Cup semifinal, fourth-placed Liverpool host 12th-placed Spurs in the Premier League.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/18/liverpool-vs-tottenham-hotspur-premier-league-predictions-teams-form?traffic_source=rss",
-    "publishedAt": "2026-12-18T14:16:22.000Z"
-  },
-  {
-    "id": "251ef3579059b0a9",
-    "title": "Florida parents of baby killed by raccoon at unlicensed daycare say they are ‘heartbroken’",
-    "summary": "Parents speak out on the death of their four-month-old daughter Adeline after she was fatally mauled by a raccoon.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/18/florida-daycare-infant-racoon-death-parents",
-    "publishedAt": "2026-12-18T14:15:05.000Z"
-  },
-  {
-    "id": "36c5d0440fe347e8",
-    "title": "I went undercover at a Chinese-owned warehouse in the UK. This is what I saw",
-    "summary": "Guardian reporter finds agency staff working shattering hours at facility run by Shein and TikTok Shop supplier.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/18/shifts-pay-uk-chinese-warehouses",
-    "publishedAt": "2026-12-18T14:10:08.000Z"
-  },
-  {
-    "id": "a97388f708b59a6c",
-    "title": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
-    "summary": "Luca Guadagnino's film shrewdly packages this AI tale as a tech-bro frat-house comedy — replete with coding, gaming, trash talk and testosterone.",
-    "category": "Technology",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
-    "publishedAt": "2026-12-18T14:01:47.000Z"
-  },
-  {
-    "id": "172f78a57eee363c",
-    "title": "007 will return - James Bond game sequel revealed to be in the works",
-    "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o",
-    "publishedAt": "2026-12-18T14:00:56.000Z"
-  },
-  {
-    "id": "a47d2052d71b04fc",
-    "title": "Burnham denies rift with King Charles over plan to replace House of Lords",
-    "summary": "U.K. Prime Minister Andy Burnham has denied opening up a rift with King Charles III over his plans to abolish the House of Lords.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/burnham-denies-rift-king-charles-iii-uk-leaders-139035192",
-    "publishedAt": "2026-12-18T14:00:44.000Z"
-  },
-  {
-    "id": "fdc91593f3925427",
-    "title": "‘We found an amazing Bond’: a sequel to 007 First Light is in development",
-    "summary": "After creating the best Bond game since GoldenEye and selling five million copies, IO Interactive is forging ahead with a followup.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development",
-    "publishedAt": "2026-12-18T14:00:10.000Z"
   }
 ]
