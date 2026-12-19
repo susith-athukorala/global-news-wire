@@ -1,5 +1,50 @@
 [
   {
+    "id": "0a5d666f9e613012",
+    "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+    "summary": "Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts say.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+    "publishedAt": "2026-12-19T17:00:41.000Z"
+  },
+  {
+    "id": "7ce84222f08c4125",
+    "title": "California church leader who called himself ‘New Age Moses’ faces 20-year sentence in $3.3m wire fraud case",
+    "summary": "Matthew Louis Wirgler allegedly rented opulent home and bought multiple cars while parishioners lived in poverty.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/19/california-church-leader-wire-fraud-case",
+    "publishedAt": "2026-12-19T16:50:19.000Z"
+  },
+  {
+    "id": "c6d4d4ea4187296d",
+    "title": "Death toll in migrant shipwreck off Italy rises to 19, including 9 children",
+    "summary": "The death toll from a migrant shipwreck off Italy’s Lampedusa island has risen to 19, including nine children, after rescuers recovered four more bodies Saturday, the Italian coast guard said.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/death-toll-migrant-shipwreck-off-italy-rises-19-139058522",
+    "publishedAt": "2026-12-19T16:20:36.000Z"
+  },
+  {
+    "id": "d8339accf113733d",
+    "title": "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
+    "summary": "There were drone attacks on three commercial vessels in the Black Sea.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
+    "publishedAt": "2026-12-19T16:20:05.000Z"
+  },
+  {
+    "id": "6a0c6dca159cb211",
+    "title": "Rubio says Somali refugees in US without permanent residence status can be deported",
+    "summary": "Secretary of state claimed they posed a national security threat, which allows DHS to begin removal proceedings.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
+    "publishedAt": "2026-12-19T16:16:45.000Z"
+  },
+  {
     "id": "8ae84651f3a68d8f",
     "title": "5 killed, scores hurt after Bangladesh security forces clash with supporters of ex-leader Hasina",
     "summary": "Security forces have clashed with supporters of ousted Bangladeshi leader Sheikh Hasina, leaving at least five people dead and more than 60 injured.",
@@ -7,6 +52,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/5-killed-scores-hurt-after-bangladesh-security-forces-139060309",
     "publishedAt": "2026-12-19T16:10:35.000Z"
+  },
+  {
+    "id": "b4e566b4bf8d7c2f",
+    "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+    "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo",
+    "publishedAt": "2026-12-19T15:59:59.000Z"
   },
   {
     "id": "4d4879ce772c4182",
@@ -1294,59 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention",
     "publishedAt": "2026-12-18T17:47:02.000Z"
-  },
-  {
-    "id": "fadd13f941dacc97",
-    "title": "Outer space is part of our environment – let’s criminalise those who damage it | Letter",
-    "summary": "Accelerating military and civilian space projects necessitate international legislation on space traffic management, write Dr Kai-Uwe Schrogl and Anna Maddrick.",
-    "category": "Science",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/science/2026/dec/18/outer-space-is-part-of-our-environment-lets-criminalise-those-who-damage-it",
-    "publishedAt": "2026-12-18T17:40:59.000Z"
-  },
-  {
-    "id": "4a66f7ba535cdc88",
-    "title": "People in the US: do you have student debt despite qualifying for loan forgiveness?",
-    "summary": "We want to hear from teachers, nurses, social workers and other public servants who remain in debt limbo.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/money/2026/dec/18/student-debt-callout",
-    "publishedAt": "2026-12-18T17:27:51.000Z"
-  },
-  {
-    "id": "bb76c48a67975ed1",
-    "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
-    "summary": "Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stopped.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
-    "publishedAt": "2026-12-18T17:18:16.000Z"
-  },
-  {
-    "id": "7ff74f888ea260e4",
-    "title": "Miliband warns US against renewing hostilities against Iran",
-    "summary": "UK foreign secretary underlines impact of conflict on cost of living during summit of European and Middle Eastern ministers in Berlin.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
-    "publishedAt": "2026-12-18T17:17:44.000Z"
-  },
-  {
-    "id": "2b097eb4ac031a47",
-    "title": "‘Get on with’ delivering £5bn Leeds tram, Rachel Reeves tells ministers",
-    "summary": "Exclusive: Former chancellor says there is ‘no alternative’ as transport minister ponders whether project represents value for money.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/18/leeds-tram-delivery-rachel-reeves",
-    "publishedAt": "2026-12-18T17:15:12.000Z"
-  },
-  {
-    "id": "97ed4ba79b9beac3",
-    "title": "Belgian forgery investigators seize thousands of artworks",
-    "summary": "Investigation focuses on counterfeits of works by Pablo Picasso, Claude Monet and Salvador Dali, among others.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
-    "publishedAt": "2026-12-18T17:04:16.000Z"
   }
 ]
