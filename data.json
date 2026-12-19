@@ -1,5 +1,23 @@
 [
   {
+    "id": "4980d15ecb357811",
+    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+    "summary": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+    "publishedAt": "2026-12-19T10:00:00.000Z"
+  },
+  {
+    "id": "6ddf8ffc8bec6578",
+    "title": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
+    "summary": "Yvette Cooper says prime minister has talked about need to debate ‘reasonable points’ raised by palace and build consensus.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords",
+    "publishedAt": "2026-12-19T09:58:56.000Z"
+  },
+  {
     "id": "3a3ced6eb4d3ba3b",
     "title": "‘A closer moon, a brighter moon’: cold supermoon to usher in Christmas Eve",
     "summary": "The year’s last full moon will be the closest it has been to Earth in eight years leading up to 24 December.",
@@ -1044,6 +1062,15 @@
     "publishedAt": "2026-12-18T15:33:47.000Z"
   },
   {
+    "id": "e2ef6912a0fd33c9",
+    "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+    "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo",
+    "publishedAt": "2026-12-18T15:20:54.000Z"
+  },
+  {
     "id": "292f7606020d60c8",
     "title": "Death toll at explosion-hit coal mine in eastern India rises to 42",
     "summary": "Rescue operations at an explosion-hit coal mine in eastern India resumed late Friday after repairs to the mine’s ventilation system.",
@@ -1321,32 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o",
     "publishedAt": "2026-12-18T12:44:35.000Z"
-  },
-  {
-    "id": "5c279173a7a102b1",
-    "title": "Eight people die as floods hit Tanzanian capital",
-    "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ck053336011zo",
-    "publishedAt": "2026-12-18T12:34:50.000Z"
-  },
-  {
-    "id": "06b33772171a5933",
-    "title": "Pochettino seeks ‘whole package’ in January to save Man Utd from relegation",
-    "summary": "United face the realistic prospect of slipping to the bottom of the league when they travel to Arsenal on Sunday.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/18/pochettino-seeks-whole-package-in-january-to-save-man-utd-from-relegation?traffic_source=rss",
-    "publishedAt": "2026-12-18T12:31:23.000Z"
-  },
-  {
-    "id": "d6bd0d573357fd44",
-    "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
-    "summary": "Meanwhile, Russian troops appear to be failing to gain territory and losing forward positions.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss",
-    "publishedAt": "2026-12-18T12:30:46.000Z"
   }
 ]
