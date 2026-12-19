@@ -1,5 +1,41 @@
 [
   {
+    "id": "8ae84651f3a68d8f",
+    "title": "5 killed, scores hurt after Bangladesh security forces clash with supporters of ex-leader Hasina",
+    "summary": "Security forces have clashed with supporters of ousted Bangladeshi leader Sheikh Hasina, leaving at least five people dead and more than 60 injured.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/5-killed-scores-hurt-after-bangladesh-security-forces-139060309",
+    "publishedAt": "2026-12-19T16:10:35.000Z"
+  },
+  {
+    "id": "4d4879ce772c4182",
+    "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
+    "summary": "Trump administration notified Congress of arms sales to Israel, the UAE, El Salvador and Georgia.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
+    "publishedAt": "2026-12-19T15:55:16.000Z"
+  },
+  {
+    "id": "2216d25cb2c55370",
+    "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+    "summary": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+    "publishedAt": "2026-12-19T15:45:05.000Z"
+  },
+  {
+    "id": "81d006a1160e2358",
+    "title": "One of two girls allegedly fatally shot by Ohio mother was running away, prosecutors say",
+    "summary": "Allesha De’One Young charged with murder after allegedly shooting dead two girls involved in fight with her children.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/19/ohio-mother-school-shooting",
+    "publishedAt": "2026-12-19T15:30:15.000Z"
+  },
+  {
     "id": "6874971a9131a38e",
     "title": "Shoplifter jailed for eight years over flamethrower attacks on supermarket staff",
     "summary": "James Bexton blasted flames at staff as he stole from Co-op and Tesco Express in Nottingham.",
@@ -16,6 +52,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
     "publishedAt": "2026-12-19T15:12:04.000Z"
+  },
+  {
+    "id": "87e469647a33500f",
+    "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
+    "summary": "Gannon Van Dyke faces up to 20 years in prison for wire fraud, sentencing set for June 25 by federal judge.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
+    "publishedAt": "2026-12-19T15:11:18.000Z"
   },
   {
     "id": "107863f83488ace9",
@@ -477,6 +522,15 @@
     "publishedAt": "2026-12-19T07:15:33.000Z"
   },
   {
+    "id": "7fd799bde70a5036",
+    "title": "Family of boy, 12, who died after cardiac arrests say they were 'let down at every point'",
+    "summary": "Harrison Angell-Chapman suffered multiple cardiac arrests days after going to his GP.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/crq5v5ddgn7wo",
+    "publishedAt": "2026-12-19T07:14:08.000Z"
+  },
+  {
     "id": "5c336fc557f34f6d",
     "title": "Flat owners complain about 'unfair' service charges",
     "summary": "Emma Green, 33, says she has been given a backdated bill of more than £4,000.",
@@ -918,6 +972,15 @@
     "publishedAt": "2026-12-18T21:35:27.000Z"
   },
   {
+    "id": "3a0bd183a6e3479f",
+    "title": "Luigi Mangione jailed for 35 years for stalking CEO before killing",
+    "summary": "Luigi Mangione, who rose to global infamy after he killed a health insurance executive on a New York footpath, is jailed for federal stalking offences but still faces a state murder trial next year.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-19/luigi-mangione-sentenced-stalking-intent-to-kill-brian-thompson/107509682",
+    "publishedAt": "2026-12-18T21:32:48.000Z"
+  },
+  {
     "id": "4082f42032da5fe1",
     "title": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
     "summary": "Liang’s family and New York officials, including Mamdani, honoured the chef who died after a subway attack in November.",
@@ -1285,68 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
     "publishedAt": "2026-12-18T17:04:16.000Z"
-  },
-  {
-    "id": "ac0cd2faf344e2b4",
-    "title": "At least 21 killed by mudslide in Peruvian Andes",
-    "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o",
-    "publishedAt": "2026-12-18T17:01:26.000Z"
-  },
-  {
-    "id": "0952a6af727e016e",
-    "title": "Gadi Eisenkot accuses Israeli far-right of inciting racist violence after attacks on Palestinians",
-    "summary": "Prime minister points finger at predecessor and promises his government will crack down on the violence.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
-    "publishedAt": "2026-12-18T17:00:44.000Z"
-  },
-  {
-    "id": "cdd096fb1be84ed5",
-    "title": "Ranulph Fiennes’s wife has lasting power of attorney suspended",
-    "summary": "Judge says concerns raised by family and friends over 82-year-old explorer’s wellbeing justify further investigation.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/18/ranulph-fiennes-wife-power-of-attorney-suspended",
-    "publishedAt": "2026-12-18T16:58:07.000Z"
-  },
-  {
-    "id": "ee77a579d6067aee",
-    "title": "Health strategy to ensure women 'are listened to'",
-    "summary": "The strategy admits the area has not always been addressed well, but aims to give women better care.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmly77yjwxz2o",
-    "publishedAt": "2026-12-18T16:49:22.000Z"
-  },
-  {
-    "id": "2ac0b9d21d281a06",
-    "title": "US Senate passes multibillion-dollar farm bill and sends it to Trump’s desk",
-    "summary": "Farm, Food, and National Security Act is one of Congress’s last actions before Democrats take control in new year.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/18/us-senate-farm-bill",
-    "publishedAt": "2026-12-18T16:45:20.000Z"
-  },
-  {
-    "id": "06dc80f6e1b7c774",
-    "title": "Grenade attack in Colombian capital kills 1 and wounds 4 others",
-    "summary": "A grenade attack in the center of Colombia’s capital killed one person and wounded four others.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/grenade-attack-colombian-capital-kills-1-wounds-4-139039357",
-    "publishedAt": "2026-12-18T16:45:05.000Z"
-  },
-  {
-    "id": "9842163666aed057",
-    "title": "UK mosques warned to stay vigilant after bomb threats: What we know",
-    "summary": "Counterterrorism police said emails had “clearly been designed to cause great fear and alarm\".",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
-    "publishedAt": "2026-12-18T16:34:30.000Z"
   }
 ]
