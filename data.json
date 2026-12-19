@@ -1,5 +1,86 @@
 [
   {
+    "id": "df45eb822187c7c4",
+    "title": "‘It’s me but not me’: can AI give good beauty advice?",
+    "summary": "It’s low stakes, low judgment – and readily available. But can you trust makeover suggestions from Claude, ChatGPT and Gemini?",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots",
+    "publishedAt": "2026-12-19T12:00:38.000Z"
+  },
+  {
+    "id": "c52e07bc5f5ccadb",
+    "title": "From cyber-attacks to natural disasters, how to be prepared for any emergency",
+    "summary": "Governments around the world are advising citizens to put together an emergency kit. Here’s what you need to know.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/dec/19/how-to-be-prepared-for-any-emergency-cyber-attacks-natural-disasters",
+    "publishedAt": "2026-12-19T12:00:38.000Z"
+  },
+  {
+    "id": "2c0deb85597d7f8e",
+    "title": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
+    "summary": "Predictions and forecasts are made by humans and companies looking to get a few clicks or advance their agendas.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
+    "publishedAt": "2026-12-19T12:00:38.000Z"
+  },
+  {
+    "id": "e216b5660c21192d",
+    "title": "Julie Walters criticises Samaritans’ decision to close 100 branches",
+    "summary": "Longtime ambassador urges charity’s board to publish evidence for its strategy amid growing unrest among volunteers.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/culture/2026/dec/19/julie-walters-criticises-samaritans-decision-to-close-100-branches",
+    "publishedAt": "2026-12-19T12:00:36.000Z"
+  },
+  {
+    "id": "441bd2091eb0260e",
+    "title": "These widows lost nearly everything. They want to ensure that never happens to others",
+    "summary": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
+    "publishedAt": "2026-12-19T11:58:09.000Z"
+  },
+  {
+    "id": "094de4f376215f08",
+    "title": "Mourinho rules out Endrick exit from Real Madrid amid game time concerns",
+    "summary": "Earlier this week, Brazil international Endrick said he wanted to leave Real because of a lack of ​playing time.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/19/endrick-real-madrid-transfer-january-jose-mourinho-la-liga-football?traffic_source=rss",
+    "publishedAt": "2026-12-19T11:55:53.000Z"
+  },
+  {
+    "id": "57c8f2d7a1e935ef",
+    "title": "Why is the world fighting over AI chips?",
+    "summary": "Governments are stopping shipments of advanced computer chips at borders.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss",
+    "publishedAt": "2026-12-19T11:30:48.000Z"
+  },
+  {
+    "id": "820ba9ecc402f43f",
+    "title": "Designs sought for new public art trail",
+    "summary": "Artists are being invited to submit designs for Jersey Zoo's new public art trail.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq1k999ympgro",
+    "publishedAt": "2026-12-19T11:22:34.000Z"
+  },
+  {
+    "id": "0a04a12aec9573cb",
+    "title": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
+    "summary": "Prime Minister Ali al-Zaidi has dissolved three PMF brigades tied to the Iran-aligned group: Why now?",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
+    "publishedAt": "2026-12-19T11:17:13.000Z"
+  },
+  {
     "id": "6941716178fd2e9f",
     "title": "Proposed $7bn US weapons deal for Israel: What we know",
     "summary": "Washington is pushing ahead with the sales days before Trump is due to host Israel's new prime minister.",
@@ -900,6 +981,15 @@
     "publishedAt": "2026-12-18T17:58:07.000Z"
   },
   {
+    "id": "4cbfe7b063bc9524",
+    "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
+    "summary": "Amal Rifi, a 60-year-old mother of 12, was detained crossing into Gaza from Egypt to spend her last days with family.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
+    "publishedAt": "2026-12-18T17:51:44.000Z"
+  },
+  {
     "id": "7de2e3a875ad9977",
     "title": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
     "summary": "Prime minister says Britain cannot become a ‘museum state’ after Buckingham Palace expresses concern about his proposals.",
@@ -1258,95 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development",
     "publishedAt": "2026-12-18T14:00:10.000Z"
-  },
-  {
-    "id": "310f3a2ddff51af6",
-    "title": "Attempt to widen eligibility of Australia’s PBS subsidy for weight loss drug Wegovy rejected",
-    "summary": "Use of GLP-1 drugs to manage obesity will continue at Australians’ own cost as manufacturer calls decision ‘disappointing’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/science/2026/dec/19/glp-1-drugs-obesity-weight-loss-wegovy-rejected",
-    "publishedAt": "2026-12-18T14:00:08.000Z"
-  },
-  {
-    "id": "03ef7c31ae7c5db9",
-    "title": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
-    "summary": "Syria has pushed back on claims that the strike was a 'mistake', pointing to hundreds of recent Israeli incursions.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
-    "publishedAt": "2026-12-18T13:45:57.000Z"
-  },
-  {
-    "id": "c6dacd8825f07aea",
-    "title": "Anthropic paid UK staff £1.2m on average last year",
-    "summary": "AI developer known for chatbot Claude spent £120.8m on its 103 employees based in Britain in 2025.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
-    "publishedAt": "2026-12-18T13:45:00.000Z"
-  },
-  {
-    "id": "8760d7e9a1263494",
-    "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
-    "summary": "Tehran has also warned it will act against any country supporting the US naval blockade of its ports.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
-    "publishedAt": "2026-12-18T13:38:16.000Z"
-  },
-  {
-    "id": "bdb528d6d7212859",
-    "title": "Japan adopts security strategy calling for record spending and more military buildup",
-    "summary": "Japan on Friday adopted a new national security and defense strategy documents stressing the need to mobilize all resources, including manufacturing, technology and investment, to bolster weapons production and supply capability to help the country’s f.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/japan-adopts-security-strategy-calling-record-spending-military-139035195",
-    "publishedAt": "2026-12-18T13:36:05.000Z"
-  },
-  {
-    "id": "1808b2529be4e18b",
-    "title": "Cornwall pub that inspired Daphne du Maurier novel at threat of closure after customer complaint",
-    "summary": "The Jamaica Inn on Bodmin Moor, which gave its name to 1936 novel, to face hearing after accusation it contravened its licence.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/18/cornwall-pub-jamaica-inn-daphne-du-maurier-closure-threat-customer-complaint",
-    "publishedAt": "2026-12-18T13:35:55.000Z"
-  },
-  {
-    "id": "41e9a1d92c7a3959",
-    "title": "Germany approves sweeping intelligence overhaul",
-    "summary": "Germany's parliament has approved a measure to strengthen its intelligence services with new tools to counter terrorism, hacking attacks, and sabotage.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/germany-approves-sweeping-intelligence-overhaul-amid-rising-russian-139035014",
-    "publishedAt": "2026-12-18T13:31:14.000Z"
-  },
-  {
-    "id": "a925c36db8e2f211",
-    "title": "Free activities for families over Christmas",
-    "summary": "Almost 100 activities are on offer across Hull for free or at low cost for families.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmvg28n15nl4o",
-    "publishedAt": "2026-12-18T13:30:41.000Z"
-  },
-  {
-    "id": "1789787f5aaf4798",
-    "title": "Contractors accused of ‘construction cartel’ involving Ibiza trips and playing golf",
-    "summary": "Network manipulated more than 1,100 tenders for repairs including on schools and hospitals, CMA says in provisional findings.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/18/13-firms-accused-of-forming-cartel-to-rig-bids-uk-construction-projects-tenders-competition-watchdog-finds",
-    "publishedAt": "2026-12-18T13:27:31.000Z"
-  },
-  {
-    "id": "1673de9306ef6618",
-    "title": "Magnitude 7.2 quake shakes Japan",
-    "summary": "A powerful offshore quake registering a preliminary magnitude of 7.2 struck near Japan’s northern main island of Hokkaido, the meteorological agency said.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/quake-recording-magnitude-72-shakes-eastern-hokkaido-japans-139034695",
-    "publishedAt": "2026-12-18T13:25:29.000Z"
   }
 ]
