@@ -1,5 +1,95 @@
 [
   {
+    "id": "73b0e71478ad4198",
+    "title": "Refugee in Hull filmed beng kicked in face launches legal bid after police shut case",
+    "summary": "Mustafa Yagoub Bashara was knocked unconscious by a white man in filmed attack.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/19/sudanese-refugee-hull-legal-challenge-police-shut-assault-case",
+    "publishedAt": "2026-12-19T14:00:39.000Z"
+  },
+  {
+    "id": "e63e72b3b61ebcd6",
+    "title": "San Francisco hunger striker nears fourth week outside Anthropic: ‘It’s empowering’",
+    "summary": "Elliot Callender, 22, says the OpenAI Hugging Face hack moved him to dedicate his time to activism.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
+    "publishedAt": "2026-12-19T14:00:39.000Z"
+  },
+  {
+    "id": "01d914ea0f8185ee",
+    "title": "Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they’re stuck in immigration limbo",
+    "summary": "As Australia works to cut migration, young British travellers face personal and career turmoil amid delays on working holiday visas.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration",
+    "publishedAt": "2026-12-19T14:00:38.000Z"
+  },
+  {
+    "id": "eec795efd12e5a4b",
+    "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+    "summary": "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+    "publishedAt": "2026-12-19T14:00:38.000Z"
+  },
+  {
+    "id": "59bf7c2374f2374a",
+    "title": "Married at First Sight UK contestants demand wider investigation into show’s welfare",
+    "summary": "Channel 4 axed reality show after female participants made allegations of rape and sexual misconduct during production.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/media/2026/dec/19/married-at-first-sight-uk-contestants-demand-wider-investigation-into-welfare-on-show",
+    "publishedAt": "2026-12-19T13:34:33.000Z"
+  },
+  {
+    "id": "216b8a7700e7a0c4",
+    "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
+    "summary": "Israel alleged to provide the groups combatting Hamas with financing, intelligence, tactical equipment and drones.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
+    "publishedAt": "2026-12-19T13:33:31.000Z"
+  },
+  {
+    "id": "18572cb425c56db2",
+    "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
+    "summary": "The IRGC says tankers swapping cargo at sea will be watched 'with greater sensitivity and seriousness'.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
+    "publishedAt": "2026-12-19T13:29:43.000Z"
+  },
+  {
+    "id": "a42428ef5c951aa7",
+    "title": "France deploys police nationwide ahead of cost-of-living protests",
+    "summary": "Interior Ministry bans protests in key cities following October 17 clashes and looting incidents.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
+    "publishedAt": "2026-12-19T13:26:57.000Z"
+  },
+  {
+    "id": "33b58c936253171b",
+    "title": "Three die in Derry house fire",
+    "summary": "Two others receiving hospital treatment for smoke inhalation from blaze attended by more than 30 firefighters.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/19/three-die-in-derry-house-fire",
+    "publishedAt": "2026-12-19T13:26:56.000Z"
+  },
+  {
+    "id": "a18ac02f4d73a2e9",
+    "title": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia",
+    "summary": "Ukrainian drone attacks overnight injured several people in Russia's Rostov region and damaged power lines.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss",
+    "publishedAt": "2026-12-19T13:21:25.000Z"
+  },
+  {
     "id": "4eea6b67de16d06b",
     "title": "Sydney to host William's environmental Earthshot Prize in 2027",
     "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
@@ -1026,6 +1116,15 @@
     "publishedAt": "2026-12-18T18:20:41.000Z"
   },
   {
+    "id": "172f78a57eee363c",
+    "title": "007 will return - James Bond game sequel revealed to be in the works",
+    "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o",
+    "publishedAt": "2026-12-18T18:08:57.000Z"
+  },
+  {
     "id": "6260688a86a69b0f",
     "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
     "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
@@ -1249,104 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cm5y11nd32xko",
     "publishedAt": "2026-12-18T15:54:49.000Z"
-  },
-  {
-    "id": "7d331b698aba0785",
-    "title": "Roger becomes first chimp to get pacemaker, sanctuary says",
-    "summary": "The 35-year-old was diagnosed with a complete heart block and was at very high risk of sudden death, the Save the Chimps charity said.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cx053352qemdo",
-    "publishedAt": "2026-12-18T15:46:31.000Z"
-  },
-  {
-    "id": "dadc3921f0149f53",
-    "title": "Death toll from Serbia's explosives factory blasts rises to 16",
-    "summary": "Serbian authorities say that the death toll from a series of blasts at an explosives factory outside Serbia’s capital Belgrade has risen to 16.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/death-toll-serbias-explosives-factory-blasts-rises-16-139038536",
-    "publishedAt": "2026-12-18T15:38:30.000Z"
-  },
-  {
-    "id": "9597682970441ad1",
-    "title": "Prague shoppers snap up 'imperfect' Christmas trees from Czech forests",
-    "summary": "In the Czech Republic, Christmas tree shoppers in Prague now have an alternative to picture-perfect trees grown on farms.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/prague-shoppers-snap-imperfect-christmas-trees-czech-forests-139037431",
-    "publishedAt": "2026-12-18T15:35:02.000Z"
-  },
-  {
-    "id": "5026cde3805838f1",
-    "title": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
-    "summary": "Attacks on health centres and displacement hinder efforts to contain outbreak, which has killed more than 6,600 people.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
-    "publishedAt": "2026-12-18T15:33:47.000Z"
-  },
-  {
-    "id": "e2ef6912a0fd33c9",
-    "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-    "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo",
-    "publishedAt": "2026-12-18T15:20:54.000Z"
-  },
-  {
-    "id": "292f7606020d60c8",
-    "title": "Death toll at explosion-hit coal mine in eastern India rises to 42",
-    "summary": "Rescue operations at an explosion-hit coal mine in eastern India resumed late Friday after repairs to the mine’s ventilation system.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/death-toll-explosion-hit-coal-mine-eastern-india-139030258",
-    "publishedAt": "2026-12-18T14:58:45.000Z"
-  },
-  {
-    "id": "c6dacd8825f07aea",
-    "title": "Anthropic paid UK staff £1.2m on average last year",
-    "summary": "AI developer known for Claude assistant spent £120.8m on its 103 employees based in Britain in 2025.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
-    "publishedAt": "2026-12-18T14:57:29.000Z"
-  },
-  {
-    "id": "7395ebeae718b55e",
-    "title": "Shipwreck off Italy’s Lampedusa kills at least 15 migrants",
-    "summary": "Dinghy with 49 aboard set off from Libya before hitting rocks off the Italian island.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
-    "publishedAt": "2026-12-18T14:55:45.000Z"
-  },
-  {
-    "id": "55fd060f583a1b1c",
-    "title": "Marseille ordered to play European games in empty stadium over fan violence",
-    "summary": "French club also handed a one-competition ban from European tournaments, suspended for a two-year probationary period.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/18/marseille-ordered-to-play-european-games-in-empty-stadium-over-fan-violence?traffic_source=rss",
-    "publishedAt": "2026-12-18T14:49:06.000Z"
-  },
-  {
-    "id": "41db23507fa6fd09",
-    "title": "US man who faced nine execution dates told by judge he can walk free from court",
-    "summary": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno",
-    "publishedAt": "2026-12-18T14:43:54.000Z"
-  },
-  {
-    "id": "b970ff5e7c860485",
-    "title": "German states appoint working group to examine banning the AfD",
-    "summary": "Twelve of the 16 federal states vote in the Bundesrat to explore constitutional grounds for a prohibition of far-right party.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd",
-    "publishedAt": "2026-12-18T14:39:08.000Z"
   }
 ]
