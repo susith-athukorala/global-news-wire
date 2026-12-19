@@ -1,5 +1,32 @@
 [
   {
+    "id": "69c3ec3f82efeb88",
+    "title": "Thousands are expected in Israel's biggest protest yet since Eisenkot took office",
+    "summary": "Thousands of anti-government protesters are expected to gather in Israel for the largest rally since Prime Minister Gadi Eisenkot took office earlier this month.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/thousands-expected-israels-biggest-protest-eisenkot-office-139063667",
+    "publishedAt": "2026-12-19T19:39:51.000Z"
+  },
+  {
+    "id": "3a0d09363f14577a",
+    "title": "Why Nigeria’s battleground state is split ahead of January elections",
+    "summary": "Kano State tends to swing one way in presidential elections, but a split has put voters on opposing sides.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss",
+    "publishedAt": "2026-12-19T19:33:09.000Z"
+  },
+  {
+    "id": "91a106bd0a4b8ec8",
+    "title": "Police and courts crack down on France’s pre-Christmas protests",
+    "summary": "Courts ban planned march through Paris, while police check bags at train stations and use teargas in clashes with protesters.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
+    "publishedAt": "2026-12-19T19:19:10.000Z"
+  },
+  {
     "id": "f433ec5aa7431ab4",
     "title": "Wales' longest drought in 20 years comes to an end",
     "summary": "In 2026, Wales experienced its longest drought in 20 years.",
@@ -9,6 +36,15 @@
     "publishedAt": "2026-12-19T19:17:14.000Z"
   },
   {
+    "id": "45b54d10830ece04",
+    "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+    "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o",
+    "publishedAt": "2026-12-19T19:12:38.000Z"
+  },
+  {
     "id": "6ade15b25e955493",
     "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
     "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
@@ -16,6 +52,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo",
     "publishedAt": "2026-12-19T19:07:20.000Z"
+  },
+  {
+    "id": "8249537042d9905d",
+    "title": "Glasgow indoor carnival to shut for winter after woman critically injured on ride",
+    "summary": "Two others also in hospital following ‘horrific’ incident at Irn-Bru Carnival held at Scottish Event Campus.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
+    "publishedAt": "2026-12-19T19:06:48.000Z"
   },
   {
     "id": "befb144b51d4521c",
@@ -1303,50 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/18/trump-administration-security-clearances-lawsuit",
     "publishedAt": "2026-12-18T19:21:16.000Z"
-  },
-  {
-    "id": "1673de9306ef6618",
-    "title": "Magnitude 7.2 quake shakes Japan",
-    "summary": "A powerful offshore quake with a magnitude of 7.2 has struck near Japan’s northern island of Hokkaido.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/quake-recording-magnitude-72-shakes-eastern-hokkaido-japans-139034695",
-    "publishedAt": "2026-12-18T19:19:12.000Z"
-  },
-  {
-    "id": "ef4817c1bbcde764",
-    "title": "First-edition copy of Copernicus’s landmark 1543 book found 30 years after being stolen",
-    "summary": "On the Revolutions of the Heavenly Spheres recovered in London after allegedly being smuggled from Poland in 1998.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/books/2026/dec/18/copernicus-first-edition-book-found",
-    "publishedAt": "2026-12-18T19:16:22.000Z"
-  },
-  {
-    "id": "156d7bca4ddf3052",
-    "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
-    "summary": "Film’s costume designer had said an outfit worn by Timothée Chalamet had been inspired by one belonging to the exiled Tibetan spiritual leader.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
-    "publishedAt": "2026-12-18T19:13:43.000Z"
-  },
-  {
-    "id": "a48e5ff9fbcaa61b",
-    "title": "Welsh gender service review finds 10 out of 57 patients unsuitable for surgery",
-    "summary": "Surgeries with the Welsh Gender Service were cancelled in August when NHS officials paused referrals.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqlyjyrx9pk4o",
-    "publishedAt": "2026-12-18T19:02:05.000Z"
-  },
-  {
-    "id": "d1931feff19d3c0c",
-    "title": "How are forests responding to global heating? Tree ring data has encouraging results",
-    "summary": "Leaf photosynthesis rose by a quarter between 1901 and 2014, according to a global study of tree species.",
-    "category": "Science",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating",
-    "publishedAt": "2026-12-18T19:00:15.000Z"
   }
 ]
