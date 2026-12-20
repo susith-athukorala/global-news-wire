@@ -1,5 +1,41 @@
 [
   {
+    "id": "1ee2288cf9f8263c",
+    "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+    "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cjy5x549lenro",
+    "publishedAt": "2026-12-20T00:49:44.000Z"
+  },
+  {
+    "id": "d4790e1f4aca8643",
+    "title": "I asked an AI bot to make my phone calls. Here's what happened",
+    "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+    "publishedAt": "2026-12-20T00:40:33.000Z"
+  },
+  {
+    "id": "c321bbb59a1a3c5c",
+    "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+    "summary": "The government department said it had taken some online forms and portals offline on Sunday as fallout over widespread hacks continues.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+    "publishedAt": "2026-12-20T00:29:45.000Z"
+  },
+  {
+    "id": "143f5a81210e7dfe",
+    "title": "Discovering birdsong's secret language during my painful year",
+    "summary": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo",
+    "publishedAt": "2026-12-20T00:17:49.000Z"
+  },
+  {
     "id": "358158ca036691f3",
     "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
     "summary": "More than 60 injured after security forces open fire to disperse protesters blocking highways in central Bangladesh.",
@@ -1026,6 +1062,15 @@
     "publishedAt": "2026-12-19T05:22:54.000Z"
   },
   {
+    "id": "8aa683f14604d7f4",
+    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+    "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
+    "publishedAt": "2026-12-19T05:13:33.000Z"
+  },
+  {
     "id": "b62dcf34158f02ef",
     "title": "Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next",
     "summary": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries.",
@@ -1303,50 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
     "publishedAt": "2026-12-18T22:38:28.000Z"
-  },
-  {
-    "id": "8525975863c80531",
-    "title": "'Megaquake' advisory in Japan after magnitude-7.2 tremor off Hokkaido",
-    "summary": "Officials say the chance of a magnitude-8 tremor occurring within one week has risen to 1 per cent following Friday's earthquake.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-19/megaquake-advisory-japan-after-earthquake-hits-off-hokkaido/107519620",
-    "publishedAt": "2026-12-18T22:34:31.000Z"
-  },
-  {
-    "id": "a948348cf72907bd",
-    "title": "Australian of the Year Katherine Bennell-Pegg knocked back for mission to International Space Station",
-    "summary": "A serious mission for the first Australian flagged astronaut to the ISS would be ‘the STEM and productivity catalyst Australia most needs’, peak body says.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
-    "publishedAt": "2026-12-18T22:26:37.000Z"
-  },
-  {
-    "id": "8af077ce332d765c",
-    "title": "How UNESCO’s intangible heritage list became a political flashpoint",
-    "summary": "UNESCO set out to help communities pass down their traditions, but heritage listings routinely cause disputes.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss",
-    "publishedAt": "2026-12-18T22:21:51.000Z"
-  },
-  {
-    "id": "0db1542d20184837",
-    "title": "US government to extend Trump tariff refunds to small importers",
-    "summary": "Small importers previously excluded from the government's electronic tariff refund system will now be given access.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
-    "publishedAt": "2026-12-18T22:14:40.000Z"
-  },
-  {
-    "id": "7fde5c3513afd785",
-    "title": "And the award for passing the buck goes to … Howard Lutnick’s Nvidia testimony",
-    "summary": "The US commerce secretary’s pugnacious performance at a Senate panel may have pleased Trump but left critics cold.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/18/howard-lutnick-senate-testimony-analysis",
-    "publishedAt": "2026-12-18T21:54:43.000Z"
   }
 ]
