@@ -1,5 +1,32 @@
 [
   {
+    "id": "99d8ff15d972bcff",
+    "title": "Cyberattack hits Australia’s Home Affairs Department",
+    "summary": "Department says it is \"responding ​to a cyber incident affecting a limited number of non-core online services\".",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
+    "publishedAt": "2026-12-20T09:04:55.000Z"
+  },
+  {
+    "id": "28fa03eab5ac70d4",
+    "title": "‘They should be muzzled’: the celebrity craze for £40,000 trained attack dogs",
+    "summary": "Demand grows among wealthy for protection animals, raising fears for safety of smaller pets.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/lifeandstyle/2026/dec/20/they-should-be-muzzled-the-celebrity-craze-for-40000-trained-attack-dogs",
+    "publishedAt": "2026-12-20T09:00:01.000Z"
+  },
+  {
+    "id": "63c25053adba40cf",
+    "title": "Eisenkot condemns violence at rightwing protests in Israel as 29 police injured",
+    "summary": "Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+    "publishedAt": "2026-12-20T08:58:49.000Z"
+  },
+  {
     "id": "8ee83aa28446c372",
     "title": "Neither at war nor at peace, NATO weighs security needs on its eastern flank as new challenges loom",
     "summary": "NATO faces a challenging year ahead as 2026 ends with military leaders focused on strengthening defenses near Russia, Belarus and war-ravaged Ukraine.",
@@ -1321,32 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer?traffic_source=rss",
     "publishedAt": "2026-12-19T05:45:38.000Z"
-  },
-  {
-    "id": "f8219c8d74e95f37",
-    "title": "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents",
-    "summary": "The eastern Ukrainian city of Kramatorsk is being overtaken by an expanding kill zone where drones fire on anything that moves, leaving its few remaining residents in peril.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/russian-drones-turned-ukrainian-city-kill-zone-remaining-139056250",
-    "publishedAt": "2026-12-19T05:40:04.000Z"
-  },
-  {
-    "id": "df1a9db8892c9f6b",
-    "title": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs",
-    "summary": "As wartime prices rise and the economy severely contracts, women are increasingly burdened.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss",
-    "publishedAt": "2026-12-19T05:22:54.000Z"
-  },
-  {
-    "id": "8aa683f14604d7f4",
-    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-    "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
-    "publishedAt": "2026-12-19T05:13:33.000Z"
   }
 ]
