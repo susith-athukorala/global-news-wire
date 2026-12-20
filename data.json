@@ -1,5 +1,104 @@
 [
   {
+    "id": "42911cac4fd0335c",
+    "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+    "summary": "Zelenskyy says Russia struck targets in seven regions overnight, including the railway in the southern city of Nikopol.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+    "publishedAt": "2026-12-20T13:05:44.000Z"
+  },
+  {
+    "id": "a629fc8b7fe6a097",
+    "title": "Free Brazilian gym offers workouts, whey protein and dignity for homeless and recovering addicts",
+    "summary": "The Academia Social Papa Leao XIV gym operated since 2025 by Roman Catholic priest J&uacute;lio Lancellotti in partnership with a nonprofit gathers up to 40 people every day on Sao Paulo’s east side.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/free-brazilian-gym-offers-workouts-whey-protein-dignity-139071171",
+    "publishedAt": "2026-12-20T13:01:52.000Z"
+  },
+  {
+    "id": "a480ca3428777518",
+    "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
+    "summary": "Thousands of Hezbollah supporters have held their largest anti-government protest in weeks in Beirut.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/hezbollah-supporters-stream-beirut-biggest-anti-government-protest-139071172",
+    "publishedAt": "2026-12-20T13:01:50.000Z"
+  },
+  {
+    "id": "fc5e5d037055f977",
+    "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine",
+    "summary": "Pope Leo XIV has welcomed Cuba’s decision to release hundreds of prisoners in a Christmas pardon.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/pope-welcomes-christmas-initiatives-cuba-prisoner-release-russia-139071829",
+    "publishedAt": "2026-12-20T13:01:41.000Z"
+  },
+  {
+    "id": "9d4c2a3b4d299a2f",
+    "title": "Israel's prime minister condemns Tel Aviv protest that turned violent",
+    "summary": "Israel’s new prime minister, Gadi Eisenkot, has condemned the violence during a mass demonstration by supporters of his predecessor, Benjamin Netanyahu.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/israels-prime-minister-condemns-tel-aviv-protest-turned-139071924",
+    "publishedAt": "2026-12-20T13:01:40.000Z"
+  },
+  {
+    "id": "2c509c3c376a79a5",
+    "title": "India cricket board says funds recovered after bank cyberattack",
+    "summary": "Bank of Maharashtra reverses 39.2 million rupees debited from its account during the attack.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack?traffic_source=rss",
+    "publishedAt": "2026-12-20T13:01:20.000Z"
+  },
+  {
+    "id": "dbb4e9d89354be9d",
+    "title": "Researchers say ban on lesser-known psychedelics could hamper rollout of new medical treatments",
+    "summary": "As DEA moves to restrict access to certain psychedelics, researchers say they might help treat serious conditions.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/21/dea-psychedelics-schedule-i-medical-research",
+    "publishedAt": "2026-12-20T13:00:08.000Z"
+  },
+  {
+    "id": "c56235913be07fe4",
+    "title": "‘Mom, there’s no way’: why do some pro athletes think the US moon landing was fake?",
+    "summary": "Experts caution against sports teams promoting conspiracy theories as quirky hot takes in an age of misinformation.",
+    "category": "Science",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/21/sports-athletes-moon-landing-conspiracy-theory",
+    "publishedAt": "2026-12-20T13:00:07.000Z"
+  },
+  {
+    "id": "bc60099d7ea567dd",
+    "title": "How did a doctor banned from practicing medicine in Canada get board certified in Florida?",
+    "summary": "And why does he recommend industrial bleach and antiparasitics to treat Covid, flu and cancer?",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
+    "publishedAt": "2026-12-20T13:00:06.000Z"
+  },
+  {
+    "id": "176334225e81e7ee",
+    "title": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
+    "summary": "Before talks with US president, Israel’s new prime minister says troops will remain entrenched in Gaza.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss",
+    "publishedAt": "2026-12-20T12:46:41.000Z"
+  },
+  {
+    "id": "656ded0cc4746a14",
+    "title": "Drone attack in Sudan kills 13 civilians, rights group says",
+    "summary": "Emergency Lawyers blames Sudan’s army for deadly drone attack on displacement camp football field in Nyala.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
+    "publishedAt": "2026-12-20T12:33:11.000Z"
+  },
+  {
     "id": "55621382300ec77b",
     "title": "Pakistan and India in diplomatic spat over border killing",
     "summary": "Pakistan and India have summoned each other’s senior diplomats to lodge protests over a shooting along their shared border.",
@@ -7,6 +106,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/pakistan-india-diplomatic-spat-border-killing-139071272",
     "publishedAt": "2026-12-20T12:11:47.000Z"
+  },
+  {
+    "id": "7b6112781c22678f",
+    "title": "How severe is Iran’s energy crisis as winter sets in?",
+    "summary": "Iran's president calls to conserve energy as parts of country faced subzero temperature over the weekend.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss",
+    "publishedAt": "2026-12-20T12:08:06.000Z"
   },
   {
     "id": "7ed095528a43d3ce",
@@ -34,6 +142,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/20/personality-disorders-dsm-changes-treatment",
     "publishedAt": "2026-12-20T12:00:09.000Z"
+  },
+  {
+    "id": "3dc30d7d96c30477",
+    "title": "EV owners on how ditching petrol has improved their finances: ‘It’s a huge saving’",
+    "summary": "Drivers say lower charging prices have eased cost of living pressure, but the UK government may still slash ZEV target.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/20/ev-electric-cars-ditching-petrol-improved-finances-save-money",
+    "publishedAt": "2026-12-20T12:00:08.000Z"
   },
   {
     "id": "0472c5380cdf6702",
@@ -1231,122 +1348,5 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
     "publishedAt": "2026-12-19T11:58:09.000Z"
-  },
-  {
-    "id": "094de4f376215f08",
-    "title": "Mourinho rules out Endrick exit from Real Madrid amid game time concerns",
-    "summary": "Earlier this week, Brazil international Endrick said he wanted to leave Real because of a lack of ​playing time.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/19/endrick-real-madrid-transfer-january-jose-mourinho-la-liga-football?traffic_source=rss",
-    "publishedAt": "2026-12-19T11:55:53.000Z"
-  },
-  {
-    "id": "57c8f2d7a1e935ef",
-    "title": "Why is the world fighting over AI chips?",
-    "summary": "Governments are stopping shipments of advanced computer chips at borders.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss",
-    "publishedAt": "2026-12-19T11:30:48.000Z"
-  },
-  {
-    "id": "820ba9ecc402f43f",
-    "title": "Designs sought for new public art trail",
-    "summary": "Artists are being invited to submit designs for Jersey Zoo's new public art trail.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cq1k999ympgro",
-    "publishedAt": "2026-12-19T11:22:34.000Z"
-  },
-  {
-    "id": "0a04a12aec9573cb",
-    "title": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
-    "summary": "Prime Minister Ali al-Zaidi has dissolved three PMF brigades tied to the Iran-aligned group: Why now?",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
-    "publishedAt": "2026-12-19T11:17:13.000Z"
-  },
-  {
-    "id": "6941716178fd2e9f",
-    "title": "Proposed $7bn US weapons deal for Israel: What we know",
-    "summary": "Washington is pushing ahead with the sales days before Trump is due to host Israel's new prime minister.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss",
-    "publishedAt": "2026-12-19T11:03:33.000Z"
-  },
-  {
-    "id": "784ec660dcc550a9",
-    "title": "Rio beaches zero-tolerance operation ’targeting Black and poor people’",
-    "summary": "Prosecutors and activists say checkpoints aimed at deterring crime are denying rights to freedom of movement.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
-    "publishedAt": "2026-12-19T11:00:36.000Z"
-  },
-  {
-    "id": "b9ede1a9941214a0",
-    "title": "Israeli air attack on central Gaza kills mother and her teenage daughter",
-    "summary": "People in Gaza struggle amid Israeli curbs and winter cold, with rising child fatalities and limited aid entering.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
-    "publishedAt": "2026-12-19T10:35:14.000Z"
-  },
-  {
-    "id": "8920ddfb26a8063c",
-    "title": "China cancels 'Dune: Part Three' premiere and some screenings",
-    "summary": "China has canceled some screenings of “Dune: Part Three,” apparently following comments by the film’s costume designer about the Dalai Lama.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/china-cancels-dune-part-premiere-screenings-139057289",
-    "publishedAt": "2026-12-19T10:29:19.000Z"
-  },
-  {
-    "id": "c8f33d2fc1915865",
-    "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
-    "summary": "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\".",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo",
-    "publishedAt": "2026-12-19T10:21:20.000Z"
-  },
-  {
-    "id": "5de8ed1904c6e02e",
-    "title": "Powerful floods leave 11 dead and more missing in Ecuador",
-    "summary": "Intense flooding in western Ecuadoran towns of San Vicente and Manta is linked to El Nino storms.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
-    "publishedAt": "2026-12-19T10:17:20.000Z"
-  },
-  {
-    "id": "49f979ea2f36de7c",
-    "title": "‘We’re having way too much fun’: the couple behind hit LaplandUK on why they won’t sell it",
-    "summary": "Having drawn 400,000 UK visitors a year by opening in Manchester, they are aiming their sleigh further afield.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/19/laplanduk-manchester-founders-interview",
-    "publishedAt": "2026-12-19T10:00:34.000Z"
-  },
-  {
-    "id": "4980d15ecb357811",
-    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-    "summary": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.",
-    "category": "Technology",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-    "publishedAt": "2026-12-19T10:00:00.000Z"
-  },
-  {
-    "id": "6ddf8ffc8bec6578",
-    "title": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
-    "summary": "Yvette Cooper says prime minister has talked about need to debate ‘reasonable points’ raised by palace and build consensus.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords",
-    "publishedAt": "2026-12-19T09:58:56.000Z"
   }
 ]
