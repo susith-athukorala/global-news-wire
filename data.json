@@ -1,5 +1,32 @@
 [
   {
+    "id": "e0ed8673d540430d",
+    "title": "Local New York governments sue Trump over Lake Ontario name change",
+    "summary": "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+    "publishedAt": "2026-12-20T20:40:02.000Z"
+  },
+  {
+    "id": "cd2e3d6ff8dba315",
+    "title": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets",
+    "summary": "Communications aide offered biting criticism of Trump during 2012 election, before becoming ‘a true Maga warrior’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/20/trump-staffer-caroline-wren-mocking-tweets",
+    "publishedAt": "2026-12-20T20:29:16.000Z"
+  },
+  {
+    "id": "ece37fa2bf523aed",
+    "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+    "summary": "Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+    "publishedAt": "2026-12-20T20:19:08.000Z"
+  },
+  {
     "id": "3262a91c4288c34a",
     "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
     "summary": "Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month.",
@@ -304,6 +331,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/lifeandstyle/2026/dec/20/romantic-partners-life-satisfaction-study",
     "publishedAt": "2026-12-20T14:00:10.000Z"
+  },
+  {
+    "id": "a3cc22f19e3b6ed8",
+    "title": "Labor’s $800m research funding cuts are ‘economic self-harm’, postgraduate groups say",
+    "summary": "Critics warn cuts across key research funding programs will undermine Australia’s capacity to innovate, create jobs and build new industries.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/21/labor-research-funding-cuts-indexation-freeze-phd-stipends",
+    "publishedAt": "2026-12-20T14:00:09.000Z"
   },
   {
     "id": "f55a64e07261b48c",
@@ -963,6 +999,15 @@
     "publishedAt": "2026-12-20T02:13:56.000Z"
   },
   {
+    "id": "0f1382dd8ae85856",
+    "title": "JD Vance faces hostile reception at Turning Point USA gathering",
+    "summary": "The US vice-president faces a difficult reception at a major gathering organised by the conservative youth group founded by the late Charlie Kirk.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-20/vice-presient-jd-vance-heckled-at-turning-point-americafest/107521102",
+    "publishedAt": "2026-12-20T02:04:39.000Z"
+  },
+  {
     "id": "4803cad61b4beddf",
     "title": "Serbia seeks international help to investigate factory explosion",
     "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
@@ -1303,50 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo",
     "publishedAt": "2026-12-19T19:07:20.000Z"
-  },
-  {
-    "id": "8249537042d9905d",
-    "title": "Glasgow indoor carnival to shut for winter after woman critically injured on ride",
-    "summary": "Two others also in hospital following ‘horrific’ incident at Irn-Bru Carnival held at Scottish Event Campus.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
-    "publishedAt": "2026-12-19T19:06:48.000Z"
-  },
-  {
-    "id": "befb144b51d4521c",
-    "title": "Tasmania’s ancient pines reveal 2,000 years of summer temperatures – and a dramatic recent rise",
-    "summary": "Scientists have used growth rings from Huon and King Billy pines to reconstruct 2,000 years of Tasmanian summer temperatures, revealing an unprecedented recent increase.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
-    "publishedAt": "2026-12-19T19:00:45.000Z"
-  },
-  {
-    "id": "5e5d2ea7e4653bb8",
-    "title": "'Male menopause' symptoms ignored and dismissed, say men affected",
-    "summary": "Symptoms can be caused by a slow decline in testosterone but there is a lack of awareness, campaigners say.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cq1j633rpwn0o",
-    "publishedAt": "2026-12-19T18:59:36.000Z"
-  },
-  {
-    "id": "fcfa4847ec3c51bf",
-    "title": "Chef's New York killing ignites anger in a community long ignored",
-    "summary": "Jacky Liang has become a symbol of the violence many Asian Americans have endured in silence for generations, and a flashpoint for the anger of a community long ignored.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-20/us-jacky-liang-death-sparks-global-outrage-anti-asian-hate/107515782",
-    "publishedAt": "2026-12-19T18:45:30.000Z"
-  },
-  {
-    "id": "a407063b93780e11",
-    "title": "Ecuador searches for the missing after heavy rains turbocharged by El Niño",
-    "summary": "Rescuers are searching for survivors in Ecuador after heavy rains fueled by a powerful El Ni&ntilde;o battered a coastal town.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/ecuador-searches-missing-after-heavy-rains-turbocharged-el-139062389",
-    "publishedAt": "2026-12-19T18:42:31.000Z"
   }
 ]
