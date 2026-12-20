@@ -1,5 +1,41 @@
 [
   {
+    "id": "edc75d46da8f9af6",
+    "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+    "summary": "US Senate approves FISA renewal, extending spy powers amid heated debates over privacy and national security concerns.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
+    "publishedAt": "2026-12-20T17:55:17.000Z"
+  },
+  {
+    "id": "c6b74a8689e1b335",
+    "title": "Cuba ‘ready for dialogue’, ambassador to UN says",
+    "summary": "The remarks come as speculation grows Washington is planning a military operation to overthrow Cuban government.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss",
+    "publishedAt": "2026-12-20T17:46:07.000Z"
+  },
+  {
+    "id": "64a78ca2381613be",
+    "title": "Kylie Minogue: festive No 1 with new version of last year’s hit would be ‘Christmas miracle’",
+    "summary": "Singer says she is not expecting to top chart after joining forces with young choir for charity version of Xmas.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/music/2026/dec/20/kylie-minogue-christmas-no-1-new-version-xmas-miracle",
+    "publishedAt": "2026-12-20T17:27:50.000Z"
+  },
+  {
+    "id": "5380302d0049b2f7",
+    "title": "Four arrested in connection with fatal shooting of teen camping in Florida",
+    "summary": "Charges include providing false information but none have been charged directly with causing death of Carey Vinson.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/20/florida-shooting-teen-camping",
+    "publishedAt": "2026-12-20T17:23:26.000Z"
+  },
+  {
     "id": "2b066798c20ff2ad",
     "title": "A water crisis in the Amazon tests Brazil’s reliance on hydropower as data centers expand",
     "summary": "Belo Monte, a major hydropower plant in the Brazilian Amazon, is at the center of a dispute over water use.",
@@ -1287,6 +1323,15 @@
     "publishedAt": "2026-12-19T17:46:33.000Z"
   },
   {
+    "id": "107863f83488ace9",
+    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+    "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+    "publishedAt": "2026-12-19T17:22:40.000Z"
+  },
+  {
     "id": "0a5d666f9e613012",
     "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
     "summary": "Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts say.",
@@ -1303,50 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/19/california-church-leader-wire-fraud-case",
     "publishedAt": "2026-12-19T16:50:19.000Z"
-  },
-  {
-    "id": "c6d4d4ea4187296d",
-    "title": "Death toll in migrant shipwreck off Italy rises to 19, including 9 children",
-    "summary": "The death toll from a migrant shipwreck off Italy’s Lampedusa island has risen to 19, including nine children, after rescuers recovered four more bodies Saturday, the Italian coast guard said.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/death-toll-migrant-shipwreck-off-italy-rises-19-139058522",
-    "publishedAt": "2026-12-19T16:20:36.000Z"
-  },
-  {
-    "id": "d8339accf113733d",
-    "title": "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
-    "summary": "There were drone attacks on three commercial vessels in the Black Sea.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
-    "publishedAt": "2026-12-19T16:20:05.000Z"
-  },
-  {
-    "id": "6a0c6dca159cb211",
-    "title": "Rubio says Somali refugees in US without permanent residence status can be deported",
-    "summary": "Secretary of state claimed they posed a national security threat, which allows DHS to begin removal proceedings.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
-    "publishedAt": "2026-12-19T16:16:45.000Z"
-  },
-  {
-    "id": "8ae84651f3a68d8f",
-    "title": "5 killed, scores hurt after Bangladesh security forces clash with supporters of ex-leader Hasina",
-    "summary": "Security forces have clashed with supporters of ousted Bangladeshi leader Sheikh Hasina, leaving at least five people dead and more than 60 injured.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/5-killed-scores-hurt-after-bangladesh-security-forces-139060309",
-    "publishedAt": "2026-12-19T16:10:35.000Z"
-  },
-  {
-    "id": "b4e566b4bf8d7c2f",
-    "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-    "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo",
-    "publishedAt": "2026-12-19T15:59:59.000Z"
   }
 ]
