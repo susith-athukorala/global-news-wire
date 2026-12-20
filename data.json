@@ -1,5 +1,86 @@
 [
   {
+    "id": "0ff0b91f49c95667",
+    "title": "Ancient woodland purchase expands nature reserve",
+    "summary": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\".",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o",
+    "publishedAt": "2026-12-20T07:05:49.000Z"
+  },
+  {
+    "id": "b8f373a278d44e39",
+    "title": "‘I find it bizarre’: rail passengers frustrated by delay repay inconsistencies",
+    "summary": "How much a traveller is refunded, if at all, varies – even between operators on the same route – but change is afoot.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/20/rail-passengers-delay-repay-inconsistencies",
+    "publishedAt": "2026-12-20T07:00:03.000Z"
+  },
+  {
+    "id": "f19e92938c7de96e",
+    "title": "‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams",
+    "summary": "Tech is making it easier than ever for fraudsters to impersonate people, but there are ways to protect yourself.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams",
+    "publishedAt": "2026-12-20T07:00:03.000Z"
+  },
+  {
+    "id": "268aa69d1c1447a7",
+    "title": "Counter-terror arrests in UK six times higher than all EU states combined last year",
+    "summary": "Defend Our Juries criticise ‘draconian’ proscription as majority of 3,034 arrests linked to support for Palestine Action.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/20/counter-terror-arrests-uk-six-times-higher-all-eu-states-combined-last-year-palestine-action",
+    "publishedAt": "2026-12-20T07:00:02.000Z"
+  },
+  {
+    "id": "13954d7159e77588",
+    "title": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
+    "summary": "Bill for decommissioning Cumbria site now forecast to cost £190.7bn with completion put back from 2120 to 2145.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
+    "publishedAt": "2026-12-20T07:00:02.000Z"
+  },
+  {
+    "id": "2f64155875c96121",
+    "title": "Raphinha brace helps 10-man Barcelona beat Sociedad and go 11 points clear",
+    "summary": "Barcelona romps to a 3-0 win over Real Sociedad despite playing more than half the game with 10 men.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/20/raphinha-goals-barcelona-real-sociedad-la-liga-gerard-martin-red-card?traffic_source=rss",
+    "publishedAt": "2026-12-20T06:59:54.000Z"
+  },
+  {
+    "id": "adcf95cd5738f361",
+    "title": "Mexico’s Zapatistas join march for the country’s disappeared",
+    "summary": "More than 1,500 members of the EZLN marched with families of the disappeared demanding more action and accountability.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/20/mexicos-zapatistas-join-march-for-the-countrys-disappeared?traffic_source=rss",
+    "publishedAt": "2026-12-20T06:57:25.000Z"
+  },
+  {
+    "id": "da30a72cb2901a31",
+    "title": "The food banks relieving Christmas anxiety",
+    "summary": "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\".",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o",
+    "publishedAt": "2026-12-20T06:47:12.000Z"
+  },
+  {
+    "id": "ec3061e474057a72",
+    "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+    "summary": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+    "publishedAt": "2026-12-20T06:27:11.000Z"
+  },
+  {
     "id": "334380b7d76d7d47",
     "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
     "summary": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent.",
@@ -1267,86 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss",
     "publishedAt": "2026-12-19T04:54:24.000Z"
-  },
-  {
-    "id": "7b9ddd3405b7b83e",
-    "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-    "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo",
-    "publishedAt": "2026-12-19T04:47:47.000Z"
-  },
-  {
-    "id": "c8f33d2fc1915865",
-    "title": "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
-    "summary": "The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo",
-    "publishedAt": "2026-12-19T04:28:08.000Z"
-  },
-  {
-    "id": "6a5212e6db5abc20",
-    "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
-    "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo",
-    "publishedAt": "2026-12-19T03:33:24.000Z"
-  },
-  {
-    "id": "7664cb162c5bc00f",
-    "title": "UN to appoint caretaker leader after failing to pick new secretary-general",
-    "summary": "Diplomats say Catherine Pollard has been put forward as interim UN chief as Antonio Guterres's term ends on December 31.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss",
-    "publishedAt": "2026-12-19T03:28:14.000Z"
-  },
-  {
-    "id": "90823de47ca911aa",
-    "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-    "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko",
-    "publishedAt": "2026-12-19T03:10:23.000Z"
-  },
-  {
-    "id": "f871817fe13c648a",
-    "title": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
-    "summary": "Sara Duterte also claims her impeachment trial was rigged and says she will wait until next year to decide what to do.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss",
-    "publishedAt": "2026-12-19T02:44:29.000Z"
-  },
-  {
-    "id": "79a83412aa9663bb",
-    "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
-    "summary": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo",
-    "publishedAt": "2026-12-19T01:58:10.000Z"
-  },
-  {
-    "id": "89d6c095e5e6e49d",
-    "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-    "summary": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
-    "publishedAt": "2026-12-19T01:17:07.000Z"
-  },
-  {
-    "id": "00ff88b27345ab94",
-    "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
-    "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/credq33yx69vo",
-    "publishedAt": "2026-12-19T01:13:58.000Z"
   }
 ]
