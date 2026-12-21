@@ -1,5 +1,68 @@
 [
   {
+    "id": "4779fcb48a9ed836",
+    "title": "China detains 60 people in diseased pork scandal",
+    "summary": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o",
+    "publishedAt": "2026-12-21T05:06:46.000Z"
+  },
+  {
+    "id": "f4d9f72ef14ac188",
+    "title": "What’s the latest on the Woolworths cyber-attack and how is Coles coping with pre-Christmas demand?",
+    "summary": "Online shopping at Woolworths is still down more than a week after a second hack at the Australian supermarket.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
+    "publishedAt": "2026-12-21T05:01:25.000Z"
+  },
+  {
+    "id": "960b58006b6499bd",
+    "title": "Medicine supply crisis putting patients at risk in England, pharmacists warn",
+    "summary": "More than 100 shortages flagged so far this year and nearly one in 10 are said to pose a high risk to patient safety.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/dec/21/medicine-supply-shortages-patients-risk-pharmacists-england",
+    "publishedAt": "2026-12-21T05:01:25.000Z"
+  },
+  {
+    "id": "43a78e0cede06e13",
+    "title": "‘Disgraceful’: UK researchers condemn new residency rules as threat to science",
+    "summary": "Doubling of waiting time before skilled foreign workers can apply for permanent residency causing upheaval, scientists warn.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science",
+    "publishedAt": "2026-12-21T05:00:26.000Z"
+  },
+  {
+    "id": "6fd07bad35504451",
+    "title": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
+    "summary": "Authorities declare health alert in the Santiago metropolitan region, home to 7.8 million people.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+    "publishedAt": "2026-12-21T04:51:16.000Z"
+  },
+  {
+    "id": "dc62b3888f3d870b",
+    "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
+    "summary": "The Barisan Nasional coalition's leader says all its ministers will resign, a move that may trigger an early election.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
+    "publishedAt": "2026-12-21T04:34:18.000Z"
+  },
+  {
+    "id": "f1837f9545bea8f5",
+    "title": "Frankie Valli, frontman with vocal group the Four Seasons, dies aged 92",
+    "summary": "Leader of band whose chart-topping story became Jersey Boys musical was a powerful vocalist known for hits such as Working My Way Back to You and Walk Like a Man.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-frontman-with-vocal-group-the-four-seasons-dies-aged-92",
+    "publishedAt": "2026-12-21T04:31:44.000Z"
+  },
+  {
     "id": "86084e36f1294739",
     "title": "Iraq, Kurdish authorities reach border deal amid tensions",
     "summary": "Iraqi, Kurdish authorities to establish a joint command to coordinate security operations along international borders.",
@@ -1285,68 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
     "publishedAt": "2026-12-20T04:15:07.000Z"
-  },
-  {
-    "id": "366fe76bde38ac43",
-    "title": "US Vice President JD Vance jeered at conservative convention",
-    "summary": "When Vance takes the stage at the Turning Point event, young men in the crowd chant 'Never Vance' and 'End the war'.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
-    "publishedAt": "2026-12-20T03:47:48.000Z"
-  },
-  {
-    "id": "cce8a56b30b03607",
-    "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
-    "summary": "Long-running industrial dispute affects QantasLink’s fleet of 18 Airbus A220 aircraft, which covers about 12% of airline’s domestic flights.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
-    "publishedAt": "2026-12-20T03:19:54.000Z"
-  },
-  {
-    "id": "6cc5dfe8f6ff5445",
-    "title": "Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters",
-    "summary": "Supreme Court justice reduces penalties for 100 cases related to the January 2023 storming of Brasilia.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss",
-    "publishedAt": "2026-12-20T03:14:20.000Z"
-  },
-  {
-    "id": "644b809a54eee8a9",
-    "title": "Can a US military aircraft sale to Libya unite its rival forces?",
-    "summary": "Washington’s proposed $6bn package faces deep political divisions and competing foreign interests.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
-    "publishedAt": "2026-12-20T02:47:23.000Z"
-  },
-  {
-    "id": "282956d092089d24",
-    "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
-    "summary": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
-    "publishedAt": "2026-12-20T02:27:23.000Z"
-  },
-  {
-    "id": "b805ec3b8a55f79d",
-    "title": "Thousands join Israel’s biggest protest yet against new government",
-    "summary": "Police say 29 officers injured and more than 20 people arrested as demonstrators light bonfires and block a highway.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
-    "publishedAt": "2026-12-20T02:13:56.000Z"
-  },
-  {
-    "id": "0f1382dd8ae85856",
-    "title": "JD Vance faces hostile reception at Turning Point USA gathering",
-    "summary": "The US vice-president faces a difficult reception at a major gathering organised by the conservative youth group founded by the late Charlie Kirk.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-20/vice-presient-jd-vance-heckled-at-turning-point-americafest/107521102",
-    "publishedAt": "2026-12-20T02:04:39.000Z"
   }
 ]
