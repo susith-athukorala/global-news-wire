@@ -1,5 +1,50 @@
 [
   {
+    "id": "54f324ce231accc3",
+    "title": "New Jersey shooting death toll rises to four after grandmother dies in hospital",
+    "summary": "Shooter was killed by police in early December after fatally shooting two children at a home and later a police officer.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/21/nj-stafford-shooting-death-toll",
+    "publishedAt": "2026-12-21T20:01:44.000Z"
+  },
+  {
+    "id": "46edf616cade67b9",
+    "title": "Cambridge University asks chancellor Chris Smith to ‘step back from all official duties’",
+    "summary": "Escalation follows investigation into alleged sexual misconduct of kissing a student in 2018.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties",
+    "publishedAt": "2026-12-21T20:00:57.000Z"
+  },
+  {
+    "id": "f69438145939960b",
+    "title": "US issues travel restrictions on four members of UK-based Palestine Action",
+    "summary": "Cofounder accuses US government of seeking to influence UK appeal of members of pro-Palestine group.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss",
+    "publishedAt": "2026-12-21T20:00:50.000Z"
+  },
+  {
+    "id": "20b1b5ec45b3607e",
+    "title": "How a common mineral could help Europe’s ski resorts hold off climate crisis",
+    "summary": "Field trial in Pyrenees to test whether feldspar boosts snow cannon output and helps delay collapse of winter tourism.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/21/how-common-mineral-could-save-europe-ski-resorts-climate-crisis",
+    "publishedAt": "2026-12-21T20:00:43.000Z"
+  },
+  {
+    "id": "5ad3f5f4ec3854de",
+    "title": "Survivors return to Sudan town amid allegations of RSF water poisoning",
+    "summary": "Investigations uncover evidence of deliberate water poisoning linked to deaths in Sudan’s al-Hilaliya.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss",
+    "publishedAt": "2026-12-21T19:35:52.000Z"
+  },
+  {
     "id": "f804715ae072a2e3",
     "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
     "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
@@ -7,6 +52,24 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo",
     "publishedAt": "2026-12-21T19:12:03.000Z"
+  },
+  {
+    "id": "870d6b5a5770cff7",
+    "title": "Two polar bears killed in Iceland after rare sighting in country",
+    "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no",
+    "publishedAt": "2026-12-21T18:58:37.000Z"
+  },
+  {
+    "id": "bce64b8335ce7d40",
+    "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+    "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o",
+    "publishedAt": "2026-12-21T18:35:49.000Z"
   },
   {
     "id": "0231cf20f03a7934",
@@ -34,6 +97,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/uk-news/2026/dec/21/manchester-city-owners-received-110m-in-taxpayer-funded-property-loans",
     "publishedAt": "2026-12-21T18:00:41.000Z"
+  },
+  {
+    "id": "e86d7c31ba0e8fe2",
+    "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+    "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno",
+    "publishedAt": "2026-12-21T17:59:27.000Z"
   },
   {
     "id": "86337b8b5e09fcae",
@@ -999,6 +1071,15 @@
     "publishedAt": "2026-12-21T09:00:30.000Z"
   },
   {
+    "id": "991fd120563c5ea2",
+    "title": "Mick Gatto denies fraud and weapons offences, saying ‘it’s over demerit points’",
+    "summary": "Victoria police charge Melbourne identity and his wife as part of broader investigation into alleged criminal activity in state’s construction industry.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
+    "publishedAt": "2026-12-21T08:42:47.000Z"
+  },
+  {
     "id": "4a3aba6ab6e0fd63",
     "title": "Two more ships attacked in Hormuz as Iran remains defiant",
     "summary": "Foreign Minister Abbas Araghchi says Iran won't 'kneel before the enemy' despite US pressure.",
@@ -1267,86 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o",
     "publishedAt": "2026-12-21T05:06:46.000Z"
-  },
-  {
-    "id": "f4d9f72ef14ac188",
-    "title": "What’s the latest on the Woolworths cyber-attack and how is Coles coping with pre-Christmas demand?",
-    "summary": "Online shopping at Woolworths is still down more than a week after a second hack at the Australian supermarket.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
-    "publishedAt": "2026-12-21T05:01:25.000Z"
-  },
-  {
-    "id": "960b58006b6499bd",
-    "title": "Medicine supply crisis putting patients at risk in England, pharmacists warn",
-    "summary": "More than 100 shortages flagged so far this year and nearly one in 10 are said to pose a high risk to patient safety.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/society/2026/dec/21/medicine-supply-shortages-patients-risk-pharmacists-england",
-    "publishedAt": "2026-12-21T05:01:25.000Z"
-  },
-  {
-    "id": "43a78e0cede06e13",
-    "title": "‘Disgraceful’: UK researchers condemn new residency rules as threat to science",
-    "summary": "Doubling of waiting time before skilled foreign workers can apply for permanent residency causing upheaval, scientists warn.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science",
-    "publishedAt": "2026-12-21T05:00:26.000Z"
-  },
-  {
-    "id": "6fd07bad35504451",
-    "title": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
-    "summary": "Authorities declare health alert in the Santiago metropolitan region, home to 7.8 million people.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-    "publishedAt": "2026-12-21T04:51:16.000Z"
-  },
-  {
-    "id": "dc62b3888f3d870b",
-    "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
-    "summary": "The Barisan Nasional coalition's leader says all its ministers will resign, a move that may trigger an early election.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
-    "publishedAt": "2026-12-21T04:34:18.000Z"
-  },
-  {
-    "id": "f1837f9545bea8f5",
-    "title": "Frankie Valli, frontman with vocal group the Four Seasons, dies aged 92",
-    "summary": "Leader of band whose chart-topping story became Jersey Boys musical was a powerful vocalist known for hits such as Working My Way Back to You and Walk Like a Man.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-frontman-with-vocal-group-the-four-seasons-dies-aged-92",
-    "publishedAt": "2026-12-21T04:31:44.000Z"
-  },
-  {
-    "id": "86084e36f1294739",
-    "title": "Iraq, Kurdish authorities reach border deal amid tensions",
-    "summary": "Iraqi, Kurdish authorities to establish a joint command to coordinate security operations along international borders.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
-    "publishedAt": "2026-12-21T03:41:30.000Z"
-  },
-  {
-    "id": "062ede49f81585e5",
-    "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-    "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
-    "publishedAt": "2026-12-21T03:20:39.000Z"
-  },
-  {
-    "id": "894968ab1e86ee99",
-    "title": "Copper mine in Chile still spilling contaminated water into river",
-    "summary": "Mine operator, UK-based Anglo American, blames the spill on increased water flow from snowmelt in the Andes.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
-    "publishedAt": "2026-12-21T03:15:23.000Z"
   }
 ]
