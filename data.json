@@ -1,5 +1,86 @@
 [
   {
+    "id": "68c077cb55eec76b",
+    "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
+    "summary": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmr44019er32o",
+    "publishedAt": "2026-12-21T13:01:36.000Z"
+  },
+  {
+    "id": "23292b3935c19826",
+    "title": "Scientists make recyclable plastic from carbon dioxide in double advance",
+    "summary": "‘Truly exciting discovery’ by Japanese chemists tackles two critical environmental challenges in one go.",
+    "category": "Science",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/science/2026/dec/21/japan-scientists-make-recyclable-plastic-from-carbon-dioxide",
+    "publishedAt": "2026-12-21T13:00:36.000Z"
+  },
+  {
+    "id": "75d2336ab0447f9c",
+    "title": "EU sends experts to Serbia to help investigate explosives factory blasts",
+    "summary": "Brussels ‘deeply concerned’ at reports that US believes Russian spies were behind explosions that killed at least 16.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts",
+    "publishedAt": "2026-12-21T12:49:50.000Z"
+  },
+  {
+    "id": "fad45fea1151b672",
+    "title": "India vs Sri Lanka T20 cricket series: Schedule, time, teams, livestreaming",
+    "summary": "World champions India host neighbours Sri Lanka in a three-match T20 series to wrap up the year. Here's what to know.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/21/india-sri-lanka-cricket-t20-series-schedule-time-teams-livestreaming?traffic_source=rss",
+    "publishedAt": "2026-12-21T12:49:40.000Z"
+  },
+  {
+    "id": "04b08a8852538710",
+    "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+    "summary": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o",
+    "publishedAt": "2026-12-21T12:47:35.000Z"
+  },
+  {
+    "id": "ee211e9cf582e190",
+    "title": "Why would I deceive you? How the techlash took over screens in 2026",
+    "summary": "Artificial, The Altruists and You Can See Everything took on big tech this year, processing grim headlines and existential threats to humanity.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/film/2026/dec/21/how-techlash-took-over-screens-2026",
+    "publishedAt": "2026-12-21T12:46:00.000Z"
+  },
+  {
+    "id": "a8f74311d28908fe",
+    "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
+    "summary": "Unusual communal behaviour spotted on Saturday after an OpenAI employee connected an unvetted, experimental model to the internet.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
+    "publishedAt": "2026-12-21T12:35:50.000Z"
+  },
+  {
+    "id": "190fce0567c5c260",
+    "title": "‘He betrayed and violated me,’ says Joanne Young, who was drugged and raped by her husband and strangers",
+    "summary": "Court where Philip Young is to be sentenced hears that his then wife had an unviable pregnancy as a result of the abuse.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/21/joanne-young-court-hearing-drugged-raped-by-husband-philip-young",
+    "publishedAt": "2026-12-21T12:31:28.000Z"
+  },
+  {
+    "id": "0d10cb774fd1e35f",
+    "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
+    "summary": "The \"big three\" of Japanese comics and animation lead announcements at the fan convention.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko",
+    "publishedAt": "2026-12-21T12:15:31.000Z"
+  },
+  {
     "id": "f5fc6c5af73a4842",
     "title": "North Korea’s growing nuclear and missile arsenal, visualised",
     "summary": "Pyongyang has carried out six nuclear tests, has an estimated 60 warheads and has missiles that can reach the US.",
@@ -360,6 +441,15 @@
     "publishedAt": "2026-12-21T09:47:43.000Z"
   },
   {
+    "id": "e50ed8007ad345c6",
+    "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+    "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+    "publishedAt": "2026-12-21T09:41:29.000Z"
+  },
+  {
     "id": "41e822b7a82bbe02",
     "title": "Real Madrid down Deportivo 3-0 as Mbappe scores twice, Atletico win",
     "summary": "Jose Mourinho's second-placed side moved to 43 points after overcoming a defiant Deportivo, who sit 13th on 19.",
@@ -718,6 +808,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
     "publishedAt": "2026-12-21T03:41:30.000Z"
+  },
+  {
+    "id": "062ede49f81585e5",
+    "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+    "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+    "publishedAt": "2026-12-21T03:20:39.000Z"
   },
   {
     "id": "894968ab1e86ee99",
@@ -1249,104 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
     "publishedAt": "2026-12-20T16:10:12.000Z"
-  },
-  {
-    "id": "ec5eaab00a119eca",
-    "title": "Fourth baby dies from severe cold in Gaza",
-    "summary": "NGOs warn that Israel's obstruction of humanitarian aid into Gaza is putting children and families at risk.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
-    "publishedAt": "2026-12-20T16:02:09.000Z"
-  },
-  {
-    "id": "f8d580bd734b9768",
-    "title": "Ranulph Fiennes stepson calls for overhaul of power of attorney system",
-    "summary": "Alex Millington-Cotes says court case against his mother, Fiennes’ wife, was unfortunate but necessary.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/20/ranulph-fiennes-stepson-power-of-attorney-overhaul",
-    "publishedAt": "2026-12-20T15:57:53.000Z"
-  },
-  {
-    "id": "f866bbab4f4e6986",
-    "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
-    "summary": "US and South Korea face heightened tensions over trade deficits and military cost disagreements.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
-    "publishedAt": "2026-12-20T15:55:49.000Z"
-  },
-  {
-    "id": "7762004fac659c94",
-    "title": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
-    "summary": "In its waning days, Republican-controlled Senate lets more than 100 Trump nominations sail through.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss",
-    "publishedAt": "2026-12-20T15:40:39.000Z"
-  },
-  {
-    "id": "75aff228b864646b",
-    "title": "England beat South Africa by 218 runs in first Test to take 1-0 series lead",
-    "summary": "Gus Atkinson takes ⁠⁠4-51 as ⁠⁠England claim a convincing 218-run win over South Africa ⁠⁠on day four of ​the first Test.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss",
-    "publishedAt": "2026-12-20T15:38:12.000Z"
-  },
-  {
-    "id": "fc185133a6ce96b9",
-    "title": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
-    "summary": "Carmaker says some I-Pace models now require software update cutting maximum capacity to 90% due to ‘thermal overload’ risk.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk",
-    "publishedAt": "2026-12-20T15:33:54.000Z"
-  },
-  {
-    "id": "e5b1ccedca7d62e8",
-    "title": "Haley Stevens says she would consider working for Trump despite being a Democrat",
-    "summary": "Stevens infuriated fellow Democrats by endorsing Republican Michigan Senate nominee over Abdul El-Sayed.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/20/haley-stevens-michigan-trump-administration-role",
-    "publishedAt": "2026-12-20T15:33:41.000Z"
-  },
-  {
-    "id": "7b58fe4596c22070",
-    "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
-    "summary": "Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
-    "publishedAt": "2026-12-20T15:29:28.000Z"
-  },
-  {
-    "id": "dc943bb425ef3246",
-    "title": "Explosion near Tehran kills two in suspected assassination",
-    "summary": "Iran's judiciary orders an inquiry into the blast that killed 'senior expert' and his driver.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
-    "publishedAt": "2026-12-20T14:58:40.000Z"
-  },
-  {
-    "id": "c79eca7340f43b6c",
-    "title": "Ukraine targets key bridge linking Crimea and Russia with 200 drones",
-    "summary": "Ukraine has repeatedly targeted the road and rail bridge, which is considered a symbol of Russia's control of the Crimean peninsula it annexed in 2014.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344",
-    "publishedAt": "2026-12-20T14:57:15.000Z"
-  },
-  {
-    "id": "c587b96b8c7b8ef7",
-    "title": "Christmas Day temperatures in UK could hit 15C, says Met Office",
-    "summary": "Forecasters rule out white Christmas as they predict one of the warmest on record.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/20/christmas-day-weather-temperature-met-office",
-    "publishedAt": "2026-12-20T14:49:43.000Z"
   }
 ]
