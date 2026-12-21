@@ -1,5 +1,14 @@
 [
   {
+    "id": "991fd120563c5ea2",
+    "title": "Mick Gatto charged with fraud and weapons offences",
+    "summary": "Victoria police will allege Gatto and his wife ‘dishonestly reduced debts owed to a government agency’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
+    "publishedAt": "2026-12-21T02:38:07.000Z"
+  },
+  {
     "id": "f804715ae072a2e3",
     "title": "US braces for storm that could bring Christmas travel disruption",
     "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
@@ -232,6 +241,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/israeli-city-celebrates-interfaith-holiday-arab-jewish-tensions-139076267",
     "publishedAt": "2026-12-20T18:50:04.000Z"
+  },
+  {
+    "id": "d515b246e896757b",
+    "title": "Australia is being swamped by cyber attacks, but it's far from alone",
+    "summary": "With reports of new cyber incidents still coming thick and fast, it can be tempting to wonder why Australian institutions, in particular, are under siege by cyber criminals. The answer may not be what you think.",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-21/cyber-attacks-targeting-australia-global-issue/107510270",
+    "publishedAt": "2026-12-20T18:45:53.000Z"
   },
   {
     "id": "37399e5f9fd45c64",
@@ -1330,23 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/uk-news/2026/dec/19/king-charles-to-give-christmas-message-from-highgrove-home-for-first-time",
     "publishedAt": "2026-12-19T23:16:17.000Z"
-  },
-  {
-    "id": "f98b98a2c59347df",
-    "title": "UN set for caretaker leader: Here’s what we know",
-    "summary": "Members of the UN Security Council will meet on Monday to formalise their choice for the interim leader.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
-    "publishedAt": "2026-12-19T23:11:19.000Z"
-  },
-  {
-    "id": "f3ebdae91bc08cd2",
-    "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-    "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
-    "publishedAt": "2026-12-19T23:05:29.000Z"
   }
 ]
