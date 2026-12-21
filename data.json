@@ -1,5 +1,32 @@
 [
   {
+    "id": "4d4c4ecee4e78913",
+    "title": "Christmas pudding rises to the occasion as lighter options get their just deserts",
+    "summary": "Traditional heavy pud thought to be in steady decline in Britain but Waitrose is reporting strong sales growth.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/lifeandstyle/2026/dec/21/christmas-pudding-rises-to-the-occasion-waitrose",
+    "publishedAt": "2026-12-21T00:01:19.000Z"
+  },
+  {
+    "id": "608cc3fdb1349452",
+    "title": "Cocaine addiction recovery like 'wakening from the dead'",
+    "summary": "Callum Whoriskey, who started drinking and taking drugs from the age of 15, shares his journey by posting videos on TikTok.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm9300d9gdjqo",
+    "publishedAt": "2026-12-21T00:00:06.000Z"
+  },
+  {
+    "id": "3cddaaa27878505e",
+    "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+    "summary": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+    "publishedAt": "2026-12-20T23:32:03.000Z"
+  },
+  {
     "id": "4b95d0a002464246",
     "title": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
     "summary": "Re-elected Brazilian president appoints three other cabinet members, all of whom are current ministers.",
@@ -538,6 +565,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
     "publishedAt": "2026-12-20T13:00:06.000Z"
+  },
+  {
+    "id": "937f136c4ce4e5d3",
+    "title": "Gunfire kills two, wounds several at largest Hezbollah rally in Beirut",
+    "summary": "The largest anti-government rally in Lebanon's capital has ended in bloodshed after unidentified gunfire killed two and wounded several others.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090",
+    "publishedAt": "2026-12-20T12:52:08.000Z"
   },
   {
     "id": "176334225e81e7ee",
@@ -1312,41 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
     "publishedAt": "2026-12-19T20:24:59.000Z"
-  },
-  {
-    "id": "b8eeb788d2b79ee4",
-    "title": "Burnham demands anonymous briefings against King Charles ‘stop immediately’",
-    "summary": "PM resists call for ‘leak inquiry’ after government sources quoted criticising king’s intervention over proposals for Lords reform.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
-    "publishedAt": "2026-12-19T20:11:49.000Z"
-  },
-  {
-    "id": "3946919c35a4b265",
-    "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-    "summary": "Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
-    "publishedAt": "2026-12-19T20:02:06.000Z"
-  },
-  {
-    "id": "b308388adb95d168",
-    "title": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
-    "summary": "Gakpo scores two goal either side of a James Maddison strike for Tottenham, as Spurs let down by wasteful finishing.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss",
-    "publishedAt": "2026-12-19T19:53:00.000Z"
-  },
-  {
-    "id": "69c3ec3f82efeb88",
-    "title": "Thousands are expected in Israel's biggest protest yet since Eisenkot took office",
-    "summary": "Thousands of anti-government protesters are expected to gather in Israel for the largest rally since Prime Minister Gadi Eisenkot took office earlier this month.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/thousands-expected-israels-biggest-protest-eisenkot-office-139063667",
-    "publishedAt": "2026-12-19T19:39:51.000Z"
   }
 ]
