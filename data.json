@@ -1,5 +1,41 @@
 [
   {
+    "id": "9daaf5b5bc1601ba",
+    "title": "Man who killed 10 people at Buffalo grocery store convicted of racial hate crimes",
+    "summary": "Charge carries possible death sentence as Payton Gendron, 23, already serving life prison sentence for murder.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/21/payton-gendron-hate-crime-buffalo-shooting",
+    "publishedAt": "2026-12-21T20:50:56.000Z"
+  },
+  {
+    "id": "968396b9bcc45358",
+    "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+    "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o",
+    "publishedAt": "2026-12-21T20:46:23.000Z"
+  },
+  {
+    "id": "e7c351c567c59408",
+    "title": "Sydney woman charged with domestic violence murder over death of one-year-old",
+    "summary": "Police allege the boy suffered head injury following incident at Seven Hills home.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb",
+    "publishedAt": "2026-12-21T20:43:50.000Z"
+  },
+  {
+    "id": "e6d153ebbd2de146",
+    "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
+    "summary": "Authority says citizens' information was protected, just days after a cyberattack on Spain's rail operator.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss",
+    "publishedAt": "2026-12-21T20:27:31.000Z"
+  },
+  {
     "id": "54f324ce231accc3",
     "title": "New Jersey shooting death toll rises to four after grandmother dies in hospital",
     "summary": "Shooter was killed by police in early December after fatally shooting two children at a home and later a police officer.",
@@ -223,6 +259,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/uk-news/2026/dec/21/former-prince-andrew-tells-court-man-who-sprinted-at-land-rover-seemed-hostile-threat",
     "publishedAt": "2026-12-21T16:33:02.000Z"
+  },
+  {
+    "id": "6fd07bad35504451",
+    "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+    "summary": "Miner says it has halted discharges that it blamed on Andes snowmelt and is working to stop more spills into waterway.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+    "publishedAt": "2026-12-21T16:32:03.000Z"
   },
   {
     "id": "38bd7c5cacc87724",
@@ -1303,50 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cm1dvdpdwxw9o",
     "publishedAt": "2026-12-21T05:49:49.000Z"
-  },
-  {
-    "id": "27c89ffe7a5a723a",
-    "title": "Four Seasons singer Frankie Valli has died aged 92",
-    "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
-    "publishedAt": "2026-12-21T05:35:00.000Z"
-  },
-  {
-    "id": "fe906aadae8e7465",
-    "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
-    "summary": "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o",
-    "publishedAt": "2026-12-21T05:29:11.000Z"
-  },
-  {
-    "id": "9bae9e7fdb479c00",
-    "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
-    "summary": "Torrential rains in San Vicente leave one person missing and homes buried under mud, rocks and debris.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
-    "publishedAt": "2026-12-21T05:20:53.000Z"
-  },
-  {
-    "id": "448a0127046b5e6d",
-    "title": "European investigators to help Serbia establish cause of deadly explosion",
-    "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
-    "publishedAt": "2026-12-21T05:14:59.000Z"
-  },
-  {
-    "id": "4779fcb48a9ed836",
-    "title": "China detains 60 people in diseased pork scandal",
-    "summary": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o",
-    "publishedAt": "2026-12-21T05:06:46.000Z"
   }
 ]
