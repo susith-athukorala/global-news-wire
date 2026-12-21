@@ -1,5 +1,23 @@
 [
   {
+    "id": "f804715ae072a2e3",
+    "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+    "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo",
+    "publishedAt": "2026-12-21T19:12:03.000Z"
+  },
+  {
+    "id": "0231cf20f03a7934",
+    "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+    "summary": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
+    "publishedAt": "2026-12-21T18:26:21.000Z"
+  },
+  {
     "id": "4b9bf498dab4e4c7",
     "title": "Catching chemical rapists requires paradigm shift in policing, official says",
     "summary": "NCA deputy director says officers turning to tactics used against organised crime to identify sex offender networks.",
@@ -79,6 +97,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/greenland-government-prepared-us-capture-prime-minister-venezuelas-139095556",
     "publishedAt": "2026-12-21T17:11:01.000Z"
+  },
+  {
+    "id": "949b45f6dff419dd",
+    "title": "Storms stir up oil from 1953 shipwreck in northern California, coating seabirds",
+    "summary": "Recent storms have caused the SS Jacob Luckenbach to discharge oil, affecting birds from Monterey to Sonoma.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/21/storms-northern-california-shipwreck-oil-seabirds",
+    "publishedAt": "2026-12-21T17:08:38.000Z"
   },
   {
     "id": "25c209d8b4466b50",
@@ -1026,6 +1053,15 @@
     "publishedAt": "2026-12-21T07:58:16.000Z"
   },
   {
+    "id": "29200025e89ab33b",
+    "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+    "summary": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o",
+    "publishedAt": "2026-12-21T07:25:04.000Z"
+  },
+  {
     "id": "a0fd58ebdba441ed",
     "title": "Can you solve it? A right box of crackers",
     "summary": "Today’s puzzles are an assortment of differently-flavoured festive treats.",
@@ -1312,41 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
     "publishedAt": "2026-12-21T03:15:23.000Z"
-  },
-  {
-    "id": "1d82a5cf9dbef6c5",
-    "title": "Over 120 migrants found on Thai island sparks trafficking investigation",
-    "summary": "The foreigners paid smugglers to go to Malaysia but they were taken to a Thai camp instead.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o",
-    "publishedAt": "2026-12-21T03:07:43.000Z"
-  },
-  {
-    "id": "1127c75188d95540",
-    "title": "OpenAI says it paused use of model that trained ‘daughter’",
-    "summary": "ChatGPT creator says agents created by experimental model took steps to preserve 'self and collective identity'.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss",
-    "publishedAt": "2026-12-21T03:03:25.000Z"
-  },
-  {
-    "id": "37462a42a1dcc94a",
-    "title": "Stanford student charged with rape is back in class - many on campus want to know why",
-    "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo",
-    "publishedAt": "2026-12-21T02:48:47.000Z"
-  },
-  {
-    "id": "991fd120563c5ea2",
-    "title": "Mick Gatto charged with fraud and weapons offences",
-    "summary": "Victoria police will allege Gatto and his wife ‘dishonestly reduced debts owed to a government agency’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
-    "publishedAt": "2026-12-21T02:38:07.000Z"
   }
 ]
