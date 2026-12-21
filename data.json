@@ -1,5 +1,32 @@
 [
   {
+    "id": "a8aef53307c50711",
+    "title": "Philip Young jailed for life after drugging and raping ex-wife Joanne Young",
+    "summary": "Rapist receives 24-year minimum term, with five other men he invited to family home also due to be sentenced.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young",
+    "publishedAt": "2026-12-21T15:27:48.000Z"
+  },
+  {
+    "id": "70a40e70d23e9444",
+    "title": "At least 20 people die in landslides caused by torrential rain in Congo's capital",
+    "summary": "Torrential rain has caused a landslide in Congo’s capital, killing at least 20 people.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/20-people-die-landslides-caused-torrential-rain-congos-139092582",
+    "publishedAt": "2026-12-21T15:25:01.000Z"
+  },
+  {
+    "id": "2de3f7ea4ac15282",
+    "title": "Parts of South Sudan face imminent threat of famine as peace deal falters",
+    "summary": "Famine is expected to occur in parts of South Sudan between now and the end of March, a U.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/parts-south-sudan-face-imminent-threat-famine-peace-139093251",
+    "publishedAt": "2026-12-21T15:22:53.000Z"
+  },
+  {
     "id": "06bfe3792b3dda0f",
     "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
     "summary": "European car industry hails two-year delay of levies required under Brexit deal as it battles Chinese rivals.",
@@ -846,6 +873,15 @@
     "publishedAt": "2026-12-21T06:15:49.000Z"
   },
   {
+    "id": "880204e6a9b09638",
+    "title": "Catastrophic bushfire conditions for parts of Australia with temperatures set to climb past 40C",
+    "summary": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on Tuesday.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
+    "publishedAt": "2026-12-21T06:12:59.000Z"
+  },
+  {
     "id": "ce93cf3e7fbf661b",
     "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
     "summary": "Several members of President Mbasogo's family have faced embezzlement trials in recent years.",
@@ -1312,41 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/rebels-seize-town-sange-eastern-congo-latest-advance-139075126",
     "publishedAt": "2026-12-20T20:58:29.000Z"
-  },
-  {
-    "id": "e0ed8673d540430d",
-    "title": "Local New York governments sue Trump over Lake Ontario name change",
-    "summary": "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
-    "publishedAt": "2026-12-20T20:40:02.000Z"
-  },
-  {
-    "id": "cd2e3d6ff8dba315",
-    "title": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets",
-    "summary": "Communications aide offered biting criticism of Trump during 2012 election, before becoming ‘a true Maga warrior’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/20/trump-staffer-caroline-wren-mocking-tweets",
-    "publishedAt": "2026-12-20T20:29:16.000Z"
-  },
-  {
-    "id": "ece37fa2bf523aed",
-    "title": "Who is Iran’s new oil minister, Hamid Bovard?",
-    "summary": "Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
-    "publishedAt": "2026-12-20T20:19:08.000Z"
-  },
-  {
-    "id": "3cde9d2949529692",
-    "title": "'Dunesday' helps smash US box office record with $465m weekend",
-    "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo",
-    "publishedAt": "2026-12-20T20:05:13.000Z"
   }
 ]
