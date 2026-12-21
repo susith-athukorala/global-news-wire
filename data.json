@@ -1,5 +1,68 @@
 [
   {
+    "id": "0212fc8afda17c30",
+    "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+    "summary": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+    "publishedAt": "2026-12-21T21:56:24.000Z"
+  },
+  {
+    "id": "94ac4f93b6039c9c",
+    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+    "publishedAt": "2026-12-21T21:43:20.000Z"
+  },
+  {
+    "id": "4a7be11989c67986",
+    "title": "Swans players foreshadow defamation against lawyers of women accusing them of sexual assault",
+    "summary": "Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matter.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
+    "publishedAt": "2026-12-21T21:41:01.000Z"
+  },
+  {
+    "id": "2f68478a3eb2c2d9",
+    "title": "Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children",
+    "summary": "Trump praises Musk, who pledged to match shares for child investment accounts, as ‘very spectacular’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
+    "publishedAt": "2026-12-21T21:34:35.000Z"
+  },
+  {
+    "id": "265918240e37e18f",
+    "title": "Ex-Olympian moves to sue Trump administration over reflecting pool ‘smear campaign’",
+    "summary": "David Hearn was charged with intentionally damaging the pool and court ordered case against him dismissed.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/21/david-hearn-legal-claim-reflecting-pool",
+    "publishedAt": "2026-12-21T21:27:51.000Z"
+  },
+  {
+    "id": "23cb07098683c4bb",
+    "title": "Israel orders Palestinians near Jerusalem to demolish their own homes",
+    "summary": "Residents of Anata have until January 7 to tear down homes and businesses they say were built with Palestinian permits.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
+    "publishedAt": "2026-12-21T21:21:22.000Z"
+  },
+  {
+    "id": "a4ca13f76843788c",
+    "title": "British court sentences man to life for raping ex-wife in Pelicot-like case",
+    "summary": "Joanne Young chose to waive her anonymity, saying she hoped case would encourage other victims to come forward.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss",
+    "publishedAt": "2026-12-21T20:59:07.000Z"
+  },
+  {
     "id": "9daaf5b5bc1601ba",
     "title": "Man who killed 10 people at Buffalo grocery store convicted of racial hate crimes",
     "summary": "Charge carries possible death sentence as Payton Gendron, 23, already serving life prison sentence for murder.",
@@ -72,6 +135,15 @@
     "publishedAt": "2026-12-21T20:00:43.000Z"
   },
   {
+    "id": "056e465b9546db62",
+    "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+    "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo",
+    "publishedAt": "2026-12-21T19:58:49.000Z"
+  },
+  {
     "id": "5ad3f5f4ec3854de",
     "title": "Survivors return to Sudan town amid allegations of RSF water poisoning",
     "summary": "Investigations uncover evidence of deliberate water poisoning linked to deaths in Sudan’s al-Hilaliya.",
@@ -124,6 +196,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/uk-news/2026/dec/21/chemical-rapists-philip-young-paradigm-shift-police-nca",
     "publishedAt": "2026-12-21T18:05:05.000Z"
+  },
+  {
+    "id": "626a73cadb306968",
+    "title": "China vows 'resolute measures' if US tightens AI chip export laws",
+    "summary": "The US House is set to vote on three bills that, if passed into law, would dramatically restrict chip exports to both China and many of the US's allies.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-22/china-nvidia-us-ai-chips-house-senate-laws/107526340",
+    "publishedAt": "2026-12-21T18:01:45.000Z"
   },
   {
     "id": "afd19d304f02902d",
@@ -331,6 +412,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young",
     "publishedAt": "2026-12-21T15:27:48.000Z"
+  },
+  {
+    "id": "d44697cd78d3affb",
+    "title": "Andrew Mountbatten-Windsor says he feared alleged attacker was 'hostile threat'",
+    "summary": "The former prince details how a dog walk around the Sandringham estate was derailed by a man wearing a balaclava, who allegedly pursued him and his protection officer.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-22/mountbatten-windsor-alleged-attacker-court/107526278",
+    "publishedAt": "2026-12-21T15:25:25.000Z"
   },
   {
     "id": "70a40e70d23e9444",
@@ -558,6 +648,15 @@
     "publishedAt": "2026-12-21T13:37:32.000Z"
   },
   {
+    "id": "27c89ffe7a5a723a",
+    "title": "Four Seasons singer Frankie Valli dies aged 92",
+    "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
+    "publishedAt": "2026-12-21T13:26:08.000Z"
+  },
+  {
     "id": "7b5b44ae6a83c7a5",
     "title": "Serbia seeks probe into blasts: Why is Russia being blamed?",
     "summary": "Finger of blame on Russia comes as Moscow is linked to sabotage events across Europe in recent years.",
@@ -583,6 +682,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida?traffic_source=rss",
     "publishedAt": "2026-12-21T13:13:56.000Z"
+  },
+  {
+    "id": "448a0127046b5e6d",
+    "title": "European investigators to help Serbia establish cause of deadly explosion",
+    "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
+    "publishedAt": "2026-12-21T13:08:30.000Z"
   },
   {
     "id": "68c077cb55eec76b",
@@ -736,6 +844,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss",
     "publishedAt": "2026-12-21T11:59:08.000Z"
+  },
+  {
+    "id": "e04785cc03f2a0c0",
+    "title": "'Political crisis' hits Malaysia as governing coalition quits",
+    "summary": "The next few days will be critical to see if Malaysia's prime minister can survive or whether the country will be heading to the polls, according to an Asian studies professor.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-21/malaysia-governing-coalition-withdraws-anwar-ibrahim-support/107526054",
+    "publishedAt": "2026-12-21T11:50:48.000Z"
   },
   {
     "id": "cb1ba4fe50f3834c",
@@ -1231,122 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/key-partner-malaysia-anwars-government-pulls-support-ministers-139084236",
     "publishedAt": "2026-12-21T06:56:54.000Z"
-  },
-  {
-    "id": "190969951248f9cd",
-    "title": "Philippine president names senator ally to replace ousted vice president",
-    "summary": "Philippine President Ferdinand Marcos Jr. has named a veteran senator and former popular TV comedian as the new vice president.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/philippine-president-names-senator-ally-replace-ousted-vice-139084674",
-    "publishedAt": "2026-12-21T06:55:14.000Z"
-  },
-  {
-    "id": "c9248a0c2b09e661",
-    "title": "Sir Jonathan Pryce says dementia diagnosis support should be more than just a leaflet",
-    "summary": "The Welsh actor, who has played characters with dementia, reflects on experiences within his own family.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go",
-    "publishedAt": "2026-12-21T06:31:12.000Z"
-  },
-  {
-    "id": "d6da97c6815b95d5",
-    "title": "Beavers return to Castle Howard estate",
-    "summary": "The mother and three kits have been transported from Scotland.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6ly7yg24ddwo",
-    "publishedAt": "2026-12-21T06:20:50.000Z"
-  },
-  {
-    "id": "8d48a80bc4a6498b",
-    "title": "Kashmir’s papier-mache Christmas craft caught in crossfire of distant wars",
-    "summary": "For decades, Christmas orders provided a crucial source of income for the disputed region's artisans.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars?traffic_source=rss",
-    "publishedAt": "2026-12-21T06:15:49.000Z"
-  },
-  {
-    "id": "880204e6a9b09638",
-    "title": "Catastrophic bushfire conditions for parts of Australia with temperatures set to climb past 40C",
-    "summary": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on Tuesday.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
-    "publishedAt": "2026-12-21T06:12:59.000Z"
-  },
-  {
-    "id": "ce93cf3e7fbf661b",
-    "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
-    "summary": "Several members of President Mbasogo's family have faced embezzlement trials in recent years.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo",
-    "publishedAt": "2026-12-21T06:10:07.000Z"
-  },
-  {
-    "id": "05c4307273d4145d",
-    "title": "Blaring YouTube shorts and conversations on loudspeaker: Australians are fed up with poor public transport etiquette",
-    "summary": "Guardian Australia asks readers if they support a UK-style crackdown on ‘headphone dodgers’. Frustrated travellers vent in droves.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/21/blaring-youtube-shorts-and-conversations-on-loudspeaker-australians-are-fed-up-with-poor-public-transport-etiquette",
-    "publishedAt": "2026-12-21T06:02:24.000Z"
-  },
-  {
-    "id": "ead18cbb575adf33",
-    "title": "Frontline staff cast doubt on viability of Andy Burnham’s rough sleeper pledge",
-    "summary": "Experts warn of obstacles to ‘permanent’ Everyone In policy such as complex cases and unsuitable accommodation.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/society/2026/dec/21/homelessness-burnham-rough-sleeper-pledge-frontline-staff-doubt",
-    "publishedAt": "2026-12-21T06:00:29.000Z"
-  },
-  {
-    "id": "25686f83b98a17c8",
-    "title": "Drivers in Great Britain given right to challenge ‘rip-off’ private parking fines",
-    "summary": "RAC hails ‘landmark day for drivers’ in England, Scotland and Wales under government’s new code of practice.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/money/2026/dec/21/drivers-great-britain-right-to-challenge-private-car-park-fines-charges",
-    "publishedAt": "2026-12-21T06:00:27.000Z"
-  },
-  {
-    "id": "0ac2fe1b4ee6dbe9",
-    "title": "In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve",
-    "summary": "Despite a Russian airstrike damaging the National Opera of Ukraine, rehearsals are under way for a new ballet, Shchedryk: One Song, Millions of Lives.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength",
-    "publishedAt": "2026-12-21T06:00:26.000Z"
-  },
-  {
-    "id": "36918c3de2d3e1b2",
-    "title": "Controversial park homes fee could be scrapped",
-    "summary": "It follows the government's review of the 10% sales fee arrangement in the park homes sector.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo",
-    "publishedAt": "2026-12-21T05:59:06.000Z"
-  },
-  {
-    "id": "12336ff561e67aac",
-    "title": "China confirms first Mers virus cases since 2015, including one death",
-    "summary": "Virus infected three people over 50 with underlying medical conditions in Urumqi, the WHO says.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
-    "publishedAt": "2026-12-21T05:58:56.000Z"
-  },
-  {
-    "id": "d03df32d50a06d15",
-    "title": "Hundreds given free meals at Christmas event",
-    "summary": "A successful festive appeal has ensured 300 people receive Christmas dinner and donated essentials.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm1dvdpdwxw9o",
-    "publishedAt": "2026-12-21T05:49:49.000Z"
   }
 ]
