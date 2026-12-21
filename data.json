@@ -1,5 +1,41 @@
 [
   {
+    "id": "8123446599a47215",
+    "title": "Cyberattack targets Libya’s government websites, disrupts services",
+    "summary": "Technical teams are investigating the cyberattack on Libya's servers as its origins and full impact remain unclear.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+    "publishedAt": "2026-12-21T00:37:47.000Z"
+  },
+  {
+    "id": "fcedd58368ca1f5e",
+    "title": "US Senate passes export-control bill amid Nvidia concerns",
+    "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+    "publishedAt": "2026-12-21T00:19:42.000Z"
+  },
+  {
+    "id": "3ebbc269a099a90d",
+    "title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
+    "summary": "Families sheltering in northeastern Nigeria say they were forced to abandon their homes and livelihoods.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
+    "publishedAt": "2026-12-21T00:10:26.000Z"
+  },
+  {
+    "id": "5bd765f23ee3a7a3",
+    "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
+    "summary": "The actor pleaded for AI guardrails on Saturday Night Live. On Sunday, a Washington Post-Ipsos poll found that 70% of Americans believe AI could lead to a doomsday event.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+    "publishedAt": "2026-12-21T00:08:55.000Z"
+  },
+  {
     "id": "4d4c4ecee4e78913",
     "title": "Christmas pudding rises to the occasion as lighter options get their just deserts",
     "summary": "Traditional heavy pud thought to be in steady decline in Britain but Waitrose is reporting strong sales growth.",
@@ -349,6 +385,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
     "publishedAt": "2026-12-20T14:58:40.000Z"
+  },
+  {
+    "id": "c79eca7340f43b6c",
+    "title": "Ukraine targets key bridge linking Crimea and Russia with 200 drones",
+    "summary": "Ukraine has repeatedly targeted the road and rail bridge, which is considered a symbol of Russia's control of the Crimean peninsula it annexed in 2014.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344",
+    "publishedAt": "2026-12-20T14:57:15.000Z"
   },
   {
     "id": "c587b96b8c7b8ef7",
@@ -718,6 +763,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo",
     "publishedAt": "2026-12-20T10:57:22.000Z"
+  },
+  {
+    "id": "0789d29a9d0efad3",
+    "title": "Hundreds arrested as France cracks down on cost-of-living protests",
+    "summary": "French police arrest hundreds of protesters and use tear gas to contain crowds demonstrating against the high cost of living.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-20/france-police-arrests-cost-of-living-anti-government-protests/107522040",
+    "publishedAt": "2026-12-20T10:43:35.000Z"
   },
   {
     "id": "9dd2c0794afa4d0f",
@@ -1294,59 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
     "publishedAt": "2026-12-19T22:11:36.000Z"
-  },
-  {
-    "id": "d1f9923c42da20ca",
-    "title": "Doctors could have saved my husband's life - but they let him die",
-    "summary": "Raymond Morris needed urgent bowel surgery but doctors decided not to operate.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo",
-    "publishedAt": "2026-12-19T22:01:06.000Z"
-  },
-  {
-    "id": "e6e1083deb2ca924",
-    "title": "Brazilian Supreme Court reduces sentences in pro-Bolsonaro 2023 riot convictions",
-    "summary": "A Brazilian Supreme Court justice has reduced sentences for dozens involved in a coup attempt by supporters of former President Jair Bolsonaro.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/brazilian-supreme-court-reduces-sentences-pro-bolsonaro-2023-139065423",
-    "publishedAt": "2026-12-19T21:31:01.000Z"
-  },
-  {
-    "id": "b5963100d97bae5d",
-    "title": "Three survivors rescued after US boat strike in Pacific",
-    "summary": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
-    "publishedAt": "2026-12-19T21:10:29.000Z"
-  },
-  {
-    "id": "1dc4d457724d3451",
-    "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
-    "summary": "Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
-    "publishedAt": "2026-12-19T20:56:48.000Z"
-  },
-  {
-    "id": "b6d539caec915fbd",
-    "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
-    "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo",
-    "publishedAt": "2026-12-19T20:38:17.000Z"
-  },
-  {
-    "id": "3df8437188b4f41b",
-    "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
-    "summary": "Renfe hasn't confirmed how many customers have been affected but has asked website users to take precautions.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
-    "publishedAt": "2026-12-19T20:24:59.000Z"
   }
 ]
