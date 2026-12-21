@@ -1,5 +1,23 @@
 [
   {
+    "id": "d03df32d50a06d15",
+    "title": "Hundreds given free meals at Christmas event",
+    "summary": "A successful festive appeal has ensured 300 people receive Christmas dinner and donated essentials.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm1dvdpdwxw9o",
+    "publishedAt": "2026-12-21T05:49:49.000Z"
+  },
+  {
+    "id": "9bae9e7fdb479c00",
+    "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
+    "summary": "Torrential rains in San Vicente leave one person missing and homes buried under mud, rocks and debris.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
+    "publishedAt": "2026-12-21T05:20:53.000Z"
+  },
+  {
     "id": "4779fcb48a9ed836",
     "title": "China detains 60 people in diseased pork scandal",
     "summary": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
@@ -466,6 +484,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords",
     "publishedAt": "2026-12-20T18:13:58.000Z"
+  },
+  {
+    "id": "a5f052443ce756a6",
+    "title": "How the cost of Christmas has changed since COVID",
+    "summary": "The increased cost of living has dominated many conversations in 2026. So consider this my Christmas gift to you: a price guide on how the cost of Christmas has changed.",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-21/how-the-cost-of-christmas-has-changed-since-covid/107519658",
+    "publishedAt": "2026-12-20T18:00:00.000Z"
   },
   {
     "id": "edc75d46da8f9af6",
@@ -1321,32 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o",
     "publishedAt": "2026-12-20T05:26:43.000Z"
-  },
-  {
-    "id": "3df151b405d61140",
-    "title": "‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg",
-    "summary": "Police across Uttar Pradesh shoot the accused in 'half encounters' as part of a pattern of extrajudicial punishment.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss",
-    "publishedAt": "2026-12-20T05:17:46.000Z"
-  },
-  {
-    "id": "3e92f04f30abe0db",
-    "title": "Zapatistas join Mexico’s searching mothers in historic march for the disappeared",
-    "summary": "Members of Mexico’s Zapatista movement marchis alongside families of the disappeared in Mexico City in a demonstration that brings together the Zapatistas’ decades-long struggle for Indigenous rights and the families’ fight to find their missing relatives.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/zapatistas-join-mexicos-searching-mothers-historic-march-disappeared-139068126",
-    "publishedAt": "2026-12-20T04:27:34.000Z"
-  },
-  {
-    "id": "157858c07da2b79f",
-    "title": "Vance calls out hecklers as he's booed at conservative conference",
-    "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
-    "publishedAt": "2026-12-20T04:15:07.000Z"
   }
 ]
