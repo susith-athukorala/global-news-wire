@@ -1,5 +1,68 @@
 [
   {
+    "id": "d326f2f57cf563a2",
+    "title": "Dad who beat cancer sails solo across the Atlantic less than a year after diagnosis",
+    "summary": "Luke Rossiter was diagnosed with Hodgkin lymphoma last Christmas, and has endured a tough 12 months.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq5y1j49lpjpo",
+    "publishedAt": "2026-12-21T23:02:58.000Z"
+  },
+  {
+    "id": "57250d8fc99ca58d",
+    "title": "Sleep warning to parents over winter spike in baby deaths",
+    "summary": "A five-year review found a spike in deaths of babies under a year old during the winter months, unrelated to seasonal viruses.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq0kk4y76g1zo",
+    "publishedAt": "2026-12-21T22:53:02.000Z"
+  },
+  {
+    "id": "4aebc6aada679ad3",
+    "title": "Israel's new government is facing massive protests and violence",
+    "summary": "Israel braces for further unrest as anti-government protests turn violent, with clashes exposing deepening divisions over the country's new coalition.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/21/nx-s1-6086806/israels-new-government-is-facing-massive-protests-and-violence",
+    "publishedAt": "2026-12-21T22:51:28.000Z"
+  },
+  {
+    "id": "f8a8a2da4d1b0084",
+    "title": "California sues DraftKings for allegedly running illegal sports betting platform",
+    "summary": "Rob Bonta, the state attorney general, had penned an opinion stating that fantasy sports games constitute betting.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/21/california-sues-draftkings-sports-betting-platform",
+    "publishedAt": "2026-12-21T22:34:24.000Z"
+  },
+  {
+    "id": "b2a136a8be46a4b6",
+    "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+    "summary": "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+    "publishedAt": "2026-12-21T22:29:58.000Z"
+  },
+  {
+    "id": "3676bf6cf6b90454",
+    "title": "Inspectors had already shut two rides at Glasgow funfair where woman was badly injured",
+    "summary": "Health and Safety Executive attended Irn-Bru Carnival day before ride cart reportedly overturned on to people.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival",
+    "publishedAt": "2026-12-21T22:27:16.000Z"
+  },
+  {
+    "id": "29ca204521c2a079",
+    "title": "Social ranking may shape these monkeys' immune response, new study suggests",
+    "summary": "A study in Science Advances finds that macaques with higher social standing have stronger antibody responses to flu vaccines — a partial physiological explanation for social determinants of health.",
+    "category": "Science",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/21/nx-s1-6081348/social-ranking-may-shape-these-monkeys-immune-response-new-study-suggests",
+    "publishedAt": "2026-12-21T22:18:54.000Z"
+  },
+  {
     "id": "0212fc8afda17c30",
     "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
     "summary": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal.",
@@ -7,6 +70,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
     "publishedAt": "2026-12-21T21:56:24.000Z"
+  },
+  {
+    "id": "98e16030e805e3d8",
+    "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+    "summary": "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
+    "publishedAt": "2026-12-21T21:55:59.000Z"
   },
   {
     "id": "94ac4f93b6039c9c",
@@ -1215,6 +1287,15 @@
     "publishedAt": "2026-12-21T09:11:46.000Z"
   },
   {
+    "id": "190969951248f9cd",
+    "title": "Philippine president names senator ally to replace ousted vice president",
+    "summary": "Philippine President Ferdinand Marcos Jr. has named a veteran senator and former popular TV comedian as the new vice president.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/philippine-president-names-senator-ally-replace-ousted-vice-139084674",
+    "publishedAt": "2026-12-21T09:06:17.000Z"
+  },
+  {
     "id": "97f97a141f8dffdf",
     "title": "Gaza at a crossroads: Can Palestinians move beyond survival?",
     "summary": "Gaza looks to 2027 as people suffer in the winter rain without shelter, while Israel's new leaders offer little hope.",
@@ -1267,86 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
     "publishedAt": "2026-12-21T08:28:59.000Z"
-  },
-  {
-    "id": "6893fb07dc4d2673",
-    "title": "Two Saudi diplomats accused of rape reportedly flee UK",
-    "summary": "Suspects believed to have returned to Saudi Arabia as Foreign Office calls for allegations to be fully investigated.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/21/saudi-diplomats-uk-rape-allegations",
-    "publishedAt": "2026-12-21T08:07:42.000Z"
-  },
-  {
-    "id": "837efc03f801d81a",
-    "title": "Museum realises pre-Raphaelite ‘copy’ is an original Rossetti masterpiece",
-    "summary": "‘Almost florid’ brushstrokes provide clue that Cambridge gallery’s painting was by co-founder of 1800s artistic movement.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/artanddesign/2026/dec/21/museum-realises-pre-raphaelite-copy-is-an-original-rossetti-masterpiece",
-    "publishedAt": "2026-12-21T08:00:28.000Z"
-  },
-  {
-    "id": "f364732d80e99a91",
-    "title": "China confirms three MERS cases to WHO",
-    "summary": "China’s National Disease Control and Prevention Administration notifies the UN agency of three confirmed cases.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss",
-    "publishedAt": "2026-12-21T07:58:16.000Z"
-  },
-  {
-    "id": "29200025e89ab33b",
-    "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-    "summary": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o",
-    "publishedAt": "2026-12-21T07:25:04.000Z"
-  },
-  {
-    "id": "a0fd58ebdba441ed",
-    "title": "Can you solve it? A right box of crackers",
-    "summary": "Today’s puzzles are an assortment of differently-flavoured festive treats.",
-    "category": "Science",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/science/2026/dec/21/can-you-solve-it-a-right-box-of-crackers",
-    "publishedAt": "2026-12-21T07:10:27.000Z"
-  },
-  {
-    "id": "77eb41a0a9388e22",
-    "title": "Thames Water’s creditors spend more than £100k on social media ads in PR effort",
-    "summary": "Adverts on Instagram, Facebook and X come as group tries to avoid temporary nationalisation of debt-laden utility.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/21/thames-water-creditors-social-media-ads-pr-effort-to-avoid-temporary-nationalisation",
-    "publishedAt": "2026-12-21T07:00:29.000Z"
-  },
-  {
-    "id": "dee85004bd7f2727",
-    "title": "Bank cyber-attacks: how to pick a second account so you can get cash",
-    "summary": "From a back-up account to a credit card, precautions you can take to help you if your primary account is out of action.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/money/2026/dec/21/bank-cyber-attacks-what-can-you-do-to-make-sure-you-can-access-cash",
-    "publishedAt": "2026-12-21T07:00:28.000Z"
-  },
-  {
-    "id": "1bd4853d2ef4b306",
-    "title": "How ‘first of a kind’ UK factory is leading the way on flexible semiconductors",
-    "summary": "Innovative tech could sell in products from luxury clothes to wearable devices – and chip maker Pragmatic aims to scale up worldwide.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/21/pragmatic-semiconductor-flexible-chips-durham-tech-wearables",
-    "publishedAt": "2026-12-21T07:00:27.000Z"
-  },
-  {
-    "id": "1fc80b1fb59ee6f0",
-    "title": "Key partner in Malaysia Anwar's govt pulls support, ministers to resign in major blow",
-    "summary": "A key partner in Malaysian Prime Minister Anwar Ibrahim’s unity government has withdrawn its support, dealing a major blow to his ruling alliance.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/key-partner-malaysia-anwars-government-pulls-support-ministers-139084236",
-    "publishedAt": "2026-12-21T06:56:54.000Z"
   }
 ]
