@@ -1,5 +1,50 @@
 [
   {
+    "id": "86084e36f1294739",
+    "title": "Iraq, Kurdish authorities reach border deal amid tensions",
+    "summary": "Iraqi, Kurdish authorities to establish a joint command to coordinate security operations along international borders.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
+    "publishedAt": "2026-12-21T03:41:30.000Z"
+  },
+  {
+    "id": "894968ab1e86ee99",
+    "title": "Copper mine in Chile still spilling contaminated water into river",
+    "summary": "Mine operator, UK-based Anglo American, blames the spill on increased water flow from snowmelt in the Andes.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
+    "publishedAt": "2026-12-21T03:15:23.000Z"
+  },
+  {
+    "id": "1d82a5cf9dbef6c5",
+    "title": "Over 120 migrants found on Thai island sparks trafficking investigation",
+    "summary": "The foreigners paid smugglers to go to Malaysia but they were taken to a Thai camp instead.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o",
+    "publishedAt": "2026-12-21T03:07:43.000Z"
+  },
+  {
+    "id": "1127c75188d95540",
+    "title": "OpenAI says it paused use of model that trained ‘daughter’",
+    "summary": "ChatGPT creator says agents created by experimental model took steps to preserve 'self and collective identity'.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss",
+    "publishedAt": "2026-12-21T03:03:25.000Z"
+  },
+  {
+    "id": "37462a42a1dcc94a",
+    "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+    "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo",
+    "publishedAt": "2026-12-21T02:48:47.000Z"
+  },
+  {
     "id": "991fd120563c5ea2",
     "title": "Mick Gatto charged with fraud and weapons offences",
     "summary": "Victoria police will allege Gatto and his wife ‘dishonestly reduced debts owed to a government agency’",
@@ -7,6 +52,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
     "publishedAt": "2026-12-21T02:38:07.000Z"
+  },
+  {
+    "id": "29200025e89ab33b",
+    "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+    "summary": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o",
+    "publishedAt": "2026-12-21T02:10:32.000Z"
   },
   {
     "id": "f804715ae072a2e3",
@@ -45,6 +99,24 @@
     "publishedAt": "2026-12-21T01:19:57.000Z"
   },
   {
+    "id": "d3d977c853fd21cd",
+    "title": "Russia behind Serbia's deadly factory blasts, US intelligence finds",
+    "summary": "A US intelligence assessment points to Russia’s military intelligence service as being behind last week’s deadly explosions at a Serbian explosives plant that killed 17 and injured 1,700.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-21/us-intelligence-finds-russia-behind-serbia-factory-explosions/107523336",
+    "publishedAt": "2026-12-21T00:58:53.000Z"
+  },
+  {
+    "id": "ed9b0a7e943e5618",
+    "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+    "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo",
+    "publishedAt": "2026-12-21T00:43:14.000Z"
+  },
+  {
     "id": "8123446599a47215",
     "title": "Cyberattack targets Libya’s government websites, disrupts services",
     "summary": "Technical teams are investigating the cyberattack on Libya's servers as its origins and full impact remain unclear.",
@@ -54,6 +126,24 @@
     "publishedAt": "2026-12-21T00:37:47.000Z"
   },
   {
+    "id": "adbac87d7d0da961",
+    "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+    "summary": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would that Canada is a reliable partner.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro",
+    "publishedAt": "2026-12-21T00:28:22.000Z"
+  },
+  {
+    "id": "4a5866232e7e575b",
+    "title": "We're optimistic about the new Spanish government",
+    "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c607441zejvjo",
+    "publishedAt": "2026-12-21T00:27:51.000Z"
+  },
+  {
     "id": "fcedd58368ca1f5e",
     "title": "US Senate passes export-control bill amid Nvidia concerns",
     "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips.",
@@ -61,6 +151,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
     "publishedAt": "2026-12-21T00:19:42.000Z"
+  },
+  {
+    "id": "884e5dc1a8d5f756",
+    "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+    "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo",
+    "publishedAt": "2026-12-21T00:12:22.000Z"
   },
   {
     "id": "3ebbc269a099a90d",
@@ -162,6 +261,15 @@
     "publishedAt": "2026-12-20T22:03:12.000Z"
   },
   {
+    "id": "53f4a01a3c78e31d",
+    "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+    "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do",
+    "publishedAt": "2026-12-20T21:06:14.000Z"
+  },
+  {
     "id": "e0ed8673d540430d",
     "title": "Local New York governments sue Trump over Lake Ontario name change",
     "summary": "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.",
@@ -187,6 +295,24 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
     "publishedAt": "2026-12-20T20:19:08.000Z"
+  },
+  {
+    "id": "3cde9d2949529692",
+    "title": "'Dunesday' helps smash US box office record with $465m weekend",
+    "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo",
+    "publishedAt": "2026-12-20T20:05:13.000Z"
+  },
+  {
+    "id": "ade89585a624bb30",
+    "title": "New Israeli prime minister condemns violent pro-Netanyahu protests",
+    "summary": "Ministers in Gadi Eisenkot's government accuse Benjamin Netanyahu of encouraging violence for political gain.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-21/israeli-protests-condemned-eisenkot-netanyahu/107522498",
+    "publishedAt": "2026-12-20T20:01:47.000Z"
   },
   {
     "id": "3262a91c4288c34a",
@@ -1222,131 +1348,5 @@
     "source": "ABC Australia",
     "link": "https://www.abc.net.au/news/2026-12-20/vice-presient-jd-vance-heckled-at-turning-point-americafest/107521102",
     "publishedAt": "2026-12-20T02:04:39.000Z"
-  },
-  {
-    "id": "4803cad61b4beddf",
-    "title": "Serbia seeks international help to investigate factory explosion",
-    "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo",
-    "publishedAt": "2026-12-20T02:00:53.000Z"
-  },
-  {
-    "id": "be587c8106d8e1aa",
-    "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
-    "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o",
-    "publishedAt": "2026-12-20T01:15:27.000Z"
-  },
-  {
-    "id": "57fb70ec6f541382",
-    "title": "Crowds in France defy bans on cost of living protests as 70,000 police are deployed",
-    "summary": "French authorities have deployed 70,000 police officers and banned demonstrations after activists called for new protests over the cost of living.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/france-deploys-70000-police-imposes-restrictions-ahead-cost-139058120",
-    "publishedAt": "2026-12-20T01:10:18.000Z"
-  },
-  {
-    "id": "8920ddfb26a8063c",
-    "title": "China cancels 'Dune: Part Three' screenings after designer's comments on Dalai Lama",
-    "summary": "China has canceled some screenings of “Dune: Part Three,” apparently following comments by the film’s costume designer about the Dalai Lama.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/china-cancels-dune-part-premiere-screenings-139057289",
-    "publishedAt": "2026-12-20T01:09:39.000Z"
-  },
-  {
-    "id": "deb6eab46287b2a2",
-    "title": "Jordan to execute three men for deadly church attack, state media say",
-    "summary": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
-    "publishedAt": "2026-12-20T00:54:42.000Z"
-  },
-  {
-    "id": "1ee2288cf9f8263c",
-    "title": "This family share a home with young offenders - and say it's tougher than regular prison",
-    "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cjy5x549lenro",
-    "publishedAt": "2026-12-20T00:49:44.000Z"
-  },
-  {
-    "id": "d4790e1f4aca8643",
-    "title": "I asked an AI bot to make my phone calls. Here's what happened",
-    "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
-    "publishedAt": "2026-12-20T00:40:33.000Z"
-  },
-  {
-    "id": "c321bbb59a1a3c5c",
-    "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-    "summary": "The government department said it had taken some online forms and portals offline on Sunday as fallout over widespread hacks continues.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-    "publishedAt": "2026-12-20T00:29:45.000Z"
-  },
-  {
-    "id": "143f5a81210e7dfe",
-    "title": "Discovering birdsong's secret language during my painful year",
-    "summary": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo",
-    "publishedAt": "2026-12-20T00:17:49.000Z"
-  },
-  {
-    "id": "f6dc2ce22d737ec8",
-    "title": "Police officers injured as Israel anti-government protests turn violent",
-    "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
-    "publishedAt": "2026-12-20T00:05:23.000Z"
-  },
-  {
-    "id": "358158ca036691f3",
-    "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
-    "summary": "More than 60 injured after security forces open fire to disperse protesters blocking highways in central Bangladesh.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
-    "publishedAt": "2026-12-19T23:46:30.000Z"
-  },
-  {
-    "id": "0a44da014c100f72",
-    "title": "Iran claims the US is arming dissidents. Is it true?",
-    "summary": "Iran said nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
-    "publishedAt": "2026-12-19T23:44:32.000Z"
-  },
-  {
-    "id": "ce86e9eb33ee66db",
-    "title": "Prince William names Sydney as host of 2027 Earthshot prize with region ‘rising to meet’ challenges facing planet",
-    "summary": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
-    "publishedAt": "2026-12-19T23:39:51.000Z"
-  },
-  {
-    "id": "6f208f84c3bbeb66",
-    "title": "King Charles to give Christmas message from Highgrove home for first time",
-    "summary": "Annual broadcast will give viewers glimpses of Gloucestershire property interior, which is not open to the public.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/19/king-charles-to-give-christmas-message-from-highgrove-home-for-first-time",
-    "publishedAt": "2026-12-19T23:16:17.000Z"
   }
 ]
