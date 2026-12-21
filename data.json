@@ -1,5 +1,158 @@
 [
   {
+    "id": "9723549120695a73",
+    "title": "Theatre project shines the spotlight on ageism",
+    "summary": "Project seeks people of different ages to challenge ageism in a show at Coventry’s Belgrade Theatre.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq0kk4r81jnmo",
+    "publishedAt": "2026-12-21T11:05:29.000Z"
+  },
+  {
+    "id": "00e989f47b31cf99",
+    "title": "Pope Leo XIV presses Vatican to show humility and act faster for abuse survivors",
+    "summary": "Pope Leo XIV has told cardinals, bishops and priests they must do more to help abuse survivors heal.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/pope-leo-xiv-presses-vatican-show-humility-act-139085801",
+    "publishedAt": "2026-12-21T11:02:55.000Z"
+  },
+  {
+    "id": "1adbe4ee951735ac",
+    "title": "Darwin’s ‘tree of life’ sketch evolves into a garden at Cambridge college",
+    "summary": "Exclusive: Paths replicate lines of scientist’s drawing, with some ending abruptly to highlight extinction of species.",
+    "category": "Science",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/science/2026/dec/21/darwin-tree-of-life-sketch-evolves-garden-cambridge-college",
+    "publishedAt": "2026-12-21T11:00:34.000Z"
+  },
+  {
+    "id": "b491bc29f24f4253",
+    "title": "Tatas for Toys strip show breaks own charity record for hospitalized children",
+    "summary": "Organizers say holiday-themed variety show, featuring pole dances and skits, raised $70,000 to buy toys for Oregon kids.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/21/portland-tatas-for-toys-christmas-donations",
+    "publishedAt": "2026-12-21T11:00:33.000Z"
+  },
+  {
+    "id": "9ae0493560162a33",
+    "title": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
+    "summary": "President's visit with UN force comes as tensions simmer between Lebanese government and Hezbollah.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss",
+    "publishedAt": "2026-12-21T10:51:04.000Z"
+  },
+  {
+    "id": "876330a66a2e3b8e",
+    "title": "South East Water shareholders exploring possible sale",
+    "summary": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo",
+    "publishedAt": "2026-12-21T10:50:14.000Z"
+  },
+  {
+    "id": "ee602280221c3979",
+    "title": "Former Serbian prime minister and others arrested for alleged corruption",
+    "summary": "Serbian authorities have arrested former Prime Minister Milos Vucevic and eight others on suspicion of corruption.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/former-serbian-prime-minister-arrested-alleged-corruption-139085245",
+    "publishedAt": "2026-12-21T10:44:14.000Z"
+  },
+  {
+    "id": "2c94a965a9483ffd",
+    "title": "European investigators visit Serbia after explosives factory blasts kill 16 people",
+    "summary": "European investigators are visiting Serbia after a series of blasts at an explosives factory killed 16 people and injured over 1,700.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/european-investigators-visit-serbia-after-explosives-factory-blasts-139085802",
+    "publishedAt": "2026-12-21T10:44:07.000Z"
+  },
+  {
+    "id": "fff176af3e6e59ce",
+    "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+    "summary": "Bridge links Crimea to Russia by straddling the Kerch Strait, which divides the Sea of Azov from the Black Sea.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
+    "publishedAt": "2026-12-21T10:43:05.000Z"
+  },
+  {
+    "id": "d3ce681ea6063ee9",
+    "title": "Sicily approves €500 per month grants for young people who stay on the island",
+    "summary": "Regional government’s bid to stem ongoing exodus means Sicilians aged 18 to 25 can claim up to €6,000 per year to help cover rent or education.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/dec/21/sicily-grants-for-young-people-stay",
+    "publishedAt": "2026-12-21T10:39:38.000Z"
+  },
+  {
+    "id": "4dd69c5eef09ade5",
+    "title": "Thai authorities rescue 240 people, probe suspected trafficking network",
+    "summary": "Police find migrants, including Bangladeshis and members of Rohingya community, held in detention camps on Thai islands.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network?traffic_source=rss",
+    "publishedAt": "2026-12-21T10:35:35.000Z"
+  },
+  {
+    "id": "3ba53455b5c2444d",
+    "title": "UN to appoint caretaker secretary general as UK row with UAE deepens",
+    "summary": "Catherine Pollard expected to take up role as supporters of blocked Emirati candidate Lana Nusseibeh round on Britain.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+    "publishedAt": "2026-12-21T10:34:37.000Z"
+  },
+  {
+    "id": "3529bae93fbabb61",
+    "title": "Lack of economic hope in UK puts democracy at risk, study finds",
+    "summary": "Researchers warn ‘bleak mood’ could fuel support for an authoritarian leader if PM’s 10-year plan fails to improve finances.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/21/lack-of-economic-hope-uk-democracy-risk-study",
+    "publishedAt": "2026-12-21T10:30:26.000Z"
+  },
+  {
+    "id": "9bc2e84728deaff8",
+    "title": "New Zealand end 15-year wait for Test win over Australia in dramatic style",
+    "summary": "New Zealand end 15 years of trans-Tasman torment to beat ⁠an injury-hit Australia by 77 runs in ⁠a thrilling Test.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/21/new-zealand-australia-second-test-adelaide-fisher-ravindra-rae-cricket?traffic_source=rss",
+    "publishedAt": "2026-12-21T10:24:48.000Z"
+  },
+  {
+    "id": "ff0e1fcae7d9fdef",
+    "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+    "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
+    "publishedAt": "2026-12-21T10:22:56.000Z"
+  },
+  {
+    "id": "0107b59a05978b57",
+    "title": "Iran pitch invader, 13, hailed by women’s rights activist Narges Mohammadi",
+    "summary": "Arefeh Azimi, 13, was not wearing the mandatory headscarf when she ran onto the pitch during a football match.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/21/iran-pitch-invader-13-hailed-by-womens-rights-activist-narges-mohammadi?traffic_source=rss",
+    "publishedAt": "2026-12-21T10:14:05.000Z"
+  },
+  {
+    "id": "2e344a4e2500c24a",
+    "title": "Truck, bus crash on highway in UAE’s Sharjah, killing 12",
+    "summary": "At least 31 people injured in highway accident, 11 of them seriously, Sharjah police said.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12?traffic_source=rss",
+    "publishedAt": "2026-12-21T10:11:01.000Z"
+  },
+  {
     "id": "b01894733937ed1c",
     "title": "Sunrise vigil remembers trees felled by developers",
     "summary": "A protest has taken place after trees and hedgerows were cut down to make room for a cycle path.",
@@ -7,6 +160,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cmx28822q3zpo",
     "publishedAt": "2026-12-21T10:10:25.000Z"
+  },
+  {
+    "id": "092d7f7349c90612",
+    "title": "Egypt’s iconic singer Mohamed Mounir dies aged 72",
+    "summary": "Egypt culture ministry says \"the passing of an artist of Mohamed Mounir's stature represents a great loss to the arts\".",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/21/egypts-iconic-singer-mohamed-mounir-dies-aged-72?traffic_source=rss",
+    "publishedAt": "2026-12-21T10:09:12.000Z"
   },
   {
     "id": "6050936d3d3cff5f",
@@ -1186,167 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/business/2026/dec/20/labour-net-migration-savings-care-workers-settlement-rules",
     "publishedAt": "2026-12-20T13:07:30.000Z"
-  },
-  {
-    "id": "42911cac4fd0335c",
-    "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
-    "summary": "Zelenskyy says Russia struck targets in seven regions overnight, including the railway in the southern city of Nikopol.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
-    "publishedAt": "2026-12-20T13:05:44.000Z"
-  },
-  {
-    "id": "a629fc8b7fe6a097",
-    "title": "Free Brazilian gym offers workouts, whey protein and dignity for homeless and recovering addicts",
-    "summary": "The Academia Social Papa Leao XIV gym operated since 2025 by Roman Catholic priest J&uacute;lio Lancellotti in partnership with a nonprofit gathers up to 40 people every day on Sao Paulo’s east side.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/free-brazilian-gym-offers-workouts-whey-protein-dignity-139071171",
-    "publishedAt": "2026-12-20T13:01:52.000Z"
-  },
-  {
-    "id": "a480ca3428777518",
-    "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
-    "summary": "Thousands of Hezbollah supporters have held their largest anti-government protest in weeks in Beirut.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/hezbollah-supporters-stream-beirut-biggest-anti-government-protest-139071172",
-    "publishedAt": "2026-12-20T13:01:50.000Z"
-  },
-  {
-    "id": "fc5e5d037055f977",
-    "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine",
-    "summary": "Pope Leo XIV has welcomed Cuba’s decision to release hundreds of prisoners in a Christmas pardon.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/pope-welcomes-christmas-initiatives-cuba-prisoner-release-russia-139071829",
-    "publishedAt": "2026-12-20T13:01:41.000Z"
-  },
-  {
-    "id": "9d4c2a3b4d299a2f",
-    "title": "Israel's prime minister condemns Tel Aviv protest that turned violent",
-    "summary": "Israel’s new prime minister, Gadi Eisenkot, has condemned the violence during a mass demonstration by supporters of his predecessor, Benjamin Netanyahu.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/israels-prime-minister-condemns-tel-aviv-protest-turned-139071924",
-    "publishedAt": "2026-12-20T13:01:40.000Z"
-  },
-  {
-    "id": "2c509c3c376a79a5",
-    "title": "India cricket board says funds recovered after bank cyberattack",
-    "summary": "Bank of Maharashtra reverses 39.2 million rupees debited from its account during the attack.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack?traffic_source=rss",
-    "publishedAt": "2026-12-20T13:01:20.000Z"
-  },
-  {
-    "id": "dbb4e9d89354be9d",
-    "title": "Researchers say ban on lesser-known psychedelics could hamper rollout of new medical treatments",
-    "summary": "As DEA moves to restrict access to certain psychedelics, researchers say they might help treat serious conditions.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/21/dea-psychedelics-schedule-i-medical-research",
-    "publishedAt": "2026-12-20T13:00:08.000Z"
-  },
-  {
-    "id": "c56235913be07fe4",
-    "title": "‘Mom, there’s no way’: why do some pro athletes think the US moon landing was fake?",
-    "summary": "Experts caution against sports teams promoting conspiracy theories as quirky hot takes in an age of misinformation.",
-    "category": "Science",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/21/sports-athletes-moon-landing-conspiracy-theory",
-    "publishedAt": "2026-12-20T13:00:07.000Z"
-  },
-  {
-    "id": "bc60099d7ea567dd",
-    "title": "How did a doctor banned from practicing medicine in Canada get board certified in Florida?",
-    "summary": "And why does he recommend industrial bleach and antiparasitics to treat Covid, flu and cancer?",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
-    "publishedAt": "2026-12-20T13:00:06.000Z"
-  },
-  {
-    "id": "937f136c4ce4e5d3",
-    "title": "Gunfire kills two, wounds several at largest Hezbollah rally in Beirut",
-    "summary": "The largest anti-government rally in Lebanon's capital has ended in bloodshed after unidentified gunfire killed two and wounded several others.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090",
-    "publishedAt": "2026-12-20T12:52:08.000Z"
-  },
-  {
-    "id": "176334225e81e7ee",
-    "title": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
-    "summary": "Before talks with US president, Israel’s new prime minister says troops will remain entrenched in Gaza.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss",
-    "publishedAt": "2026-12-20T12:46:41.000Z"
-  },
-  {
-    "id": "656ded0cc4746a14",
-    "title": "Drone attack in Sudan kills 13 civilians, rights group says",
-    "summary": "Emergency Lawyers blames Sudan’s army for deadly drone attack on displacement camp football field in Nyala.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
-    "publishedAt": "2026-12-20T12:33:11.000Z"
-  },
-  {
-    "id": "55621382300ec77b",
-    "title": "Pakistan and India in diplomatic spat over border killing",
-    "summary": "Pakistan and India have summoned each other’s senior diplomats to lodge protests over a shooting along their shared border.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/pakistan-india-diplomatic-spat-border-killing-139071272",
-    "publishedAt": "2026-12-20T12:11:47.000Z"
-  },
-  {
-    "id": "7b6112781c22678f",
-    "title": "How severe is Iran’s energy crisis as winter sets in?",
-    "summary": "Iran's president calls to conserve energy as parts of country faced subzero temperature over the weekend.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss",
-    "publishedAt": "2026-12-20T12:08:06.000Z"
-  },
-  {
-    "id": "7ed095528a43d3ce",
-    "title": "‘A pivotal time’: early 20th-century photographs offer glimpse of a vanished Britain",
-    "summary": "Janette Rosing amassed large collection that chronicles familiar townscapes before a wave of technological change.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/20/early-20th-century-photographs-glimpse-vanished-britain-janette-rosing-collection",
-    "publishedAt": "2026-12-20T12:00:10.000Z"
-  },
-  {
-    "id": "9e8a33bec06201ad",
-    "title": "FDA approves clinical trial for Chinese national to inject cancer patients with bleach: ‘This is insane’",
-    "summary": "Group greenlights Xuewu Liu, who calls himself ‘an independent inventor’, using chlorine dioxide on 100 people.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach",
-    "publishedAt": "2026-12-20T12:00:10.000Z"
-  },
-  {
-    "id": "aefe7a5cb7532d22",
-    "title": "Proposed changes to how personality disorders are classified could change treatment options",
-    "summary": "Existing treatments for personality disorders primarily draw from research on borderline personality disorder.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/20/personality-disorders-dsm-changes-treatment",
-    "publishedAt": "2026-12-20T12:00:09.000Z"
-  },
-  {
-    "id": "3dc30d7d96c30477",
-    "title": "EV owners on how ditching petrol has improved their finances: ‘It’s a huge saving’",
-    "summary": "Drivers say lower charging prices have eased cost of living pressure, but the UK government may still slash ZEV target.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/20/ev-electric-cars-ditching-petrol-improved-finances-save-money",
-    "publishedAt": "2026-12-20T12:00:08.000Z"
   }
 ]
