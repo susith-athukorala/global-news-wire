@@ -1,5 +1,14 @@
 [
   {
+    "id": "3b2a80ee2e91e0e9",
+    "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+    "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno",
+    "publishedAt": "2026-12-21T23:06:49.000Z"
+  },
+  {
     "id": "d326f2f57cf563a2",
     "title": "Dad who beat cancer sails solo across the Atlantic less than a year after diagnosis",
     "summary": "Luke Rossiter was diagnosed with Hodgkin lymphoma last Christmas, and has endured a tough 12 months.",
@@ -7,6 +16,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cq5y1j49lpjpo",
     "publishedAt": "2026-12-21T23:02:58.000Z"
+  },
+  {
+    "id": "1d0b3932261fd5b9",
+    "title": "Why Canada is asking citizens to keep cash on hand",
+    "summary": "New cyber-attack preparedness guidelines in Canada has sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o",
+    "publishedAt": "2026-12-21T23:02:47.000Z"
   },
   {
     "id": "57250d8fc99ca58d",
@@ -882,6 +900,15 @@
     "publishedAt": "2026-12-21T12:11:40.000Z"
   },
   {
+    "id": "1fc80b1fb59ee6f0",
+    "title": "Key partner in Malaysia Anwar's govt pulls support, ministers to resign in major blow",
+    "summary": "Malaysian Prime Minister Anwar Ibrahim says his government retains a comfortable parliamentary majority despite a key partner's withdrawal.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/key-partner-malaysia-anwars-government-pulls-support-ministers-139084236",
+    "publishedAt": "2026-12-21T12:10:14.000Z"
+  },
+  {
     "id": "f62ea92bf589076f",
     "title": "Rail traffic resumes on Crimea's Kerch Bridge day after Ukrainian attack, Russia says",
     "summary": "Rail traffic on the bridge linking Russia to Crimea has resumed after Ukrainian drone and rocket strikes damaged it.",
@@ -1321,32 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
     "publishedAt": "2026-12-21T08:42:47.000Z"
-  },
-  {
-    "id": "4a3aba6ab6e0fd63",
-    "title": "Two more ships attacked in Hormuz as Iran remains defiant",
-    "summary": "Foreign Minister Abbas Araghchi says Iran won't 'kneel before the enemy' despite US pressure.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
-    "publishedAt": "2026-12-21T08:37:50.000Z"
-  },
-  {
-    "id": "c5b9c64c528f3f08",
-    "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
-    "summary": "Rail operator warns passengers to be wary of unexpected emails, texts or ​calls, as Spain’s Renfe also reports incident.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
-    "publishedAt": "2026-12-21T08:31:35.000Z"
-  },
-  {
-    "id": "12b18e407758ff84",
-    "title": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
-    "summary": "Judge leading investigation into 2020 port explosion has issued arrest warrants for former senior military officials.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
-    "publishedAt": "2026-12-21T08:28:59.000Z"
   }
 ]
