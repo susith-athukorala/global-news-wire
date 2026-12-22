@@ -1,5 +1,14 @@
 [
   {
+    "id": "f5fdc91cb53fbbc2",
+    "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
+    "summary": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o",
+    "publishedAt": "2026-12-22T01:03:42.000Z"
+  },
+  {
     "id": "d19a23415e151ed0",
     "title": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
     "summary": "Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.",
@@ -565,6 +574,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/21/senate-sexual-relationship-ban",
     "publishedAt": "2026-12-21T15:44:12.000Z"
+  },
+  {
+    "id": "8ca2d782b490cf5e",
+    "title": "Tobacco firm Imperial Brands rejects fresh £29bn bid from US and Japanese rivals",
+    "summary": "FTSE 100 company that owns Davidoff cigarettes has rejected three offers from Altria and Japan Tobacco.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco",
+    "publishedAt": "2026-12-21T15:27:50.000Z"
   },
   {
     "id": "a8aef53307c50711",
@@ -1330,23 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know?traffic_source=rss",
     "publishedAt": "2026-12-21T09:47:43.000Z"
-  },
-  {
-    "id": "e50ed8007ad345c6",
-    "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-    "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
-    "publishedAt": "2026-12-21T09:41:29.000Z"
-  },
-  {
-    "id": "41e822b7a82bbe02",
-    "title": "Real Madrid down Deportivo 3-0 as Mbappe scores twice, Atletico win",
-    "summary": "Jose Mourinho's second-placed side moved to 43 points after overcoming a defiant Deportivo, who sit 13th on 19.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/21/real-madrid-down-deportivo-3-0-as-mbappe-scores-twice-atletico-win?traffic_source=rss",
-    "publishedAt": "2026-12-21T09:35:31.000Z"
   }
 ]
