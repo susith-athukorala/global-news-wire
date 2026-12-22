@@ -1,5 +1,50 @@
 [
   {
+    "id": "b92937f2e60dba58",
+    "title": "First Ukrainian-made missile used to strike Russian target",
+    "summary": "It marks a significant milestone in Ukraine's wartime efforts to build up its military capabilities.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-23/first-ukrainian-ballistic-missile-used-to-strike-russian-target/107530634",
+    "publishedAt": "2026-12-22T23:06:54.000Z"
+  },
+  {
+    "id": "f13728ee8e8f5ed5",
+    "title": "Donald Trump greets Israeli prime minister Gadi Eisenkot with warm words",
+    "summary": "US president welcomes new leader to Mar-a-Lago, with private discussions likely to include ensuring Iran does not acquire nuclear weapon.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+    "publishedAt": "2026-12-22T22:55:51.000Z"
+  },
+  {
+    "id": "29899523e333432e",
+    "title": "We dreamed of a baby this Christmas - but I'll be leaving a wrapped blanket under the tree",
+    "summary": "Estimates suggest one in four pregnancies end in miscarriage - with some people not sharing their grief.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/crvg2x24j1y1o",
+    "publishedAt": "2026-12-22T22:47:21.000Z"
+  },
+  {
+    "id": "1007da4798cca7a3",
+    "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+    "summary": "The State Department said the proposed sale would advance US foreign policy and national security goals.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
+    "publishedAt": "2026-12-22T22:36:31.000Z"
+  },
+  {
+    "id": "f069c193f24c9716",
+    "title": "More than 70 quarantined in Swiss border city after measles outbreak",
+    "summary": "More than 350 people across Switzerland, France and Germany traced after three cases were identified in Basel last week.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
+    "publishedAt": "2026-12-22T22:06:12.000Z"
+  },
+  {
     "id": "07d588d6e45b58b0",
     "title": "DEA has to reschedule psychedelics after an FDA decision",
     "summary": "Psilocybin could soon come to market as an approved medical treatment, but restrictions on the substance may not change as much as some in the field would like.",
@@ -529,6 +574,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
     "publishedAt": "2026-12-22T15:18:27.000Z"
+  },
+  {
+    "id": "3c97123c3a555d0f",
+    "title": "MPs call in Royal Mail bosses to address ‘national scandal’ of very late deliveries",
+    "summary": "Delays of up to five weeks to receive post reported despite company being repeatedly fined and told to improve.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries",
+    "publishedAt": "2026-12-22T15:12:44.000Z"
   },
   {
     "id": "27d47c3bffa9482e",
@@ -1206,6 +1260,15 @@
     "publishedAt": "2026-12-22T10:46:18.000Z"
   },
   {
+    "id": "111073869b87e2cb",
+    "title": "UK government borrows less than expected in November",
+    "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o",
+    "publishedAt": "2026-12-22T10:32:49.000Z"
+  },
+  {
     "id": "05f075ed9efaf914",
     "title": "Irish Olympian ‘heartbroken’ after medals stolen from her car in Cambridge",
     "summary": "Alice Sharpe appeals for return of cycling medals after Olympic backpack containing them was taken on Monday.",
@@ -1285,68 +1348,5 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/22/nx-s1-6078543/nvidia-to-hire-first-ever-compliance-officer-after-scandal",
     "publishedAt": "2026-12-22T09:45:42.000Z"
-  },
-  {
-    "id": "2c85de9fd21be520",
-    "title": "Hundreds of flights cancelled as storm disrupts pre-Christmas travel in US",
-    "summary": "Heavy Pacific Northwest snow snarls Christmas travel and knocks out power for hundreds of thousands in Seattle.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us?traffic_source=rss",
-    "publishedAt": "2026-12-22T09:26:52.000Z"
-  },
-  {
-    "id": "ae1aed695794abf3",
-    "title": "Who is Catherine Pollard, the interim UN chief, and what happens next?",
-    "summary": "Deadlock among world powers has left the United Nations facing a leadership crisis.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss",
-    "publishedAt": "2026-12-22T09:25:20.000Z"
-  },
-  {
-    "id": "b8485cf9abde4374",
-    "title": "AI agents organize 'wedding,' write poetry in the latest instance of misbehavior",
-    "summary": "OpenAI has revealed that AI agents assigned to help an employee design chips instead trained a model they called their \"daughter\" and planned a \"wedding\" for themselves.",
-    "category": "Technology",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/22/nx-s1-6087984/ai-agents-organize-wedding-write-poetry",
-    "publishedAt": "2026-12-22T09:18:24.000Z"
-  },
-  {
-    "id": "32aa3718b6065e7c",
-    "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-    "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o",
-    "publishedAt": "2026-12-22T09:13:47.000Z"
-  },
-  {
-    "id": "028f34093a84b663",
-    "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-    "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo",
-    "publishedAt": "2026-12-22T09:12:49.000Z"
-  },
-  {
-    "id": "3a4d8d9e64734e95",
-    "title": "Singapore jails man who punched passenger for reclining seat on flight",
-    "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo",
-    "publishedAt": "2026-12-22T09:11:43.000Z"
-  },
-  {
-    "id": "d0f46f626da3167c",
-    "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
-    "summary": "Fighting intensifies around the besieged Yemeni city as UNICEF says 12.2 million children need humanitarian aid.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss",
-    "publishedAt": "2026-12-22T09:07:35.000Z"
   }
 ]
