@@ -1,5 +1,59 @@
 [
   {
+    "id": "07d588d6e45b58b0",
+    "title": "DEA has to reschedule psychedelics after an FDA decision",
+    "summary": "Psilocybin could soon come to market as an approved medical treatment, but restrictions on the substance may not change as much as some in the field would like.",
+    "category": "Health",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/22/nx-s1-6079926/dea-has-to-reschedule-psychedelics-after-an-fda-decision",
+    "publishedAt": "2026-12-22T22:05:36.000Z"
+  },
+  {
+    "id": "5993a0e0d31d1efa",
+    "title": "Share Energy set to increase electricity prices by 21%",
+    "summary": "The supplier says it can no longer \"absorb\" an increase to the wholesale cost of electricity.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cxm224ey379lo",
+    "publishedAt": "2026-12-22T21:37:36.000Z"
+  },
+  {
+    "id": "90015a53e8e888b3",
+    "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+    "summary": "South-eastern city comes under intensifying strikes that Zelenskyy says are intended to split it in two by destroying its bridges.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+    "publishedAt": "2026-12-22T21:33:45.000Z"
+  },
+  {
+    "id": "87642be129a25fa2",
+    "title": "SpaceX’s Starship fully caught upon Earth re-entry for first time: ‘It could not have been more perfect’",
+    "summary": "Historic capture marks breakthrough in Elon Musk’s drive to make space launches cheaper via reusable spacecraft.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
+    "publishedAt": "2026-12-22T21:31:11.000Z"
+  },
+  {
+    "id": "2e9cfcd39f27ee8b",
+    "title": "New York governor pardons 50 Cent for decades-old drug convictions",
+    "summary": "Rapper and actor – real name Curtis Jackson – ‘deeply grateful’ to Kathy Hochul over offenses when he was 19.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/music/2026/dec/22/50-cent-pardon-kathy-hochul",
+    "publishedAt": "2026-12-22T21:22:22.000Z"
+  },
+  {
+    "id": "7257cffe4654b95e",
+    "title": "US plan to ‘erase’ a layer of public land management leads to widespread alarm",
+    "summary": "Interior secretary Doug Burgum launches reorganization of frontline agencies managing parks and conservation.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/22/trump-public-land-management",
+    "publishedAt": "2026-12-22T21:15:51.000Z"
+  },
+  {
     "id": "168131cf45f29afe",
     "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
     "summary": "UN boosts 2027 request to $4.6bn for the occupied West Bank and Gaza as Israeli restrictions drive up aid costs.",
@@ -360,6 +414,15 @@
     "publishedAt": "2026-12-22T16:29:28.000Z"
   },
   {
+    "id": "9c012e3316c185fe",
+    "title": "Fears for jailed Hong Kong tycoon Jimmy Lai after reported hospitalisation",
+    "summary": "Rights groups have expressed \"grave concern\" over Lai's \"rapidly worsening\" condition and \"serious fears for his life\".",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-23/jimmy-lai-reportedly-hospitalised/107530304",
+    "publishedAt": "2026-12-22T16:17:01.000Z"
+  },
+  {
     "id": "403c3006df1608fb",
     "title": "OpenAI agents wrote poetry and organized a 'wedding'",
     "summary": "Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\"",
@@ -367,6 +430,15 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
     "publishedAt": "2026-12-22T16:12:09.000Z"
+  },
+  {
+    "id": "f6b4cd6634bd208b",
+    "title": "‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’",
+    "summary": "Employers raise the bar for junior hires, who are taking on higher-level work as AI absorbs routine tasks.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
+    "publishedAt": "2026-12-22T16:00:07.000Z"
   },
   {
     "id": "aaa9d9bd7d24efb7",
@@ -990,6 +1062,15 @@
     "publishedAt": "2026-12-22T11:56:42.000Z"
   },
   {
+    "id": "10d1e125a1704f35",
+    "title": "UK borrows less than expected in November as debt interest rates fall",
+    "summary": "ONS reports figure of £8.7bn for last month, much lower than £10.2bn forecast by City economists.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
+    "publishedAt": "2026-12-22T11:53:39.000Z"
+  },
+  {
     "id": "20cd143c61938aa9",
     "title": "India bans ‘overseas citizens’, foreigners from antigovernment protests",
     "summary": "People holding Overseas Citizen of India cards and foreign nationals barred from participating in strikes and protests.",
@@ -1267,86 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss",
     "publishedAt": "2026-12-22T09:07:35.000Z"
-  },
-  {
-    "id": "3c97123c3a555d0f",
-    "title": "MPs call in Royal Mail bosses to address ‘national scandal’ of very late deliveries",
-    "summary": "Delays of up to five weeks to receive post reported despite company being repeatedly fined and told to improve.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries",
-    "publishedAt": "2026-12-22T09:00:03.000Z"
-  },
-  {
-    "id": "7da40ecaaca6a884",
-    "title": "Nitrogen dioxide pollution from vehicles has halved across western Europe, study shows",
-    "summary": "Scientists credit cleaner cars for 10-year turnaround but NO 2 levels remain above WHO guidelines in many cities.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/22/nitrogen-dioxide-pollution-vehicles-halved-across-western-europe",
-    "publishedAt": "2026-12-22T09:00:02.000Z"
-  },
-  {
-    "id": "ecdbc525fa2b3a20",
-    "title": "New Israeli PM Gadi Eisenkot to meet Donald Trump for first time on Tuesday",
-    "summary": "Israeli leader will attempt to wipe slate clean with Trump, who has vented publicly about his distrust of Netanyahu.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/22/gadi-eisenkot-donald-trump-first-meeting",
-    "publishedAt": "2026-12-22T09:00:01.000Z"
-  },
-  {
-    "id": "f8583bed32a6a372",
-    "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
-    "summary": "Watchdog reprimands tax office after millions of names and addresses were accessed by a ‘threat actor’ in 2023.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
-    "publishedAt": "2026-12-22T08:35:26.000Z"
-  },
-  {
-    "id": "8a3744bf5e14eccd",
-    "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
-    "summary": "Iran's Islamic Revolutionary Guard Corps (IRGC) says it targeted a US Patriot missile defence system.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
-    "publishedAt": "2026-12-22T08:14:20.000Z"
-  },
-  {
-    "id": "111073869b87e2cb",
-    "title": "Government borrows less than expected in November",
-    "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o",
-    "publishedAt": "2026-12-22T08:12:50.000Z"
-  },
-  {
-    "id": "967aa6455f88a83f",
-    "title": "Deal to unify Libya after 15 years of east-west division falters over incendiary report",
-    "summary": "Man proposed by US to become president allegedly linked to destabilisation plot against western Libya this summer.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/22/deal-unify-libya-after-15-years-east-west-division-falters-incendiary-report",
-    "publishedAt": "2026-12-22T08:00:03.000Z"
-  },
-  {
-    "id": "ae934ddb9087ebc5",
-    "title": "How did the Christmas No 1 race end up dominated by edgelords – and Amazon?",
-    "summary": "Big retailers have decided the Christmas No 1 race is still worth fighting – as have activists with axes to grind. Between them, the magic of this British tradition could be ebbing away.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/music/2026/dec/22/how-did-the-christmas-no-1-race-end-up-dominated-by-edgelords-and-amazon",
-    "publishedAt": "2026-12-22T08:00:03.000Z"
-  },
-  {
-    "id": "b1382dab85bfc807",
-    "title": "British billpayers: how are you preparing for January’s jump in the energy price cap?",
-    "summary": "The Ofgem cap leaps by 26% from the start of next year. How much do you expect your bill to rise by?",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/money/2026/dec/22/great-britain-january-ofgem-jump-in-energy-bills",
-    "publishedAt": "2026-12-22T08:00:03.000Z"
   }
 ]
