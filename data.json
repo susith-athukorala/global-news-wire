@@ -1,5 +1,59 @@
 [
   {
+    "id": "64e898552b865e7f",
+    "title": "European Union pushes back on new US chip restrictions in latest trade dispute",
+    "summary": "The European Union has expressed regret over new U.S. legislation aimed at restricting the sale of semiconductor chip manufacturing equipment to China and other countries considered U.S. adversaries.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/european-union-netherlands-push-back-new-us-chip-139114632",
+    "publishedAt": "2026-12-22T09:46:14.000Z"
+  },
+  {
+    "id": "72eb0cf8eec258bd",
+    "title": "Nvidia to hire first-ever compliance officer after scandal",
+    "summary": "Nvidia says it's hiring its first-ever compliance officer. Will the new hire help prevent the kinds of problems that called Jensen Huang's leadership into question?",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/22/nx-s1-6078543/nvidia-to-hire-first-ever-compliance-officer-after-scandal",
+    "publishedAt": "2026-12-22T09:45:42.000Z"
+  },
+  {
+    "id": "2c85de9fd21be520",
+    "title": "Hundreds of flights cancelled as storm disrupts pre-Christmas travel in US",
+    "summary": "Heavy Pacific Northwest snow snarls Christmas travel and knocks out power for hundreds of thousands in Seattle.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us?traffic_source=rss",
+    "publishedAt": "2026-12-22T09:26:52.000Z"
+  },
+  {
+    "id": "ae1aed695794abf3",
+    "title": "Who is Catherine Pollard, the interim UN chief, and what happens next?",
+    "summary": "Deadlock among world powers has left the United Nations facing a leadership crisis.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss",
+    "publishedAt": "2026-12-22T09:25:20.000Z"
+  },
+  {
+    "id": "b8485cf9abde4374",
+    "title": "AI agents organize 'wedding,' write poetry in the latest instance of misbehavior",
+    "summary": "OpenAI has revealed that AI agents assigned to help an employee design chips instead trained a model they called their \"daughter\" and planned a \"wedding\" for themselves.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/22/nx-s1-6087984/ai-agents-organize-wedding-write-poetry",
+    "publishedAt": "2026-12-22T09:18:24.000Z"
+  },
+  {
+    "id": "32aa3718b6065e7c",
+    "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+    "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o",
+    "publishedAt": "2026-12-22T09:13:47.000Z"
+  },
+  {
     "id": "028f34093a84b663",
     "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
     "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
@@ -7,6 +61,24 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo",
     "publishedAt": "2026-12-22T09:12:49.000Z"
+  },
+  {
+    "id": "3a4d8d9e64734e95",
+    "title": "Singapore jails man who punched passenger for reclining seat on flight",
+    "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo",
+    "publishedAt": "2026-12-22T09:11:43.000Z"
+  },
+  {
+    "id": "d0f46f626da3167c",
+    "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
+    "summary": "Fighting intensifies around the besieged Yemeni city as UNICEF says 12.2 million children need humanitarian aid.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss",
+    "publishedAt": "2026-12-22T09:07:35.000Z"
   },
   {
     "id": "3c97123c3a555d0f",
@@ -1276,77 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
     "publishedAt": "2026-12-21T14:00:38.000Z"
-  },
-  {
-    "id": "06d1077a8a3fbfd2",
-    "title": "New York governor Kathy Hochul endorses AOC in US Senate race",
-    "summary": "Hochul backs the progressive Democratic congresswoman’s 2028 bid for the upper chamber of Congress.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/21/aoc-senate-race-hochul",
-    "publishedAt": "2026-12-21T13:57:40.000Z"
-  },
-  {
-    "id": "eeabbe3075d0f29d",
-    "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
-    "summary": "Stoppage means hazardous journey via occupied southern Ukraine is only overland route from Russia to Crimea.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
-    "publishedAt": "2026-12-21T13:49:18.000Z"
-  },
-  {
-    "id": "dac5af86b04b4382",
-    "title": "Murder suspect who fled police custody at Georgia hospital found after manhunt",
-    "summary": "Eric Peppers, 20, fled from an Atlanta hospital where he was being treated for injuries he sustained in a shooting.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/21/georgia-murder-suspect-found",
-    "publishedAt": "2026-12-21T13:42:51.000Z"
-  },
-  {
-    "id": "e269e36c6de8d5b6",
-    "title": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
-    "summary": "Rift between the nuclear-armed neighbours widens, with hostility also spilling into cricket grounds and OTT platforms.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions?traffic_source=rss",
-    "publishedAt": "2026-12-21T13:40:58.000Z"
-  },
-  {
-    "id": "c54f64e44c30ac64",
-    "title": "Renowned Egyptian singer Mohamed Mounir dies at 72",
-    "summary": "Egyptian singer Mohamed Mounir, known for his distinctive voice and influence in the Arab world, has died at 72.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/renowned-egyptian-singer-mohamed-mounir-dies-72-139086032",
-    "publishedAt": "2026-12-21T13:38:26.000Z"
-  },
-  {
-    "id": "00e989f47b31cf99",
-    "title": "Pope Leo XIV presses Vatican to show humility and act faster for abuse survivors",
-    "summary": "Pope Leo XIV has told cardinals, bishops and priests they must do more to help abuse survivors heal.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/pope-leo-xiv-presses-vatican-show-humility-act-139085801",
-    "publishedAt": "2026-12-21T13:38:20.000Z"
-  },
-  {
-    "id": "f62ea92bf589076f",
-    "title": "Rail traffic resumes on Crimea's Kerch Bridge day after Ukrainian attack, Russia says",
-    "summary": "Rail traffic on the bridge linking Russia to the annexed Crimean Peninsula has resumed after Ukrainian drone and rocket strikes damaged it.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/rail-traffic-resumes-crimeas-kerch-bridge-day-after-139087421",
-    "publishedAt": "2026-12-21T13:38:17.000Z"
-  },
-  {
-    "id": "bf83828ab0f212f6",
-    "title": "New York doctor fired after pregnant patients were prescribed drugs without consent",
-    "summary": "New York City hospital fires doctor after dozens of pregnant patients prescribed medications without being told of risks.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/21/fired-doctor-pregnant-patients",
-    "publishedAt": "2026-12-21T13:37:32.000Z"
   }
 ]
