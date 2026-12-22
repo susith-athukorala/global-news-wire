@@ -1,5 +1,41 @@
 [
   {
+    "id": "a1070f80637ed4f6",
+    "title": "New York mass shooter convicted of hate crimes, may face death penalty",
+    "summary": "Jury finds Payton Gendron guilty of killing 10 Black people in the 2022 Buffalo supermarket attack.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
+    "publishedAt": "2026-12-22T03:40:06.000Z"
+  },
+  {
+    "id": "e596376480ce56ec",
+    "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+    "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/crlyy43184q7o",
+    "publishedAt": "2026-12-22T03:30:59.000Z"
+  },
+  {
+    "id": "a6eea8749e0ecd4e",
+    "title": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
+    "summary": "Revised document sets out rules for Claude when working with other AI systems.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
+    "publishedAt": "2026-12-22T03:24:09.000Z"
+  },
+  {
+    "id": "8338246394fbecbf",
+    "title": "UN Security Council recommends Catherine Pollard as interim chief",
+    "summary": "Deep divisions stall UNSC search for successor to outgoing Secretary-General Antonio Guterres.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
+    "publishedAt": "2026-12-22T03:03:14.000Z"
+  },
+  {
     "id": "d472a7c01335d279",
     "title": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
     "summary": "South Kivu authorities dispute the reported capture as renewed fighting sends civilians fleeing towards Burundi.",
@@ -1312,41 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12?traffic_source=rss",
     "publishedAt": "2026-12-21T10:11:01.000Z"
-  },
-  {
-    "id": "b01894733937ed1c",
-    "title": "Sunrise vigil remembers trees felled by developers",
-    "summary": "A protest has taken place after trees and hedgerows were cut down to make room for a cycle path.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmx28822q3zpo",
-    "publishedAt": "2026-12-21T10:10:25.000Z"
-  },
-  {
-    "id": "092d7f7349c90612",
-    "title": "Egypt’s iconic singer Mohamed Mounir dies aged 72",
-    "summary": "Egypt culture ministry says \"the passing of an artist of Mohamed Mounir's stature represents a great loss to the arts\".",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/21/egypts-iconic-singer-mohamed-mounir-dies-aged-72?traffic_source=rss",
-    "publishedAt": "2026-12-21T10:09:12.000Z"
-  },
-  {
-    "id": "6050936d3d3cff5f",
-    "title": "Escalating US threats against Cuba raise fears of surprise attack",
-    "summary": "Washington sends hundreds of troops for training amid new sanctions, echoing buildup to raid on Venezuela in January.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
-    "publishedAt": "2026-12-21T10:00:31.000Z"
-  },
-  {
-    "id": "ad845d4e6c9eb86a",
-    "title": "Doomsday prepping is having a mainstream moment. Here's why",
-    "summary": "When you think of a doomsday prepper, Maggie Stack is probably not the person who comes to mind. But modern anxieties over AI and global disruption have brought new faces to the movement.",
-    "category": "Technology",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/21/nx-s1-6080228/prepper-kits-doomsday-prepping-ai-threats",
-    "publishedAt": "2026-12-21T10:00:00.000Z"
   }
 ]
