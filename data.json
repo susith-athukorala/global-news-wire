@@ -1,5 +1,68 @@
 [
   {
+    "id": "41a646420c8bba40",
+    "title": "As the AfD enters power, some in eastern Germany organise to resist",
+    "summary": "After a far-right triumph in east Germany, local politicians and activists resist by building on community engagement.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/22/as-the-afd-enters-power-some-in-eastern-germany-organise-to-resist?traffic_source=rss",
+    "publishedAt": "2026-12-22T07:05:48.000Z"
+  },
+  {
+    "id": "35b6c3e2e50fb609",
+    "title": "Are Israel’s far-right media outlets and Nation State Law under attack?",
+    "summary": "PM Eisenkot denies plans to repeal the law or shut down far-right media outlets following accusations by Netanyahu.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/22/are-israels-far-right-media-outlets-and-nation-state-law-under-attack?traffic_source=rss",
+    "publishedAt": "2026-12-22T07:02:18.000Z"
+  },
+  {
+    "id": "804e4a6d26499b07",
+    "title": "‘We know the Russian threats’: how plans for a military drone factory divided an English village",
+    "summary": "Supporters see jobs and duty to the country, but opponents fear Kremlin retaliation and a blot on their landscape.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/22/semley-wiltshire-village-drone-factory-rotron",
+    "publishedAt": "2026-12-22T07:00:59.000Z"
+  },
+  {
+    "id": "9d2511f64a2a3948",
+    "title": "Energy firms are the villains of this chilling festive drama",
+    "summary": "We round up misdeeds from British Gas and E.ON, from disconnecting a vulnerable customer to putting a firm on the hook for a fraudster’s debts.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/money/2026/dec/22/energy-firms-british-gas-eon",
+    "publishedAt": "2026-12-22T07:00:57.000Z"
+  },
+  {
+    "id": "bb65f4dbf143de89",
+    "title": "Sweden has highest rate of post-Brexit residency rejections in EU, data shows",
+    "summary": "Country-by-country data analysed by UK Foreign Office reveals one in 10 refused applications were in Sweden.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/22/sweden-highest-rate-post-brexit-residency-rejections-eu-data",
+    "publishedAt": "2026-12-22T07:00:56.000Z"
+  },
+  {
+    "id": "f85b1b0671039b43",
+    "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+    "summary": "North Korean leader Kim Jong Un has called for expansion of his country’s nuclear forces and vows to resist outside attempts to undermine what he calls its strategic position as a nuclear weapons state.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/north-korean-leader-kim-calls-expansion-nuclear-forces-139108560",
+    "publishedAt": "2026-12-22T06:49:41.000Z"
+  },
+  {
+    "id": "3649ca54e552ceb8",
+    "title": "Mykonos celebrates the enduring legacy of Petros the Pelican",
+    "summary": "For about 70 years, Petros the Pelican and his namesakes have been the beloved mascots of Mykonos as the Greek island transformed from a quiet fishing port into an international tourist destination.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/mykonos-celebrates-enduring-legacy-petros-pelican-famous-resident-139113313",
+    "publishedAt": "2026-12-22T06:19:13.000Z"
+  },
+  {
     "id": "5220941cb49a8450",
     "title": "Families to miss out on free Christmas holiday clubs",
     "summary": "Children will also have their first Christmas since the Covid-19 pandemic without holiday free school meal vouchers.",
@@ -214,6 +277,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o",
     "publishedAt": "2026-12-22T01:03:42.000Z"
+  },
+  {
+    "id": "23b6a7af129d9a45",
+    "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+    "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c8n500k4694wo",
+    "publishedAt": "2026-12-22T00:41:08.000Z"
   },
   {
     "id": "d19a23415e151ed0",
@@ -1053,6 +1125,15 @@
     "publishedAt": "2026-12-21T13:38:26.000Z"
   },
   {
+    "id": "00e989f47b31cf99",
+    "title": "Pope Leo XIV presses Vatican to show humility and act faster for abuse survivors",
+    "summary": "Pope Leo XIV has told cardinals, bishops and priests they must do more to help abuse survivors heal.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/pope-leo-xiv-presses-vatican-show-humility-act-139085801",
+    "publishedAt": "2026-12-21T13:38:20.000Z"
+  },
+  {
     "id": "bf83828ab0f212f6",
     "title": "New York doctor fired after pregnant patients were prescribed drugs without consent",
     "summary": "New York City hospital fires doctor after dozens of pregnant patients prescribed medications without being told of risks.",
@@ -1087,6 +1168,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/society/2026/dec/21/christmas-least-boozy-ever-alcohol-free-drinks",
     "publishedAt": "2026-12-21T13:22:30.000Z"
+  },
+  {
+    "id": "2c94a965a9483ffd",
+    "title": "European investigators visit Serbia after explosives factory blasts kill 16 people",
+    "summary": "European investigators are visiting Serbia after a series of blasts at an explosives factory killed 16 people and injured over 1,700.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/european-investigators-visit-serbia-after-explosives-factory-blasts-139085802",
+    "publishedAt": "2026-12-21T13:14:27.000Z"
   },
   {
     "id": "0c4c0ab913865cc6",
@@ -1179,6 +1269,15 @@
     "publishedAt": "2026-12-21T12:31:28.000Z"
   },
   {
+    "id": "ee602280221c3979",
+    "title": "Former Serbian prime minister and others arrested for alleged corruption",
+    "summary": "Serbian authorities have arrested former Prime Minister Milos Vucevic and eight others on suspicion of corruption.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/former-serbian-prime-minister-arrested-alleged-corruption-139085245",
+    "publishedAt": "2026-12-21T12:18:20.000Z"
+  },
+  {
     "id": "0d10cb774fd1e35f",
     "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
     "summary": "The \"big three\" of Japanese comics and animation lead announcements at the fan convention.",
@@ -1249,104 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/police-kill-polar-bears-mother-cub-iceland-139086730",
     "publishedAt": "2026-12-21T12:02:27.000Z"
-  },
-  {
-    "id": "1ab33306c786b5a7",
-    "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
-    "summary": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
-    "publishedAt": "2026-12-21T12:00:25.000Z"
-  },
-  {
-    "id": "da69fb83420086cc",
-    "title": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
-    "summary": "The government orders an investigation into the death of a protester as Hezbollah talks down fears of sectarian strife.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss",
-    "publishedAt": "2026-12-21T11:59:08.000Z"
-  },
-  {
-    "id": "e04785cc03f2a0c0",
-    "title": "'Political crisis' hits Malaysia as governing coalition quits",
-    "summary": "The next few days will be critical to see if Malaysia's prime minister can survive or whether the country will be heading to the polls, according to an Asian studies professor.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-21/malaysia-governing-coalition-withdraws-anwar-ibrahim-support/107526054",
-    "publishedAt": "2026-12-21T11:50:48.000Z"
-  },
-  {
-    "id": "cb1ba4fe50f3834c",
-    "title": "French prosecutor says 2 arrested over foiled plot; targets included politicians",
-    "summary": "French authorities have thwarted a potential attack targeting political figures and media.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/french-prosecutor-2-arrested-foiled-attack-plot-targets-139086476",
-    "publishedAt": "2026-12-21T11:46:25.000Z"
-  },
-  {
-    "id": "1fe4f319d6d9bef9",
-    "title": "‘Now I am able to plan’: the project helping farmers in Malawi prepare for El Niño",
-    "summary": "A Care International project gets real-time climate data to women working the land, taking the guesswork out of what and when to plant.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/society/2026/dec/21/care-international-project-farmers-malawi-el-nino-preparation",
-    "publishedAt": "2026-12-21T11:35:03.000Z"
-  },
-  {
-    "id": "c143722d244c3c70",
-    "title": "Australians rally against state gov’t plan to scrap First Nations treaty",
-    "summary": "Demonstrators condemn new Victoria government's plan to dump groundbreaking treaty 12 months after signing.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/21/australians-rally-against-state-govt-plan-to-scrap-first-nations-treaty?traffic_source=rss",
-    "publishedAt": "2026-12-21T11:34:23.000Z"
-  },
-  {
-    "id": "9a910e48c615f0e9",
-    "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
-    "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-    "publishedAt": "2026-12-21T11:31:55.000Z"
-  },
-  {
-    "id": "be4264aafba88102",
-    "title": "Six in 10 rough sleepers offered route off streets last month under Burnham plan",
-    "summary": "Angela Rayner says councils and charities in England are working hard to meet scheme’s Christmas deadline.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/society/2026/dec/21/rough-sleepers-offered-route-off-streets-burnham-plan",
-    "publishedAt": "2026-12-21T11:25:56.000Z"
-  },
-  {
-    "id": "639fc9e5c2b6e3d3",
-    "title": "Netanyahu’s strategy: Turn violent protests into a path back to power",
-    "summary": "As violence continues, analysts say Netanyahu seeks to vilify Arab alliance and topple Eisenkot.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/21/netanyahus-strategy-turn-violent-protests-into-a-path-back-to-power?traffic_source=rss",
-    "publishedAt": "2026-12-21T11:25:43.000Z"
-  },
-  {
-    "id": "205f663dda73fa13",
-    "title": "China threatens 'measures' against US laws to restrict AI chip exports",
-    "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
-    "publishedAt": "2026-12-21T11:21:05.000Z"
-  },
-  {
-    "id": "9723549120695a73",
-    "title": "Theatre project shines the spotlight on ageism",
-    "summary": "Project seeks people of different ages to challenge ageism in a show at Coventry’s Belgrade Theatre.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cq0kk4r81jnmo",
-    "publishedAt": "2026-12-21T11:05:29.000Z"
   }
 ]
