@@ -1,5 +1,104 @@
 [
   {
+    "id": "8211ace961a0bbef",
+    "title": "'Significant number of gaps' in Christmas pharmacy rotas",
+    "summary": "A large number of pharmacies across Northern Ireland are still left without cover for the Christmas period.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6y443d2ln57o",
+    "publishedAt": "2026-12-22T19:03:06.000Z"
+  },
+  {
+    "id": "592cfb8457a2c481",
+    "title": "Landslide kills at least 23 in Peru as El Niño brings heavy rains",
+    "summary": "A landslide buried cars and buses on a remote stretch of highway in Peru, killing at least 23 people, including five children.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/landslide-kills-23-peru-el-nio-brings-heavy-139127392",
+    "publishedAt": "2026-12-22T19:01:34.000Z"
+  },
+  {
+    "id": "7b83a42efa78cf64",
+    "title": "Thai court sentences 2 men to death for murders of Russian siblings and 3 Thais",
+    "summary": "A court in Thailand has sentenced two men to death for the murders of a Russian brother and sister and three members of a Thai family.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/thai-court-sentences-2-men-death-murders-russian-139125619",
+    "publishedAt": "2026-12-22T19:00:03.000Z"
+  },
+  {
+    "id": "ec9d23ddf6190396",
+    "title": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
+    "summary": "Prime Minister Andy Burnham says he will work with the victim, Joanne Young, to strengthen the UK's consent laws.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss",
+    "publishedAt": "2026-12-22T18:47:59.000Z"
+  },
+  {
+    "id": "c747ff811a353e6a",
+    "title": "Millions of people in the US under risk of severe weather amid Christmas travel",
+    "summary": "Inclement weather expected to continue moving east from Seattle, bringing snow, thunderstorms and flash flooding.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/22/christmas-travel-weather-storms",
+    "publishedAt": "2026-12-22T18:43:32.000Z"
+  },
+  {
+    "id": "91eba5df3fc92104",
+    "title": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
+    "summary": "The former president has suggested he could be arrested too after several of his allies were detained.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next?traffic_source=rss",
+    "publishedAt": "2026-12-22T18:38:08.000Z"
+  },
+  {
+    "id": "c75bdd3249eb0d37",
+    "title": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
+    "summary": "Top Democrat says no-bid deal to sell historic DC property to Donald J Trump Presidential Library Foundation 'corrupt'.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss",
+    "publishedAt": "2026-12-22T18:34:17.000Z"
+  },
+  {
+    "id": "08029fd81aaa9099",
+    "title": "France’s Macron proposes new multinational force in Lebanon",
+    "summary": "Macron calls for Israeli withdrawal from southern Lebanon, pledges support for Beirut as end of UN peacekeeping mission lo.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss",
+    "publishedAt": "2026-12-22T18:29:48.000Z"
+  },
+  {
+    "id": "fa5c546302f5f8bc",
+    "title": "Source of Mers virus cases in China remains unexplained",
+    "summary": "No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo",
+    "publishedAt": "2026-12-22T18:28:47.000Z"
+  },
+  {
+    "id": "85779c10f3852546",
+    "title": "Met launches murder inquiry after 17-year-old found with stab wounds after car crash",
+    "summary": "Male victim understood to have been driving car involved in single-vehicle crash in Greenwich, south-east London.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry",
+    "publishedAt": "2026-12-22T18:28:05.000Z"
+  },
+  {
+    "id": "c19f112a5713fb18",
+    "title": "Former military officer loses challenge against Afghanistan killings inquiry",
+    "summary": "Soldier fails in high court legal case against decision to refuse him access to restricted evidence.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/22/former-military-officer-loses-challenge-against-afghanistan-killings-inquiry",
+    "publishedAt": "2026-12-22T18:17:04.000Z"
+  },
+  {
     "id": "da3e258522ae4c7e",
     "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
     "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
@@ -1249,104 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/mykonos-celebrates-enduring-legacy-petros-pelican-famous-resident-139113313",
     "publishedAt": "2026-12-22T06:19:13.000Z"
-  },
-  {
-    "id": "d326f2f57cf563a2",
-    "title": "Cancer treatment left me unable to get out of bed - I've now sailed the Atlantic solo",
-    "summary": "Luke Rossiter was diagnosed with Hodgkin lymphoma last Christmas, and has endured a tough 12 months.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cq5y1j49lpjpo",
-    "publishedAt": "2026-12-22T06:17:20.000Z"
-  },
-  {
-    "id": "5220941cb49a8450",
-    "title": "Families to miss out on free Christmas holiday clubs",
-    "summary": "Children will also have their first Christmas since the Covid-19 pandemic without holiday free school meal vouchers.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cr3wg95qg53eo",
-    "publishedAt": "2026-12-22T06:16:27.000Z"
-  },
-  {
-    "id": "2385632df8f95b91",
-    "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
-    "summary": "Victorian premier says her government will work through to Christmas Eve to get its legislation through, but opponents claim it allows no time for scrutiny.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
-    "publishedAt": "2026-12-22T06:10:55.000Z"
-  },
-  {
-    "id": "bddec44dadf24ae6",
-    "title": "Plans to expand Atlantic rainforest on remote Highland peninsula",
-    "summary": "The community-owned Knoydart Estate hopes to expand areas of its native woodland.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw4ggx83v9l2o",
-    "publishedAt": "2026-12-22T06:04:16.000Z"
-  },
-  {
-    "id": "57250d8fc99ca58d",
-    "title": "Sleep warning to parents over winter spike in baby deaths",
-    "summary": "A five-year review found a spike in deaths of babies under a year old during the winter months, unrelated to seasonal viruses.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cq0kk4y76g1zo",
-    "publishedAt": "2026-12-22T06:03:40.000Z"
-  },
-  {
-    "id": "f16c748b05a35bbe",
-    "title": "UK will no longer have ‘meaningful’ stock market if exodus continues, analysts warn",
-    "summary": "Number of takeovers worth at least $1bn jumped 58% this year, with 19 such deals of London-listed firms, Dealogic says.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/22/uk-stock-market-exodus-analysts-takeovers",
-    "publishedAt": "2026-12-22T06:00:58.000Z"
-  },
-  {
-    "id": "8e7df332e1c7b7c3",
-    "title": "What will happen to more than 200 nature reserves if Natural England is abolished?",
-    "summary": "With the independent nature adviser being described as a ‘blocker to growth’, concern is growing over the future of 122,000 hectares of protected area.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/22/natural-england-abolished-200-nature-reserves",
-    "publishedAt": "2026-12-22T06:00:57.000Z"
-  },
-  {
-    "id": "8ed74508a8cc125d",
-    "title": "TV drama based on Cachou the poisoned bear sparks row in rural Spain",
-    "summary": "Authorities in region where animal died have accused series of peddling rural stereotypes, but makers say it is fictional.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/22/matar-a-un-oso-cachou-bear-spain-sparks-row",
-    "publishedAt": "2026-12-22T06:00:56.000Z"
-  },
-  {
-    "id": "c0e23e57bf8724e7",
-    "title": "Human rights experts urge Oman to call off deportation of Guantánamo Yemenis",
-    "summary": "UN panel says moving the 11 men to Yemen despite the dire security conditions would put their lives at grave risk.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/22/human-rights-experts-oman-deportation-guantanamo-yemenis",
-    "publishedAt": "2026-12-22T06:00:55.000Z"
-  },
-  {
-    "id": "4af370a0e8e089c1",
-    "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-    "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo",
-    "publishedAt": "2026-12-22T06:00:17.000Z"
-  },
-  {
-    "id": "3264c90cecc0e776",
-    "title": "Palestine Weekly: New Israeli government talks change, but attacks continue",
-    "summary": "In its first full week, Israel's new government pledged restraint. But arrests, settlement approvals, killings carry on.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
-    "publishedAt": "2026-12-22T05:30:27.000Z"
   }
 ]
