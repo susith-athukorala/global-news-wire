@@ -1,5 +1,59 @@
 [
   {
+    "id": "028f34093a84b663",
+    "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+    "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo",
+    "publishedAt": "2026-12-22T09:12:49.000Z"
+  },
+  {
+    "id": "3c97123c3a555d0f",
+    "title": "MPs call in Royal Mail bosses to address ‘national scandal’ of very late deliveries",
+    "summary": "Delays of up to five weeks to receive post reported despite company being repeatedly fined and told to improve.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries",
+    "publishedAt": "2026-12-22T09:00:03.000Z"
+  },
+  {
+    "id": "7da40ecaaca6a884",
+    "title": "Nitrogen dioxide pollution from vehicles has halved across western Europe, study shows",
+    "summary": "Scientists credit cleaner cars for 10-year turnaround but NO 2 levels remain above WHO guidelines in many cities.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/22/nitrogen-dioxide-pollution-vehicles-halved-across-western-europe",
+    "publishedAt": "2026-12-22T09:00:02.000Z"
+  },
+  {
+    "id": "ecdbc525fa2b3a20",
+    "title": "New Israeli PM Gadi Eisenkot to meet Donald Trump for first time on Tuesday",
+    "summary": "Israeli leader will attempt to wipe slate clean with Trump, who has vented publicly about his distrust of Netanyahu.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/22/gadi-eisenkot-donald-trump-first-meeting",
+    "publishedAt": "2026-12-22T09:00:01.000Z"
+  },
+  {
+    "id": "f8583bed32a6a372",
+    "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+    "summary": "Watchdog reprimands tax office after millions of names and addresses were accessed by a ‘threat actor’ in 2023.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
+    "publishedAt": "2026-12-22T08:35:26.000Z"
+  },
+  {
+    "id": "8a3744bf5e14eccd",
+    "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
+    "summary": "Iran's Islamic Revolutionary Guard Corps (IRGC) says it targeted a US Patriot missile defence system.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
+    "publishedAt": "2026-12-22T08:14:20.000Z"
+  },
+  {
     "id": "111073869b87e2cb",
     "title": "Government borrows less than expected in November",
     "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
@@ -43,6 +97,24 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/business/2026/dec/22/children-access-gambling-christmas-video-games-rainbet",
     "publishedAt": "2026-12-22T08:00:02.000Z"
+  },
+  {
+    "id": "0f97ead2ade7bf9a",
+    "title": "MERS cases confirmed in China: Here’s what you need to know",
+    "summary": "Three people infected with MERS in Urumqi, but the UN health agency has advised against travel restrictions on China.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
+    "publishedAt": "2026-12-22T07:55:59.000Z"
+  },
+  {
+    "id": "23cc1021b8d4e4e7",
+    "title": "India bans foreigners from joining anti-government protests",
+    "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo",
+    "publishedAt": "2026-12-22T07:46:08.000Z"
   },
   {
     "id": "3cebc0396d3c9967",
@@ -277,6 +349,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/australia-news/2026/dec/22/mark-jason-smith-coroner-inquest-finding-victoria-police-excessive-force-ntwnfb",
     "publishedAt": "2026-12-22T04:02:50.000Z"
+  },
+  {
+    "id": "d67985c77bf88902",
+    "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
+    "summary": "Export controls bill passed through Congress with overwhelming support in the House but has riled Beijing and allies in Europe.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
+    "publishedAt": "2026-12-22T03:55:45.000Z"
   },
   {
     "id": "a1070f80637ed4f6",
@@ -1251,6 +1332,15 @@
     "publishedAt": "2026-12-21T13:38:20.000Z"
   },
   {
+    "id": "f62ea92bf589076f",
+    "title": "Rail traffic resumes on Crimea's Kerch Bridge day after Ukrainian attack, Russia says",
+    "summary": "Rail traffic on the bridge linking Russia to the annexed Crimean Peninsula has resumed after Ukrainian drone and rocket strikes damaged it.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/rail-traffic-resumes-crimeas-kerch-bridge-day-after-139087421",
+    "publishedAt": "2026-12-21T13:38:17.000Z"
+  },
+  {
     "id": "bf83828ab0f212f6",
     "title": "New York doctor fired after pregnant patients were prescribed drugs without consent",
     "summary": "New York City hospital fires doctor after dozens of pregnant patients prescribed medications without being told of risks.",
@@ -1258,95 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/21/fired-doctor-pregnant-patients",
     "publishedAt": "2026-12-21T13:37:32.000Z"
-  },
-  {
-    "id": "27c89ffe7a5a723a",
-    "title": "Four Seasons singer Frankie Valli dies aged 92",
-    "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
-    "publishedAt": "2026-12-21T13:26:08.000Z"
-  },
-  {
-    "id": "7b5b44ae6a83c7a5",
-    "title": "Serbia seeks probe into blasts: Why is Russia being blamed?",
-    "summary": "Finger of blame on Russia comes as Moscow is linked to sabotage events across Europe in recent years.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed?traffic_source=rss",
-    "publishedAt": "2026-12-21T13:24:24.000Z"
-  },
-  {
-    "id": "6c6f93832c24216b",
-    "title": "Not so merry Christmas: UK festive season is tipped to be least boozy ever",
-    "summary": "Marks & Spencer says 31% rise in alcohol-free sales reflects ‘changes to role of alcohol in festive entertaining’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/society/2026/dec/21/christmas-least-boozy-ever-alcohol-free-drinks",
-    "publishedAt": "2026-12-21T13:22:30.000Z"
-  },
-  {
-    "id": "2c94a965a9483ffd",
-    "title": "European investigators visit Serbia after explosives factory blasts kill 16 people",
-    "summary": "European investigators are visiting Serbia after a series of blasts at an explosives factory killed 16 people and injured over 1,700.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/european-investigators-visit-serbia-after-explosives-factory-blasts-139085802",
-    "publishedAt": "2026-12-21T13:14:27.000Z"
-  },
-  {
-    "id": "0c4c0ab913865cc6",
-    "title": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
-    "summary": "Observers label Eisenkot's visit a photo op, but the stakes are high amid falling US support for Israel.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida?traffic_source=rss",
-    "publishedAt": "2026-12-21T13:13:56.000Z"
-  },
-  {
-    "id": "448a0127046b5e6d",
-    "title": "European investigators to help Serbia establish cause of deadly explosion",
-    "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
-    "publishedAt": "2026-12-21T13:08:30.000Z"
-  },
-  {
-    "id": "68c077cb55eec76b",
-    "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
-    "summary": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmr44019er32o",
-    "publishedAt": "2026-12-21T13:01:36.000Z"
-  },
-  {
-    "id": "23292b3935c19826",
-    "title": "Scientists make recyclable plastic from carbon dioxide in double advance",
-    "summary": "‘Truly exciting discovery’ by Japanese chemists tackles two critical environmental challenges in one go.",
-    "category": "Science",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/science/2026/dec/21/japan-scientists-make-recyclable-plastic-from-carbon-dioxide",
-    "publishedAt": "2026-12-21T13:00:36.000Z"
-  },
-  {
-    "id": "75d2336ab0447f9c",
-    "title": "EU sends experts to Serbia to help investigate explosives factory blasts",
-    "summary": "Brussels ‘deeply concerned’ at reports that US believes Russian spies were behind explosions that killed at least 16.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts",
-    "publishedAt": "2026-12-21T12:49:50.000Z"
-  },
-  {
-    "id": "fad45fea1151b672",
-    "title": "India vs Sri Lanka T20 cricket series: Schedule, time, teams, livestreaming",
-    "summary": "World champions India host neighbours Sri Lanka in a three-match T20 series to wrap up the year. Here's what to know.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/21/india-sri-lanka-cricket-t20-series-schedule-time-teams-livestreaming?traffic_source=rss",
-    "publishedAt": "2026-12-21T12:49:40.000Z"
   }
 ]
