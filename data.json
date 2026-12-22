@@ -1,5 +1,50 @@
 [
   {
+    "id": "b73f9c10a0487102",
+    "title": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
+    "summary": "This is the second major landslide to hit the country in two weeks, after heavy rains linked to El Nino.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss",
+    "publishedAt": "2026-12-22T19:57:51.000Z"
+  },
+  {
+    "id": "69c79fb68e6bad96",
+    "title": "UK grid operator says it may need more cash as balancing costs rise",
+    "summary": "Neso facing price spikes from green-power bottlenecks amid claims of cover-ups and poor governance.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/22/uk-grid-operator-says-it-may-need-more-cash-as-balancing-costs-rise",
+    "publishedAt": "2026-12-22T19:32:42.000Z"
+  },
+  {
+    "id": "09449d0fed7a0eed",
+    "title": "US FCC appeals a court ruling in Disney licence renewal dispute",
+    "summary": "The appeal marks the latest jab in a broader battle over press freedom in the US.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss",
+    "publishedAt": "2026-12-22T19:25:15.000Z"
+  },
+  {
+    "id": "1be08878730898b1",
+    "title": "Federal government joins states for first time in lawsuit against Roblox",
+    "summary": "Utah and Pennsylvania sue maker of online game, saying children have been exploited and parents deceived.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/games/2026/dec/22/roblox-utah-pennsylvania-federal-government-lawsuit",
+    "publishedAt": "2026-12-22T19:24:37.000Z"
+  },
+  {
+    "id": "75442e2d323145d2",
+    "title": "Top ICC official says states must act ‘now’ to protect against US sanctions",
+    "summary": "The ICC pushes to shift financial systems away from the US dollar to protect the court's work.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss",
+    "publishedAt": "2026-12-22T19:15:10.000Z"
+  },
+  {
     "id": "8211ace961a0bbef",
     "title": "'Significant number of gaps' in Christmas pharmacy rotas",
     "summary": "A large number of pharmacies across Northern Ireland are still left without cover for the Christmas period.",
@@ -1303,50 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/22/are-israels-far-right-media-outlets-and-nation-state-law-under-attack?traffic_source=rss",
     "publishedAt": "2026-12-22T07:02:18.000Z"
-  },
-  {
-    "id": "804e4a6d26499b07",
-    "title": "‘We know the Russian threats’: how plans for a military drone factory divided an English village",
-    "summary": "Supporters see jobs and duty to the country, but opponents fear Kremlin retaliation and a blot on their landscape.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/22/semley-wiltshire-village-drone-factory-rotron",
-    "publishedAt": "2026-12-22T07:00:59.000Z"
-  },
-  {
-    "id": "9d2511f64a2a3948",
-    "title": "Energy firms are the villains of this chilling festive drama",
-    "summary": "We round up misdeeds from British Gas and E.ON, from disconnecting a vulnerable customer to putting a firm on the hook for a fraudster’s debts.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/money/2026/dec/22/energy-firms-british-gas-eon",
-    "publishedAt": "2026-12-22T07:00:57.000Z"
-  },
-  {
-    "id": "bb65f4dbf143de89",
-    "title": "Sweden has highest rate of post-Brexit residency rejections in EU, data shows",
-    "summary": "Country-by-country data analysed by UK Foreign Office reveals one in 10 refused applications were in Sweden.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/22/sweden-highest-rate-post-brexit-residency-rejections-eu-data",
-    "publishedAt": "2026-12-22T07:00:56.000Z"
-  },
-  {
-    "id": "f85b1b0671039b43",
-    "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
-    "summary": "North Korean leader Kim Jong Un has called for expansion of his country’s nuclear forces and vows to resist outside attempts to undermine what he calls its strategic position as a nuclear weapons state.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/north-korean-leader-kim-calls-expansion-nuclear-forces-139108560",
-    "publishedAt": "2026-12-22T06:49:41.000Z"
-  },
-  {
-    "id": "3649ca54e552ceb8",
-    "title": "Mykonos celebrates the enduring legacy of Petros the Pelican",
-    "summary": "For about 70 years, Petros the Pelican and his namesakes have been the beloved mascots of Mykonos as the Greek island transformed from a quiet fishing port into an international tourist destination.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/mykonos-celebrates-enduring-legacy-petros-pelican-famous-resident-139113313",
-    "publishedAt": "2026-12-22T06:19:13.000Z"
   }
 ]
