@@ -1,5 +1,104 @@
 [
   {
+    "id": "aaa9d9bd7d24efb7",
+    "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+    "summary": "Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
+    "publishedAt": "2026-12-22T15:57:53.000Z"
+  },
+  {
+    "id": "f12cc8b76ba9656b",
+    "title": "Six members of Maradona's medical team guilty of contributing to his death",
+    "summary": "The court has found six members of Maradona's medical team criminally responsible for his death in 2020.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o",
+    "publishedAt": "2026-12-22T15:51:34.000Z"
+  },
+  {
+    "id": "8692c52764c2df8a",
+    "title": "German authorities thwart a potential arson attack on a drone component manufacturer",
+    "summary": "Authorities thwarted a potential arson attack on a company in Germany that manufactures components for drones used in Ukraine, and arrested two people in connection with the plot.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/german-authorities-thwart-potential-arson-attack-drone-component-139121163",
+    "publishedAt": "2026-12-22T15:51:19.000Z"
+  },
+  {
+    "id": "ce8d08ae8a135132",
+    "title": "James Cameron, Ben Stiller and more pay tribute to Lance Henriksen: ‘He always inspired me’",
+    "summary": "Friends and admirers have been sharing their memories of the Aliens actor after he died aged 86.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/film/2026/dec/22/lance-henriksen-tributes-james-cameron-ben-stiller",
+    "publishedAt": "2026-12-22T15:49:56.000Z"
+  },
+  {
+    "id": "e427e0c76cfdd64d",
+    "title": "Jude Bellingham ‘humbled’ to receive freedom of Dudley at emotional ceremony",
+    "summary": "The England footballer Jude Bellingham was left “humbled” after being granted the freedom of the borough of Dudley in an emotional ceremony on Tuesday.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony",
+    "publishedAt": "2026-12-22T15:49:52.000Z"
+  },
+  {
+    "id": "fe2ab5ae4dc962e6",
+    "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
+    "summary": "Spain’s supreme court has upheld Luis Rubiales’ conviction for sexual assault for kissing the Spain forward Jennifer Hermoso without her permission following the World Cup final in August 2023.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
+    "publishedAt": "2026-12-22T15:47:35.000Z"
+  },
+  {
+    "id": "2d444e990ff0f6b8",
+    "title": "Red Cross executives to meet with Trump officials after reports of headquarters sale",
+    "summary": "Washington Post report says DC headquarters could be sold by the government to Trump’s library foundation.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+    "publishedAt": "2026-12-22T15:42:23.000Z"
+  },
+  {
+    "id": "486027dc0a86faaa",
+    "title": "Man found guilty of threatening Andrew Mountbatten-Windsor",
+    "summary": "Alex Jenkinson, 39, sprinted towards the former prince’s Land Rover in Norfolk wearing a balaclava.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/22/man-guilty-threatening-andrew-mountbatten-windsor-alex-jenkinson",
+    "publishedAt": "2026-12-22T15:23:51.000Z"
+  },
+  {
+    "id": "b2c6af96c7878b0c",
+    "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+    "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
+    "publishedAt": "2026-12-22T15:18:27.000Z"
+  },
+  {
+    "id": "27d47c3bffa9482e",
+    "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
+    "summary": "Riyadh has contended with onslaught of attacks from Yemen-based Houthis, raising questions about air defence.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
+    "publishedAt": "2026-12-22T15:06:08.000Z"
+  },
+  {
+    "id": "f74435f9df480597",
+    "title": "‘Cultural vandalism’: anger at Reform plan to shut town’s museum and gallery",
+    "summary": "Hartlepool council’s money-saving measures could also close a cafe run by young people with special needs.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/22/cultural-vandalism-anger-reform-plan-shut-hartlepool-museum-gallery",
+    "publishedAt": "2026-12-22T15:03:49.000Z"
+  },
+  {
     "id": "7a618cea468d5790",
     "title": "First trailer for The Legend of Zelda movie released",
     "summary": "The initial trailer for the new live-action adaptation of much-loved video game series confirms Uli Latukefu will play Ganondorf.",
@@ -16,6 +115,33 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo",
     "publishedAt": "2026-12-22T15:02:11.000Z"
+  },
+  {
+    "id": "a9562e3ead3cc683",
+    "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
+    "summary": "Exclusive: UK is already member of Pacific partnership and wants Milei’s government to stop threats against islands’ economy and people.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
+    "publishedAt": "2026-12-22T15:00:06.000Z"
+  },
+  {
+    "id": "0212fc8afda17c30",
+    "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+    "summary": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+    "publishedAt": "2026-12-22T14:55:11.000Z"
+  },
+  {
+    "id": "a5f7ad2767bed3c7",
+    "title": "Spanish Supreme Court upholds ex-football chief Rubiales ‘kiss’ conviction",
+    "summary": "Luis Rubiales was convicted of sexual assault for kissing Jenni Hermoso on the mouth without consent at 2023 World Cup.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales?traffic_source=rss",
+    "publishedAt": "2026-12-22T14:54:23.000Z"
   },
   {
     "id": "66d0b208e3f9a4d8",
@@ -61,6 +187,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/zelenskyy-claims-successful-strike-russian-target-ukrainian-made-139116534",
     "publishedAt": "2026-12-22T14:40:56.000Z"
+  },
+  {
+    "id": "94ac4f93b6039c9c",
+    "title": "China and EU criticise US move to restrict AI chip exports",
+    "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+    "publishedAt": "2026-12-22T14:38:28.000Z"
   },
   {
     "id": "32d0850393166b95",
@@ -1213,140 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o",
     "publishedAt": "2026-12-22T00:08:36.000Z"
-  },
-  {
-    "id": "2755cdf956c3975e",
-    "title": "AI could ‘blow £110bn hole’ in Britain’s public finances by 2036, impact study shows",
-    "summary": "US-based AI companies could extract hundreds of millions of pounds in fees from UK businesses without paying tax.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036",
-    "publishedAt": "2026-12-22T00:01:48.000Z"
-  },
-  {
-    "id": "dadd4364090f3ff1",
-    "title": "'They could end up being your boss': The risks and rewards of workplace romances",
-    "summary": "Many relationships start at work, despite there being a host of emotional and professional risks.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko",
-    "publishedAt": "2026-12-22T00:01:13.000Z"
-  },
-  {
-    "id": "7554723fac7364fa",
-    "title": "North Korea adopts new measures to strengthen nuclear arsenal",
-    "summary": "Leader Kim Jong Un reaffirms stance that North's nuclear status is irreversible.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
-    "publishedAt": "2026-12-21T23:43:42.000Z"
-  },
-  {
-    "id": "39ae5c873cc5c255",
-    "title": "Who is Saddam Haftar, the new military commander of east Libya?",
-    "summary": "Son of powerful commander of Libya's eastern military forces eyes presidency amid efforts to reunify country.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss",
-    "publishedAt": "2026-12-21T23:42:12.000Z"
-  },
-  {
-    "id": "766ce83764262e41",
-    "title": "Homicides in Jamaica on pace to fall below 500 for 1st time since 1989",
-    "summary": "Jamaica is seeing a significant drop in its homicide rate, potentially falling below 500 for the first time since 1989.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/jamaica-nears-milestone-homicides-pace-fall-below-500-139106491",
-    "publishedAt": "2026-12-21T23:37:59.000Z"
-  },
-  {
-    "id": "7fc669a7ff8ed5b4",
-    "title": "Iraq orders probe after ‘flagrant violation’ drone strike kills four",
-    "summary": "Iraq's PM al-Zaidi called the attack a 'flagrant violation' of international law and ordered an immediate investigation.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss",
-    "publishedAt": "2026-12-21T23:35:31.000Z"
-  },
-  {
-    "id": "c197fa842acf8138",
-    "title": "Maga supporter and former Trump ally Lauren Boebert resigns early from Congress",
-    "summary": "The outgoing Colorado Republican congresswoman delivered a scripture-filled farewell speech, saying she plans to remain politically active.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns",
-    "publishedAt": "2026-12-21T23:33:40.000Z"
-  },
-  {
-    "id": "3b2a80ee2e91e0e9",
-    "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-    "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno",
-    "publishedAt": "2026-12-21T23:06:49.000Z"
-  },
-  {
-    "id": "d326f2f57cf563a2",
-    "title": "Dad who beat cancer sails solo across the Atlantic less than a year after diagnosis",
-    "summary": "Luke Rossiter was diagnosed with Hodgkin lymphoma last Christmas, and has endured a tough 12 months.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cq5y1j49lpjpo",
-    "publishedAt": "2026-12-21T23:02:58.000Z"
-  },
-  {
-    "id": "1d0b3932261fd5b9",
-    "title": "Why Canada is asking citizens to keep cash on hand",
-    "summary": "New cyber-attack preparedness guidelines in Canada has sparked a conversation on how to best be ready for possible AI-enabled attacks.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o",
-    "publishedAt": "2026-12-21T23:02:47.000Z"
-  },
-  {
-    "id": "57250d8fc99ca58d",
-    "title": "Sleep warning to parents over winter spike in baby deaths",
-    "summary": "A five-year review found a spike in deaths of babies under a year old during the winter months, unrelated to seasonal viruses.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cq0kk4y76g1zo",
-    "publishedAt": "2026-12-21T22:53:02.000Z"
-  },
-  {
-    "id": "4aebc6aada679ad3",
-    "title": "Israel's new government is facing massive protests and violence",
-    "summary": "Israel braces for further unrest as anti-government protests turn violent, with clashes exposing deepening divisions over the country's new coalition.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/21/nx-s1-6086806/israels-new-government-is-facing-massive-protests-and-violence",
-    "publishedAt": "2026-12-21T22:51:28.000Z"
-  },
-  {
-    "id": "ff0e1fcae7d9fdef",
-    "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-    "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
-    "publishedAt": "2026-12-21T22:46:57.000Z"
-  },
-  {
-    "id": "f8a8a2da4d1b0084",
-    "title": "California sues DraftKings for allegedly running illegal sports betting platform",
-    "summary": "Rob Bonta, the state attorney general, had penned an opinion stating that fantasy sports games constitute betting.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/21/california-sues-draftkings-sports-betting-platform",
-    "publishedAt": "2026-12-21T22:34:24.000Z"
-  },
-  {
-    "id": "b2a136a8be46a4b6",
-    "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
-    "summary": "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
-    "category": "Technology",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
-    "publishedAt": "2026-12-21T22:29:58.000Z"
   }
 ]
