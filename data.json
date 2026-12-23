@@ -1,5 +1,68 @@
 [
   {
+    "id": "e9ca696abfa03499",
+    "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
+    "summary": "Look back at some of the most striking photographs sent in by BBC Weather Watchers.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo",
+    "publishedAt": "2026-12-23T00:10:34.000Z"
+  },
+  {
+    "id": "db0cc24449f2216c",
+    "title": "Why TV prices are beating inflation",
+    "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo",
+    "publishedAt": "2026-12-23T00:01:37.000Z"
+  },
+  {
+    "id": "ddddabb491f66081",
+    "title": "Judge sides with Amazon, Uber and Instacart over New York City law about deactivating drivers",
+    "summary": "Ruling says law requiring companies to have just cause for firings would interfere with constitutionality of contracts.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/22/new-york-city-amazon-uber-instacart-drivers",
+    "publishedAt": "2026-12-22T23:42:52.000Z"
+  },
+  {
+    "id": "c0303a23c2779fdb",
+    "title": "William Kennedy, Pulitzer-winning author of Albany tales, dies aged 98",
+    "summary": "Kennedy’s son says the novelist, who won Pulitzer for Ironweed, stayed ‘sharp as a tack’ until week before death.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/22/william-kennedy-author-death",
+    "publishedAt": "2026-12-22T23:31:47.000Z"
+  },
+  {
+    "id": "d52fa4395cc6e22e",
+    "title": "Ecuador's military seizes a fishing boat with nearly 2 tons of cocaine off the Galapagos Islands",
+    "summary": "Ecuador’s armed forces have intercepted a large cocaine shipment off the Galapagos Islands, arresting 13 suspects and seizing a fishing boat.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/ecuadors-military-seizes-fishing-boat-2-tons-cocaine-139131278",
+    "publishedAt": "2026-12-22T23:21:00.000Z"
+  },
+  {
+    "id": "64bc65e6d629fd93",
+    "title": "As AI songs get better, it's harder to tell what's real and what's not",
+    "summary": "Can you tell the difference between a song made by humans and one made by AI? It's getting harder and harder.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/22/nx-s1-6085701/as-ai-songs-get-better-its-harder-to-tell-whats-real-and-whats-not",
+    "publishedAt": "2026-12-22T23:18:24.000Z"
+  },
+  {
+    "id": "e117cdd7a4510c86",
+    "title": "CDC unveils plan to regain measles elimination status amid rising cases",
+    "summary": "The U.S. is quickly approaching 10,000 measles cases, with at least 22 reported associated deaths. That comes weeks after the nation lost its hard-won measles elimination status.",
+    "category": "Health",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/22/nx-s1-6087947/cdc-unveils-plan-to-regain-measles-elimination-status-amid-rising-cases",
+    "publishedAt": "2026-12-22T23:17:45.000Z"
+  },
+  {
     "id": "b92937f2e60dba58",
     "title": "First Ukrainian-made missile used to strike Russian target",
     "summary": "It marks a significant milestone in Ukraine's wartime efforts to build up its military capabilities.",
@@ -7,6 +70,15 @@
     "source": "ABC Australia",
     "link": "https://www.abc.net.au/news/2026-12-23/first-ukrainian-ballistic-missile-used-to-strike-russian-target/107530634",
     "publishedAt": "2026-12-22T23:06:54.000Z"
+  },
+  {
+    "id": "410bbb0f78fe86e1",
+    "title": "‘A win for patients’: pregnancy loss medication could soon be listed on PBS, helping thousands of women",
+    "summary": "Women experiencing missed miscarriages could soon pay $25 for treatment they can complete at home.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised",
+    "publishedAt": "2026-12-22T23:00:15.000Z"
   },
   {
     "id": "f13728ee8e8f5ed5",
@@ -378,6 +450,15 @@
     "publishedAt": "2026-12-22T17:43:13.000Z"
   },
   {
+    "id": "32aa3718b6065e7c",
+    "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+    "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o",
+    "publishedAt": "2026-12-22T17:38:10.000Z"
+  },
+  {
     "id": "466b1d704b9a6cec",
     "title": "India beat Sri Lanka by 5 wickets as Axar, Abhishek and Sooryavanshi shine",
     "summary": "India's Abhishek Sharma top-scores with 48 after opening stand of 57 with Vaibhav Sooryavanshi, Axar Patel takes 4-26.",
@@ -394,6 +475,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o",
     "publishedAt": "2026-12-22T17:11:51.000Z"
+  },
+  {
+    "id": "0b14aa0f5acf9ed7",
+    "title": "Man found guilty of threatening former prince Andrew Mountbatten-Windsor",
+    "summary": "Alex Jenkinson said he had driven nearly two hours to the former prince's Marsh Farm home with his Doberman dog to \"ascertain something\".",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-23/andrew-mountbatten-windsor-attacker-convicted/107530308",
+    "publishedAt": "2026-12-22T17:03:17.000Z"
   },
   {
     "id": "7fb25d5d747bbbbf",
@@ -538,6 +628,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony",
     "publishedAt": "2026-12-22T15:49:52.000Z"
+  },
+  {
+    "id": "5be2369d9b4a9994",
+    "title": "Maradona's doctor and medical team jailed over footballing great's death",
+    "summary": "Six members of Maradona's medical team are found guilty of charges stemming from the footballing great's death in 2020 while recovering from surgery.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-23/diego-maradona-medical-team-guilty-homicide-negligent/107530082",
+    "publishedAt": "2026-12-22T15:48:26.000Z"
   },
   {
     "id": "fe2ab5ae4dc962e6",
@@ -736,6 +835,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
     "publishedAt": "2026-12-22T14:11:48.000Z"
+  },
+  {
+    "id": "f6a0c1d47a399529",
+    "title": "Sixth man jailed over sexual abuse of British woman Joanne Young",
+    "summary": "A sixth man has been jailed over the sexual abuse of a British woman who was repeatedly drugged and advertised for sex online by her then husband.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-23/sixth-man-jailed-in-joanne-young-rape-trial/106984402",
+    "publishedAt": "2026-12-22T14:05:47.000Z"
   },
   {
     "id": "74dd46149aeddfde",
@@ -1240,113 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/world/2026/dec/22/320-days-in-bunker-ukraine-frontline",
     "publishedAt": "2026-12-22T10:56:13.000Z"
-  },
-  {
-    "id": "6d43bbd0907ed7ad",
-    "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
-    "summary": "Tehran accuses US of carrying out attack on a vehicle in Dhi Qar as Iraq's prime minister orders an investigation.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
-    "publishedAt": "2026-12-22T10:54:11.000Z"
-  },
-  {
-    "id": "131ed4deb68558f8",
-    "title": "Death toll from Serbia's explosives factory blasts climbs to 20",
-    "summary": "Serbian authorities say that the death toll from a series of huge blasts at an explosives factory outside Belgrade on Dec. 12 has risen to 20.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/death-toll-serbias-explosives-factory-blasts-climbs-20-139115800",
-    "publishedAt": "2026-12-22T10:46:18.000Z"
-  },
-  {
-    "id": "111073869b87e2cb",
-    "title": "UK government borrows less than expected in November",
-    "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o",
-    "publishedAt": "2026-12-22T10:32:49.000Z"
-  },
-  {
-    "id": "05f075ed9efaf914",
-    "title": "Irish Olympian ‘heartbroken’ after medals stolen from her car in Cambridge",
-    "summary": "Alice Sharpe appeals for return of cycling medals after Olympic backpack containing them was taken on Monday.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/sport/2026/dec/22/alice-sharpe-irish-olympian-medals-stolen-cambridge",
-    "publishedAt": "2026-12-22T10:32:43.000Z"
-  },
-  {
-    "id": "7ac0765c0607c6d6",
-    "title": "Is Japan’s $410bn defence overhaul aimed at countering China?",
-    "summary": "Tokyo to spend billions on defence as it announces plan amid growing military challenges in the Asia Pacific.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss",
-    "publishedAt": "2026-12-22T10:24:45.000Z"
-  },
-  {
-    "id": "bdc5f599cf0848fd",
-    "title": "Emergency bushfire warning near Ballarat as fire flares again on Flinders Island and bushwalkers rescued",
-    "summary": "Operation under way to relocate more than 170 hikers and staff from Tasman national park by boat and helicopter due to fire threat.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-    "publishedAt": "2026-12-22T10:19:12.000Z"
-  },
-  {
-    "id": "78f09e7ae7dedf5f",
-    "title": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
-    "summary": "Spokesman for Iran's foreign ministry says Tehran has also formally conveyed its protest to the UAE government.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
-    "publishedAt": "2026-12-22T10:18:30.000Z"
-  },
-  {
-    "id": "344eceb69d10a416",
-    "title": "The 20 best video games of 2026",
-    "summary": "Racing through a galaxy far, far away, taking a delightful daily challenge to rival Wordle … along with a couple of decade-defining releases. Our critics on the year’s best games.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/games/2026/dec/22/20-best-video-games-of-2026",
-    "publishedAt": "2026-12-22T10:00:49.000Z"
-  },
-  {
-    "id": "9dcbd4168138bb42",
-    "title": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
-    "summary": "Three doctors, two nurses, and a psychologist are awaiting verdict in the trial that lasted six months.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss",
-    "publishedAt": "2026-12-22T09:56:59.000Z"
-  },
-  {
-    "id": "4571b06ec876f781",
-    "title": "Canadian firm declares force majeure at Pakistan mine after deadly attack",
-    "summary": "Barrick suspends operations at key copper-gold project as Pakistan claims evidence against India and Afghanistan.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack?traffic_source=rss",
-    "publishedAt": "2026-12-22T09:51:07.000Z"
-  },
-  {
-    "id": "64e898552b865e7f",
-    "title": "European Union pushes back on new US chip restrictions in latest trade dispute",
-    "summary": "The European Union has expressed regret over new U.S. legislation aimed at restricting the sale of semiconductor chip manufacturing equipment to China and other countries considered U.S. adversaries.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/european-union-netherlands-push-back-new-us-chip-139114632",
-    "publishedAt": "2026-12-22T09:46:14.000Z"
-  },
-  {
-    "id": "72eb0cf8eec258bd",
-    "title": "Nvidia to hire first-ever compliance officer after scandal",
-    "summary": "Nvidia says it's hiring its first-ever compliance officer. Will the new hire help prevent the kinds of problems that called Jensen Huang's leadership into question?",
-    "category": "Technology",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/22/nx-s1-6078543/nvidia-to-hire-first-ever-compliance-officer-after-scandal",
-    "publishedAt": "2026-12-22T09:45:42.000Z"
   }
 ]
