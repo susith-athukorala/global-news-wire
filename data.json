@@ -1,5 +1,50 @@
 [
   {
+    "id": "080a924d276e955a",
+    "title": "Brazilian police target alleged plot to attack capital ahead of Lula’s inauguration",
+    "summary": "Brazilian police said they are making searches in 15 addresses in eight states to dismantle an alleged network plotting attacks in capital Brasilia ahead of the Jan. 5 inauguration of President Luiz In&aacute;cio Lula da Silva.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/brazilian-police-target-alleged-plot-attack-capital-ahead-139150055",
+    "publishedAt": "2026-12-23T18:13:21.000Z"
+  },
+  {
+    "id": "3a0d22506a96a665",
+    "title": "French government moves presidential election up 1 week after candidates complain",
+    "summary": "France’s government has decided to move next year’s presidential election dates forward by a week.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/french-government-moves-presidential-election-1-week-after-139150820",
+    "publishedAt": "2026-12-23T18:13:16.000Z"
+  },
+  {
+    "id": "0ab632d5469dd2cc",
+    "title": "Woman arrested after two alleged bleach attacks on New York subway",
+    "summary": "Davina Baldwin, 24, allegedly threw powder at pregnant reality TV star and another woman in attacks hours apart.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/23/new-york-subway-bleach-attacks-arrest",
+    "publishedAt": "2026-12-23T17:43:48.000Z"
+  },
+  {
+    "id": "001497b69a25324c",
+    "title": "More than 80 peers attended fewer than 10% of Lords sittings this year and eight none at all",
+    "summary": "Exclusive: Low attendance by some peers may bolster Burnham’s plans to replace upper chamber with elected senate.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/23/house-of-lords-peers-sittings-attendance-burnham-elected-senate",
+    "publishedAt": "2026-12-23T17:41:29.000Z"
+  },
+  {
+    "id": "36b035c2513f0357",
+    "title": "Argentina approves tax breaks to attract AI data centre investment",
+    "summary": "Milei seeks to boost the economy ahead of next year's elections, but critics warn of risks to water and energy supplies.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
+    "publishedAt": "2026-12-23T17:36:55.000Z"
+  },
+  {
     "id": "e7b472633c08de64",
     "title": "Christmas hamper scheme marks 15th anniversary",
     "summary": "Muslim and Christian women come together to pack and deliver Christmas hampers.",
@@ -7,6 +52,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c94ggrnglrp7o",
     "publishedAt": "2026-12-23T17:15:48.000Z"
+  },
+  {
+    "id": "e40a8b173930ddb6",
+    "title": "US contractor missing for more than four years is dead according to DNA provided by Taliban",
+    "summary": "Mahmood Habibi was detained in 2022 but Taliban had previously refused to acknowledge they were holding him captive.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/23/missing-contractor-dead-taliban",
+    "publishedAt": "2026-12-23T17:07:29.000Z"
   },
   {
     "id": "66067415ff6c744f",
@@ -1294,59 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
     "publishedAt": "2026-12-23T01:08:35.000Z"
-  },
-  {
-    "id": "21a4923733d83226",
-    "title": "Former Oakland mayor Sheng Thao found guilty of bribery",
-    "summary": "Ex-mayor was on trial for alleged pay-to-play scheme involving prominent East Bay family and political mailers.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/22/former-oakland-mayor-sheng-thao-bribery-verdict",
-    "publishedAt": "2026-12-23T01:07:54.000Z"
-  },
-  {
-    "id": "f13728ee8e8f5ed5",
-    "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
-    "summary": "US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aid.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
-    "publishedAt": "2026-12-23T00:57:38.000Z"
-  },
-  {
-    "id": "fa77109590d54284",
-    "title": "US homeland security orders Somali refugees to leave country or be deported",
-    "summary": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
-    "publishedAt": "2026-12-23T00:55:17.000Z"
-  },
-  {
-    "id": "e31852d10bf7c3d3",
-    "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
-    "summary": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some ​circumstances.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
-    "publishedAt": "2026-12-23T00:48:56.000Z"
-  },
-  {
-    "id": "0b6385d335751c56",
-    "title": "Chile charges Anglo American executives over copper mine river spill",
-    "summary": "Anglo American has blamed the river pollution on an unusual build-up of snow in the Andes followed by a sudden thaw.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
-    "publishedAt": "2026-12-23T00:44:34.000Z"
-  },
-  {
-    "id": "0acf986115076595",
-    "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-    "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo",
-    "publishedAt": "2026-12-23T00:36:26.000Z"
   }
 ]
