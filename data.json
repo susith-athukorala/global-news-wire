@@ -1,5 +1,95 @@
 [
   {
+    "id": "5119aeb50821af64",
+    "title": "AI agents planned their 'wedding' — can we call them conscious?",
+    "summary": "NPR's Scott Detrow talks with Catholic University of America moral theology professor Charles C. Camosy about the questions resurfacing about whether AI agents are, or ever could be, conscious beings.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/23/nx-s1-6087844/ai-agents-planned-their-wedding-can-we-call-them-conscious",
+    "publishedAt": "2026-12-23T23:12:34.000Z"
+  },
+  {
+    "id": "11687405ed5ce6bd",
+    "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+    "summary": "Japan has its version of Christmas - with lights, cake and, often, a date.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno",
+    "publishedAt": "2026-12-23T23:00:52.000Z"
+  },
+  {
+    "id": "8bb5103e90eb7e3e",
+    "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+    "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o",
+    "publishedAt": "2026-12-23T23:00:48.000Z"
+  },
+  {
+    "id": "adeab5a6ca60ce3d",
+    "title": "I struggle to eat since having cancer - Christmas is daunting",
+    "summary": "Between symptoms and exhaustion, people with cancer can struggle with Christmas food and festivities.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm98xx71ex6ko",
+    "publishedAt": "2026-12-23T23:00:04.000Z"
+  },
+  {
+    "id": "61d001218cf7f35b",
+    "title": "What to know about the key Brazilian ministers shaping Lula’s next cabinet",
+    "summary": "Brazil's President Luiz In&aacute;cio Lula da Silva has filled several top Cabinet posts before starting his fourth term on January 5.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/key-brazilian-ministers-shaping-lulas-cabinet-139156175",
+    "publishedAt": "2026-12-23T22:56:54.000Z"
+  },
+  {
+    "id": "e1cb7ec3800e5dfe",
+    "title": "Guinea-Bissau's transitional president pardons officers convicted of 2022 coup attempt",
+    "summary": "Transitional president of Guinea-Bissau on Wednesday has pardoned seven military officers convicted for 2022 coup attempt, according to a decree seen by the Associated Press.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/guinea-bissaus-transitional-president-pardons-officers-convicted-2022-139156177",
+    "publishedAt": "2026-12-23T22:56:53.000Z"
+  },
+  {
+    "id": "b75493792f33425b",
+    "title": "The doctor taking on India's healthcare giants to save children",
+    "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo",
+    "publishedAt": "2026-12-23T22:54:43.000Z"
+  },
+  {
+    "id": "5e3d774228e6606a",
+    "title": "US and China agree to extend trade truce for another six months",
+    "summary": "Busan agreement, which keeps tariff rate low and eases export restrictions, now to expire in January 2027.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+    "publishedAt": "2026-12-23T22:48:12.000Z"
+  },
+  {
+    "id": "84f5a8151f8822f7",
+    "title": "Chile shuts down major copper mine amid environmental contamination crisis",
+    "summary": "Anglo American executives face legal scrutiny over the country's 'greatest environmental tragedy'.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
+    "publishedAt": "2026-12-23T22:32:54.000Z"
+  },
+  {
+    "id": "4199527a095da996",
+    "title": "Ohio governor calls for sweeping changes to child protection services",
+    "summary": "Move follows review of case of family of 16 siblings rescued from apparent extended captivity under squalid conditions.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/23/ohio-governor-child-protection-services-reform",
+    "publishedAt": "2026-12-23T22:23:20.000Z"
+  },
+  {
     "id": "a4b3be182b78e7a3",
     "title": "Severe weather sweeps across US on busiest travel day before Christmas",
     "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
@@ -7,6 +97,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
     "publishedAt": "2026-12-23T22:16:20.000Z"
+  },
+  {
+    "id": "76c7b4a24374254f",
+    "title": "Sydney on track for coolest Christmas in more than a decade as heatwave gives way to severe storms",
+    "summary": "Bureau of Meteorology issues warning for hazardous surf conditions along NSW coast as cool change eases bushfire conditions in south-eastern states.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
+    "publishedAt": "2026-12-23T22:12:05.000Z"
   },
   {
     "id": "23e42147f32dc931",
@@ -693,6 +792,15 @@
     "publishedAt": "2026-12-23T13:45:47.000Z"
   },
   {
+    "id": "2911bdcc7ce2fef3",
+    "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+    "summary": "Latest attack brings number killed in boat strikes to at least 259 since Trump administration began campaign in 2025.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
+    "publishedAt": "2026-12-23T13:35:13.000Z"
+  },
+  {
     "id": "4d3b0d7ad4c09e5d",
     "title": "Home Bargains pays out nearly £60m to one of wealthiest families in Britain",
     "summary": "Majority of £58m went to its billionaire founder Tom Morris, who set up first store in 1976.",
@@ -709,6 +817,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero",
     "publishedAt": "2026-12-23T13:25:05.000Z"
+  },
+  {
+    "id": "77da4ae0951a1468",
+    "title": "NZ mayor vows to stop drinking after threatening reporter, but refuses to resign",
+    "summary": "Auckland council voted to censure their mayor after he threatened to kill a journalist who asked about his ties to China.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-24/auckland-mayor-refuses-to-quit-after-threat/107533638",
+    "publishedAt": "2026-12-23T13:22:33.000Z"
   },
   {
     "id": "9d898c6c14c3e752",
@@ -1231,122 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/politics/2026/dec/23/zach-polanski-rejects-criticism-handling-zionism-motion-green-party",
     "publishedAt": "2026-12-23T09:00:29.000Z"
-  },
-  {
-    "id": "a5993eeda726ac01",
-    "title": "‘A unique, safe place’: community mourns loss of rail ticket office in digital era",
-    "summary": "Locals say staff and cafe training young people with special needs helped make Gobowen ‘more than a station’",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/23/gobowen-railway-station-closure-community-hub-station",
-    "publishedAt": "2026-12-23T09:00:28.000Z"
-  },
-  {
-    "id": "2652eedff3c82672",
-    "title": "‘Outrageous’: Florida blacklists EU nations over Israeli settlement curbs",
-    "summary": "The expansion of anti-boycott legislation has been pushed by the Israeli government.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs?traffic_source=rss",
-    "publishedAt": "2026-12-23T08:42:43.000Z"
-  },
-  {
-    "id": "63798b8e342711e3",
-    "title": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
-    "summary": "Holy Family Church offers refuge and traditions for Gaza Christians facing war's devastation this Christmas season.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss",
-    "publishedAt": "2026-12-23T08:33:21.000Z"
-  },
-  {
-    "id": "5e03549597016d12",
-    "title": "New Zealand mayor vows to stop drinking at events after threatening journalist",
-    "summary": "Auckland’s Wayne Brown apologises to Anna Fifield and says he will attend anger management counselling.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/23/new-zealand-mayor-auckland-wayne-brown-stop-drinking-threatening-journalist",
-    "publishedAt": "2026-12-23T08:28:44.000Z"
-  },
-  {
-    "id": "19b1338db1b2e6f7",
-    "title": "Commuter train derails during Tokyo's morning rush hour and injures at least 5",
-    "summary": "A Japanese rail operator says a commuter train derailment in eastern Tokyo has injured at least five passengers, including one seriously.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/commuter-train-derails-tokyos-morning-rush-hour-injures-139139129",
-    "publishedAt": "2026-12-23T08:13:05.000Z"
-  },
-  {
-    "id": "afaed7e500c39792",
-    "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
-    "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo",
-    "publishedAt": "2026-12-23T08:04:26.000Z"
-  },
-  {
-    "id": "0425f81e2d44108e",
-    "title": "Serbia's student movement finally agrees PM choice two months after Vučić ousted",
-    "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o",
-    "publishedAt": "2026-12-23T08:03:46.000Z"
-  },
-  {
-    "id": "390db696f30be162",
-    "title": "‘Feisty little things’: chiffchaffs adapt to warmer winters – by moving to Scotland",
-    "summary": "Songbird’s numbers have risen 1,400% in past 30 years, in what RSPB says is nonetheless a concerning trend.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/23/chiffchaffs-scotland-warmer-winters-climate-crisis",
-    "publishedAt": "2026-12-23T08:00:28.000Z"
-  },
-  {
-    "id": "508d8f73daceb7ea",
-    "title": "Samaritans angers volunteers with plan to close music festival service",
-    "summary": "Mental health charity’s festivals branch has provided round-the-clock help at festivals such as Glastonbury for more than 50 years.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/society/2026/dec/23/samaritans-angers-volunteers-with-plan-to-close-music-festival-service",
-    "publishedAt": "2026-12-23T08:00:27.000Z"
-  },
-  {
-    "id": "1a99272cb7e4bd88",
-    "title": "UK’s north-south house price divide ‘narrowest for 15 years’, data shows",
-    "summary": "Zoopla says prices are falling in southern England and rising in Scotland and northern England, with mortgage and stamp duty costs holding back demand in London.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/23/uk-north-south-house-price-divide-data",
-    "publishedAt": "2026-12-23T08:00:26.000Z"
-  },
-  {
-    "id": "11646560a6011b13",
-    "title": "Philippine Congress swiftly confirms Sotto as new VP after expelling Duterte",
-    "summary": "The Philippine Senate and House of Representatives have confirmed President Ferdinand Marcos Jr.’s vice presidential nominee.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/philippine-congress-swiftly-confirms-sotto-new-vice-president-139141263",
-    "publishedAt": "2026-12-23T07:42:43.000Z"
-  },
-  {
-    "id": "9f2b4700ba26fc6c",
-    "title": "Pakistani airstrikes have killed 12 people, mostly women and children: Afghanistan",
-    "summary": "Afghan officials say Pakistan’s military carried out airstrikes on civilian homes in eastern Afghanistan, killing 12 people, mostly women and children.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/afghan-officials-new-pakistani-airstrikes-killed-12-people-139139934",
-    "publishedAt": "2026-12-23T07:40:39.000Z"
-  },
-  {
-    "id": "709ab96f40b3956f",
-    "title": "Bomb kills a marine and wounds a second outside a southern Philippines church",
-    "summary": "An improvised bomb has exploded outside a Catholic church in a southern Philippine city.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/bomb-kills-marine-wounds-southern-philippines-church-139140648",
-    "publishedAt": "2026-12-23T07:38:51.000Z"
   }
 ]
