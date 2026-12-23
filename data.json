@@ -1,5 +1,50 @@
 [
   {
+    "id": "deb5be28579b4e33",
+    "title": "What happened when one of Scotland’s most deprived towns built a community-owned wind turbine?",
+    "summary": "After a decade of hurdles, Kilbirnie in North Ayrshire has built the country’s first subsidy-free turbine, forecast to earn £15m over 25 years.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/23/wind-turbine-kilbirnie-scotland",
+    "publishedAt": "2026-12-23T07:00:28.000Z"
+  },
+  {
+    "id": "0090938f4a196bab",
+    "title": "From tax returns to KFC: what Britons do with their cash on Christmas Day",
+    "summary": "From ordering takeaways to jetting off or tackling admin, we find out what people get up to on the big day.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/money/2026/dec/23/tax-returns-kfc-cash-christmas-day",
+    "publishedAt": "2026-12-23T07:00:27.000Z"
+  },
+  {
+    "id": "85c6c2d5e2731a3c",
+    "title": "‘A blatant double standard’: South African wine farm workers test positive for pesticides banned in EU",
+    "summary": "A Guardian investigation has found dangerous chemicals in hair samples from vineyard staff and local residents.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/global-development/2026/dec/23/south-african-wine-farm-workers-pesticides-banned-in-eu-chemicals-winery",
+    "publishedAt": "2026-12-23T07:00:25.000Z"
+  },
+  {
+    "id": "0e5c82cca33d3b54",
+    "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+    "summary": "Rights groups say US's continued campaign of striking alleged drug trafficking boats amounts to extrajudicial killing.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
+    "publishedAt": "2026-12-23T06:49:52.000Z"
+  },
+  {
+    "id": "01391f401d67223e",
+    "title": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
+    "summary": "Bashar al-Assad is living an isolated life in Russia, but his extradition is still a longshot, analysts say.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss",
+    "publishedAt": "2026-12-23T06:18:09.000Z"
+  },
+  {
     "id": "391ac384ee703a43",
     "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
     "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
@@ -7,6 +52,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
     "publishedAt": "2026-12-23T06:15:28.000Z"
+  },
+  {
+    "id": "d24529eed33ea526",
+    "title": "Why ancient Greece and Rome still matter to the European far right",
+    "summary": "Nazism and fascism evoked their own versions of the ancient past for their agendas – a strategy employed today.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/features/2026/12/23/why-ancient-greece-and-rome-still-matter-to-the-european-far-right?traffic_source=rss",
+    "publishedAt": "2026-12-23T06:14:47.000Z"
   },
   {
     "id": "e68818173bc13589",
@@ -27,6 +81,15 @@
     "publishedAt": "2026-12-23T06:09:08.000Z"
   },
   {
+    "id": "e398d944daa74656",
+    "title": "Hezbollah supporters block many roads in Lebanon’s Beirut",
+    "summary": "This is a breaking news story.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
+    "publishedAt": "2026-12-23T06:07:12.000Z"
+  },
+  {
     "id": "dd2e9f322c5ff55f",
     "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
     "summary": "Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts form.",
@@ -43,6 +106,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/society/2026/dec/23/gps-prescribe-medical-cannabis-oils-gummies-nhs",
     "publishedAt": "2026-12-23T06:00:25.000Z"
+  },
+  {
+    "id": "8dcc431a528ae2a0",
+    "title": "Survivors of England’s forced adoption scandal launch charity to ensure it is not forgotten",
+    "summary": "Judith Archive will highlight impact of the treatment endured at unmarried mother’s homes by digitising testimonies and records.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/dec/23/survivors-of-englands-forced-adoption-scandal-launch-charity-to-ensure-it-is-not-forgotten",
+    "publishedAt": "2026-12-23T06:00:24.000Z"
   },
   {
     "id": "b5e0ff026df63881",
@@ -198,6 +270,15 @@
     "publishedAt": "2026-12-23T01:08:42.000Z"
   },
   {
+    "id": "c27b7333cc09c0f7",
+    "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+    "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
+    "publishedAt": "2026-12-23T01:08:35.000Z"
+  },
+  {
     "id": "21a4923733d83226",
     "title": "Former Oakland mayor Sheng Thao found guilty of bribery",
     "summary": "Ex-mayor was on trial for alleged pay-to-play scheme involving prominent East Bay family and political mailers.",
@@ -214,6 +295,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
     "publishedAt": "2026-12-23T00:55:17.000Z"
+  },
+  {
+    "id": "e31852d10bf7c3d3",
+    "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
+    "summary": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some ​circumstances.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
+    "publishedAt": "2026-12-23T00:48:56.000Z"
   },
   {
     "id": "0b6385d335751c56",
@@ -540,6 +630,15 @@
     "publishedAt": "2026-12-22T20:45:49.000Z"
   },
   {
+    "id": "6762592ad8f2b13b",
+    "title": "SpaceX lands first fully reusable rocket in Texas",
+    "summary": "The test mission marks a major breakthrough towards cutting costs for spacecraft manufacturing.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-23/spacex-lands-historic-starship-double-catch-mission/107530442",
+    "publishedAt": "2026-12-22T20:29:41.000Z"
+  },
+  {
     "id": "135cea6b43f6038a",
     "title": "I gave my 10-year-old a CD player. It made her see music in a different light",
     "summary": "No touchscreen, podcasts or playlists: the Retradisc trades modern amenities for the musical focus of a bygone era.",
@@ -790,6 +889,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/sports/2026/12/22/india-beat-sri-lanka-by-5-wickets-as-axar-abhishek-and-sooryavanshi-shine?traffic_source=rss",
     "publishedAt": "2026-12-22T17:30:41.000Z"
+  },
+  {
+    "id": "2211e9137ef7f01b",
+    "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+    "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o",
+    "publishedAt": "2026-12-22T17:21:29.000Z"
   },
   {
     "id": "34233339fa0726bb",
@@ -1240,113 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/archaeologists-greece-uncover-ancient-mosaic-site-aristotle-taught-139117099",
     "publishedAt": "2026-12-22T13:37:17.000Z"
-  },
-  {
-    "id": "ff1048009acc3124",
-    "title": "Israeli drone strike kills three in central Gaza",
-    "summary": "Israeli attacks have killed five people in Gaza since dawn on Tuesday.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss",
-    "publishedAt": "2026-12-22T13:36:01.000Z"
-  },
-  {
-    "id": "3c82d8fc8f0f5af3",
-    "title": "Serbia detains Belgrade mayor on suspicion of failing to disclose all his assets",
-    "summary": "Authorities have detained the mayor of Belgrade, Serbia, amid ongoing corruption investigations.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/serbia-detains-belgrade-mayor-suspicion-failing-disclose-assets-139117478",
-    "publishedAt": "2026-12-22T13:35:03.000Z"
-  },
-  {
-    "id": "7b6fdb0306bebc50",
-    "title": "‘Media stunt’: French FM’s Gaza ‘visit’ under scrutiny amid Israeli curbs",
-    "summary": "Critics say the visit's aim is 'whitewashing' the image of Israel's new government as Gaza faces continued attacks.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/22/media-stunt-french-fms-gaza-visit-under-scrutiny-amid-israeli-curbs?traffic_source=rss",
-    "publishedAt": "2026-12-22T13:31:45.000Z"
-  },
-  {
-    "id": "4706613c28dff93f",
-    "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
-    "summary": "Current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief.",
-    "category": "Technology",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
-    "publishedAt": "2026-12-22T13:30:00.000Z"
-  },
-  {
-    "id": "11ca93a65acc7b6c",
-    "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
-    "summary": "An Iraqi militant also died in the attack, which Iraq’s prime minister called a ‘blatant violation of international law’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
-    "publishedAt": "2026-12-22T13:27:25.000Z"
-  },
-  {
-    "id": "5f54a4968c9b16de",
-    "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
-    "summary": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
-    "publishedAt": "2026-12-22T13:19:50.000Z"
-  },
-  {
-    "id": "d25097bba9e94351",
-    "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
-    "summary": "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
-    "publishedAt": "2026-12-22T13:13:23.000Z"
-  },
-  {
-    "id": "de0a2d8239eb5179",
-    "title": "Chinese spies thought to have targeted US news site reporting on national security",
-    "summary": "Investigation by Hewa Network finds link between attack on The Intercept tip line and Chinese hacking tools.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network",
-    "publishedAt": "2026-12-22T13:13:07.000Z"
-  },
-  {
-    "id": "c3cd8d7532265126",
-    "title": "‘Scrooges’ cancel Hampstead’s mixed Christmas Day swim",
-    "summary": "Pond devotees condemn City of London’s decision to end ‘a beloved tradition for countless families’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/22/scrooges-cancel-hampstead-london-mixed-christmas-swim",
-    "publishedAt": "2026-12-22T13:11:31.000Z"
-  },
-  {
-    "id": "65da856829c01227",
-    "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
-    "summary": "Officials believe the hackers seek financial gain, not widespread disruption.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
-    "publishedAt": "2026-12-22T13:10:33.000Z"
-  },
-  {
-    "id": "92a5500f18246e34",
-    "title": "Christmas Eve supermoon to light up UK night sky",
-    "summary": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o",
-    "publishedAt": "2026-12-22T13:08:24.000Z"
-  },
-  {
-    "id": "ad9e2d65b028335e",
-    "title": "Waterstones owner said to be weighing up £1.5bn bid for Vue cinema chain",
-    "summary": "US investor Elliott Advisors is reported to have sought financial advisers to explore potential sale or stock market flotation.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/22/elliott-advisors-hedge-fund-investment-vue-cinema",
-    "publishedAt": "2026-12-22T13:08:12.000Z"
   }
 ]
