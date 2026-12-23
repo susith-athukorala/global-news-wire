@@ -1,5 +1,14 @@
 [
   {
+    "id": "12be9304dc3b330a",
+    "title": "Greek court orders prime minister's former aide detained in latest twist of spyware scandal",
+    "summary": "A Greek court has ordered the detention of a former aide to Prime Minister Kyriakos Mitsotakis for refusing to answer questions in a wiretapping scandal trial.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/greek-court-orders-prime-ministers-former-aide-detained-139146844",
+    "publishedAt": "2026-12-23T15:49:53.000Z"
+  },
+  {
     "id": "083770789c4d9909",
     "title": "Chelsea’s Cole Palmer has home burgled during Premier League game",
     "summary": "England forward's house on London's outskirts burgled while playing game against Aston Villa in Premier League.",
@@ -927,6 +936,15 @@
     "publishedAt": "2026-12-23T06:42:29.000Z"
   },
   {
+    "id": "29899523e333432e",
+    "title": "We dreamed of a baby this Christmas - but I'll be leaving a wrapped blanket under the tree",
+    "summary": "Kacey Lukins says her dream of having a baby this year was \"ripped away\" by her eighth miscarriage.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/crvg2x24j1y1o",
+    "publishedAt": "2026-12-23T06:32:54.000Z"
+  },
+  {
     "id": "01391f401d67223e",
     "title": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
     "summary": "Bashar al-Assad is living an isolated life in Russia, but his extradition is still a longshot, analysts say.",
@@ -1179,6 +1197,15 @@
     "publishedAt": "2026-12-23T01:07:54.000Z"
   },
   {
+    "id": "f13728ee8e8f5ed5",
+    "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+    "summary": "US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aid.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+    "publishedAt": "2026-12-23T00:57:38.000Z"
+  },
+  {
     "id": "fa77109590d54284",
     "title": "US homeland security orders Somali refugees to leave country or be deported",
     "summary": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave.",
@@ -1321,32 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/ecuadors-military-seizes-fishing-boat-2-tons-cocaine-139131278",
     "publishedAt": "2026-12-22T23:21:00.000Z"
-  },
-  {
-    "id": "64bc65e6d629fd93",
-    "title": "As AI songs get better, it's harder to tell what's real and what's not",
-    "summary": "Can you tell the difference between a song made by humans and one made by AI? It's getting harder and harder.",
-    "category": "Technology",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/22/nx-s1-6085701/as-ai-songs-get-better-its-harder-to-tell-whats-real-and-whats-not",
-    "publishedAt": "2026-12-22T23:18:24.000Z"
-  },
-  {
-    "id": "e117cdd7a4510c86",
-    "title": "CDC unveils plan to regain measles elimination status amid rising cases",
-    "summary": "The U.S. is quickly approaching 10,000 measles cases, with at least 22 reported associated deaths. That comes weeks after the nation lost its hard-won measles elimination status.",
-    "category": "Health",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/22/nx-s1-6087947/cdc-unveils-plan-to-regain-measles-elimination-status-amid-rising-cases",
-    "publishedAt": "2026-12-22T23:17:45.000Z"
-  },
-  {
-    "id": "b92937f2e60dba58",
-    "title": "First Ukrainian-made missile used to strike Russian target",
-    "summary": "It marks a significant milestone in Ukraine's wartime efforts to build up its military capabilities.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-23/first-ukrainian-ballistic-missile-used-to-strike-russian-target/107530634",
-    "publishedAt": "2026-12-22T23:06:54.000Z"
   }
 ]
