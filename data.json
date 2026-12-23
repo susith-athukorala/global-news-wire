@@ -1,5 +1,77 @@
 [
   {
+    "id": "a4b3be182b78e7a3",
+    "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+    "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
+    "publishedAt": "2026-12-23T22:16:20.000Z"
+  },
+  {
+    "id": "23e42147f32dc931",
+    "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+    "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
+    "publishedAt": "2026-12-23T21:48:33.000Z"
+  },
+  {
+    "id": "c5391001fba17df7",
+    "title": "International force to deploy to Gaza by February: Board of Peace official",
+    "summary": "Board of Peace senior adviser Gruenbaum says Hamas must demilitarise, diplomatic pathway has 'concrete timeline'.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
+    "publishedAt": "2026-12-23T21:43:13.000Z"
+  },
+  {
+    "id": "09225b13872b264a",
+    "title": "Borrowing to eat: How Yemeni families are surviving on credit",
+    "summary": "Grocery shop owners in Yemen grapple with unpaid debts, forcing tough choices between helping others and staying afloat.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss",
+    "publishedAt": "2026-12-23T21:34:45.000Z"
+  },
+  {
+    "id": "e093e3533be0e3b9",
+    "title": "Beirut port blast: Are victims’ families closer to justice?",
+    "summary": "A Lebanese judge has indicted more than 50 people, but the families could still wait years for a verdict.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice?traffic_source=rss",
+    "publishedAt": "2026-12-23T21:33:30.000Z"
+  },
+  {
+    "id": "62261359f4fde22a",
+    "title": "Is Trump planning to invade Cuba? What we know",
+    "summary": "US military drills near Guantanamo Bay raise tensions as Cuba's top envoy in Washington says Havana is 'not a threat'.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss",
+    "publishedAt": "2026-12-23T21:33:27.000Z"
+  },
+  {
+    "id": "6bc00d1112e655b2",
+    "title": "Record El Nino unleashes deadly South American floods ahead of holidays",
+    "summary": "Torrential rain inundates the region, leaving 34 Bolivian miners trapped, thousands displaced across Paraguay and Peru.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
+    "publishedAt": "2026-12-23T21:32:01.000Z"
+  },
+  {
+    "id": "9001110868710e38",
+    "title": "Democratic senators call on Eisenkot to lift ban on medical evacuation for ill Palestinians",
+    "summary": "Letter by over 20 Democrats is delivered day after Israel’s new prime minister met with Trump.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/23/democrats-eisenkot-letter",
+    "publishedAt": "2026-12-23T21:29:06.000Z"
+  },
+  {
     "id": "7f12bba64c707d4a",
     "title": "Mexico says it took back a tourist town from a cartel. Its residents tell a different story",
     "summary": "Valle de Bravo, a scenic town in Mexico, has been shaken by the arrest of its former mayor, Michelle N&uacute;&ntilde;ez.",
@@ -1276,77 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/bomb-kills-marine-wounds-southern-philippines-church-139140648",
     "publishedAt": "2026-12-23T07:38:51.000Z"
-  },
-  {
-    "id": "592cfb8457a2c481",
-    "title": "Landslide kills at least 23 in Peru as El Niño brings heavy rains",
-    "summary": "A landslide buried cars and buses on a remote stretch of highway in Peru, killing at least 23 people, including five children.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/landslide-kills-23-peru-el-nio-brings-heavy-139127392",
-    "publishedAt": "2026-12-23T07:38:19.000Z"
-  },
-  {
-    "id": "07624843c2000af8",
-    "title": "New Zealand mayor is censured for allegedly threatening a reporter",
-    "summary": "Auckland's council members have censured Mayor Wayne Brown and endorsed conflict resolution training for him.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/new-zealand-mayor-censured-auckland-council-allegedly-threatening-139141161",
-    "publishedAt": "2026-12-23T07:37:36.000Z"
-  },
-  {
-    "id": "c8c89011d6321abd",
-    "title": "Pakistan launches deadly air raids on Afghanistan",
-    "summary": "Pakistan says military hit two sites in Afghanistan’s Paktika province, killing 19 members of armed groups.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
-    "publishedAt": "2026-12-23T07:05:53.000Z"
-  },
-  {
-    "id": "deb5be28579b4e33",
-    "title": "What happened when one of Scotland’s most deprived towns built a community-owned wind turbine?",
-    "summary": "After a decade of hurdles, Kilbirnie in North Ayrshire has built the country’s first subsidy-free turbine, forecast to earn £15m over 25 years.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/23/wind-turbine-kilbirnie-scotland",
-    "publishedAt": "2026-12-23T07:00:28.000Z"
-  },
-  {
-    "id": "0090938f4a196bab",
-    "title": "From tax returns to KFC: what Britons do with their cash on Christmas Day",
-    "summary": "From ordering takeaways to jetting off or tackling admin, we find out what people get up to on the big day.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/money/2026/dec/23/tax-returns-kfc-cash-christmas-day",
-    "publishedAt": "2026-12-23T07:00:27.000Z"
-  },
-  {
-    "id": "2ce2cbb5714b882c",
-    "title": "Christmas turkeys: the 11 worst films released in 2026",
-    "summary": "This year wasn’t just about masterpieces, or even heroic failures – we got our fair share of truly awful films as well. Here’s the pick of 2026’s disasters.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/film/2026/dec/23/christmas-turkeys-the-10-worst-films-released-in-2026",
-    "publishedAt": "2026-12-23T07:00:25.000Z"
-  },
-  {
-    "id": "85c6c2d5e2731a3c",
-    "title": "‘A blatant double standard’: South African wine farm workers test positive for pesticides banned in EU",
-    "summary": "A Guardian investigation has found dangerous chemicals in hair samples from vineyard staff and local residents.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/global-development/2026/dec/23/south-african-wine-farm-workers-pesticides-banned-in-eu-chemicals-winery",
-    "publishedAt": "2026-12-23T07:00:25.000Z"
-  },
-  {
-    "id": "0e5c82cca33d3b54",
-    "title": "US military kills two people in strike on alleged drug boat in Caribbean",
-    "summary": "Rights groups say US's continued campaign of striking alleged drug trafficking boats amounts to extrajudicial killing.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
-    "publishedAt": "2026-12-23T06:49:52.000Z"
   }
 ]
