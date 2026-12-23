@@ -1,5 +1,104 @@
 [
   {
+    "id": "e7b472633c08de64",
+    "title": "Christmas hamper scheme marks 15th anniversary",
+    "summary": "Muslim and Christian women come together to pack and deliver Christmas hampers.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c94ggrnglrp7o",
+    "publishedAt": "2026-12-23T17:15:48.000Z"
+  },
+  {
+    "id": "66067415ff6c744f",
+    "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+    "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro",
+    "publishedAt": "2026-12-23T16:54:36.000Z"
+  },
+  {
+    "id": "ad3e408bc6016954",
+    "title": "Michael Holroyd, ‘wise and witty godfather of modern literary biography’, dies aged 91",
+    "summary": "Author, known for works on Lytton Strachey, Augustus John and George Bernard Shaw, showed biography ‘could be alive, funny, penetrating’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/books/2026/dec/23/michael-holroyd-literary-biography-dies-aged-91",
+    "publishedAt": "2026-12-23T16:49:11.000Z"
+  },
+  {
+    "id": "7d7aef8b871a4a8b",
+    "title": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
+    "summary": "Masked settler attacks, home demolitions and 'Greater Jerusalem' settlement plans squeeze West Bank Palestinians.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
+    "publishedAt": "2026-12-23T16:34:23.000Z"
+  },
+  {
+    "id": "c116284ed868a65d",
+    "title": "Greek court orders detention of PM’s former aide over wiretapping scandal",
+    "summary": "Grigoris Dimitriadis, who lost his job over the scandal in 2022, refused to testify on grounds of national security.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/23/greece-pm-wiretapping-scandal-grigoris-dimitriadis-court-order-detention",
+    "publishedAt": "2026-12-23T16:32:16.000Z"
+  },
+  {
+    "id": "717b7a7a4902c743",
+    "title": "Lawyers for wealthy US activist ask Irish court to rule raid on Dublin home illegal",
+    "summary": "James ‘Fergie’ Chambers, a donor to Palestinian causes who is fighting extradition, petitions high court.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/23/james-fergie-chambers-dublin-raid-extradition",
+    "publishedAt": "2026-12-23T16:23:09.000Z"
+  },
+  {
+    "id": "a81c93f7cf18c8ac",
+    "title": "Spain withdraws from Eurovision over Gaza for second consecutive year",
+    "summary": "The country is the third to boycott next year's competition after Ireland and the Netherlands.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
+    "publishedAt": "2026-12-23T16:12:58.000Z"
+  },
+  {
+    "id": "ef40ee7aea424820",
+    "title": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
+    "summary": "Andrés says new Israeli government has yet to ease the restrictions, and it’s making a desperate life even harder.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza",
+    "publishedAt": "2026-12-23T16:12:28.000Z"
+  },
+  {
+    "id": "e57cbfcbe112afb8",
+    "title": "Train prison officers in England and Wales to tag offenders on release, watchdog says",
+    "summary": "Probation chief says public wants reassurance after victims complain about delays and mistakes in fitting tags.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/dec/23/train-prison-officers-tag-offenders-on-release-watchdog-advises",
+    "publishedAt": "2026-12-23T16:06:33.000Z"
+  },
+  {
+    "id": "5325e1bbe1623e8a",
+    "title": "A snowy churchyard, yellow corduroys and an all-white cast – it can only be Reform UK’s Christmas advert",
+    "summary": "The party’s ‘unapologetically Christian’ festive ad invites viewers to welcome strangers in need. We have questions.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/23/reform-uk-christmas-advert",
+    "publishedAt": "2026-12-23T16:04:24.000Z"
+  },
+  {
+    "id": "0118719942eeffcc",
+    "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
+    "summary": "The country recorded its first case in October, linked to a traveller who came to Kenya from the DRC.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
+    "publishedAt": "2026-12-23T15:52:23.000Z"
+  },
+  {
     "id": "12be9304dc3b330a",
     "title": "Greek court orders prime minister's former aide detained in latest twist of spyware scandal",
     "summary": "A Greek court has ordered the detention of a former aide to Prime Minister Kyriakos Mitsotakis for refusing to answer questions in a wiretapping scandal trial.",
@@ -484,6 +583,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash?traffic_source=rss",
     "publishedAt": "2026-12-23T11:45:11.000Z"
+  },
+  {
+    "id": "a268e81b27a6af17",
+    "title": "Why the ACA marketplace seems to have fewer sign-ups during open enrollment",
+    "summary": "High costs for health insurance mean fewer people are signing up on HealthCare.gov for 2027 plans. Cyberattacks and confusing new rules cause trouble, too.",
+    "category": "Health",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment",
+    "publishedAt": "2026-12-23T11:41:34.000Z"
   },
   {
     "id": "3043ef34a34754a1",
@@ -1240,113 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo",
     "publishedAt": "2026-12-23T00:36:26.000Z"
-  },
-  {
-    "id": "8fb30b9eaf38ee30",
-    "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
-    "summary": "More than 800 Olympic workers in Senegal remain unpaid despite a $2bn IMF loan.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
-    "publishedAt": "2026-12-23T00:33:28.000Z"
-  },
-  {
-    "id": "4e342c083fb37fb3",
-    "title": "Wave of high-profile burglaries rattles Los Angeles before holidays",
-    "summary": "Spate of brazen crimes, including at celebrity and industry homes, within a short time span draw unease.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/22/los-angeles-high-profile-burglaries",
-    "publishedAt": "2026-12-23T00:33:10.000Z"
-  },
-  {
-    "id": "97ad865debe6fda5",
-    "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
-    "summary": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o",
-    "publishedAt": "2026-12-23T00:24:28.000Z"
-  },
-  {
-    "id": "d0fbac68b430fe21",
-    "title": "Somalia's national airline is back, but for how long can it stay airborne?",
-    "summary": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko",
-    "publishedAt": "2026-12-23T00:23:56.000Z"
-  },
-  {
-    "id": "33aa4ce00b051802",
-    "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-    "summary": "Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
-    "publishedAt": "2026-12-23T00:18:25.000Z"
-  },
-  {
-    "id": "1b87228c2fe94b0d",
-    "title": "Burnham may temper plan to cut number of police forces in England and Wales, senior chiefs fear",
-    "summary": "Rescue plan would have slashed 43 constabularies to nine, but PM now expected to compromise on 20 or more.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/23/burnham-may-limit-cut-number-police-forces-england-and-wales-chiefs-fear",
-    "publishedAt": "2026-12-23T00:14:09.000Z"
-  },
-  {
-    "id": "e9ca696abfa03499",
-    "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
-    "summary": "Look back at some of the most striking photographs sent in by BBC Weather Watchers.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo",
-    "publishedAt": "2026-12-23T00:10:34.000Z"
-  },
-  {
-    "id": "a417d1809a9b06e8",
-    "title": "Woodside ships first gas from Scarborough project",
-    "summary": "Woodside's controversial Scarborough project sends its first shipment of liquefied natural gas to Japan.",
-    "category": "Economy",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-23/woodside-ships-first-gas-from-scarborough-project/107356588",
-    "publishedAt": "2026-12-23T00:02:38.000Z"
-  },
-  {
-    "id": "db0cc24449f2216c",
-    "title": "Why TV prices are beating inflation",
-    "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo",
-    "publishedAt": "2026-12-23T00:01:37.000Z"
-  },
-  {
-    "id": "ddddabb491f66081",
-    "title": "Judge sides with Amazon, Uber and Instacart over New York City law about deactivating drivers",
-    "summary": "Ruling says law requiring companies to have just cause for firings would interfere with constitutionality of contracts.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/22/new-york-city-amazon-uber-instacart-drivers",
-    "publishedAt": "2026-12-22T23:42:52.000Z"
-  },
-  {
-    "id": "c0303a23c2779fdb",
-    "title": "William Kennedy, Pulitzer-winning author of Albany tales, dies aged 98",
-    "summary": "Kennedy’s son says the novelist, who won Pulitzer for Ironweed, stayed ‘sharp as a tack’ until week before death.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/22/william-kennedy-author-death",
-    "publishedAt": "2026-12-22T23:31:47.000Z"
-  },
-  {
-    "id": "d52fa4395cc6e22e",
-    "title": "Ecuador's military seizes a fishing boat with nearly 2 tons of cocaine off the Galapagos Islands",
-    "summary": "Ecuador’s armed forces have intercepted a large cocaine shipment off the Galapagos Islands, arresting 13 suspects and seizing a fishing boat.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/ecuadors-military-seizes-fishing-boat-2-tons-cocaine-139131278",
-    "publishedAt": "2026-12-22T23:21:00.000Z"
   }
 ]
