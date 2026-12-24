@@ -1,5 +1,68 @@
 [
   {
+    "id": "d7fd03b18ee583df",
+    "title": "Trump administration to scrap rules around preventing methane emissions",
+    "summary": "EPA proposes abolishing methane super emitter program, which was put in place under Biden’s administration.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
+    "publishedAt": "2026-12-24T13:00:25.000Z"
+  },
+  {
+    "id": "fa4845bbad8e1dd8",
+    "title": "They were promised student loan forgiveness. Then nothing happened",
+    "summary": "Despite qualifying for a government program, bureaucratic delays mean public service workers across the country must keep paying.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/money/2026/dec/24/they-were-promised-student-loan-forgiveness-then-nothing-happened",
+    "publishedAt": "2026-12-24T13:00:25.000Z"
+  },
+  {
+    "id": "d19130667d36a75e",
+    "title": "‘A weird lost format’: inside the UK’s last dedicated cassette shop",
+    "summary": "Mars Tapes in Manchester sees new wave of young people buying cassettes as an alternative – or in addition – to streaming music.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/24/mars-tapes-manchester-uk-music-cassette-shop",
+    "publishedAt": "2026-12-24T13:00:24.000Z"
+  },
+  {
+    "id": "4523d3dcba3976c1",
+    "title": "When the US banned Christmas",
+    "summary": "Puritans banned all Christmas observances for two decades in Massachusetts and fined revelers who defied it.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/lifeandstyle/2026/dec/24/colonial-massachusetts-christmas-ban-history",
+    "publishedAt": "2026-12-24T13:00:24.000Z"
+  },
+  {
+    "id": "a7ee5db21bd84903",
+    "title": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
+    "summary": "Relations between the European Union and Israel had deteriorated sharply under Netanyahu.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss",
+    "publishedAt": "2026-12-24T13:00:19.000Z"
+  },
+  {
+    "id": "a889c68538189a26",
+    "title": "How advertising and commerce shaped Christmas traditions",
+    "summary": "From Santa to festive soft drinks, analysts say companies helped create customs many see as timeless.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/24/how-advertising-and-commerce-shaped-christmas-traditions?traffic_source=rss",
+    "publishedAt": "2026-12-24T12:58:09.000Z"
+  },
+  {
+    "id": "5c32cc1d2f9b706b",
+    "title": "Sale of Meta smart glasses banned in Netherlands",
+    "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+    "publishedAt": "2026-12-24T12:32:00.000Z"
+  },
+  {
     "id": "267bd51e0dc3b3a1",
     "title": "Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns",
     "summary": "A Dutch court has ordered an immediate ban on the sale of Meta glasses in the Netherlands.",
@@ -7,6 +70,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/dutch-court-bans-sales-meta-glasses-netherlands-citing-139164747",
     "publishedAt": "2026-12-24T12:16:05.000Z"
+  },
+  {
+    "id": "17b61290fdd94fe9",
+    "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+    "summary": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+    "publishedAt": "2026-12-24T12:13:31.000Z"
   },
   {
     "id": "8f5b099951504462",
@@ -1276,77 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill?traffic_source=rss",
     "publishedAt": "2026-12-23T18:27:32.000Z"
-  },
-  {
-    "id": "080a924d276e955a",
-    "title": "Brazilian police target alleged plot to attack capital ahead of Lula’s inauguration",
-    "summary": "Brazilian police said they are making searches in 15 addresses in eight states to dismantle an alleged network plotting attacks in capital Brasilia ahead of the Jan. 5 inauguration of President Luiz In&aacute;cio Lula da Silva.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/brazilian-police-target-alleged-plot-attack-capital-ahead-139150055",
-    "publishedAt": "2026-12-23T18:13:21.000Z"
-  },
-  {
-    "id": "3a0d22506a96a665",
-    "title": "French government moves presidential election up 1 week after candidates complain",
-    "summary": "France’s government has decided to move next year’s presidential election dates forward by a week.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/french-government-moves-presidential-election-1-week-after-139150820",
-    "publishedAt": "2026-12-23T18:13:16.000Z"
-  },
-  {
-    "id": "c19159f931786af3",
-    "title": "More than 100 MPs earn total of £8m from second jobs and freelance work",
-    "summary": "Campaigners push for curbs on outside income as senior Tories shown to be among big earners.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/23/mps-second-jobs-freelance-work-earnings-8m",
-    "publishedAt": "2026-12-23T18:00:38.000Z"
-  },
-  {
-    "id": "0ab632d5469dd2cc",
-    "title": "Woman arrested after two alleged bleach attacks on New York subway",
-    "summary": "Davina Baldwin, 24, allegedly threw powder at pregnant reality TV star and another woman in attacks hours apart.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/23/new-york-subway-bleach-attacks-arrest",
-    "publishedAt": "2026-12-23T17:43:48.000Z"
-  },
-  {
-    "id": "001497b69a25324c",
-    "title": "More than 80 peers attended fewer than 10% of Lords sittings this year and eight none at all",
-    "summary": "Exclusive: Low attendance by some peers may bolster Burnham’s plans to replace upper chamber with elected senate.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/23/house-of-lords-peers-sittings-attendance-burnham-elected-senate",
-    "publishedAt": "2026-12-23T17:41:29.000Z"
-  },
-  {
-    "id": "36b035c2513f0357",
-    "title": "Argentina approves tax breaks to attract AI data centre investment",
-    "summary": "Milei seeks to boost the economy ahead of next year's elections, but critics warn of risks to water and energy supplies.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
-    "publishedAt": "2026-12-23T17:36:55.000Z"
-  },
-  {
-    "id": "e7b472633c08de64",
-    "title": "Christmas hamper scheme marks 15th anniversary",
-    "summary": "Muslim and Christian women come together to pack and deliver Christmas hampers.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c94ggrnglrp7o",
-    "publishedAt": "2026-12-23T17:15:48.000Z"
-  },
-  {
-    "id": "cb8529f90c9aa61a",
-    "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-    "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-    "publishedAt": "2026-12-23T17:14:53.000Z"
   }
 ]
