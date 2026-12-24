@@ -1,5 +1,59 @@
 [
   {
+    "id": "15b47ab8bcc91685",
+    "title": "Thailand acts to curb toxic runoff from rare earth mines in Myanmar",
+    "summary": "Reports of tap water laced with arsenic and grossly mutated fish have prompted Thailand to move to curb toxic runoff from mining in neighboring Myanmar and Laos.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/thailand-acts-curb-toxic-runoff-rare-earth-mines-139161750",
+    "publishedAt": "2026-12-24T04:59:44.000Z"
+  },
+  {
+    "id": "25128d90dc5e57c9",
+    "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+    "summary": "Houthis claim attacks on three energy sites in Saudi Arabia after strikes hit Sanaa and as fighting rages in Taiz.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+    "publishedAt": "2026-12-24T04:36:40.000Z"
+  },
+  {
+    "id": "735cd44718aba698",
+    "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
+    "summary": "Police say driver exhibited signs of ‘altered state of mind’ in rare incident in city state known for its public safety.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
+    "publishedAt": "2026-12-24T04:17:18.000Z"
+  },
+  {
+    "id": "32c92b42d6fa6674",
+    "title": "Cyber breach of Australian employment services provider includes jobseekers’ medical data",
+    "summary": "Hackers also claim to have obtained information on disability, homelessness, refugee status and criminal history from government-contracted provider Matchworks.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked",
+    "publishedAt": "2026-12-24T04:10:09.000Z"
+  },
+  {
+    "id": "53919108320c63ae",
+    "title": "Finland shoots down flying object, probes suspected airspace violation",
+    "summary": "Authorities launch probe into suspected territorial violation after shooting down a possible drone or missile.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
+    "publishedAt": "2026-12-24T03:46:57.000Z"
+  },
+  {
+    "id": "a747d8cae68220aa",
+    "title": "Two Indigenous people die in custody on the same day in Western Australia",
+    "summary": "The deaths of a woman in a Perth prison and a man in police custody come as Australia recorded its highest number of Indigenous deaths in custody since 1979.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/24/two-indigenous-people-died-in-custody-on-same-day-western-australia-ntwnfb",
+    "publishedAt": "2026-12-24T03:43:01.000Z"
+  },
+  {
     "id": "7a51f6173457cf0c",
     "title": "Peru landslide death toll jumps as rescue efforts continue",
     "summary": "Heavy rains linked to El Niño caused a landslide that destroyed homes, wiped out kilometres of a highway and buried vehicles under mud and rock.",
@@ -592,6 +646,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c94ggrnglrp7o",
     "publishedAt": "2026-12-23T17:15:48.000Z"
+  },
+  {
+    "id": "cb8529f90c9aa61a",
+    "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+    "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+    "publishedAt": "2026-12-23T17:14:53.000Z"
   },
   {
     "id": "e40a8b173930ddb6",
@@ -1285,68 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
     "publishedAt": "2026-12-23T11:00:31.000Z"
-  },
-  {
-    "id": "954bf28b3068aa0a",
-    "title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
-    "summary": "San Francisco and the Bay Area could see some of the coldest temperatures the region has ever recorded.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
-    "publishedAt": "2026-12-23T11:00:30.000Z"
-  },
-  {
-    "id": "c27b7333cc09c0f7",
-    "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-    "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
-    "publishedAt": "2026-12-23T10:54:54.000Z"
-  },
-  {
-    "id": "3664c5095d12e83c",
-    "title": "Nigel Farage accused of trying to revive his fortunes by demonising Albanians",
-    "summary": "Albania’s PM Edi Rama tells Reform UK leader to ‘drop the lazy scapegoating’, saying he can ‘feel your stress’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-accused-demonising-albanians-edi-rama-reform-uk",
-    "publishedAt": "2026-12-23T10:47:26.000Z"
-  },
-  {
-    "id": "8063f6c120fcb2f8",
-    "title": "Israeli attacks kill at least four people in Gaza",
-    "summary": "Hamas accuses US-led Board of Peace of ignoring Gaza killings, while Israel demands disarmament within three months.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
-    "publishedAt": "2026-12-23T10:39:05.000Z"
-  },
-  {
-    "id": "20574f73527b3c6d",
-    "title": "Pet owners given more information on vet costs as reforms kick in",
-    "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o",
-    "publishedAt": "2026-12-23T10:39:00.000Z"
-  },
-  {
-    "id": "dca9fc8b1ae02659",
-    "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
-    "summary": "Campaigners say they fear for life of Jimmy Lai, who is serving 20-year sentence under Beijing-imposed national security law.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
-    "publishedAt": "2026-12-23T10:30:22.000Z"
-  },
-  {
-    "id": "c4cf0e515a30b729",
-    "title": "First commercial flight departs from Rene Mouawad airport in Lebanon",
-    "summary": "The airport becomes a second hub for international flights from Lebanon.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss",
-    "publishedAt": "2026-12-23T10:26:58.000Z"
   }
 ]
