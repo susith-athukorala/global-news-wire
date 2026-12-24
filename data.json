@@ -1,5 +1,32 @@
 [
   {
+    "id": "8a2fc0ae9cb34ed6",
+    "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+    "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo",
+    "publishedAt": "2026-12-24T20:54:43.000Z"
+  },
+  {
+    "id": "7f4ac67810c8c1bb",
+    "title": "Pedestrian, 18, dies after being hit by marked police car in south London",
+    "summary": "Man declared dead at scene of collision in Hayes Lane, Bromley.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london",
+    "publishedAt": "2026-12-24T20:47:19.000Z"
+  },
+  {
+    "id": "8a7194690de396bc",
+    "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+    "summary": "Massive cross-country winter storm has hammered US power grid, grounding flights and snarling holiday travel nationwide.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
+    "publishedAt": "2026-12-24T20:24:59.000Z"
+  },
+  {
     "id": "7998d15a5007e2e2",
     "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
     "summary": "Authorities in Congo say days of flooding in the capital have killed at least 115 people.",
@@ -1233,6 +1260,15 @@
     "publishedAt": "2026-12-24T05:32:10.000Z"
   },
   {
+    "id": "118b271547829c82",
+    "title": "Chemical plant explosion rips through northern China, leaving 5 missing",
+    "summary": "Chinese state media say an explosion has torn through a chemical plant in northern China, leaving at least five people missing and another injured.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/chemical-plant-explosion-rips-northern-china-leaving-5-139157746",
+    "publishedAt": "2026-12-24T05:30:20.000Z"
+  },
+  {
     "id": "17c04131e9b21f04",
     "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
     "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
@@ -1312,41 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
     "publishedAt": "2026-12-24T03:46:57.000Z"
-  },
-  {
-    "id": "a747d8cae68220aa",
-    "title": "Two Indigenous people die in custody on the same day in Western Australia",
-    "summary": "The deaths of a woman in a Perth prison and a man in police custody come as Australia recorded its highest number of Indigenous deaths in custody since 1979.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/24/two-indigenous-people-died-in-custody-on-same-day-western-australia-ntwnfb",
-    "publishedAt": "2026-12-24T03:43:01.000Z"
-  },
-  {
-    "id": "7a51f6173457cf0c",
-    "title": "Peru landslide death toll jumps as rescue efforts continue",
-    "summary": "Heavy rains linked to El Niño caused a landslide that destroyed homes, wiped out kilometres of a highway and buried vehicles under mud and rock.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo",
-    "publishedAt": "2026-12-24T03:38:18.000Z"
-  },
-  {
-    "id": "456ee90ed22812bc",
-    "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-    "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo",
-    "publishedAt": "2026-12-24T03:20:17.000Z"
-  },
-  {
-    "id": "6c60a83a41906e58",
-    "title": "Can West Africa stay economically united after the Sahel split?",
-    "summary": "Trade and transport links still bind the Sahel states to their former ECOWAS partners.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
-    "publishedAt": "2026-12-24T02:33:44.000Z"
   }
 ]
