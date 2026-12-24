@@ -1,5 +1,41 @@
 [
   {
+    "id": "e348cad5505e6720",
+    "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+    "summary": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo",
+    "publishedAt": "2026-12-24T22:54:03.000Z"
+  },
+  {
+    "id": "92b6018a88e6d99f",
+    "title": "AI chatbots quickly abandon safe medical advice when pushed, study finds",
+    "summary": "Hundreds of millions of people turn to AI with medical questions. A study in Science finds, while chatbots initially provide sound advice, they quickly abandon safe standards when users resist.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/24/nx-s1-6089081/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds",
+    "publishedAt": "2026-12-24T22:41:50.000Z"
+  },
+  {
+    "id": "77efcf37be0f68f0",
+    "title": "Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
+    "summary": "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o",
+    "publishedAt": "2026-12-24T22:28:24.000Z"
+  },
+  {
+    "id": "df322f4efbe37594",
+    "title": "What’s behind the record $1 trillion US holiday shopping spree?",
+    "summary": "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
+    "publishedAt": "2026-12-24T22:08:21.000Z"
+  },
+  {
     "id": "acc014cb4b9e7fed",
     "title": "Cubans find little to celebrate this holiday season as hardships mount",
     "summary": "Cubans are ending a challenging year, facing shortages and a U.S. energy blockade that affects daily life.",
@@ -1312,41 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/money/2026/dec/24/biggest-drop-real-wages-since-liz-truss-economists-warn",
     "publishedAt": "2026-12-24T06:00:53.000Z"
-  },
-  {
-    "id": "04831facd68990c4",
-    "title": "Community spirit helps people in need at Christmas",
-    "summary": "Volunteers and organisations in Handsworth share meals, gifts and festive support with people in need.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6y9949lz2w7o",
-    "publishedAt": "2026-12-24T05:58:39.000Z"
-  },
-  {
-    "id": "a3fd1884a1cdd7c2",
-    "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
-    "summary": "Trump calls the 48-hour truce a step towards peace and urges both sides to 'fully honor their commitments'.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
-    "publishedAt": "2026-12-24T05:45:04.000Z"
-  },
-  {
-    "id": "2c5a44554c49c3ef",
-    "title": "Covid cases surge in lead-up to Christmas as new variant spreads in Australia",
-    "summary": "Rise in Covid-19 notifications in November is likely due to lower population immunity and the new PJ.2.1 variant, authorities say.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/24/covid-christmas-new-variant-pj21-australia-ntwnfb",
-    "publishedAt": "2026-12-24T05:32:10.000Z"
-  },
-  {
-    "id": "118b271547829c82",
-    "title": "Chemical plant explosion rips through northern China, leaving 5 missing",
-    "summary": "Chinese state media say an explosion has torn through a chemical plant in northern China, leaving at least five people missing and another injured.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/chemical-plant-explosion-rips-northern-china-leaving-5-139157746",
-    "publishedAt": "2026-12-24T05:30:20.000Z"
   }
 ]
