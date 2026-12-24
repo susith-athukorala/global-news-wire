@@ -1,5 +1,41 @@
 [
   {
+    "id": "56452f4bab486c2f",
+    "title": "Three people killed after warehouse under construction in Texas collapses",
+    "summary": "Collapse happened near Laredo, on the border with Mexico, and three additional people were injured.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/23/texas-warehouse-collapses",
+    "publishedAt": "2026-12-23T23:56:22.000Z"
+  },
+  {
+    "id": "2adf69a11fc30a91",
+    "title": "US-China trade truce extended by six months, Bessent says",
+    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+    "publishedAt": "2026-12-23T23:38:51.000Z"
+  },
+  {
+    "id": "010692455c46d8c8",
+    "title": "Myanmar to pause offensives over Christmas as air strikes continue",
+    "summary": "President Min Aung Hlaing says offensives will stop from December 24 to 26. The opposition calls the move untrustworthy.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
+    "publishedAt": "2026-12-23T23:37:15.000Z"
+  },
+  {
+    "id": "b5bbac5535f9d204",
+    "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+    "summary": "General Assembly unanimously approves Pollard as caretaker UN chief while Security Council remains split on successor.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
+    "publishedAt": "2026-12-23T23:36:16.000Z"
+  },
+  {
     "id": "5119aeb50821af64",
     "title": "AI agents planned their 'wedding' — can we call them conscious?",
     "summary": "NPR's Scott Detrow talks with Catholic University of America moral theology professor Charles C. Camosy about the questions resurfacing about whether AI agents are, or ever could be, conscious beings.",
@@ -846,6 +882,15 @@
     "publishedAt": "2026-12-23T13:10:37.000Z"
   },
   {
+    "id": "9f2b4700ba26fc6c",
+    "title": "Pakistani airstrikes have killed 12 people, mostly women and children: Afghanistan",
+    "summary": "Pakistan has carried out airstrikes in eastern Afghanistan, causing multiple casualties in the latest cross-border fighting.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/afghan-officials-new-pakistani-airstrikes-killed-12-people-139139934",
+    "publishedAt": "2026-12-23T13:06:14.000Z"
+  },
+  {
     "id": "156aea95ed43cce1",
     "title": "Rude awakening: Austrian man fined €150 for loud alarm clock",
     "summary": "Truck driver says he thought fine was a joke but officials cite complaint and reports by neighbours.",
@@ -1260,6 +1305,15 @@
     "publishedAt": "2026-12-23T09:57:01.000Z"
   },
   {
+    "id": "19b1338db1b2e6f7",
+    "title": "Commuter train derails during Tokyo's morning rush hour and injures at least 5",
+    "summary": "A Japanese rail operator says a commuter train derailment in eastern Tokyo has injured at least five passengers, including one seriously.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/commuter-train-derails-tokyos-morning-rush-hour-injures-139139129",
+    "publishedAt": "2026-12-23T09:54:13.000Z"
+  },
+  {
     "id": "e7f8ff0dbd9d211a",
     "title": "Comedian Lucy Beaumont to deliver Channel 4’s alternative Christmas message",
     "summary": "Star who spoke out on David Walliams will urge people to confront workplace abuse in Christmas Day broadcast.",
@@ -1294,59 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic",
     "publishedAt": "2026-12-23T09:41:01.000Z"
-  },
-  {
-    "id": "845d6fcc47ff592c",
-    "title": "Did your holiday flight get delayed or canceled? Here's what to do first",
-    "summary": "Don't wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel disruptions.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
-    "publishedAt": "2026-12-23T09:40:59.000Z"
-  },
-  {
-    "id": "b5f5d5ef0f814128",
-    "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-    "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o",
-    "publishedAt": "2026-12-23T09:34:19.000Z"
-  },
-  {
-    "id": "92a5500f18246e34",
-    "title": "Final supermoon of 2026 to brighten UK skies tonight",
-    "summary": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o",
-    "publishedAt": "2026-12-23T09:18:38.000Z"
-  },
-  {
-    "id": "0df600a2ba66f2f6",
-    "title": "Jake Paul pledges to test ‘titanium jaw’ as barbs fly before Doumbe clash",
-    "summary": "The bout will be Paul’s first since his sixth-round knockout loss to former heavyweight champion Anthony Joshua.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/23/jake-paul-pledges-to-test-titanium-jaw-as-barbs-fly-before-doumbe-clash?traffic_source=rss",
-    "publishedAt": "2026-12-23T09:11:30.000Z"
-  },
-  {
-    "id": "54a224d02f134571",
-    "title": "Plan to close a women’s prison in England shelved as recalls surge",
-    "summary": "Projections show number of female prisoners exceeding capacity next year, sources say.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/society/2026/dec/23/plan-to-close-a-womens-prison-in-england-shelved-as-recalls-surge",
-    "publishedAt": "2026-12-23T09:00:30.000Z"
-  },
-  {
-    "id": "dc18221d83999836",
-    "title": "‘Nonsense’: Polanski rejects criticism over handling of Zionism motion",
-    "summary": "The leader of the Green party in England and Wales also says he is likely to sit out any upcoming byelections in order to ‘platform other people’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/23/zach-polanski-rejects-criticism-handling-zionism-motion-green-party",
-    "publishedAt": "2026-12-23T09:00:29.000Z"
   }
 ]
