@@ -1,5 +1,41 @@
 [
   {
+    "id": "7998d15a5007e2e2",
+    "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+    "summary": "Authorities in Congo say days of flooding in the capital have killed at least 115 people.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/115-people-killed-congo-days-flooding-capital-kinshasa-139171823",
+    "publishedAt": "2026-12-24T19:47:07.000Z"
+  },
+  {
+    "id": "21948a84fcfb49f4",
+    "title": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
+    "summary": "Iraqi army reports 'explosion' in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
+    "publishedAt": "2026-12-24T19:36:19.000Z"
+  },
+  {
+    "id": "f5b614c7bc8bbfa8",
+    "title": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
+    "summary": "Critics say the Trump administration has dropped important standards on how to sift through reports of UFO sightings.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure?traffic_source=rss",
+    "publishedAt": "2026-12-24T19:17:56.000Z"
+  },
+  {
+    "id": "9c0dc24816d04cc4",
+    "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+    "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
+    "publishedAt": "2026-12-24T19:16:27.000Z"
+  },
+  {
     "id": "0ba152fc7ee60afe",
     "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
     "summary": "Tests using several AI models found most provided safe advice when first prompted, but reverted to unsafe positions if users resisted.",
@@ -288,6 +324,15 @@
     "publishedAt": "2026-12-24T14:25:57.000Z"
   },
   {
+    "id": "2adf69a11fc30a91",
+    "title": "US and China agree to extend trade truce by six months",
+    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+    "publishedAt": "2026-12-24T14:25:11.000Z"
+  },
+  {
     "id": "46c4473433f97472",
     "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
     "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
@@ -457,6 +502,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
     "publishedAt": "2026-12-24T12:52:12.000Z"
+  },
+  {
+    "id": "8bb5103e90eb7e3e",
+    "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+    "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o",
+    "publishedAt": "2026-12-24T12:46:02.000Z"
   },
   {
     "id": "f311fa3cf9d58973",
@@ -1294,59 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
     "publishedAt": "2026-12-24T02:33:44.000Z"
-  },
-  {
-    "id": "162fd12c8ec7eb87",
-    "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
-    "summary": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo",
-    "publishedAt": "2026-12-24T02:24:17.000Z"
-  },
-  {
-    "id": "366de34bb348de48",
-    "title": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
-    "summary": "Hasina was sentenced to death in absentia for crimes against humanity over a crackdown on protesters in 2024.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
-    "publishedAt": "2026-12-24T02:00:38.000Z"
-  },
-  {
-    "id": "d15e94afcbd25a96",
-    "title": "US judge halts Trump administration’s bid to expel Somali refugees",
-    "summary": "Campaigners welcome stay order, describing the administration's bid to expel Somali refugees as a 'baseless attack'.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
-    "publishedAt": "2026-12-24T01:12:41.000Z"
-  },
-  {
-    "id": "d7ec118a3f341a1e",
-    "title": "Victoria’s Coalition is ditching the ban on gas appliances. But that won’t fix the state’s looming energy problem",
-    "summary": "The Wilson government says it will allow more gas exploration but experts say it won’t address the shortage and household bills will be higher.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/24/victoria-coalition-ditch-gas-appliance-ban-politics-analysis",
-    "publishedAt": "2026-12-24T01:07:00.000Z"
-  },
-  {
-    "id": "ea034e7bba6a76af",
-    "title": "Venezuelan man shot by ICE in Texas released from federal custody",
-    "summary": "Shooting of Wilber Rafael Garcés Pérez during September traffic stop became flashpoint in US immigration debate.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/23/venezuelan-man-shot-by-ice-in-texas-released",
-    "publishedAt": "2026-12-24T00:56:48.000Z"
-  },
-  {
-    "id": "118b271547829c82",
-    "title": "Chemical plant explosion rips through northern China, leaving 5 missing",
-    "summary": "Chinese state media say an explosion has torn through a chemical plant in northern China, leaving at least five people missing and another injured.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/chemical-plant-explosion-rips-northern-china-leaving-5-139157746",
-    "publishedAt": "2026-12-24T00:55:56.000Z"
   }
 ]
