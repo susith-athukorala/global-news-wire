@@ -1,5 +1,86 @@
 [
   {
+    "id": "44faf16f4f60bcc9",
+    "title": "Beavers return to valley after 500-year absence",
+    "summary": "The family of beavers is making their home on a 2,500-acre estate in West Yorkshire.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cr1553welkl7o",
+    "publishedAt": "2026-12-24T06:17:34.000Z"
+  },
+  {
+    "id": "2bc2fa755622fd83",
+    "title": "Foodbank welcomes Christmas vouchers to help families",
+    "summary": "North Tyneside families can apply for £50 vouchers to help with the cost of food over Christmas.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cxr554yl58nzo",
+    "publishedAt": "2026-12-24T06:13:23.000Z"
+  },
+  {
+    "id": "e5c211a78e85408a",
+    "title": "Charity food market helps families at Christmas",
+    "summary": "Customers can give donations if able in return for products including fruit, vegetables and meat.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c65yywykjyplo",
+    "publishedAt": "2026-12-24T06:10:51.000Z"
+  },
+  {
+    "id": "a12abb06f1c390ca",
+    "title": "Festive party offers relief to struggling families",
+    "summary": "Ashford families talk about how they are keeping the Christmas magic alive amid rising costs.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmn002nqve5po",
+    "publishedAt": "2026-12-24T06:09:24.000Z"
+  },
+  {
+    "id": "04831facd68990c4",
+    "title": "Community spirit helps people in need at Christmas",
+    "summary": "Volunteers and organisations in Handsworth share meals, gifts and festive support with people in need.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6y9949lz2w7o",
+    "publishedAt": "2026-12-24T05:58:39.000Z"
+  },
+  {
+    "id": "a3fd1884a1cdd7c2",
+    "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+    "summary": "Trump calls the 48-hour truce a step towards peace and urges both sides to 'fully honor their commitments'.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+    "publishedAt": "2026-12-24T05:45:04.000Z"
+  },
+  {
+    "id": "2c5a44554c49c3ef",
+    "title": "Covid cases surge in lead-up to Christmas as new variant spreads in Australia",
+    "summary": "Rise in Covid-19 notifications in November is likely due to lower population immunity and the new PJ.2.1 variant, authorities say.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/24/covid-christmas-new-variant-pj21-australia-ntwnfb",
+    "publishedAt": "2026-12-24T05:32:10.000Z"
+  },
+  {
+    "id": "17c04131e9b21f04",
+    "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+    "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go",
+    "publishedAt": "2026-12-24T05:21:40.000Z"
+  },
+  {
+    "id": "59e2b95bc84cf8c5",
+    "title": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
+    "summary": "Student movement that won October's election names Soskic its prime minister designate.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
+    "publishedAt": "2026-12-24T05:21:14.000Z"
+  },
+  {
     "id": "15b47ab8bcc91685",
     "title": "Thailand acts to curb toxic runoff from rare earth mines in Myanmar",
     "summary": "Reports of tap water laced with arsenic and grossly mutated fish have prompted Thailand to move to curb toxic runoff from mining in neighboring Myanmar and Laos.",
@@ -34,6 +115,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked",
     "publishedAt": "2026-12-24T04:10:09.000Z"
+  },
+  {
+    "id": "67aaa3a9ec88490b",
+    "title": "Singapore bus driver shot dead by police after dramatic chase on expressways",
+    "summary": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o",
+    "publishedAt": "2026-12-24T04:06:39.000Z"
   },
   {
     "id": "53919108320c63ae",
@@ -322,6 +412,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
     "publishedAt": "2026-12-23T21:48:33.000Z"
+  },
+  {
+    "id": "954bf28b3068aa0a",
+    "title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
+    "summary": "San Francisco and the Bay Area could see some of the coldest temperatures the region has ever recorded.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
+    "publishedAt": "2026-12-23T21:46:48.000Z"
   },
   {
     "id": "c5391001fba17df7",
@@ -801,6 +900,15 @@
     "publishedAt": "2026-12-23T15:26:37.000Z"
   },
   {
+    "id": "20574f73527b3c6d",
+    "title": "Pet owners given more information on vet costs as reforms kick in",
+    "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o",
+    "publishedAt": "2026-12-23T15:14:00.000Z"
+  },
+  {
     "id": "67835a8db286b77a",
     "title": "Former Republican Kansas mayor pardoned for voting as a non-citizen",
     "summary": "A legal permanent resident who was born in Mexico, Joe Ceballos said he didn’t realize he wasn’t supposed to vote.",
@@ -1240,113 +1348,5 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
     "publishedAt": "2026-12-23T12:14:37.000Z"
-  },
-  {
-    "id": "e420aeedaac02bf5",
-    "title": "Family donates 19ft Christmas tree to cathedral in memory of mum",
-    "summary": "Helen Phillips, 38, from Ystradowen, died from breast cancer in September 2014.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cwp99rpeee17o",
-    "publishedAt": "2026-12-23T12:02:03.000Z"
-  },
-  {
-    "id": "a3c474dcea88a27e",
-    "title": "‘We got sucked into the story’: the rural Sussex church confronting its colonial legacy",
-    "summary": "Project at St John the Evangelist in Newtimber identifies hundreds of people enslaved in Jamaica by one of its Victorian benefactors.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/news/2026/dec/23/newtimber-sussex-church-confronting-colonial-legacy-enslaved-people-jamaica",
-    "publishedAt": "2026-12-23T12:00:33.000Z"
-  },
-  {
-    "id": "70e8d5797685ba66",
-    "title": "The gift that changed me: the video games console that led to a career, a partner and a family",
-    "summary": "My parents had their doubts about buying me a Nintendo SNES. Decades later, I think it’s fair to say I’ve proved them wrong.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/games/2026/dec/23/the-gift-that-changed-me-the-video-games-console-that-led-to-a-career-a-partner-and-a-family",
-    "publishedAt": "2026-12-23T12:00:32.000Z"
-  },
-  {
-    "id": "98a82d9b50f20520",
-    "title": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
-    "summary": "Having backed Israel’s former PM in election, Trump talked of him in past tense while hosting ‘other guy’ at Mar-a-Lago.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
-    "publishedAt": "2026-12-23T11:55:29.000Z"
-  },
-  {
-    "id": "48e15f1086e962c2",
-    "title": "Hollywood mourns death of screen legend Clint Eastwood | First Thing",
-    "summary": "Actor and director, who died on his California ranch aged 96, described as ‘a towering, singular figure’. Plus: the best Black Christmas movies of all time.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/23/first-thing-hollywood-mourns-death-of-screen-legend-clint-eastwood",
-    "publishedAt": "2026-12-23T11:49:14.000Z"
-  },
-  {
-    "id": "2f19cfb944307300",
-    "title": "Why sale of the US Red Cross building to Trump foundation prompted backlash",
-    "summary": "The government says the $25m deal is a cost-saving measure but critics question the sale to a private foundation.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash?traffic_source=rss",
-    "publishedAt": "2026-12-23T11:45:11.000Z"
-  },
-  {
-    "id": "a268e81b27a6af17",
-    "title": "Why the ACA marketplace seems to have fewer sign-ups during open enrollment",
-    "summary": "High costs for health insurance mean fewer people are signing up on HealthCare.gov for 2027 plans. Cyberattacks and confusing new rules cause trouble, too.",
-    "category": "Health",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment",
-    "publishedAt": "2026-12-23T11:41:34.000Z"
-  },
-  {
-    "id": "3043ef34a34754a1",
-    "title": "A Beirut Christmas tree was torched as Hezbollah supporters block roads",
-    "summary": "A large Christmas tree was set ablaze in central Beirut amid escalating anti-government protests by Hezbollah supporters.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/beirut-christmas-tree-torched-hezbollah-supporters-block-roads-139142802",
-    "publishedAt": "2026-12-23T11:35:55.000Z"
-  },
-  {
-    "id": "76e40d0daaba085d",
-    "title": "Cambridge University chancellor and vice-chancellor both face calls to resign",
-    "summary": "Chris Smith faces investigation into alleged sexual misconduct while Prof Deborah Prentice has been accused of mis-steps over death of Jason Arday.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/education/2026/dec/23/cambridge-university-chancellor-vice-calls-to-resign",
-    "publishedAt": "2026-12-23T11:17:58.000Z"
-  },
-  {
-    "id": "b5f5d5ef0f814128",
-    "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-    "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o",
-    "publishedAt": "2026-12-23T11:09:01.000Z"
-  },
-  {
-    "id": "406b18d5575f8e7e",
-    "title": "Three Kentucky jail inmates pull children and grandmother out of burning home",
-    "summary": "Men were en route to work detail when they saw heavy smoke and flames and ran toward the home.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/23/kentucky-inmates-burning-house",
-    "publishedAt": "2026-12-23T11:00:31.000Z"
-  },
-  {
-    "id": "15041f9069358fcc",
-    "title": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
-    "summary": "The immigration crackdown has stalled population growth but the evidence suggests US-born workers will not benefit.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
-    "publishedAt": "2026-12-23T11:00:31.000Z"
   }
 ]
