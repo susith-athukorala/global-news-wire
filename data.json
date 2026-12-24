@@ -1,5 +1,95 @@
 [
   {
+    "id": "0ba152fc7ee60afe",
+    "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
+    "summary": "Tests using several AI models found most provided safe advice when first prompted, but reverted to unsafe positions if users resisted.",
+    "category": "Science",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+    "publishedAt": "2026-12-24T19:00:31.000Z"
+  },
+  {
+    "id": "da51fbdc3fcbd619",
+    "title": "Man arrested over fatal stabbing of 17-year-old boy in south-east London",
+    "summary": "Nineteen-year-old held on suspicion of murder after Archie Cruxton found with stab wounds following car crash.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/24/man-arrested-in-connection-with-fatal-stabbing-17-year-old-boy-in-south-east-london",
+    "publishedAt": "2026-12-24T18:55:36.000Z"
+  },
+  {
+    "id": "c60e22c320a450d4",
+    "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+    "summary": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
+    "publishedAt": "2026-12-24T18:55:21.000Z"
+  },
+  {
+    "id": "dc02c7d3dd78d858",
+    "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
+    "summary": "US, Canadian astronauts are on the first in series of spacewalks to replace a faulty pump on one of two cooling systems.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
+    "publishedAt": "2026-12-24T18:51:14.000Z"
+  },
+  {
+    "id": "cb0da918fb60981c",
+    "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+    "summary": "Prime Minister Nawaf Salam calls for stricter action against violent protesters after Christmas tree torched.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
+    "publishedAt": "2026-12-24T18:38:02.000Z"
+  },
+  {
+    "id": "a317847fd66dd115",
+    "title": "Couple told to move caravan parked outside their flood-wrecked home",
+    "summary": "Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo",
+    "publishedAt": "2026-12-24T18:33:42.000Z"
+  },
+  {
+    "id": "1d97078d5ef8594d",
+    "title": "Several UK festive swims cancelled over new water safety guidelines",
+    "summary": "Events in Carmarthenshire, Newquay and Cumbria reference changes to RNLI guidance on organised events.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines",
+    "publishedAt": "2026-12-24T18:29:53.000Z"
+  },
+  {
+    "id": "4ca8bc736688e2b5",
+    "title": "Planned strike by tube workers on New Year’s Eve called off",
+    "summary": "Union says it has secured ‘sufficient concessions’ from TfL amid dispute over a former worker’s dismissal.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/24/planned-strike-tube-workers-new-years-eve-called-off",
+    "publishedAt": "2026-12-24T18:16:54.000Z"
+  },
+  {
+    "id": "b36e78c4ec730238",
+    "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+    "summary": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
+    "publishedAt": "2026-12-24T18:01:52.000Z"
+  },
+  {
+    "id": "29cc3d9ba373c21c",
+    "title": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0",
+    "summary": "Sri Lanka stumble in pursuit of India's 191-8 in second T20, as Tharindu and Kishan hit fifties respectively.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss",
+    "publishedAt": "2026-12-24T17:56:22.000Z"
+  },
+  {
     "id": "c30ee9c7f252b78b",
     "title": "Yemen’s children take on the burden of feeding families as war rages",
     "summary": "Yemen's war and economic struggles drive children into labour markets, becoming lifelines for their families.",
@@ -1017,6 +1107,15 @@
     "publishedAt": "2026-12-24T06:13:23.000Z"
   },
   {
+    "id": "adeab5a6ca60ce3d",
+    "title": "I struggle to eat since having cancer - Christmas is daunting",
+    "summary": "Between symptoms and exhaustion, people with cancer can struggle with Christmas food and festivities.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm98xx71ex6ko",
+    "publishedAt": "2026-12-24T06:11:50.000Z"
+  },
+  {
     "id": "e5c211a78e85408a",
     "title": "Charity food market helps families at Christmas",
     "summary": "Customers can give donations if able in return for products including fruit, vegetables and meat.",
@@ -1249,104 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/chemical-plant-explosion-rips-northern-china-leaving-5-139157746",
     "publishedAt": "2026-12-24T00:55:56.000Z"
-  },
-  {
-    "id": "0f7db91f12f43e57",
-    "title": "Isla Bell’s former accused killer admits hiding Melbourne teen’s remains and lying to police about death",
-    "summary": "Marat Ganiev, 55, pleaded guilty to attempting to pervert course of justice after initially telling police 19-year-old had run off from his car in 2024.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/24/isla-bell-former-accused-killer-admits-hiding-remains-ntwnfb",
-    "publishedAt": "2026-12-24T00:40:01.000Z"
-  },
-  {
-    "id": "b851bbaa2a372cc3",
-    "title": "US and China extend trade truce by 6 months, Trump administration says",
-    "summary": "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
-    "publishedAt": "2026-12-24T00:30:20.000Z"
-  },
-  {
-    "id": "98d99373573eb1c1",
-    "title": "Burnham puts homelessness pledge at heart of first Christmas message",
-    "summary": "Prime minister reiterates promise to offer every rough sleeper in England a route off the streets by 25 December.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/society/2026/dec/24/burnham-homelessness-pledge-first-christmas-message",
-    "publishedAt": "2026-12-24T00:01:46.000Z"
-  },
-  {
-    "id": "5f8cf9bce19d386e",
-    "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
-    "summary": "Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
-    "publishedAt": "2026-12-24T00:01:20.000Z"
-  },
-  {
-    "id": "56452f4bab486c2f",
-    "title": "Three people killed after warehouse under construction in Texas collapses",
-    "summary": "Collapse happened near Laredo, on the border with Mexico, and three additional people were injured.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/23/texas-warehouse-collapses",
-    "publishedAt": "2026-12-23T23:56:22.000Z"
-  },
-  {
-    "id": "2adf69a11fc30a91",
-    "title": "US-China trade truce extended by six months, Bessent says",
-    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-    "publishedAt": "2026-12-23T23:38:51.000Z"
-  },
-  {
-    "id": "010692455c46d8c8",
-    "title": "Myanmar to pause offensives over Christmas as air strikes continue",
-    "summary": "President Min Aung Hlaing says offensives will stop from December 24 to 26. The opposition calls the move untrustworthy.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
-    "publishedAt": "2026-12-23T23:37:15.000Z"
-  },
-  {
-    "id": "b5bbac5535f9d204",
-    "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
-    "summary": "General Assembly unanimously approves Pollard as caretaker UN chief while Security Council remains split on successor.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
-    "publishedAt": "2026-12-23T23:36:16.000Z"
-  },
-  {
-    "id": "5119aeb50821af64",
-    "title": "AI agents planned their 'wedding' — can we call them conscious?",
-    "summary": "NPR's Scott Detrow talks with Catholic University of America moral theology professor Charles C. Camosy about the questions resurfacing about whether AI agents are, or ever could be, conscious beings.",
-    "category": "Technology",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/23/nx-s1-6087844/ai-agents-planned-their-wedding-can-we-call-them-conscious",
-    "publishedAt": "2026-12-23T23:12:34.000Z"
-  },
-  {
-    "id": "11687405ed5ce6bd",
-    "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
-    "summary": "Japan has its version of Christmas - with lights, cake and, often, a date.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno",
-    "publishedAt": "2026-12-23T23:00:52.000Z"
-  },
-  {
-    "id": "8bb5103e90eb7e3e",
-    "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-    "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o",
-    "publishedAt": "2026-12-23T23:00:48.000Z"
   }
 ]
