@@ -1,5 +1,77 @@
 [
   {
+    "id": "24eb90082da10fbd",
+    "title": "Curb chemicals linked to infertility, cancer and brain damage, UN urges",
+    "summary": "Endocrine-disrupting chemicals are having disastrous impact on human health, says UN environment chief.",
+    "category": "Science",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/24/endocrine-disrupting-chemicals-infertility-cancer-brain-damage-children-un-report",
+    "publishedAt": "2026-12-24T08:00:55.000Z"
+  },
+  {
+    "id": "dff6480d05dca25c",
+    "title": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals",
+    "summary": "US group Altria and Japan Tobacco submit joint proposal that values FTSE 100 firm at £30.2bn.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
+    "publishedAt": "2026-12-24T07:55:50.000Z"
+  },
+  {
+    "id": "a241fea002f4308e",
+    "title": "'Isolating' but 'hopeful': Making the most of Christmas without a job",
+    "summary": "Christmas comes with new challenges and opportunities for young people not in employment or education.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo",
+    "publishedAt": "2026-12-24T07:51:44.000Z"
+  },
+  {
+    "id": "155c2e2f6b88e1aa",
+    "title": "Bomb kills at least 12 people at funeral ceremony in northwestern Pakistan",
+    "summary": "At least 30 wounded in blast in Qambar Khel village in Khyber Pakhtunkhwa province, sources tell Al Jazeera.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
+    "publishedAt": "2026-12-24T07:41:07.000Z"
+  },
+  {
+    "id": "e4479bc28faf11ba",
+    "title": "‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling",
+    "summary": "Refugees collected testimonies of Myanmar's atrocities and travelled from Bangladeshi camps to The Hague for the trial.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling?traffic_source=rss",
+    "publishedAt": "2026-12-24T07:33:27.000Z"
+  },
+  {
+    "id": "7dca5b5cf195047b",
+    "title": "Malaysia king orders ministers who resigned to stay on amid political row",
+    "summary": "The Barisian Nasional faction's exit is PM Anwar’s greatest test of power since he took office in 2022.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
+    "publishedAt": "2026-12-24T07:13:41.000Z"
+  },
+  {
+    "id": "5371601402cebffa",
+    "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
+    "summary": "Eight big companies expected to make more than double last year’s total after huge rises in oil and gas prices.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
+    "publishedAt": "2026-12-24T07:00:55.000Z"
+  },
+  {
+    "id": "b9f025166d5c64a1",
+    "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
+    "summary": "Museums, libraries and archives face website outages and rising costs as data harvesters trawl collections.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
+    "publishedAt": "2026-12-24T07:00:54.000Z"
+  },
+  {
     "id": "d9affdd112797318",
     "title": "‘Sixty litres of custard’: Woolworths’ ‘weird’ Christmas Eve bargains after weeks of cyber-attack drama",
     "summary": "Staff take to social media to describe ‘40 years worth of coriander paste’ and crates of broccoli.",
@@ -439,6 +511,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
     "publishedAt": "2026-12-23T22:48:12.000Z"
+  },
+  {
+    "id": "42cf06b5c4d9aff6",
+    "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+    "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+    "publishedAt": "2026-12-23T22:46:32.000Z"
   },
   {
     "id": "84f5a8151f8822f7",
@@ -918,6 +999,15 @@
     "publishedAt": "2026-12-23T16:04:24.000Z"
   },
   {
+    "id": "239ac0e5e4222503",
+    "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+    "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o",
+    "publishedAt": "2026-12-23T16:02:19.000Z"
+  },
+  {
     "id": "0118719942eeffcc",
     "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
     "summary": "The country recorded its first case in October, linked to a traveller who came to Kenya from the DRC.",
@@ -929,7 +1019,7 @@
   {
     "id": "02623da419486b8e",
     "title": "New York Cosmos to cease operations amid unpaid wages and ownership breakdown",
-    "summary": "For the third time in a half-century, a club carrying the name of the New York Cosmos is dead – for now, at least. This incarnation, led by owner and former Newark, New Jersey, deputy mayor Baye Adofo-Wilson, announced on Wednesday that it will suspend operations, after lasting only a single season in the…",
+    "summary": "",
     "category": "Economy",
     "source": "The Guardian",
     "link": "https://www.theguardian.com/football/2026/dec/23/new-york-cosmos-usl-cease-operations",
@@ -1089,6 +1179,15 @@
     "publishedAt": "2026-12-23T14:27:33.000Z"
   },
   {
+    "id": "642078144740508b",
+    "title": "Retail faces double-edged sword ahead of Boxing Day sales",
+    "summary": "Retailers are bringing Boxing Day sales forward as the changing economic landscape sees businesses fighting to be noticed.",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-24/retail-sector-struggling-with-tough-economy-before-boxing-day/107527444",
+    "publishedAt": "2026-12-23T14:25:11.000Z"
+  },
+  {
     "id": "4dc849b99a6db5b8",
     "title": "NHS waiting list is wrecking my life - I may have to go abroad for treatment again",
     "summary": "The health minister has expressed \"frustration\" that the NHS waiting list has increased again.",
@@ -1161,6 +1260,15 @@
     "publishedAt": "2026-12-23T14:00:37.000Z"
   },
   {
+    "id": "b6dbfa04efdb7a47",
+    "title": "Finnish fighter jets shoot down suspected drone flying over Finland's airspace",
+    "summary": "Finnish fighter jets shot down what was believed to be a drone flying through Finland’s airspace.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/finnish-fighter-jets-shoot-suspected-drone-flying-finlands-139143095",
+    "publishedAt": "2026-12-23T13:54:54.000Z"
+  },
+  {
     "id": "df3a1df4b1483fc7",
     "title": "Thailand seeks Russia’s help tracing 39 Thais reportedly lured into Ukraine war",
     "summary": "Thailand's foreign minister has met with Russia's ambassador to seek help tracing more than three dozen Thai nationals reportedly recruited or deceived into fighting for Russia in Ukraine.",
@@ -1168,6 +1276,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/thailand-seeks-russias-tracing-39-thais-reportedly-lured-139144759",
     "publishedAt": "2026-12-23T13:54:29.000Z"
+  },
+  {
+    "id": "0e72ebae4c8d1817",
+    "title": "South Korean students protest ruling party push to oust Supreme Court chief justice",
+    "summary": "Thousands of South Korean university students have marched in protest of a ruling party push to oust the country’s impeached Supreme Court Chief Justice Jo Hee-de.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/thousands-south-korean-students-protest-ruling-party-push-139143442",
+    "publishedAt": "2026-12-23T13:54:19.000Z"
   },
   {
     "id": "620cf2f4fd458b1a",
@@ -1231,122 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/business/2026/dec/23/home-bargains-morris-divdend-payout-retail",
     "publishedAt": "2026-12-23T13:28:20.000Z"
-  },
-  {
-    "id": "a77ba2cf5819744c",
-    "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-    "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero",
-    "publishedAt": "2026-12-23T13:25:05.000Z"
-  },
-  {
-    "id": "77da4ae0951a1468",
-    "title": "NZ mayor vows to stop drinking after threatening reporter, but refuses to resign",
-    "summary": "Auckland council voted to censure their mayor after he threatened to kill a journalist who asked about his ties to China.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-24/auckland-mayor-refuses-to-quit-after-threat/107533638",
-    "publishedAt": "2026-12-23T13:22:33.000Z"
-  },
-  {
-    "id": "9d898c6c14c3e752",
-    "title": "Cooper Flagg leads Mavericks past Warriors as Stephen Curry misses out",
-    "summary": "Veterans Stephen Curry, Draymond Green, Al Horford all rest for Warriors as Cooper Flagg nets 29 points for Mavericks.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/23/cooper-flagg-leads-mavericks-past-warriors-as-stephen-curry-misses-out?traffic_source=rss",
-    "publishedAt": "2026-12-23T13:10:46.000Z"
-  },
-  {
-    "id": "d40f78ee5b0b6932",
-    "title": "Japan’s Akira Santillan given record seven-year tennis doping ban",
-    "summary": "The ban expires in December 2033 and is the largest suspension given by the ITIA for anti-doping violations.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/23/japans-akira-santillan-given-record-seven-year-tennis-doping-ban?traffic_source=rss",
-    "publishedAt": "2026-12-23T13:10:37.000Z"
-  },
-  {
-    "id": "9f2b4700ba26fc6c",
-    "title": "Pakistani airstrikes have killed 12 people, mostly women and children: Afghanistan",
-    "summary": "Pakistan has carried out airstrikes in eastern Afghanistan, causing multiple casualties in the latest cross-border fighting.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/afghan-officials-new-pakistani-airstrikes-killed-12-people-139139934",
-    "publishedAt": "2026-12-23T13:06:14.000Z"
-  },
-  {
-    "id": "156aea95ed43cce1",
-    "title": "Rude awakening: Austrian man fined €150 for loud alarm clock",
-    "summary": "Truck driver says he thought fine was a joke but officials cite complaint and reports by neighbours.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/23/austria-man-fined-waking-neighbours-loud-alarm-clock",
-    "publishedAt": "2026-12-23T13:01:11.000Z"
-  },
-  {
-    "id": "cba4d6829e841970",
-    "title": "MacKenzie Scott gives $4.5m to Gullah Geechee organizations in South Carolina",
-    "summary": "Billionaire and ex-partner of Amazon’s Jeff Bezos gifts $10m total to support culture, education and food security in area.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/news/2026/dec/23/mackenzie-scott-gullah-geechee-south-carolina",
-    "publishedAt": "2026-12-23T13:00:34.000Z"
-  },
-  {
-    "id": "f855f21ff1ec89a7",
-    "title": "Family values: Trump sons’ business dealings in Democrats’ sights in 2027",
-    "summary": "Don Jr and Eric Trump have been warned that they face congressional investigations over their booming wealth.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/23/don-jr-eric-trump-investigations-democrats",
-    "publishedAt": "2026-12-23T13:00:32.000Z"
-  },
-  {
-    "id": "2bb10ec53e764f2c",
-    "title": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
-    "summary": "Prime Minister Shah honours the fallen soldiers at Kathmandu airport, draping national flags over their coffins.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss",
-    "publishedAt": "2026-12-23T12:58:12.000Z"
-  },
-  {
-    "id": "ab61ac16063bb02e",
-    "title": "Mistletoe claims the world record for largest genome ever assembled",
-    "summary": "Scientists have reconstructed 94bn DNA base pairs of the parasitic plant, about 30 times bigger than the human genome.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled",
-    "publishedAt": "2026-12-23T12:57:04.000Z"
-  },
-  {
-    "id": "f84607fd4e72e668",
-    "title": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
-    "summary": "Analysts say new Israeli prime minister set for predecessor's policy continuity, with likely exception of Syria.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table?traffic_source=rss",
-    "publishedAt": "2026-12-23T12:55:20.000Z"
-  },
-  {
-    "id": "4e4ef27d6e6ed3c2",
-    "title": "Severe weather threatens busy US holiday travel",
-    "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o",
-    "publishedAt": "2026-12-23T12:54:11.000Z"
-  },
-  {
-    "id": "858f24eb9bae02ce",
-    "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
-    "summary": "Names, emails, dates of birth and postcodes obtained, and firm will contact people affected directly.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
-    "publishedAt": "2026-12-23T12:48:31.000Z"
   }
 ]
