@@ -1,5 +1,32 @@
 [
   {
+    "id": "a5389621ee4d406b",
+    "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
+    "summary": "UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programs.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
+    "publishedAt": "2026-12-24T17:00:28.000Z"
+  },
+  {
+    "id": "79bb49440e162550",
+    "title": "Belgium's king uses Christmas message to call for end to political crisis",
+    "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno",
+    "publishedAt": "2026-12-24T16:58:08.000Z"
+  },
+  {
+    "id": "6d9ff1e839c1cacd",
+    "title": "Two Indian crew missing after tankers struck off Oman coast",
+    "summary": "Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+    "publishedAt": "2026-12-24T16:04:11.000Z"
+  },
+  {
     "id": "1c0242ce1bcdb1cb",
     "title": "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
     "summary": "Instructions to shun charities and other bodies come as sector carries out ‘wargaming’ in event of Reform government.",
@@ -619,6 +646,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/bangladeshs-ousted-leader-hasina-plans-end-exile-india-139161482",
     "publishedAt": "2026-12-24T09:52:17.000Z"
+  },
+  {
+    "id": "c1ccadc60b0c37b9",
+    "title": "Reports reveal how Anthropic could be vulnerable to internal agents gone rogue",
+    "summary": "Independent researchers find that internal AI agents at Anthropic may already be able to subvert human oversight and models sometimes to go great lengths to cover up lying.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/24/nx-s1-6090381/reports-reveal-how-anthropic-could-be-vulnerable-to-internal-agents-gone-rogue",
+    "publishedAt": "2026-12-24T09:47:59.000Z"
   },
   {
     "id": "10548a73b9cd4694",
@@ -1312,41 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
     "publishedAt": "2026-12-23T22:32:54.000Z"
-  },
-  {
-    "id": "4199527a095da996",
-    "title": "Ohio governor calls for sweeping changes to child protection services",
-    "summary": "Move follows review of case of family of 16 siblings rescued from apparent extended captivity under squalid conditions.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/23/ohio-governor-child-protection-services-reform",
-    "publishedAt": "2026-12-23T22:23:20.000Z"
-  },
-  {
-    "id": "a4b3be182b78e7a3",
-    "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-    "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
-    "publishedAt": "2026-12-23T22:16:20.000Z"
-  },
-  {
-    "id": "76c7b4a24374254f",
-    "title": "Sydney on track for coolest Christmas in more than a decade as heatwave gives way to severe storms",
-    "summary": "Bureau of Meteorology issues warning for hazardous surf conditions along NSW coast as cool change eases bushfire conditions in south-eastern states.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
-    "publishedAt": "2026-12-23T22:12:05.000Z"
-  },
-  {
-    "id": "23e42147f32dc931",
-    "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-    "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
-    "publishedAt": "2026-12-23T21:48:33.000Z"
   }
 ]
