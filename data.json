@@ -1,5 +1,23 @@
 [
   {
+    "id": "7a51f6173457cf0c",
+    "title": "Peru landslide death toll jumps as rescue efforts continue",
+    "summary": "Heavy rains linked to El Niño caused a landslide that destroyed homes, wiped out kilometres of a highway and buried vehicles under mud and rock.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo",
+    "publishedAt": "2026-12-24T03:38:18.000Z"
+  },
+  {
+    "id": "456ee90ed22812bc",
+    "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+    "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo",
+    "publishedAt": "2026-12-24T03:20:17.000Z"
+  },
+  {
     "id": "6c60a83a41906e58",
     "title": "Can West Africa stay economically united after the Sahel split?",
     "summary": "Trade and transport links still bind the Sahel states to their former ECOWAS partners.",
@@ -1330,23 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss",
     "publishedAt": "2026-12-23T10:26:58.000Z"
-  },
-  {
-    "id": "cb8529f90c9aa61a",
-    "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-    "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-    "publishedAt": "2026-12-23T10:23:24.000Z"
-  },
-  {
-    "id": "05bffbcfe3bf8cc5",
-    "title": "Dozens killed in second deadly mudslide in Peru in a week",
-    "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo",
-    "publishedAt": "2026-12-23T10:18:51.000Z"
   }
 ]
