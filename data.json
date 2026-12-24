@@ -1,5 +1,23 @@
 [
   {
+    "id": "162fd12c8ec7eb87",
+    "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
+    "summary": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo",
+    "publishedAt": "2026-12-24T02:24:17.000Z"
+  },
+  {
+    "id": "366de34bb348de48",
+    "title": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
+    "summary": "Hasina was sentenced to death in absentia for crimes against humanity over a crackdown on protesters in 2024.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
+    "publishedAt": "2026-12-24T02:00:38.000Z"
+  },
+  {
     "id": "d15e94afcbd25a96",
     "title": "US judge halts Trump administration’s bid to expel Somali refugees",
     "summary": "Campaigners welcome stay order, describing the administration's bid to expel Somali refugees as a 'baseless attack'.",
@@ -1330,23 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
     "publishedAt": "2026-12-23T10:07:28.000Z"
-  },
-  {
-    "id": "a56f41fe71812d29",
-    "title": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
-    "summary": "The US president says he has ‘no immediate plan’ on the Iran war, as he meets the Israeli PM at his Mar-a-Lago estate.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss",
-    "publishedAt": "2026-12-23T10:06:54.000Z"
-  },
-  {
-    "id": "e31852d10bf7c3d3",
-    "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
-    "summary": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some evaluations.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
-    "publishedAt": "2026-12-23T10:03:28.000Z"
   }
 ]
