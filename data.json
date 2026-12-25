@@ -1,5 +1,23 @@
 [
   {
+    "id": "ce44b299597aa49f",
+    "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
+    "summary": "Sweep of cool Antarctic air turns rain to snow in higher ground of New South Wales after heatwave.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
+    "publishedAt": "2026-12-25T08:50:57.000Z"
+  },
+  {
+    "id": "822ede43872cb091",
+    "title": "How the West's new animal arrivals are settling in",
+    "summary": "Keepers give the BBC an update on several new arrivals to mark Christmas and have shared new pictures of the young animals.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo",
+    "publishedAt": "2026-12-25T08:32:25.000Z"
+  },
+  {
     "id": "32170e86948b7bff",
     "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
     "summary": "Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash.",
@@ -232,6 +250,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss",
     "publishedAt": "2026-12-25T03:07:41.000Z"
+  },
+  {
+    "id": "8a80fcb1bd9c8002",
+    "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+    "summary": "Proposal for two-week Christmas ceasefire comes as Kyiv and Moscow accuse each other of violating initial truce.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+    "publishedAt": "2026-12-25T02:59:32.000Z"
   },
   {
     "id": "e89b50929779b8ae",
@@ -1321,32 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/games/2026/dec/24/40-video-games-you-may-have-missed-in-2026",
     "publishedAt": "2026-12-24T10:00:04.000Z"
-  },
-  {
-    "id": "7e1fff70d5764a8a",
-    "title": "‘Collective independence’: how one UK department store has bucked the trend to thrive",
-    "summary": "Jarrolds of Norwich works with local businesses to boost their profiles and offer unusual products and services.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/24/jarrolds-norwich-department-store-thriving",
-    "publishedAt": "2026-12-24T10:00:02.000Z"
-  },
-  {
-    "id": "391fab39491d3d8b",
-    "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
-    "summary": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
-    "publishedAt": "2026-12-24T10:00:00.000Z"
-  },
-  {
-    "id": "dc3faf22f5241991",
-    "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
-    "summary": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
-    "category": "Technology",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
-    "publishedAt": "2026-12-24T10:00:00.000Z"
   }
 ]
