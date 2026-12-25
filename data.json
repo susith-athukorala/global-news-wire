@@ -1,5 +1,77 @@
 [
   {
+    "id": "32170e86948b7bff",
+    "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
+    "summary": "Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
+    "publishedAt": "2026-12-25T08:00:47.000Z"
+  },
+  {
+    "id": "d42a1d292f5945e7",
+    "title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
+    "summary": "Exclusive: Corporation tax, VAT and PAYE outstanding shows UK ‘running on very thin margins’, says expert.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
+    "publishedAt": "2026-12-25T08:00:47.000Z"
+  },
+  {
+    "id": "11914017e8cfd51d",
+    "title": "Christmas shows 'our fears can be met with hope beyond measure'",
+    "summary": "Isle of Man bishop Tricia Hillas says a message of hope for the future is at the heart of Christmas.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo",
+    "publishedAt": "2026-12-25T07:52:16.000Z"
+  },
+  {
+    "id": "afb168e260ba1ec4",
+    "title": "Ex-HGV driver makes support hub for couriers 'who keep Christmas moving'",
+    "summary": "Peter McKenna, from Preston, says the Christmas films recognise those who \"make Christmas possible\".",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cjqll31npxkvo",
+    "publishedAt": "2026-12-25T07:49:44.000Z"
+  },
+  {
+    "id": "d892a6483faaac7a",
+    "title": "Japan boosts five-year spending on US troops to record $10.25bn",
+    "summary": "Tokyo commits to hosting US troops amid rising regional tensions, raising its contribution by 51 percent.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
+    "publishedAt": "2026-12-25T07:47:58.000Z"
+  },
+  {
+    "id": "1d74b3ea860ee735",
+    "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+    "summary": "Russia launches major air attacks on Ukraine before planned Christmas ceasefire, targeting Kyiv and other cities.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
+    "publishedAt": "2026-12-25T07:26:31.000Z"
+  },
+  {
+    "id": "33f25df02cc444e0",
+    "title": "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah",
+    "summary": "Richarlison, who had six months remaining on his Tottenham contract, was the club's top scorer last season.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer?traffic_source=rss",
+    "publishedAt": "2026-12-25T07:11:28.000Z"
+  },
+  {
+    "id": "5d729b90a9161183",
+    "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
+    "summary": "The landslide is the second in as many weeks to strike the country, following heavy rains linked to El Nino phenomenon.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
+    "publishedAt": "2026-12-25T06:55:02.000Z"
+  },
+  {
     "id": "8170c9f858c130e0",
     "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
     "summary": "Nvidia chips have found their way into Iran despite a US ban on semiconductor sales to Tehran, the NY Times reports.",
@@ -711,6 +783,15 @@
     "publishedAt": "2026-12-24T14:36:36.000Z"
   },
   {
+    "id": "39cf25ca7d5f423b",
+    "title": "Bomb kills 10 people at a funeral gathering in northwestern Pakistan",
+    "summary": "A suicide bomber has detonated his explosive vest at a funeral in northwestern Pakistan, killing at least 27 people and wounding about 20 others.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/bomb-kills-10-people-funeral-gathering-northwestern-pakistan-139163466",
+    "publishedAt": "2026-12-24T14:34:20.000Z"
+  },
+  {
     "id": "f387889ea2b72228",
     "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
     "summary": "Thousands of flights delayed amid heavy rain in north-east and blizzard-like conditions in midwest.",
@@ -1143,6 +1224,15 @@
     "publishedAt": "2026-12-24T10:51:35.000Z"
   },
   {
+    "id": "10382ddee07528ec",
+    "title": "Singapore police kill bus driver after he rams 45 vehicles and injures 21 people",
+    "summary": "Police in Singapore have shot and killed an Indian national after he rammed a bus into 45 vehicles across several expressways and injured 21 people.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/singapore-police-kill-indian-bus-driver-after-rams-139163465",
+    "publishedAt": "2026-12-24T10:50:17.000Z"
+  },
+  {
     "id": "3c77e12feb939d07",
     "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
     "summary": "Thousands of people are gathering in Bethlehem’s Manger Square for Christmas Eve celebrations, lifting spirits in Jesus' birthplace as it struggles to rebound from years of wars and conflict.",
@@ -1258,95 +1348,5 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
     "publishedAt": "2026-12-24T10:00:00.000Z"
-  },
-  {
-    "id": "f1fcc20265babe52",
-    "title": "Holiday travellers face delays as storms sweep across US",
-    "summary": "Severe winter weather is disrupting travel across parts of the United States ahead of the Christmas holiday.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss",
-    "publishedAt": "2026-12-24T09:59:33.000Z"
-  },
-  {
-    "id": "4f4c74a48fdcbb1f",
-    "title": "Russia summons former UK defence secretary Ben Wallace to military court",
-    "summary": "Wallace says charge of ‘assisting terrorism’ is part of ‘rather desperate’ attempt to intimidate political opponents.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/24/russia-summons-former-uk-defence-secretary-ben-wallace-to-military-court",
-    "publishedAt": "2026-12-24T09:55:17.000Z"
-  },
-  {
-    "id": "2e2b89dad3f5060f",
-    "title": "Bangladesh's ousted leader Hasina plans to end exile in India and return home Saturday, aide says",
-    "summary": "Bangladesh’s ousted Prime Minister Sheikh Hasina will return to the country through a land border with India to end two years of exile.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/bangladeshs-ousted-leader-hasina-plans-end-exile-india-139161482",
-    "publishedAt": "2026-12-24T09:52:17.000Z"
-  },
-  {
-    "id": "c1ccadc60b0c37b9",
-    "title": "Reports reveal how Anthropic could be vulnerable to internal agents gone rogue",
-    "summary": "Independent researchers find that internal AI agents at Anthropic may already be able to subvert human oversight and models sometimes to go great lengths to cover up lying.",
-    "category": "Technology",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/24/nx-s1-6090381/reports-reveal-how-anthropic-could-be-vulnerable-to-internal-agents-gone-rogue",
-    "publishedAt": "2026-12-24T09:47:59.000Z"
-  },
-  {
-    "id": "10548a73b9cd4694",
-    "title": "Legislation aimed at curbing chip sales to adversaries draws concerns",
-    "summary": "A new legislative package aimed at further restricting semiconductor exports to China and other countries of concern has drawn pushback from allies and adversaries alike.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns",
-    "publishedAt": "2026-12-24T09:46:32.000Z"
-  },
-  {
-    "id": "440873416a16960d",
-    "title": "Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war",
-    "summary": "NPR's Leila Fadel speaks with Nobel Peace Prize laureate Oleksandra Matviichuk about how Ukrainians are marking another Christmas under Russia's full-scale invasion.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/24/nx-s1-6089999/nobel-peace-prize-laureate-discusses-christmas-in-ukraine-amid-ongoing-war",
-    "publishedAt": "2026-12-24T09:46:00.000Z"
-  },
-  {
-    "id": "28e63d10cffc95bb",
-    "title": "Farage says tax authorities are ‘all over’ him, prompting fresh speculation about HMRC investigation",
-    "summary": "Exclusive: Reform UK leader claims on US podcast that he has been subject to previously unknown inquiries from tax officials.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation",
-    "publishedAt": "2026-12-24T09:26:38.000Z"
-  },
-  {
-    "id": "8a80fcb1bd9c8002",
-    "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
-    "summary": "President proposes extension of 48-hour truces and says ‘it would be even better not to return to war’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
-    "publishedAt": "2026-12-24T09:21:48.000Z"
-  },
-  {
-    "id": "b7648b10abfb9322",
-    "title": "Labour MP hopes ‘justice will descend’ on thieves who stole his military service medals",
-    "summary": "Former minister Al Carns says break-in ‘ruined my Christmas’ as Tory peer offers £50,000 reward.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/24/labour-mp-al-carns-justice-thieves-who-stole-his-military-service-medals",
-    "publishedAt": "2026-12-24T09:21:44.000Z"
-  },
-  {
-    "id": "f85a4e90bd8835ed",
-    "title": "Mum of boy, 6, with childhood dementia targeted by scammers raising money in her name",
-    "summary": "Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm200pv5kye5o",
-    "publishedAt": "2026-12-24T09:11:00.000Z"
   }
 ]
