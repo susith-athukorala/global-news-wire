@@ -1,5 +1,77 @@
 [
   {
+    "id": "1bdf49ffdf80e1e3",
+    "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+    "summary": "A stampede in southern Nigeria has killed at least 19 people.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452",
+    "publishedAt": "2026-12-25T16:11:06.000Z"
+  },
+  {
+    "id": "5f7d64360c958f77",
+    "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+    "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo",
+    "publishedAt": "2026-12-25T16:09:00.000Z"
+  },
+  {
+    "id": "b1e7b08ff991d05f",
+    "title": "Japan defense minister admits communication failures as army death scandal widens",
+    "summary": "Japan's defense minister has acknowledged failures in communication over a widening army scandal.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/japan-defense-minister-admits-communication-failures-army-death-139180409",
+    "publishedAt": "2026-12-25T15:48:26.000Z"
+  },
+  {
+    "id": "e355645e3ab653b4",
+    "title": "Wham’s Last Christmas becomes UK Christmas No 1 for third time",
+    "summary": "Group’s hit song tops festive singles chart on 10th anniversary of George Michael’s death.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
+    "publishedAt": "2026-12-25T15:30:56.000Z"
+  },
+  {
+    "id": "9da01ae76f6f5288",
+    "title": "Europe’s far right says it is saving Christmas; but from whom?",
+    "summary": "From carols to nativity scenes, Christian symbols are being turned into a political badge, analysts say.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
+    "publishedAt": "2026-12-25T15:11:51.000Z"
+  },
+  {
+    "id": "fe22329a900c5aad",
+    "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+    "summary": "Charles says AI has potential for ‘tremendous good and also great harm’ in first seasonal broadcast recorded at Highgrove House.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+    "publishedAt": "2026-12-25T15:10:36.000Z"
+  },
+  {
+    "id": "ed31524a70ae3d9e",
+    "title": "Finland says it likely shot down an armed Russian cruise missile",
+    "summary": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+    "publishedAt": "2026-12-25T15:10:00.000Z"
+  },
+  {
+    "id": "2d0ba32999aaea56",
+    "title": "Supply chain ‘chaos’: China warns US against signing export bill",
+    "summary": "Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
+    "publishedAt": "2026-12-25T15:02:20.000Z"
+  },
+  {
     "id": "28a2da073a8393ba",
     "title": "Potent US storm knocks out power for hundreds of thousands",
     "summary": "Fights delayed or cancelled as forecasters warn of falling temperatures after intense rain in central and eastern US.",
@@ -16,6 +88,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
     "publishedAt": "2026-12-25T14:57:53.000Z"
+  },
+  {
+    "id": "50d3954eb49b7d54",
+    "title": "Why are tensions high between the US and Cuba right now?",
+    "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
+    "publishedAt": "2026-12-25T14:55:53.000Z"
   },
   {
     "id": "6ef23ac791b3a614",
@@ -1008,6 +1089,15 @@
     "publishedAt": "2026-12-24T16:49:27.000Z"
   },
   {
+    "id": "5c32cc1d2f9b706b",
+    "title": "Sale of Meta smart glasses banned in Netherlands",
+    "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+    "publishedAt": "2026-12-24T16:40:54.000Z"
+  },
+  {
     "id": "6d9ff1e839c1cacd",
     "title": "Two Indian crew missing after tankers struck off Oman coast",
     "summary": "Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
@@ -1258,95 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/science/2026/dec/24/supermoon-cold-moon-christmas-eve-sky-largest-since-2018",
     "publishedAt": "2026-12-24T13:51:01.000Z"
-  },
-  {
-    "id": "5934d3c30e043bd9",
-    "title": "Trump signs sweeping farm bill into law as Snap cuts delayed",
-    "summary": "President hails legislation that aims to shore up federal safety net for farmers and low-income families.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-farm-bill",
-    "publishedAt": "2026-12-24T13:49:53.000Z"
-  },
-  {
-    "id": "b597b1bed16bfd03",
-    "title": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
-    "summary": "Scouts march in city centre before arrival of Cardinal Pierbattista Pizzaballa, who is due to lead Midnight Mass.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations?traffic_source=rss",
-    "publishedAt": "2026-12-24T13:35:54.000Z"
-  },
-  {
-    "id": "e307e50ef0af7097",
-    "title": "Giant airship company goes into administration",
-    "summary": "The company says it has been unable to secure the necessary funding to take it into production.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo",
-    "publishedAt": "2026-12-24T13:34:28.000Z"
-  },
-  {
-    "id": "ea15278299d8cd6c",
-    "title": "Look through the boardroom fug: Imperial Brands has capitulated too cheaply",
-    "summary": "After rejecting four earlier offers from the same bidders, the company is about to become another gift for foreign buyers.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/24/imperial-brands-capitulated-too-cheaply-altria-japan-tobacco",
-    "publishedAt": "2026-12-24T13:33:50.000Z"
-  },
-  {
-    "id": "83184e8ddcb2952c",
-    "title": "What is a Santa rally and why does it happen?",
-    "summary": "The lowdown on the effect that drove the FTSE 100 towards a record high on Christmas Eve.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets",
-    "publishedAt": "2026-12-24T13:09:06.000Z"
-  },
-  {
-    "id": "7a51f6173457cf0c",
-    "title": "Peru landslide death toll jumps as rescue efforts continue",
-    "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo",
-    "publishedAt": "2026-12-24T13:07:54.000Z"
-  },
-  {
-    "id": "d7fd03b18ee583df",
-    "title": "Trump administration to scrap rules around preventing methane emissions",
-    "summary": "EPA proposes abolishing methane super emitter program, which was put in place under Biden’s administration.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
-    "publishedAt": "2026-12-24T13:00:25.000Z"
-  },
-  {
-    "id": "fa4845bbad8e1dd8",
-    "title": "They were promised student loan forgiveness. Then nothing happened",
-    "summary": "Despite qualifying for a government program, bureaucratic delays mean public service workers across the country must keep paying.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/money/2026/dec/24/they-were-promised-student-loan-forgiveness-then-nothing-happened",
-    "publishedAt": "2026-12-24T13:00:25.000Z"
-  },
-  {
-    "id": "d19130667d36a75e",
-    "title": "‘A weird lost format’: inside the UK’s last dedicated cassette shop",
-    "summary": "Mars Tapes in Manchester sees new wave of young people buying cassettes as an alternative – or in addition – to streaming music.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/24/mars-tapes-manchester-uk-music-cassette-shop",
-    "publishedAt": "2026-12-24T13:00:24.000Z"
-  },
-  {
-    "id": "4523d3dcba3976c1",
-    "title": "When the US banned Christmas",
-    "summary": "Puritans banned all Christmas observances for two decades in Massachusetts and fined revelers who defied it.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/lifeandstyle/2026/dec/24/colonial-massachusetts-christmas-ban-history",
-    "publishedAt": "2026-12-24T13:00:24.000Z"
   }
 ]
