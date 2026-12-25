@@ -1,5 +1,23 @@
 [
   {
+    "id": "52a9c15736a045d9",
+    "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+    "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko",
+    "publishedAt": "2026-12-25T17:00:53.000Z"
+  },
+  {
+    "id": "efb422040b9b13a8",
+    "title": "Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role",
+    "summary": "Pentagon chief accused of abuse of power as evangelical Christian Ryan Higgins appointed as director of new office.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
+    "publishedAt": "2026-12-25T16:49:53.000Z"
+  },
+  {
     "id": "1bdf49ffdf80e1e3",
     "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
     "summary": "A stampede in southern Nigeria has killed at least 19 people.",
@@ -7,6 +25,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452",
     "publishedAt": "2026-12-25T16:11:06.000Z"
+  },
+  {
+    "id": "5f0a7d17db774b35",
+    "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+    "summary": "Authorities investigate large data breach affecting names, birth dates, and passport details of travellers.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
+    "publishedAt": "2026-12-25T16:09:27.000Z"
   },
   {
     "id": "5f7d64360c958f77",
@@ -1321,32 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin",
     "publishedAt": "2026-12-24T14:00:26.000Z"
-  },
-  {
-    "id": "db6d05954cc23c4c",
-    "title": "Labour faces legal challenge after removing most brownfield sites from biodiversity rules",
-    "summary": "Conservation group accuses UK government of unlawful exemption of housing sites from nature recovery target.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/24/labour-faces-legal-challenge-after-removing-most-brownfield-sites-from-biodiversity-rules",
-    "publishedAt": "2026-12-24T14:00:26.000Z"
-  },
-  {
-    "id": "10d1437a764a46c1",
-    "title": "From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq",
-    "summary": "Experts say al-Zaidi’s push to curb Iran’s influence and deepen US ties risks turning Iraq into a direct battleground.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq?traffic_source=rss",
-    "publishedAt": "2026-12-24T13:54:46.000Z"
-  },
-  {
-    "id": "3fbbd38dc8bec871",
-    "title": "Stunning supermoon lights up Christmas Eve sky",
-    "summary": "Met Office says December’s cold moon, which was at its fullest at 1.28am, was the closest to the Earth of 2026.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/science/2026/dec/24/supermoon-cold-moon-christmas-eve-sky-largest-since-2018",
-    "publishedAt": "2026-12-24T13:51:01.000Z"
   }
 ]
