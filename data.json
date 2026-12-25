@@ -1,5 +1,41 @@
 [
   {
+    "id": "139528944c89eb4f",
+    "title": "‘I missed out, lots of dads do’: Neil Kinnock joins push for longer paid paternity leave",
+    "summary": "Former Labour leader backs campaign for fathers to have more than just the statutory fortnight off at £184 a week.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/money/2026/dec/25/uk-nordic-model-longer-parental-leave-neil-kinnock",
+    "publishedAt": "2026-12-25T13:00:54.000Z"
+  },
+  {
+    "id": "6b2f25790700802d",
+    "title": "China threatens reprisals as Trump says he'll sign chip controls law",
+    "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+    "category": "Technology",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+    "publishedAt": "2026-12-25T12:50:42.000Z"
+  },
+  {
+    "id": "c69e6aa8fcf4d995",
+    "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
+    "summary": "Winter storms threaten holiday celebrations as heavy rain, snow and winds cause flight disruptions and flood roads.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
+    "publishedAt": "2026-12-25T12:38:55.000Z"
+  },
+  {
+    "id": "4802a2fc5fb0e316",
+    "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+    "summary": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+    "publishedAt": "2026-12-25T12:21:37.000Z"
+  },
+  {
     "id": "22fc03a01620018b",
     "title": "Finnish president says downed object was likely a Russian cruise missile",
     "summary": "Finnish President Alexander Stubb says the object shot down in Finland’s airspace is “highly likely” a Russian cruise missile carrying explosives.",
@@ -7,6 +43,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/finnish-president-downed-object-russian-cruise-missile-139178340",
     "publishedAt": "2026-12-25T12:12:56.000Z"
+  },
+  {
+    "id": "bbc496092de3a071",
+    "title": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
+    "summary": "Palestinian women who survived deadly Israeli attacks struggle to provide for children while also coping with trauma.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
+    "publishedAt": "2026-12-25T12:05:58.000Z"
   },
   {
     "id": "40784f2b002436c9",
@@ -855,6 +900,15 @@
     "publishedAt": "2026-12-24T16:57:21.000Z"
   },
   {
+    "id": "b860e2d42f00a008",
+    "title": "Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?",
+    "summary": "Democrats have vowed to investigate the sale of the American Red Cross building to the president’s library foundation, which already faces legal challenge.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/24/donald-trump-american-red-cross-building",
+    "publishedAt": "2026-12-24T16:49:27.000Z"
+  },
+  {
     "id": "6d9ff1e839c1cacd",
     "title": "Two Indian crew missing after tankers struck off Oman coast",
     "summary": "Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
@@ -1294,59 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/sports/2026/12/24/celtics-rally-past-blazers-for-10th-nba-win-in-row-spurs-hawks-also-win?traffic_source=rss",
     "publishedAt": "2026-12-24T11:49:04.000Z"
-  },
-  {
-    "id": "f2c77c35c20b361d",
-    "title": "Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?",
-    "summary": "Scientists in Norway fit camera traps with CO 2 sensors to find out why the rodents sometimes abandon their winter tunnels en masse.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow",
-    "publishedAt": "2026-12-24T11:45:47.000Z"
-  },
-  {
-    "id": "943e1c41dd7a76cd",
-    "title": "Turkiye begins transfer of Russian S-400 missile systems",
-    "summary": "Ankara says the process of lifting US sanctions can take place once the transfer is completed.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
-    "publishedAt": "2026-12-24T11:43:44.000Z"
-  },
-  {
-    "id": "a78279eb29f42b5d",
-    "title": "Christmas supermoon shines in festive skies",
-    "summary": "December's supermoon, known as the Cold Moon, is the biggest of the year and the largest since 2018.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm5yy5k5ld4do",
-    "publishedAt": "2026-12-24T11:39:33.000Z"
-  },
-  {
-    "id": "8e63a3b07cd3459f",
-    "title": "Serbia's new leaders face the challenge of resolving Kosovo dispute",
-    "summary": "Serbia's student movement is set to form a new government that will face the challenge of resolving the Kosovo dispute.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/serbias-new-leaders-face-challenge-resolving-kosovo-dispute-139164233",
-    "publishedAt": "2026-12-24T11:36:41.000Z"
-  },
-  {
-    "id": "32fc7d70982ec42f",
-    "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-    "summary": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-    "publishedAt": "2026-12-24T11:30:18.000Z"
-  },
-  {
-    "id": "a80564e6f739b0a3",
-    "title": "Australian mainland set for first white Christmas in 20 years",
-    "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo",
-    "publishedAt": "2026-12-24T11:29:05.000Z"
   }
 ]
