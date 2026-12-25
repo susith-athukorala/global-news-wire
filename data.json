@@ -1,5 +1,59 @@
 [
   {
+    "id": "7af4faf54ad90be4",
+    "title": "Teetering on the edge of an abyss? It’s Dominik Diamond’s gaming review of 2026",
+    "summary": "Dominik and family run down their year in video games, from time-sapping phone roguelikes to GTA VI, via the imminent thread of AI-accelerated creative collapse.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/games/2026/dec/25/dominik-diamond-gaming-review-of-2026",
+    "publishedAt": "2026-12-25T10:00:49.000Z"
+  },
+  {
+    "id": "7e3c3af9b2124968",
+    "title": "Israeli army probe finds it killed its own soldier in Gaza",
+    "summary": "Sergeant Tamir Nimrodi was killed on October 9, 2023, during indiscriminate bombing of Gaza by Israeli forces.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+    "publishedAt": "2026-12-25T09:54:06.000Z"
+  },
+  {
+    "id": "b2ec4c3fadd24ab5",
+    "title": "Catherine Pollard to become first female UN secretary general, but only temporarily",
+    "summary": "The UN names its first female Secretary-General — but only for two months.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
+    "publishedAt": "2026-12-25T09:47:23.000Z"
+  },
+  {
+    "id": "e19028e5c5168797",
+    "title": "Cases of flu, COVID and RSV are rising. What you need to know",
+    "summary": "It's that time of year again. Flu is raging, COVID and RSV are rising, and the usual soup of misery-causing cold viruses are circulating.",
+    "category": "Health",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/25/nx-s1-6091298/cases-of-flu-covid-and-rsv-are-rising-what-you-need-to-know",
+    "publishedAt": "2026-12-25T09:46:26.000Z"
+  },
+  {
+    "id": "170ecc3f8a3c092c",
+    "title": "The language of Jesus, on the lips of Syria’s children",
+    "summary": "In Syria's mountains, Christians and Muslims are striving to keep their shared language alive.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
+    "publishedAt": "2026-12-25T09:28:42.000Z"
+  },
+  {
+    "id": "22158a2f1061743a",
+    "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+    "summary": "The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+    "publishedAt": "2026-12-25T08:54:51.000Z"
+  },
+  {
     "id": "ce44b299597aa49f",
     "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
     "summary": "Sweep of cool Antarctic air turns rain to snow in higher ground of New South Wales after heatwave.",
@@ -1294,59 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
     "publishedAt": "2026-12-24T10:34:32.000Z"
-  },
-  {
-    "id": "5016b727c467c58b",
-    "title": "Final supermoon of 2026 lights up sky across Scotland",
-    "summary": "BBC Weather Watchers caught a glimpse of the Cold Moon between the clouds on Wednesday.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c3zxxrypp5j7o",
-    "publishedAt": "2026-12-24T10:24:21.000Z"
-  },
-  {
-    "id": "da6bb8b67f35775b",
-    "title": "Thai court sentences 3 activists to 2 years each for defaming the monarchy",
-    "summary": "A Thai criminal court has sentenced three pro-democracy activists to two years in prison for violating the lese-majeste law, which prohibits defaming the monarchy.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/thai-court-sentences-3-activists-2-years-defaming-139163561",
-    "publishedAt": "2026-12-24T10:02:32.000Z"
-  },
-  {
-    "id": "4302c37c2c068467",
-    "title": "Chris Mason: Why a chart about disposable income helps explain politics now",
-    "summary": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/crz66w6djndjo",
-    "publishedAt": "2026-12-24T10:01:04.000Z"
-  },
-  {
-    "id": "0da3818c0a13d27b",
-    "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
-    "summary": "With 17,000 satellites already in orbit, the streaks they leave in photographs from ground-based telescopes are already having an impact on astronomy. An exponential jump from data centers in space could make the situation much worse.",
-    "category": "Science",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
-    "publishedAt": "2026-12-24T10:01:00.000Z"
-  },
-  {
-    "id": "8a3b702287f081e3",
-    "title": "‘Like cuddling an oversized fluffy teddy bear’: the best electric blankets and heated throws in the UK – tested",
-    "summary": "Whether you’re looking to cut energy bills or simply cosy up on the sofa, we put 36 warming blankets to the test.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/thefilter/2024/dec/27/best-electric-blankets-heated-throws",
-    "publishedAt": "2026-12-24T10:00:15.000Z"
-  },
-  {
-    "id": "5f10711323791b59",
-    "title": "40 video games you may have missed in 2026",
-    "summary": "In the year of that big release, plenty of fantastic video games flew under the radar. Our games critics pick this year’s hidden gems.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/games/2026/dec/24/40-video-games-you-may-have-missed-in-2026",
-    "publishedAt": "2026-12-24T10:00:04.000Z"
   }
 ]
