@@ -1,5 +1,32 @@
 [
   {
+    "id": "0f80ff5151f1b4b0",
+    "title": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues",
+    "summary": "Pakistan has stopped Al Jazeera from operating its office in the country, citing regulatory issues.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/pakistan-closes-al-jazeeras-islamabad-bureau-regulatory-issues-139181776",
+    "publishedAt": "2026-12-25T21:23:31.000Z"
+  },
+  {
+    "id": "fa7667955611ba6f",
+    "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of US military intervention",
+    "summary": "Trinidad and Tobago is to withdraw diplomatic personnel from Havana amid concerns over a potential U.S. military intervention in Cuba.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/trinidad-tobago-pulls-diplomats-cuba-amid-fears-us-139181507",
+    "publishedAt": "2026-12-25T21:23:10.000Z"
+  },
+  {
+    "id": "d641aa3fbebdb68b",
+    "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+    "summary": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+    "publishedAt": "2026-12-25T21:14:34.000Z"
+  },
+  {
     "id": "f24a7744e4a77155",
     "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
     "summary": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
@@ -1008,6 +1035,15 @@
     "publishedAt": "2026-12-24T20:47:19.000Z"
   },
   {
+    "id": "a74c9faa269e671d",
+    "title": "At least 115 people killed in Congo during days of flooding",
+    "summary": "As flooding rain falls in Congo, authorities say at least 5,600 households have been affected and 12 people have been reported missing.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422",
+    "publishedAt": "2026-12-24T20:34:38.000Z"
+  },
+  {
     "id": "8a7194690de396bc",
     "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
     "summary": "Massive cross-country winter storm has hammered US power grid, grounding flights and snarling holiday travel nationwide.",
@@ -1312,41 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
     "publishedAt": "2026-12-24T14:53:43.000Z"
-  },
-  {
-    "id": "8c487d38ec59e41c",
-    "title": "A lightning strike kills 6 and injures 11 at a soccer tournament in South Africa",
-    "summary": "Officials in South Africa say that a lightning strike has killed six people including amateur soccer players during a tournament in the northern part of the country.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/lightning-strike-kills-6-injures-11-soccer-tournament-139168133",
-    "publishedAt": "2026-12-24T14:51:55.000Z"
-  },
-  {
-    "id": "b92c09010f66efa2",
-    "title": "Man City, Arsenal footballers top list of most matches and minutes in 2026",
-    "summary": "2026 football wrapped: Players with the most minutes, matches sees Rayan Cherki and Gabri top the rankings.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026?traffic_source=rss",
-    "publishedAt": "2026-12-24T14:47:19.000Z"
-  },
-  {
-    "id": "fc309d1e2d3fc7c0",
-    "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-    "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-    "publishedAt": "2026-12-24T14:40:34.000Z"
-  },
-  {
-    "id": "d6bf5235fefa2273",
-    "title": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
-    "summary": "Ankara edges closer to rejoining the F-35 programme, provided it relinquishes ownership of its Russian defence systems.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss",
-    "publishedAt": "2026-12-24T14:39:19.000Z"
   }
 ]
