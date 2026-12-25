@@ -1,5 +1,41 @@
 [
   {
+    "id": "5222a687eb1bc088",
+    "title": "Italian town votes on granting rights to bees as sentient beings in European first",
+    "summary": "Campaign launched in Peru to change ‘way humanity understands relationship’ with the insects goes global.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
+    "publishedAt": "2026-12-25T14:00:56.000Z"
+  },
+  {
+    "id": "0a5aa0f3968beb4e",
+    "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
+    "summary": "Datacentres, smartglasses and teens dodging the social media ban have kept the government on its digital toes this year.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
+    "publishedAt": "2026-12-25T14:00:54.000Z"
+  },
+  {
+    "id": "99a62b64b2bddaa0",
+    "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+    "summary": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
+    "publishedAt": "2026-12-25T13:26:26.000Z"
+  },
+  {
+    "id": "eb95bf02432ba078",
+    "title": "Russia says ceasefire holding as both sides report thousands of violations",
+    "summary": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+    "publishedAt": "2026-12-25T13:23:27.000Z"
+  },
+  {
     "id": "139528944c89eb4f",
     "title": "‘I missed out, lots of dads do’: Neil Kinnock joins push for longer paid paternity leave",
     "summary": "Former Labour leader backs campaign for fathers to have more than just the statutory fortnight off at £184 a week.",
@@ -7,6 +43,24 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/money/2026/dec/25/uk-nordic-model-longer-parental-leave-neil-kinnock",
     "publishedAt": "2026-12-25T13:00:54.000Z"
+  },
+  {
+    "id": "e5f599b959a1a416",
+    "title": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
+    "summary": "Inflation has stymied sales in southern England as talk of a ‘quiet property crash’ in London splits opinion.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+    "publishedAt": "2026-12-25T13:00:53.000Z"
+  },
+  {
+    "id": "091ddbf2652063b9",
+    "title": "Problematic capsules to next-gen moon landers: Nasa looks to bigger horizons in 2027",
+    "summary": "Next month could see un-crewed return of Boeing’s Starliner as timeline looms over Trump’s directive to land Americans on the moon.",
+    "category": "Science",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/science/2026/dec/25/nasa-2027-plans",
+    "publishedAt": "2026-12-25T13:00:53.000Z"
   },
   {
     "id": "6b2f25790700802d",
@@ -522,6 +576,15 @@
     "publishedAt": "2026-12-25T00:21:25.000Z"
   },
   {
+    "id": "2d4b55c89e66b79c",
+    "title": "The Nairobi roundabout home to 50 churches",
+    "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/crq88298l0nlo",
+    "publishedAt": "2026-12-25T00:09:13.000Z"
+  },
+  {
     "id": "3be78b8277662034",
     "title": "What it's like to work the Christmas shift - by those on the NHS front line",
     "summary": "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.",
@@ -529,6 +592,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o",
     "publishedAt": "2026-12-25T00:06:55.000Z"
+  },
+  {
+    "id": "a80564e6f739b0a3",
+    "title": "Australian mainland set for first white Christmas in 20 years",
+    "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo",
+    "publishedAt": "2026-12-24T23:45:25.000Z"
   },
   {
     "id": "d2f7e57d154f1293",
@@ -1276,77 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
     "publishedAt": "2026-12-24T12:32:00.000Z"
-  },
-  {
-    "id": "267bd51e0dc3b3a1",
-    "title": "Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns",
-    "summary": "A Dutch court has ordered an immediate ban on the sale of Meta glasses in the Netherlands.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/dutch-court-bans-sales-meta-glasses-netherlands-citing-139164747",
-    "publishedAt": "2026-12-24T12:16:05.000Z"
-  },
-  {
-    "id": "17b61290fdd94fe9",
-    "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
-    "summary": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
-    "publishedAt": "2026-12-24T12:13:31.000Z"
-  },
-  {
-    "id": "fb0374b1f6033e96",
-    "title": "Afghanistan says it struck a Pakistani intelligence facility. Pakistan denies it",
-    "summary": "Afghanistan’s Taliban government says it carried out overnight strikes on a Pakistani intelligence facility in northwestern Pakistan.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/afghanistan-claims-retaliatory-overnight-strikes-pakistani-intelligence-site-139162769",
-    "publishedAt": "2026-12-24T12:10:21.000Z"
-  },
-  {
-    "id": "8f5b099951504462",
-    "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
-    "summary": "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o",
-    "publishedAt": "2026-12-24T12:08:05.000Z"
-  },
-  {
-    "id": "48538d53237a2d6e",
-    "title": "Nigel Farage to be given tax-payer funded armed security",
-    "summary": "Move is first time Reform UK leader will have armed protection and comes after he repeatedly said he faces serious threats.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/24/nigel-farage-tax-payer-funded-armed-security",
-    "publishedAt": "2026-12-24T12:02:41.000Z"
-  },
-  {
-    "id": "3d18ecb4e81b53ae",
-    "title": "Could placing datacenters to sea avoid the environmental harms they pose on land?",
-    "summary": "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear. Some experts say it is worth the costs.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
-    "publishedAt": "2026-12-24T12:00:22.000Z"
-  },
-  {
-    "id": "4d86d8288f403481",
-    "title": "Tobacco giant Imperial Brands set to leave London in £30bn takeover",
-    "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
-    "publishedAt": "2026-12-24T11:59:46.000Z"
-  },
-  {
-    "id": "93f0e349a53b36ba",
-    "title": "Celtics rally past Blazers for 10th NBA win in row; Spurs, Hawks also win",
-    "summary": "Boston Celtics beat Portland Trail Blazers in OT, as Neemias Queta stars; Atlanta Hawks and San Antonio Spurs also win.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/24/celtics-rally-past-blazers-for-10th-nba-win-in-row-spurs-hawks-also-win?traffic_source=rss",
-    "publishedAt": "2026-12-24T11:49:04.000Z"
   }
 ]
