@@ -1,5 +1,32 @@
 [
   {
+    "id": "28a2da073a8393ba",
+    "title": "Potent US storm knocks out power for hundreds of thousands",
+    "summary": "Fights delayed or cancelled as forecasters warn of falling temperatures after intense rain in central and eastern US.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas",
+    "publishedAt": "2026-12-25T15:00:48.000Z"
+  },
+  {
+    "id": "654caadd14ec1516",
+    "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+    "summary": "Pontiff decries civilian suffering in Sudan and Gaza and ‘grave violations of international humanitarian law’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+    "publishedAt": "2026-12-25T14:57:53.000Z"
+  },
+  {
+    "id": "6ef23ac791b3a614",
+    "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+    "summary": "The pope also decries the threat of AI and people's 'thirst for profit and success' instead of building together.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
+    "publishedAt": "2026-12-25T14:29:32.000Z"
+  },
+  {
     "id": "5222a687eb1bc088",
     "title": "Italian town votes on granting rights to bees as sentient beings in European first",
     "summary": "Campaign launched in Peru to change ‘way humanity understands relationship’ with the insects goes global.",
@@ -1017,6 +1044,24 @@
     "publishedAt": "2026-12-24T15:31:12.000Z"
   },
   {
+    "id": "4d86d8288f403481",
+    "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+    "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
+    "publishedAt": "2026-12-24T15:28:06.000Z"
+  },
+  {
+    "id": "17b61290fdd94fe9",
+    "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+    "summary": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+    "publishedAt": "2026-12-24T15:23:55.000Z"
+  },
+  {
     "id": "ed2545e5d76db199",
     "title": "Judge tosses legal challenge to Trump’s planned Miami presidential library",
     "summary": "Win for president as Trump appointee tells plaintiffs ‘just because you dislike something doesn’t mean you can sue’",
@@ -1096,6 +1141,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
     "publishedAt": "2026-12-24T14:36:36.000Z"
+  },
+  {
+    "id": "267bd51e0dc3b3a1",
+    "title": "Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns",
+    "summary": "A Dutch court has ordered an immediate ban on the sale of Meta glasses in the Netherlands, citing privacy concerns.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/dutch-court-bans-sales-meta-glasses-netherlands-citing-139164747",
+    "publishedAt": "2026-12-24T14:34:39.000Z"
   },
   {
     "id": "39cf25ca7d5f423b",
@@ -1294,59 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/lifeandstyle/2026/dec/24/colonial-massachusetts-christmas-ban-history",
     "publishedAt": "2026-12-24T13:00:24.000Z"
-  },
-  {
-    "id": "a7ee5db21bd84903",
-    "title": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
-    "summary": "Relations between the European Union and Israel had deteriorated sharply under Netanyahu.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss",
-    "publishedAt": "2026-12-24T13:00:19.000Z"
-  },
-  {
-    "id": "a889c68538189a26",
-    "title": "How advertising and commerce shaped Christmas traditions",
-    "summary": "From Santa to festive soft drinks, analysts say companies helped create customs many see as timeless.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/24/how-advertising-and-commerce-shaped-christmas-traditions?traffic_source=rss",
-    "publishedAt": "2026-12-24T12:58:09.000Z"
-  },
-  {
-    "id": "23e42147f32dc931",
-    "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-    "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
-    "publishedAt": "2026-12-24T12:52:12.000Z"
-  },
-  {
-    "id": "8bb5103e90eb7e3e",
-    "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-    "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o",
-    "publishedAt": "2026-12-24T12:46:02.000Z"
-  },
-  {
-    "id": "f311fa3cf9d58973",
-    "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-    "summary": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw0779pndgngo",
-    "publishedAt": "2026-12-24T12:35:23.000Z"
-  },
-  {
-    "id": "5c32cc1d2f9b706b",
-    "title": "Sale of Meta smart glasses banned in Netherlands",
-    "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
-    "publishedAt": "2026-12-24T12:32:00.000Z"
   }
 ]
