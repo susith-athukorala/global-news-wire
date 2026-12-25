@@ -1,5 +1,23 @@
 [
   {
+    "id": "e08968deffb30329",
+    "title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+    "summary": "Poor drainage exacerbates risks in Kinshasa, where rapid urbanisation leaves residents vulnerable to flash flooding.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
+    "publishedAt": "2026-12-25T03:31:33.000Z"
+  },
+  {
+    "id": "523aaf6037958263",
+    "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+    "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
+    "publishedAt": "2026-12-25T03:16:22.000Z"
+  },
+  {
     "id": "11575e2c91e4e011",
     "title": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
     "summary": "Eisenkot speaks separately to Democrat leadership, reiterates commitment to Trump's 20-point plan for Gaza.",
@@ -43,6 +61,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
     "publishedAt": "2026-12-25T01:15:21.000Z"
+  },
+  {
+    "id": "b4f94f99cd634acb",
+    "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+    "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo",
+    "publishedAt": "2026-12-25T00:22:28.000Z"
   },
   {
     "id": "4810b6cedf06aa66",
@@ -1321,32 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
     "publishedAt": "2026-12-24T07:13:41.000Z"
-  },
-  {
-    "id": "5371601402cebffa",
-    "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
-    "summary": "Eight big companies expected to make more than double last year’s total after huge rises in oil and gas prices.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
-    "publishedAt": "2026-12-24T07:00:55.000Z"
-  },
-  {
-    "id": "b9f025166d5c64a1",
-    "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
-    "summary": "Museums, libraries and archives face website outages and rising costs as data harvesters trawl collections.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
-    "publishedAt": "2026-12-24T07:00:54.000Z"
-  },
-  {
-    "id": "d9affdd112797318",
-    "title": "‘Sixty litres of custard’: Woolworths’ ‘weird’ Christmas Eve bargains after weeks of cyber-attack drama",
-    "summary": "Staff take to social media to describe ‘40 years worth of coriander paste’ and crates of broccoli.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/24/sixty-litres-of-custard-woolworths-weird-christmas-eve-bargains-after-weeks-of-cyber-attack-drama",
-    "publishedAt": "2026-12-24T06:59:34.000Z"
   }
 ]
