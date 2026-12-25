@@ -1,5 +1,50 @@
 [
   {
+    "id": "08e0df6ba0d3ff13",
+    "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+    "summary": "This is a breaking news story.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
+    "publishedAt": "2026-12-25T18:23:08.000Z"
+  },
+  {
+    "id": "873d6c47e8280702",
+    "title": "How is Iran exporting oil despite the US naval blockade?",
+    "summary": "US asserts naval blockade halts Iran's crude exports, while Tehran explores unofficial routes and diversifies exports.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
+    "publishedAt": "2026-12-25T18:18:20.000Z"
+  },
+  {
+    "id": "e0a3356d03912bbf",
+    "title": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
+    "summary": "Exclusive: Guardian investigation finds 91% of NHS trusts fail to reach benchmark for starting treatment, in results that experts call ‘unacceptable’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target",
+    "publishedAt": "2026-12-25T18:06:22.000Z"
+  },
+  {
+    "id": "666f666d46678af1",
+    "title": "Stampede at Nigeria Christmas charity event kills 19",
+    "summary": "Amnesty Nigeria calls for investigation into deadly charity stampede amid growing poverty and food insecurity.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
+    "publishedAt": "2026-12-25T17:57:12.000Z"
+  },
+  {
+    "id": "9b23b41a22f0b97c",
+    "title": "Air attack kills two at Yemen fuel port",
+    "summary": "Saudi-led coalition says it destroyed a Houthi drone bound for Riyadh as thousands of families flee fighting in Taiz.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
+    "publishedAt": "2026-12-25T17:51:58.000Z"
+  },
+  {
     "id": "60bc9f5795072ee3",
     "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
     "summary": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
@@ -1303,50 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/money/2026/dec/24/bridget-phillipson-women-more-babies-better-conditions-for-parents-parental-leave-birthrates",
     "publishedAt": "2026-12-24T14:25:57.000Z"
-  },
-  {
-    "id": "2adf69a11fc30a91",
-    "title": "US and China agree to extend trade truce by six months",
-    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-    "publishedAt": "2026-12-24T14:25:11.000Z"
-  },
-  {
-    "id": "46c4473433f97472",
-    "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-    "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo",
-    "publishedAt": "2026-12-24T14:22:48.000Z"
-  },
-  {
-    "id": "3c77e12feb939d07",
-    "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
-    "summary": "Thousands of people are gathering in Bethlehem’s Manger Square for Christmas Eve celebrations, lifting spirits in Jesus' birthplace as it struggles to rebound from years of wars and conflict.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/thousands-gather-christmas-bethlehem-cautious-hope-139163997",
-    "publishedAt": "2026-12-24T14:02:31.000Z"
-  },
-  {
-    "id": "4d3e17ecbcd2b448",
-    "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
-    "summary": "Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
-    "publishedAt": "2026-12-24T14:01:14.000Z"
-  },
-  {
-    "id": "6a03546e1beae0b0",
-    "title": "What might Grand Theft Auto set in Australia look like? New game Second Melbourne offers a glimpse",
-    "summary": "Bryce Adams creates a beautiful virtual homage to his home city – just don’t expect missions, a story or GTA’s trademark satire.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/games/2026/dec/25/second-melbourne-game-3d-browser-bryce-adams-australia",
-    "publishedAt": "2026-12-24T14:00:27.000Z"
   }
 ]
