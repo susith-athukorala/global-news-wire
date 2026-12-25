@@ -1,5 +1,23 @@
 [
   {
+    "id": "550945b02c339de3",
+    "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+    "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+    "publishedAt": "2026-12-25T10:56:42.000Z"
+  },
+  {
+    "id": "3e68168e8c05938e",
+    "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+    "summary": "Tensions mount as authorities reinforce border security over possible return of ousted PM from India.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
+    "publishedAt": "2026-12-25T10:48:41.000Z"
+  },
+  {
     "id": "945100156f8acf29",
     "title": "Russian attack kills 2 as Moscow, Kyiv trade accusations of truce violations",
     "summary": "Russian and Ukrainian attacks have killed and wounded civilians along the Ukraine front line, according to officials on both sides.",
@@ -7,6 +25,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234",
     "publishedAt": "2026-12-25T10:38:25.000Z"
+  },
+  {
+    "id": "db11e09ff6e03d1e",
+    "title": "What’s behind a viral photo Israeli officers took with elderly Palestinian?",
+    "summary": "A selfie two Israeli border police officers took with a slumped Palestinian woman renews scrutiny of abusive posts.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
+    "publishedAt": "2026-12-25T10:37:24.000Z"
   },
   {
     "id": "ae4b865932908ab8",
@@ -936,6 +963,15 @@
     "publishedAt": "2026-12-24T14:22:48.000Z"
   },
   {
+    "id": "3c77e12feb939d07",
+    "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
+    "summary": "Thousands of people are gathering in Bethlehem’s Manger Square for Christmas Eve celebrations, lifting spirits in Jesus' birthplace as it struggles to rebound from years of wars and conflict.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/thousands-gather-christmas-bethlehem-cautious-hope-139163997",
+    "publishedAt": "2026-12-24T14:02:31.000Z"
+  },
+  {
     "id": "4d3e17ecbcd2b448",
     "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
     "summary": "Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’",
@@ -1312,41 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/24/donald-trump-american-red-cross-building",
     "publishedAt": "2026-12-24T11:00:05.000Z"
-  },
-  {
-    "id": "496c6efffac70702",
-    "title": "Charity plans to restore Devon rainforest ‘where wildlife doesn’t just survive but thrives’",
-    "summary": "Devon Wildlife Trust given first option to buy 50-hectare Muxworthy site in Exmoor national park, where it proposes to plant 39,000 trees.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/24/devon-plans-for-39000-trees-to-restore-rainforest",
-    "publishedAt": "2026-12-24T11:00:04.000Z"
-  },
-  {
-    "id": "a9858620e385be6d",
-    "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-    "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
-    "publishedAt": "2026-12-24T10:53:36.000Z"
-  },
-  {
-    "id": "d9526777f134d187",
-    "title": "Asking public to make their own way to hospital 'not something we take lightly'",
-    "summary": "The Northern Ireland Ambulance service said it has been experiencing a \"significant increase in demand\" in recent days.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ck3rrx41r9x9o",
-    "publishedAt": "2026-12-24T10:51:35.000Z"
-  },
-  {
-    "id": "10382ddee07528ec",
-    "title": "Singapore police kill bus driver after he rams 45 vehicles and injures 21 people",
-    "summary": "Police in Singapore have shot and killed an Indian national after he rammed a bus into 45 vehicles across several expressways and injured 21 people.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/singapore-police-kill-indian-bus-driver-after-rams-139163465",
-    "publishedAt": "2026-12-24T10:50:17.000Z"
   }
 ]
