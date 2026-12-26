@@ -1,5 +1,41 @@
 [
   {
+    "id": "60d0c61eca645292",
+    "title": "Police investigate nine new allegations against rapist and murderer Simon Levy",
+    "summary": "Allegations of sexual assaults and indecent exposure said to have taken place on London’s rail and bus networks.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy",
+    "publishedAt": "2026-12-26T14:03:37.000Z"
+  },
+  {
+    "id": "8880e91fd7ac62ae",
+    "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+    "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
+    "publishedAt": "2026-12-26T13:50:26.000Z"
+  },
+  {
+    "id": "dddc224234cbeaad",
+    "title": "Boxing Day sales off to steady start, early data suggests",
+    "summary": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo",
+    "publishedAt": "2026-12-26T13:45:48.000Z"
+  },
+  {
+    "id": "8893567b161f2c63",
+    "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+    "summary": "The number of people killed in Israeli attacks across Gaza since last year's 'ceasefire' has exceeded 1,830.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+    "publishedAt": "2026-12-26T13:13:59.000Z"
+  },
+  {
     "id": "6b765e4417a6bdf1",
     "title": "What to expect as Serbia heads to key presidential election?",
     "summary": "A new student-led coalition won a parliament majority in October, ending the dominance of the governing party.",
@@ -637,6 +673,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo",
     "publishedAt": "2026-12-26T00:15:05.000Z"
+  },
+  {
+    "id": "571d8911876f2b87",
+    "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+    "summary": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo",
+    "publishedAt": "2026-12-26T00:02:20.000Z"
   },
   {
     "id": "827300df60d8cfef",
@@ -1303,50 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
     "publishedAt": "2026-12-25T07:26:31.000Z"
-  },
-  {
-    "id": "33f25df02cc444e0",
-    "title": "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah",
-    "summary": "Richarlison, who had six months remaining on his Tottenham contract, was the club's top scorer last season.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer?traffic_source=rss",
-    "publishedAt": "2026-12-25T07:11:28.000Z"
-  },
-  {
-    "id": "5d729b90a9161183",
-    "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
-    "summary": "The landslide is the second in as many weeks to strike the country, following heavy rains linked to El Nino phenomenon.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
-    "publishedAt": "2026-12-25T06:55:02.000Z"
-  },
-  {
-    "id": "8170c9f858c130e0",
-    "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
-    "summary": "Nvidia chips have found their way into Iran despite a US ban on semiconductor sales to Tehran, the NY Times reports.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
-    "publishedAt": "2026-12-25T06:47:54.000Z"
-  },
-  {
-    "id": "b22756cb77fc5ea8",
-    "title": "Iraq’s prime minister says army to be deployed across country",
-    "summary": "This is a breaking news story.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss",
-    "publishedAt": "2026-12-25T06:40:04.000Z"
-  },
-  {
-    "id": "3d9dc113e409f66b",
-    "title": "Cummins, Hazelwood return for Australia’s Boxing Day Test vs New Zealand",
-    "summary": "Australia, who trail 1-0 in four-match series, make four changes to their team for the Test in Melbourne.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/25/australia-cummins-hazelwood-boxing-day-test-new-zealand-melbourne-cricket?traffic_source=rss",
-    "publishedAt": "2026-12-25T06:37:03.000Z"
   }
 ]
