@@ -1,5 +1,68 @@
 [
   {
+    "id": "107d9f59d0d9b3e0",
+    "title": "Are influencers changing the way we see car boot sales?",
+    "summary": "Three car boot experts explain why younger shoppers may be turning to second-hand finds.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo",
+    "publishedAt": "2026-12-26T07:11:56.000Z"
+  },
+  {
+    "id": "3118295a8b86a1c0",
+    "title": "Al Jazeera network banned from operating in Pakistan",
+    "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo",
+    "publishedAt": "2026-12-26T07:05:51.000Z"
+  },
+  {
+    "id": "de1f4807c64adb88",
+    "title": "Wembanyama inspires Spurs win as LeBron and son Bronny make NBA history",
+    "summary": "Wembanyama scores 41 of San Antonio's 93 points as the Jameses become first father and son to face off in NBA.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/26/lebron-james-bronny-father-son-lakers-76ers-wembanyama-spurs-nba?traffic_source=rss",
+    "publishedAt": "2026-12-26T07:04:22.000Z"
+  },
+  {
+    "id": "09874ea839f646fe",
+    "title": "Fewer shoppers expected on UK high streets for Boxing Day sales as households squeezed",
+    "summary": "People forecast to spend £3.7bn in post-Christmas sales – 2% down on 2025 – amid shift to online spending.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/26/fewer-shoppers-expected-on-uk-high-streets-for-boxing-day-sales-as-households-squeezed",
+    "publishedAt": "2026-12-26T07:00:14.000Z"
+  },
+  {
+    "id": "a14e64511805f8d8",
+    "title": "Manchester United vs Nottingham Forest: Premier League – teams, prediction",
+    "summary": "Manchester United face the latest monumental match in their shock Premier League relegation battle as Forest visit.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/26/manchester-united-vs-nottingham-forest-premier-league-teams-prediction?traffic_source=rss",
+    "publishedAt": "2026-12-26T06:44:55.000Z"
+  },
+  {
+    "id": "e5304bebb63e72e5",
+    "title": "War and inflation define uncertain future prospects for Iranians",
+    "summary": "Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
+    "publishedAt": "2026-12-26T06:26:45.000Z"
+  },
+  {
+    "id": "c9330db8c64fe269",
+    "title": "Government versus Hezbollah: Can Lebanon’s political system change?",
+    "summary": "The Lebanese political system could once again be in a period of transition, analysts say.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
+    "publishedAt": "2026-12-26T06:09:11.000Z"
+  },
+  {
     "id": "fbe1831ed330f79f",
     "title": "Clarence Munyai, South Africa’s men’s 200m record holder, dies at 28",
     "summary": "Munyai had set the South African 200m record of 19.69 seconds in Pretoria in March 2018, a mark that remains unbeaten.",
@@ -1285,68 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
     "publishedAt": "2026-12-24T20:24:59.000Z"
-  },
-  {
-    "id": "7998d15a5007e2e2",
-    "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
-    "summary": "Authorities in Congo say days of flooding in the capital have killed at least 115 people.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/115-people-killed-congo-days-flooding-capital-kinshasa-139171823",
-    "publishedAt": "2026-12-24T19:47:07.000Z"
-  },
-  {
-    "id": "21948a84fcfb49f4",
-    "title": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
-    "summary": "Iraqi army reports 'explosion' in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
-    "publishedAt": "2026-12-24T19:36:19.000Z"
-  },
-  {
-    "id": "f5b614c7bc8bbfa8",
-    "title": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
-    "summary": "Critics say the Trump administration has dropped important standards on how to sift through reports of UFO sightings.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure?traffic_source=rss",
-    "publishedAt": "2026-12-24T19:17:56.000Z"
-  },
-  {
-    "id": "9c0dc24816d04cc4",
-    "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
-    "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
-    "publishedAt": "2026-12-24T19:16:27.000Z"
-  },
-  {
-    "id": "31a411beb1807a03",
-    "title": "Indonesian church leaders raise three-finger salute before Christmas",
-    "summary": "Political and economic tensions have shaped this year's Christmas theme for Christians in Indonesia.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-25/christmas-message-reflects-calls-against-injustice-in-indonesia/107528698",
-    "publishedAt": "2026-12-24T19:03:22.000Z"
-  },
-  {
-    "id": "0ba152fc7ee60afe",
-    "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
-    "summary": "Tests using several AI models found most provided safe advice when first prompted, but reverted to unsafe positions if users resisted.",
-    "category": "Science",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
-    "publishedAt": "2026-12-24T19:00:31.000Z"
-  },
-  {
-    "id": "da51fbdc3fcbd619",
-    "title": "Man arrested over fatal stabbing of 17-year-old boy in south-east London",
-    "summary": "Nineteen-year-old held on suspicion of murder after Archie Cruxton found with stab wounds following car crash.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/24/man-arrested-in-connection-with-fatal-stabbing-17-year-old-boy-in-south-east-london",
-    "publishedAt": "2026-12-24T18:55:36.000Z"
   }
 ]
