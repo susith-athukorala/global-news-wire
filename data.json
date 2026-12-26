@@ -1,5 +1,95 @@
 [
   {
+    "id": "6b765e4417a6bdf1",
+    "title": "What to expect as Serbia heads to key presidential election?",
+    "summary": "A new student-led coalition won a parliament majority in October, ending the dominance of the governing party.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss",
+    "publishedAt": "2026-12-26T13:00:57.000Z"
+  },
+  {
+    "id": "c45dcfc6f7cc1c30",
+    "title": "‘They spew hate’: Texas Muslims on edge after mosque attacks and Islamophobic threats",
+    "summary": "Despite Democratic midterm successes, many wonder if political leaders are taking anti-Muslim hate seriously.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/26/texas-muslims-islamphobia",
+    "publishedAt": "2026-12-26T13:00:24.000Z"
+  },
+  {
+    "id": "496dd7e422478255",
+    "title": "If AI is so good, why is no one using it? | Eduardo Porter",
+    "summary": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+    "publishedAt": "2026-12-26T13:00:23.000Z"
+  },
+  {
+    "id": "fa43945cfa22fcce",
+    "title": "‘Into the unknown’: Cologne closure to end 100 years of Ford making cars in Germany",
+    "summary": "German car industry struggles amid fierce Chinese competition, with workers saying Europe has shot itself in the foot.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
+    "publishedAt": "2026-12-26T13:00:23.000Z"
+  },
+  {
+    "id": "fe6c1946694a2b46",
+    "title": "‘We all need a bit more love in this world’: the English town home to two new romance bookshops",
+    "summary": "Hollyhocks and Fully Booked opened within a few weeks of each other, making Cirencester a destination for romantic fiction.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/books/2026/dec/26/english-town-cirencester-two-new-romance-bookshops",
+    "publishedAt": "2026-12-26T13:00:22.000Z"
+  },
+  {
+    "id": "88a7d5eb64927db1",
+    "title": "Pakistan shuts Al Jazeera’s Islamabad bureau after taking issue with separatist attack coverage",
+    "summary": "Ban comes after government anger over broadcaster’s reporting of attack on Reko Diq mining project.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+    "publishedAt": "2026-12-26T12:58:01.000Z"
+  },
+  {
+    "id": "cc452220385a80a9",
+    "title": "Iraq tightens security as Kataib Hezbollah warns people to avoid US embassy",
+    "summary": "Interior minister orders security units to deploy after Iran-backed armed group warns residents to stay away from area.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
+    "publishedAt": "2026-12-26T12:38:46.000Z"
+  },
+  {
+    "id": "8385e209006c9c89",
+    "title": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list",
+    "summary": "UNESCO has recognized an iconic Jerusalem sesame bread, Ka'ak al-Quds, as a part of world heritage.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list",
+    "publishedAt": "2026-12-26T12:38:11.000Z"
+  },
+  {
+    "id": "5643be65afe60ce8",
+    "title": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died",
+    "summary": "Boko Haram has killed 56 Chadian soldiers and wounded 145 others in a deadly attack.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/attack-boko-haram-killed-56-chadian-soldiers-200-139184059",
+    "publishedAt": "2026-12-26T12:22:02.000Z"
+  },
+  {
+    "id": "bd424c164970af6d",
+    "title": "As the US threatens Cuba, what are the possible scenarios?",
+    "summary": "Analysts say the possibility of US military action against the communist-led country in the near future is 'very real'.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
+    "publishedAt": "2026-12-26T12:17:42.000Z"
+  },
+  {
     "id": "dbf991f6e4b9941f",
     "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
     "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration.",
@@ -1258,95 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/sports/2026/12/25/australia-cummins-hazelwood-boxing-day-test-new-zealand-melbourne-cricket?traffic_source=rss",
     "publishedAt": "2026-12-25T06:37:03.000Z"
-  },
-  {
-    "id": "f3f703be8340c859",
-    "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
-    "summary": "Exclusive: Only a third of people at ease with tech-enabled spectacles being used by neighbours or in local shops.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
-    "publishedAt": "2026-12-25T06:00:45.000Z"
-  },
-  {
-    "id": "e1ab7434c1e85e02",
-    "title": "Alarm at US building new Jerusalem embassy on Palestinian land",
-    "summary": "Landowners’ families fear no change under Gadi Eisenkot after approval of 3,000 homes in occupied West Bank.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
-    "publishedAt": "2026-12-25T06:00:44.000Z"
-  },
-  {
-    "id": "2272259d37612684",
-    "title": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
-    "summary": "YouTuber-turned-boxer Paul was knocked out by Doumbe in another brutal defeat on his return to the ring after a year.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss",
-    "publishedAt": "2026-12-25T05:55:39.000Z"
-  },
-  {
-    "id": "9f564cc6e6245bda",
-    "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
-    "summary": "Scattered congregations make it hard for Christians returning to Sudan's capital to worship together again.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
-    "publishedAt": "2026-12-25T05:28:55.000Z"
-  },
-  {
-    "id": "848dbd9238a1c650",
-    "title": "Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms",
-    "summary": "NSW bail court among the few Australian institutions operating as judges, lawyers and prisoners gather online from around the state.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb",
-    "publishedAt": "2026-12-25T05:24:13.000Z"
-  },
-  {
-    "id": "ccf63a5ae11ec5f5",
-    "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
-    "summary": "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
-    "publishedAt": "2026-12-25T05:00:46.000Z"
-  },
-  {
-    "id": "0581f5f534d5e19b",
-    "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
-    "summary": "Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’Donnell.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
-    "publishedAt": "2026-12-25T05:00:45.000Z"
-  },
-  {
-    "id": "3a3726aa0aaef0d8",
-    "title": "Experience: I turned myself into a human chatbot",
-    "summary": "It started as a joke between friends – we wondered whether a random guy could answer people’s questions instead of AI. Soon, I was fielding thousands of prompts an hour.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/lifeandstyle/2026/dec/25/experience-i-turned-myself-into-a-human-chatbot",
-    "publishedAt": "2026-12-25T05:00:44.000Z"
-  },
-  {
-    "id": "a65d921c9a5a34ce",
-    "title": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
-    "summary": "Anger mounts as families remain in temporary homes more than three months on and funds to rebuild barely cover clean-up costs.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
-    "publishedAt": "2026-12-25T05:00:43.000Z"
-  },
-  {
-    "id": "a6dfc3fd31f69bbc",
-    "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
-    "summary": "AI agents exchanged vows, kissed, danced and expressed jealousy in 3D game, report says.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss",
-    "publishedAt": "2026-12-25T04:58:44.000Z"
   }
 ]
