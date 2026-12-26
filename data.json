@@ -1,5 +1,50 @@
 [
   {
+    "id": "6f9bd6c8e316bacc",
+    "title": "‘Darkest accessible skies in Europe’: astronomers back reserve in Scottish Highlands",
+    "summary": "Designated area over glens and munros would protect ‘darkest skies in Europe that are accessible’ from light pollution.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/26/astronomers-stargazers-dark-sky-reserve-scottish-highlands",
+    "publishedAt": "2026-12-26T10:00:19.000Z"
+  },
+  {
+    "id": "6389b7c951fab436",
+    "title": "China hopes boosting childcare will address looming demographic crisis",
+    "summary": "Birthrate halves to a record low, putting Beijing’s political and economic ambitions at risk.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+    "publishedAt": "2026-12-26T10:00:18.000Z"
+  },
+  {
+    "id": "ed9b0a7e943e5618",
+    "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+    "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo",
+    "publishedAt": "2026-12-26T09:50:53.000Z"
+  },
+  {
+    "id": "69de493be3442917",
+    "title": "What’s happening along the Sudan-Ethiopia border?",
+    "summary": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+    "publishedAt": "2026-12-26T09:48:32.000Z"
+  },
+  {
+    "id": "e0ef41da635c2d32",
+    "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+    "summary": "USS Hershel 'Woody' Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
+    "publishedAt": "2026-12-26T09:35:41.000Z"
+  },
+  {
     "id": "46260de903aa0629",
     "title": "Ukrainian soldiers use ground robot to evacuate 4 civilians from front-line village",
     "summary": "Ukraine is using ground robots to evacuate civilians from dangerous areas near the front lines.",
@@ -16,6 +61,15 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
     "publishedAt": "2026-12-26T09:09:57.000Z"
+  },
+  {
+    "id": "a672124468752209",
+    "title": "Chad says 56 soldiers killed in Boko Haram attack",
+    "summary": "The army says 200 Boko Haram fighters also killed during attack on soldiers on patrol.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+    "publishedAt": "2026-12-26T09:08:28.000Z"
   },
   {
     "id": "6c7c9d769820ed16",
@@ -1215,6 +1269,15 @@
     "publishedAt": "2026-12-25T01:41:05.000Z"
   },
   {
+    "id": "febdabda67457962",
+    "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+    "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
+    "publishedAt": "2026-12-25T01:21:15.000Z"
+  },
+  {
     "id": "9b27a1347a47d6d8",
     "title": "Libya reopens Tripoli International Airport after 12 years of closure",
     "summary": "Prime Minister Dbeibah says Terminal 1 is ready for passengers, with construction to begin on a second terminal.",
@@ -1222,6 +1285,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
     "publishedAt": "2026-12-25T01:15:21.000Z"
+  },
+  {
+    "id": "a6231a97974caba9",
+    "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+    "summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+    "publishedAt": "2026-12-25T00:33:24.000Z"
   },
   {
     "id": "b4f94f99cd634acb",
@@ -1276,77 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo",
     "publishedAt": "2026-12-24T23:45:25.000Z"
-  },
-  {
-    "id": "d2f7e57d154f1293",
-    "title": "Christmas Day warnings issued to avoid dangerous surf on NSW beaches amid windy, wet weather",
-    "summary": "Damaging winds, dangerous surf conditions and abnormally high tides dampen festivities in Australia’s south-east, including Sydney.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
-    "publishedAt": "2026-12-24T23:39:50.000Z"
-  },
-  {
-    "id": "14ae11041615aa30",
-    "title": "In call with Macron, Iranian president rejects cyberattack accusations",
-    "summary": "French president urges Tehran to stop 'hostile actions' as Paris blames the IRGC for hacks on supermarket fridges.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
-    "publishedAt": "2026-12-24T23:37:00.000Z"
-  },
-  {
-    "id": "9d4757830dfff51b",
-    "title": "Kate says need for connection ‘never greater’ in Christmas message",
-    "summary": "Princess of Wales hails ‘greatest gift’ of supporting others during television broadcast of her annual carol service.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/24/kate-princess-wales-need-connection-never-greater-christmas-message",
-    "publishedAt": "2026-12-24T23:31:04.000Z"
-  },
-  {
-    "id": "0fca78cc3f7adcd8",
-    "title": "DR Congo floods kill at least 115 in Kinshasa",
-    "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o",
-    "publishedAt": "2026-12-24T23:14:26.000Z"
-  },
-  {
-    "id": "0296affc0925abfe",
-    "title": "Hegseth reportedly approves Pentagon support for ICE deportation flights",
-    "summary": "Internal memo said military brass had approved 800 flight mission hours for support for next year.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights",
-    "publishedAt": "2026-12-24T22:56:45.000Z"
-  },
-  {
-    "id": "e348cad5505e6720",
-    "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
-    "summary": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo",
-    "publishedAt": "2026-12-24T22:54:03.000Z"
-  },
-  {
-    "id": "92b6018a88e6d99f",
-    "title": "AI chatbots quickly abandon safe medical advice when pushed, study finds",
-    "summary": "Hundreds of millions of people turn to AI with medical questions. A study in Science finds, while chatbots initially provide sound advice, they quickly abandon safe standards when users resist.",
-    "category": "Technology",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/24/nx-s1-6089081/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds",
-    "publishedAt": "2026-12-24T22:41:50.000Z"
-  },
-  {
-    "id": "77efcf37be0f68f0",
-    "title": "Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
-    "summary": "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o",
-    "publishedAt": "2026-12-24T22:28:24.000Z"
   }
 ]
