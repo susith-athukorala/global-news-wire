@@ -1,5 +1,41 @@
 [
   {
+    "id": "6f31c0b8c4379143",
+    "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+    "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo",
+    "publishedAt": "2026-12-26T19:03:59.000Z"
+  },
+  {
+    "id": "914a6acc6f118148",
+    "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+    "summary": "Zelenskyy warns that Moscow is stockpiling missiles for a new 'massive' strike before the end of the year.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+    "publishedAt": "2026-12-26T18:44:12.000Z"
+  },
+  {
+    "id": "28c784b0fdbae4eb",
+    "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+    "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
+    "publishedAt": "2026-12-26T18:27:47.000Z"
+  },
+  {
+    "id": "b58b822137a00210",
+    "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+    "summary": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o",
+    "publishedAt": "2026-12-26T18:18:43.000Z"
+  },
+  {
     "id": "b4aae85d55a27d43",
     "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
     "summary": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
@@ -1269,6 +1305,15 @@
     "publishedAt": "2026-12-25T12:21:37.000Z"
   },
   {
+    "id": "945100156f8acf29",
+    "title": "Russian attack kills 2 as Moscow, Kyiv trade accusations of truce violations",
+    "summary": "Russian and Ukrainian attacks have killed and wounded civilians along the Ukraine front line, according to officials on both sides.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234",
+    "publishedAt": "2026-12-25T12:14:08.000Z"
+  },
+  {
     "id": "22fc03a01620018b",
     "title": "Finnish president says downed object was likely a Russian cruise missile",
     "summary": "Finnish President Alexander Stubb says the object shot down in Finland’s airspace is “highly likely” a Russian cruise missile carrying explosives.",
@@ -1303,50 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
     "publishedAt": "2026-12-25T12:00:53.000Z"
-  },
-  {
-    "id": "dc30a24d099c2ad9",
-    "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
-    "summary": "Moscow and Kyiv accuse each other of breaches but first of three ceasefires over holiday period largely holding.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-    "publishedAt": "2026-12-25T11:58:39.000Z"
-  },
-  {
-    "id": "b911b1bf150946df",
-    "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
-    "summary": "Gaza's small Christian community prays for normal life as dozens gather at Holy Family Church amid Israeli attacks.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
-    "publishedAt": "2026-12-25T11:32:57.000Z"
-  },
-  {
-    "id": "93ceaf3c49bedec8",
-    "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
-    "summary": "Police say 51 Russians, including three this month, associated with $13bn Rooppur nuclear project have died since 2017.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
-    "publishedAt": "2026-12-25T11:17:31.000Z"
-  },
-  {
-    "id": "550945b02c339de3",
-    "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-    "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-    "publishedAt": "2026-12-25T10:56:42.000Z"
-  },
-  {
-    "id": "3e68168e8c05938e",
-    "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
-    "summary": "Tensions mount as authorities reinforce border security over possible return of ousted PM from India.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
-    "publishedAt": "2026-12-25T10:48:41.000Z"
   }
 ]
