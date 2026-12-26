@@ -1,5 +1,50 @@
 [
   {
+    "id": "f2a32dd25da22867",
+    "title": "‘This is going to take longer than Christmas’: Tracking the impact of Burnham’s rough-sleeper programme",
+    "summary": "The Guardian has been shadowing outreach workers since September. Here’s what they think of PM’s effort to help people find beds – and what needs to be done in the longer term.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/dec/26/this-is-going-to-take-longer-than-christmas-tracking-the-impact-of-burnhams-rough-sleeper-programme",
+    "publishedAt": "2026-12-26T08:00:18.000Z"
+  },
+  {
+    "id": "88ae1fa4d8433f2a",
+    "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
+    "summary": "Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the Caribbean.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
+    "publishedAt": "2026-12-26T08:00:17.000Z"
+  },
+  {
+    "id": "1ae576a57c6e4d59",
+    "title": "At least 14 people killed in retirement home fire in southern Brazil",
+    "summary": "At least eight others were injured and brought to different hospitals in the state of Santa Catarina to recover.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
+    "publishedAt": "2026-12-26T07:30:35.000Z"
+  },
+  {
+    "id": "bf870791dc54cbc4",
+    "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+    "summary": "El Niño-related weather disasters have caused havoc in Latin America.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+    "publishedAt": "2026-12-26T07:27:33.000Z"
+  },
+  {
+    "id": "ec64b96615ce0da8",
+    "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+    "summary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+    "publishedAt": "2026-12-26T07:15:27.000Z"
+  },
+  {
     "id": "107d9f59d0d9b3e0",
     "title": "Are influencers changing the way we see car boot sales?",
     "summary": "Three car boot experts explain why younger shoppers may be turning to second-hand finds.",
@@ -1303,50 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
     "publishedAt": "2026-12-24T21:22:33.000Z"
-  },
-  {
-    "id": "2176667938076406",
-    "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-    "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno",
-    "publishedAt": "2026-12-24T20:56:02.000Z"
-  },
-  {
-    "id": "8a2fc0ae9cb34ed6",
-    "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-    "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo",
-    "publishedAt": "2026-12-24T20:54:43.000Z"
-  },
-  {
-    "id": "7f4ac67810c8c1bb",
-    "title": "Pedestrian, 18, dies after being hit by marked police car in south London",
-    "summary": "Man declared dead at scene of collision in Hayes Lane, Bromley.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london",
-    "publishedAt": "2026-12-24T20:47:19.000Z"
-  },
-  {
-    "id": "a74c9faa269e671d",
-    "title": "At least 115 people killed in Congo during days of flooding",
-    "summary": "As flooding rain falls in Congo, authorities say at least 5,600 households have been affected and 12 people have been reported missing.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422",
-    "publishedAt": "2026-12-24T20:34:38.000Z"
-  },
-  {
-    "id": "8a7194690de396bc",
-    "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
-    "summary": "Massive cross-country winter storm has hammered US power grid, grounding flights and snarling holiday travel nationwide.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
-    "publishedAt": "2026-12-24T20:24:59.000Z"
   }
 ]
