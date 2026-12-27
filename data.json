@@ -1,5 +1,14 @@
 [
   {
+    "id": "eef8fcc4be880d4c",
+    "title": "Vodafone says ‘limited information about some customers’ affected by cyber-attack",
+    "summary": "Telecoms firm is latest UK company to be hit and it says breach on 22 December involved fewer than 25,000 customers.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+    "publishedAt": "2026-12-27T15:18:24.000Z"
+  },
+  {
     "id": "d34ef0e5210c3ae2",
     "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
     "summary": "At least 10 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
@@ -16,6 +25,15 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
     "publishedAt": "2026-12-27T14:56:47.000Z"
+  },
+  {
+    "id": "98c27c9a23287a37",
+    "title": "‘The first wish is to feel safe’: Gaza’s youth write their hopes for 2027",
+    "summary": "After years of war and displacement, young Palestinians are slowly reclaiming routines and ambitions for the year ahead.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/features/longform/2026/12/27/the-first-wish-is-to-feel-safe-gazas-youth-write-their-hopes-for-2027?traffic_source=rss",
+    "publishedAt": "2026-12-27T14:54:31.000Z"
   },
   {
     "id": "a067c715208b68ae",
@@ -1224,6 +1242,24 @@
     "publishedAt": "2026-12-26T12:17:42.000Z"
   },
   {
+    "id": "459c78a91913bcef",
+    "title": "Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach",
+    "summary": "Russian missile strikes on Kyiv have killed one person and wounded over a dozen, according to Ukrainian authorities.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061",
+    "publishedAt": "2026-12-26T12:11:00.000Z"
+  },
+  {
+    "id": "5e46ea0d3bf0d4f0",
+    "title": "Death toll in Congo's Ebola outbreak surpasses 7,000 people",
+    "summary": "Congo's Ebola outbreak has claimed over 7,000 lives.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/death-toll-congos-ebola-outbreak-surpasses-7000-people-139184347",
+    "publishedAt": "2026-12-26T12:10:38.000Z"
+  },
+  {
     "id": "145f76001269ce3b",
     "title": "At least 14 elderly people killed in retirement home fire in Brazil",
     "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
@@ -1312,41 +1348,5 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
     "publishedAt": "2026-12-26T11:32:03.000Z"
-  },
-  {
-    "id": "a98f0b290c93437c",
-    "title": "Cash for cachet: tech bros are buying their way into fashion and film",
-    "summary": "As Silicon Valley moguls bankroll cash-poor creative industries, are they hoping a mastery of fashion can buy legitimacy amid AI disruption?",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
-    "publishedAt": "2026-12-26T11:00:22.000Z"
-  },
-  {
-    "id": "3ae279782a721e14",
-    "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
-    "summary": "Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitions.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
-    "publishedAt": "2026-12-26T11:00:21.000Z"
-  },
-  {
-    "id": "38722ed92f7d7454",
-    "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
-    "summary": "Series of extraordinary storms and temperature changes could sharpen minds in country where political will has been lacking.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
-    "publishedAt": "2026-12-26T11:00:21.000Z"
-  },
-  {
-    "id": "7cbde4cfcb95ab5a",
-    "title": "Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire",
-    "summary": "One person has been killed and 13 more injured after Russia unleashed deadly airstrikes on Kyiv.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256",
-    "publishedAt": "2026-12-26T10:56:53.000Z"
   }
 ]
