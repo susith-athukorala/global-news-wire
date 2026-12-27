@@ -1,5 +1,23 @@
 [
   {
+    "id": "dac5730f0486e583",
+    "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+    "summary": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+    "publishedAt": "2026-12-27T01:53:44.000Z"
+  },
+  {
+    "id": "09781ebd3ef45923",
+    "title": "Large protest against new government in Israel erupts into ‘severe violence’",
+    "summary": "Gadi Eisenkot warns against ‘dangerous incitement’ and says several people arrested for threatening elected officials and ‘plotting murder’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+    "publishedAt": "2026-12-27T01:52:53.000Z"
+  },
+  {
     "id": "ad3835fe4a2c541f",
     "title": "Israel strikes Lebanon while protesters clash with police in Tel Aviv",
     "summary": "The first such strikes on Lebanon under Gadi Eisenkot's leadership targeted Hezbollah's chief of staff, according to Israel's military.",
@@ -540,6 +558,15 @@
     "publishedAt": "2026-12-26T12:17:42.000Z"
   },
   {
+    "id": "33eefc3bb8198987",
+    "title": "Congo's deadliest Ebola outbreak surpasses 7,000 deaths",
+    "summary": "The Democratic Republic of Congo's deadliest Ebola outbreak has claimed more than 7,000 since it was declared earlier this year.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-26/conflict-in-congo-disrupts-ebola-treament-as-death-toll-rises/107538296",
+    "publishedAt": "2026-12-26T12:09:19.000Z"
+  },
+  {
     "id": "dbf991f6e4b9941f",
     "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
     "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration.",
@@ -637,6 +664,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
     "publishedAt": "2026-12-26T11:00:21.000Z"
+  },
+  {
+    "id": "7cbde4cfcb95ab5a",
+    "title": "Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire",
+    "summary": "One person has been killed and 13 more injured after Russia unleashed deadly airstrikes on Kyiv.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256",
+    "publishedAt": "2026-12-26T10:56:53.000Z"
   },
   {
     "id": "db001179c3563099",
@@ -1312,41 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
     "publishedAt": "2026-12-25T16:49:53.000Z"
-  },
-  {
-    "id": "1bdf49ffdf80e1e3",
-    "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
-    "summary": "A stampede in southern Nigeria has killed at least 19 people.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452",
-    "publishedAt": "2026-12-25T16:11:06.000Z"
-  },
-  {
-    "id": "5f0a7d17db774b35",
-    "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
-    "summary": "Authorities investigate large data breach affecting names, birth dates, and passport details of travellers.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
-    "publishedAt": "2026-12-25T16:09:27.000Z"
-  },
-  {
-    "id": "5f7d64360c958f77",
-    "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-    "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo",
-    "publishedAt": "2026-12-25T16:09:00.000Z"
-  },
-  {
-    "id": "b1e7b08ff991d05f",
-    "title": "Japan defense minister admits communication failures as army death scandal widens",
-    "summary": "Japan's defense minister has acknowledged failures in communication over a widening army scandal.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/japan-defense-minister-admits-communication-failures-army-death-139180409",
-    "publishedAt": "2026-12-25T15:48:26.000Z"
   }
 ]
