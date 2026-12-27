@@ -1,5 +1,50 @@
 [
   {
+    "id": "f9ecd9a2764d5d2b",
+    "title": "Serbia’s Saičić set to win presidential election, exit polls suggest",
+    "summary": "Student-backed professor takes 83.7% of vote, according to preliminary data, in race boycotted by main ⁠opposition.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+    "publishedAt": "2026-12-27T21:02:56.000Z"
+  },
+  {
+    "id": "bbbedf5730ba1a30",
+    "title": "Powerful storm poised to hit US east coast amid busy holiday travel season",
+    "summary": "Ferocious nor’easter projected to strike 14-state region with heavy rain and strong winds on the last week of the year.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/27/noreaster-storm-busy-holiday-travel-season",
+    "publishedAt": "2026-12-27T20:55:45.000Z"
+  },
+  {
+    "id": "2b209582da420a65",
+    "title": "Serbia’s student-backed Saicic projected to win presidential election",
+    "summary": "Victory would cement gains by Serbia’s student-led movement, which defeated Aleksandar Vucic’s party in October.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+    "publishedAt": "2026-12-27T20:50:19.000Z"
+  },
+  {
+    "id": "b7850956af89382e",
+    "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+    "summary": "The president claims Somali immigrants send stolen welfare funds to armed groups back home, without providing evidence.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
+    "publishedAt": "2026-12-27T20:45:19.000Z"
+  },
+  {
+    "id": "6c783cdc58165c68",
+    "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+    "summary": "Fighting has continued to intensify in the besieged city, as officials call for stricter protection.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+    "publishedAt": "2026-12-27T20:37:26.000Z"
+  },
+  {
     "id": "1df7d8a0ebd33567",
     "title": "Trump Jr says campaigning for the Republican party has become ‘harder’",
     "summary": "Donald Trump Jr on a podcast says he is ‘not a fan’ of the Iran war and speaks on Republican losses in the midterms.",
@@ -1303,50 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno",
     "publishedAt": "2026-12-26T16:14:23.000Z"
-  },
-  {
-    "id": "092e970d13218027",
-    "title": "The year the big tech backlash got real",
-    "summary": "Industry titans, pummeled by lawsuits and an anti-tech midterm election, are scrambling to realign politically as Democrats seem poised to regulate.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
-    "publishedAt": "2026-12-26T16:00:26.000Z"
-  },
-  {
-    "id": "6ec1bbf3b1af0865",
-    "title": "Drugs are a drain on Britain’s economy. Politicians must tackle the issue head on",
-    "summary": "From health to homelessness, vicious trade permeates so many parts of society – and risks undermining Burnham’s 10-year plan.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan",
-    "publishedAt": "2026-12-26T16:00:26.000Z"
-  },
-  {
-    "id": "fc6dc6f16905e57c",
-    "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
-    "summary": "A crowd surged through a gate at an event in Bauchi state, a day after 19 people are killed in a crush in Calabar.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
-    "publishedAt": "2026-12-26T15:43:43.000Z"
-  },
-  {
-    "id": "df10fb4b1c4a07cf",
-    "title": "Ukrainian war widow joins border guards after husband’s death",
-    "summary": "Mother of two Svitlana Trubacheva buried her husband, a Ukrainian border guard, twice. Now, she also serves as a guard.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
-    "publishedAt": "2026-12-26T15:27:40.000Z"
-  },
-  {
-    "id": "21f0408716a4a5cb",
-    "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-    "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
-    "publishedAt": "2026-12-26T15:19:58.000Z"
   }
 ]
