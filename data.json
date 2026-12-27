@@ -1,5 +1,23 @@
 [
   {
+    "id": "d02be9b98875793c",
+    "title": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
+    "summary": "The attack on Bilal Abu Issa was 'to remove an immediate threat', Israeli military says.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+    "publishedAt": "2026-12-27T03:11:59.000Z"
+  },
+  {
+    "id": "a2200b6d01190a43",
+    "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
+    "summary": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+    "publishedAt": "2026-12-27T02:30:37.000Z"
+  },
+  {
     "id": "dac5730f0486e583",
     "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
     "summary": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.",
@@ -16,6 +34,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
     "publishedAt": "2026-12-27T01:52:53.000Z"
+  },
+  {
+    "id": "10b07c6eda018ba4",
+    "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
+    "summary": "Wild, windy and wet weather in south-east of the country eases as fire risks form in South Australia’s east and Victoria’s west.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
+    "publishedAt": "2026-12-27T01:28:23.000Z"
   },
   {
     "id": "ad3835fe4a2c541f",
@@ -1321,32 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo",
     "publishedAt": "2026-12-25T17:42:42.000Z"
-  },
-  {
-    "id": "60bc9f5795072ee3",
-    "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
-    "summary": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
-    "category": "Science",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
-    "publishedAt": "2026-12-25T17:33:44.000Z"
-  },
-  {
-    "id": "52a9c15736a045d9",
-    "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-    "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko",
-    "publishedAt": "2026-12-25T17:00:53.000Z"
-  },
-  {
-    "id": "efb422040b9b13a8",
-    "title": "Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role",
-    "summary": "Pentagon chief accused of abuse of power as evangelical Christian Ryan Higgins appointed as director of new office.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
-    "publishedAt": "2026-12-25T16:49:53.000Z"
   }
 ]
