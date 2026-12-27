@@ -1,5 +1,14 @@
 [
   {
+    "id": "1df7d8a0ebd33567",
+    "title": "Trump Jr says campaigning for the Republican party has become ‘harder’",
+    "summary": "Donald Trump Jr on a podcast says he is ‘not a fan’ of the Iran war and speaks on Republican losses in the midterms.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party",
+    "publishedAt": "2026-12-27T20:34:30.000Z"
+  },
+  {
     "id": "b6e9c58fef6658d4",
     "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
     "summary": "The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.",
@@ -936,6 +945,15 @@
     "publishedAt": "2026-12-27T00:38:00.000Z"
   },
   {
+    "id": "7d4533553d1d4f0c",
+    "title": "US military repositions key aircraft near Cuba",
+    "summary": "The movements came as speculation grew that the US could launch an operation to oust the communist Cuban government.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-27/us-military-aircraft-cuba-florida/107538838",
+    "publishedAt": "2026-12-27T00:07:02.000Z"
+  },
+  {
     "id": "456cd418fbe6cb3b",
     "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
     "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
@@ -1170,6 +1188,15 @@
     "publishedAt": "2026-12-26T18:18:43.000Z"
   },
   {
+    "id": "dddc224234cbeaad",
+    "title": "Boxing Day sales footfall down 11% year on year",
+    "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo",
+    "publishedAt": "2026-12-26T18:08:04.000Z"
+  },
+  {
     "id": "b4aae85d55a27d43",
     "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
     "summary": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
@@ -1231,6 +1258,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/fox-hunts-contentious-post-christmas-tradition-britain-139187838",
     "publishedAt": "2026-12-26T16:50:29.000Z"
+  },
+  {
+    "id": "8880e91fd7ac62ae",
+    "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+    "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
+    "publishedAt": "2026-12-26T16:48:08.000Z"
   },
   {
     "id": "e4e2b4a00f2ff6b3",
@@ -1312,41 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
     "publishedAt": "2026-12-26T15:19:58.000Z"
-  },
-  {
-    "id": "39c34cfe90e8d4e8",
-    "title": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
-    "summary": "Home Builders Federation says 90% of members experienced problems with water connections over past three years.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
-    "publishedAt": "2026-12-26T15:15:50.000Z"
-  },
-  {
-    "id": "99a62b64b2bddaa0",
-    "title": "US storm continues to disrupt holiday travel",
-    "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
-    "publishedAt": "2026-12-26T15:12:08.000Z"
-  },
-  {
-    "id": "1963134254e9073c",
-    "title": "The stirring stories behind 12 of our favorite Global South photos from 2026",
-    "summary": "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.",
-    "category": "Health",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
-    "publishedAt": "2026-12-26T15:10:21.000Z"
-  },
-  {
-    "id": "b195d17c50faabb8",
-    "title": "Mahmood’s immigration overhaul will leave UK ‘out of step’ with Europe, warns David Miliband’s charity",
-    "summary": "International Rescue Committee says home secretary’s reforms will put Britain outside political mainstream.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/26/shabana-mahmood-immigration-uk-europe-chaity",
-    "publishedAt": "2026-12-26T15:00:25.000Z"
   }
 ]
