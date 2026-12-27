@@ -1,5 +1,32 @@
 [
   {
+    "id": "d97cc7d1787e4afe",
+    "title": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
+    "summary": "After almost two decades of growth, records could overtake CDs as biggest-selling physical music format next year.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
+    "publishedAt": "2026-12-27T08:00:45.000Z"
+  },
+  {
+    "id": "78ed97a0bcf2f3f0",
+    "title": "Fast track: Eurostar gears up for new future with rival Virgin",
+    "summary": "After decades of monopoly, rail firm has been forced to share London depot and is plotting new routes to take on competitors.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/27/eurostar-virgin-share-london-depot",
+    "publishedAt": "2026-12-27T08:00:45.000Z"
+  },
+  {
+    "id": "e4a57a47cb0cd1f8",
+    "title": "The woman who went from bankruptcy to helping others with money woes",
+    "summary": "Joy Edwards, from Huddersfield, says she wants to \"pay it forward\" after her own cash struggles.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o",
+    "publishedAt": "2026-12-27T07:22:19.000Z"
+  },
+  {
     "id": "dfc63e3faa15685b",
     "title": "The parkour coach helping children find their courage",
     "summary": "A Hereford holiday scheme gives children the chance to try parkour and breakdancing.",
@@ -16,6 +43,24 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko",
     "publishedAt": "2026-12-27T07:17:44.000Z"
+  },
+  {
+    "id": "748405ef02b21f13",
+    "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+    "summary": "More than two years after her government was toppled, ex-PM plans return from India as Dhaka warns of immediate arrest.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
+    "publishedAt": "2026-12-27T07:17:03.000Z"
+  },
+  {
+    "id": "123bb48366d639dd",
+    "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+    "summary": "Hasina will attempt to enter Bangladesh on Monday, her Awami League party says, after living in exile in India since fleeing mass uprising in 2024.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+    "publishedAt": "2026-12-27T07:15:17.000Z"
   },
   {
     "id": "ef26e30e680fb7d3",
@@ -1303,50 +1348,5 @@
     "source": "ABC Australia",
     "link": "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706",
     "publishedAt": "2026-12-26T00:49:11.000Z"
-  },
-  {
-    "id": "19ce1b8c894dbac7",
-    "title": "Sound may someday be an aspect of ice skating judging",
-    "summary": "Figure skating is known for its grace, athleticism, and — evidently — its acoustics. New work suggests the sounds of the sport might one day help inform how it's judged.",
-    "category": "Science",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/25/nx-s1-6087921/sound-may-someday-be-an-aspect-of-ice-skating-judging",
-    "publishedAt": "2026-12-26T00:18:26.000Z"
-  },
-  {
-    "id": "c19c8191276f9658",
-    "title": "German voice actors who fear being dubbed out of existence by AI",
-    "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
-    "category": "Technology",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo",
-    "publishedAt": "2026-12-26T00:15:05.000Z"
-  },
-  {
-    "id": "571d8911876f2b87",
-    "title": "Love Is Blind South Africa fuels debate over paying bride prices",
-    "summary": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo",
-    "publishedAt": "2026-12-26T00:02:20.000Z"
-  },
-  {
-    "id": "827300df60d8cfef",
-    "title": "Pro-unification parties agree to form Northern Cyprus government",
-    "summary": "This is the first time since 2019 that the Turkish enclave's president and prime minister are aligned on reunification.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
-    "publishedAt": "2026-12-25T23:50:58.000Z"
-  },
-  {
-    "id": "c1b412e484f30dac",
-    "title": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
-    "summary": "Sao Paulo, country's most populous city, is also under heat alert, recording highest temperature in three years.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
-    "publishedAt": "2026-12-25T23:08:46.000Z"
   }
 ]
