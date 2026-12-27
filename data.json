@@ -1,5 +1,77 @@
 [
   {
+    "id": "ef26e30e680fb7d3",
+    "title": "Beavers and their baby create new wetland habitat",
+    "summary": "It is hoped the family of beavers will protect the area, in Lincolnshire, from floods and drought.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo",
+    "publishedAt": "2026-12-27T07:14:48.000Z"
+  },
+  {
+    "id": "3cfe5c226f433029",
+    "title": "Rise in rare bird sightings part of climate change",
+    "summary": "Egrets, waxwings and spoonbills have been seen in the North East this year.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo",
+    "publishedAt": "2026-12-27T07:08:19.000Z"
+  },
+  {
+    "id": "a1eeda6c5ad496fd",
+    "title": "Pig farrowing crates to be phased out in EU after outcry over animals in cages",
+    "summary": "Draft legislation for ‘a transition to pen systems’ will be tabled next year along with proposals to ban hen cages and killing of male chicks.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
+    "publishedAt": "2026-12-27T07:00:46.000Z"
+  },
+  {
+    "id": "0be1a47d04f41849",
+    "title": "UK air traffic control boss: ‘99.9% of the time it doesn’t go wrong’",
+    "summary": "Martin Rolfe rules out quitting ahead of the CAA’s new year review into September’s flight chaos.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/27/uk-air-traffic-control-nats-bosscalls-to-quit-martin-rolfe-caa",
+    "publishedAt": "2026-12-27T07:00:44.000Z"
+  },
+  {
+    "id": "1b6c578c9739d5e5",
+    "title": "The ‘problem-solving court’ that looks for ways to keep women out of prison",
+    "summary": "Bristol court’s aim is to find kinder, more effective sentences and help stop people from reoffending.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/law/2026/dec/27/bristol-womens-court-prison-sentences-justice",
+    "publishedAt": "2026-12-27T07:00:44.000Z"
+  },
+  {
+    "id": "1b282d15fd83ff67",
+    "title": "Can putting away digital screens make for a happier life?",
+    "summary": "Many UK adults spend more than four hours online a day - should we do something else with that time?",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo",
+    "publishedAt": "2026-12-27T06:38:24.000Z"
+  },
+  {
+    "id": "b51e8cfa70d290cc",
+    "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+    "summary": "Voting is underway in Serbia's presidential election, with a student movement expected to win.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/serbia-votes-presidential-election-wake-deadly-factory-blasts-139192629",
+    "publishedAt": "2026-12-27T06:27:00.000Z"
+  },
+  {
+    "id": "d0ea87160bece811",
+    "title": "Fire in a town in Japan's Hokkaido leaves at least two dead",
+    "summary": "Authorities say a fire broke out in a town on Japan’s northern main island of Hokkaido, leaving two people dead and three missing.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/fire-town-japans-hokkaido-leaves-dead-missing-139192447",
+    "publishedAt": "2026-12-27T06:26:33.000Z"
+  },
+  {
     "id": "1fefefc8fd97cd11",
     "title": "Deadlock, denial and disowning war: how international law was undermined in 2026",
     "summary": "Armed conflicts rose around the world, a new nuclear arms race geared up, and the US joined Israel’s war on Iran.",
@@ -70,6 +142,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
     "publishedAt": "2026-12-27T02:30:37.000Z"
+  },
+  {
+    "id": "f540fec10f9acd8a",
+    "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+    "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
+    "publishedAt": "2026-12-27T02:07:06.000Z"
   },
   {
     "id": "dac5730f0486e583",
@@ -1267,86 +1348,5 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/25/nx-s1-6082852/burrowing-carnivorous-worms-exist-right-here-on-earth",
     "publishedAt": "2026-12-25T22:19:46.000Z"
-  },
-  {
-    "id": "1796e4ad86c8ed19",
-    "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
-    "summary": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
-    "publishedAt": "2026-12-25T22:13:39.000Z"
-  },
-  {
-    "id": "0f80ff5151f1b4b0",
-    "title": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues",
-    "summary": "Pakistan has stopped Al Jazeera from operating its office in the country, citing regulatory issues.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/pakistan-closes-al-jazeeras-islamabad-bureau-regulatory-issues-139181776",
-    "publishedAt": "2026-12-25T21:23:31.000Z"
-  },
-  {
-    "id": "fa7667955611ba6f",
-    "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of US military intervention",
-    "summary": "Trinidad and Tobago is to withdraw diplomatic personnel from Havana amid concerns over a potential U.S. military intervention in Cuba.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/trinidad-tobago-pulls-diplomats-cuba-amid-fears-us-139181507",
-    "publishedAt": "2026-12-25T21:23:10.000Z"
-  },
-  {
-    "id": "d641aa3fbebdb68b",
-    "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-    "summary": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
-    "publishedAt": "2026-12-25T21:14:34.000Z"
-  },
-  {
-    "id": "a03ae2823fe66868",
-    "title": "Bruce Willis' wife calls for US dementia registry",
-    "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo",
-    "publishedAt": "2026-12-25T21:01:04.000Z"
-  },
-  {
-    "id": "f24a7744e4a77155",
-    "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-    "summary": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
-    "publishedAt": "2026-12-25T20:12:52.000Z"
-  },
-  {
-    "id": "ae7151846d4762f4",
-    "title": "New York governor extends moratorium on datacenters until end of 2027",
-    "summary": "Kathy Hochul hails ‘nation’s strongest safeguards’ against datacenters but critics say pause does not go far enough.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
-    "publishedAt": "2026-12-25T20:12:36.000Z"
-  },
-  {
-    "id": "52a9c15736a045d9",
-    "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-    "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko",
-    "publishedAt": "2026-12-25T19:26:38.000Z"
-  },
-  {
-    "id": "23d777adce07aad5",
-    "title": "‘Kept in the dark’: family of woman shot dead by Oregon police demand answers",
-    "summary": "Relatives say police have not been forthcoming about why unnamed officer shot and killed Katie Timmerman, 26.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting",
-    "publishedAt": "2026-12-25T19:15:56.000Z"
   }
 ]
