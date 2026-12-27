@@ -1,5 +1,23 @@
 [
   {
+    "id": "dfc63e3faa15685b",
+    "title": "The parkour coach helping children find their courage",
+    "summary": "A Hereford holiday scheme gives children the chance to try parkour and breakdancing.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqgllkrpj407o",
+    "publishedAt": "2026-12-27T07:20:53.000Z"
+  },
+  {
+    "id": "059113a1915d4fc7",
+    "title": "New Manx scheme could pay landowners to help nature",
+    "summary": "Proposed rules would allow restoration projects to generate carbon credits that could be sold to businesses.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko",
+    "publishedAt": "2026-12-27T07:17:44.000Z"
+  },
+  {
     "id": "ef26e30e680fb7d3",
     "title": "Beavers and their baby create new wetland habitat",
     "summary": "It is hoped the family of beavers will protect the area, in Lincolnshire, from floods and drought.",
@@ -628,6 +646,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
     "publishedAt": "2026-12-26T13:13:59.000Z"
+  },
+  {
+    "id": "d641aa3fbebdb68b",
+    "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+    "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+    "publishedAt": "2026-12-26T13:05:14.000Z"
   },
   {
     "id": "6b765e4417a6bdf1",
@@ -1321,32 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
     "publishedAt": "2026-12-25T23:08:46.000Z"
-  },
-  {
-    "id": "f345eca18a9a63b2",
-    "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
-    "summary": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
-    "publishedAt": "2026-12-25T22:54:57.000Z"
-  },
-  {
-    "id": "2e0146ffa6c117ed",
-    "title": "Faith leaders warn AI personhood would harm society",
-    "summary": "Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter.",
-    "category": "Technology",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
-    "publishedAt": "2026-12-25T22:23:20.000Z"
-  },
-  {
-    "id": "843ff35059600168",
-    "title": "Burrowing carnivorous worms exist right here on Earth",
-    "summary": "Worms called Priapulids can be found in the mud along the Fjords of Sweden. They look a little like earthworms except for an organ which they can push in and out of their bodies.",
-    "category": "Science",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/25/nx-s1-6082852/burrowing-carnivorous-worms-exist-right-here-on-earth",
-    "publishedAt": "2026-12-25T22:19:46.000Z"
   }
 ]
