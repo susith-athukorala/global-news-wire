@@ -1,5 +1,50 @@
 [
   {
+    "id": "780f65a01f5136b9",
+    "title": "Britain’s safeguards against AI attacks are too weak | Letters",
+    "summary": "Patrick Cosgrove , Stuart Harrington and Raj Parkash respond to articles on the growing risks of AI and cyber-attacks.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/27/britains-safeguards-against-ai-attacks-are-too-weak",
+    "publishedAt": "2026-12-27T16:03:10.000Z"
+  },
+  {
+    "id": "970eeb54f8fc1e6b",
+    "title": "‘David v Goliath’: mother fights for safer buildings after son’s fatal balcony fall",
+    "summary": "Fiona Garrett launched the No More Falls campaign after her 23-year-old son died when a corroded railing gave way.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/dec/27/david-v-goliath-mother-fights-for-safer-buildings-after-sons-fatal-balcony-fall",
+    "publishedAt": "2026-12-27T16:00:55.000Z"
+  },
+  {
+    "id": "b3570d5d3b394123",
+    "title": "Ebola in Congo tops 14,000 confirmed cases",
+    "summary": "There have been 7,066 deaths since the outbreak was declared in May.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/ebola-congo-tops-14000-confirmed-cases-139195713",
+    "publishedAt": "2026-12-27T15:41:38.000Z"
+  },
+  {
+    "id": "8ae5fcfaad7c3da1",
+    "title": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
+    "summary": "Ireland’s incoming taoiseach, Simon Harris, has said there is momentum towards Irish reunification and ‘it would be irresponsible not to plan’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification",
+    "publishedAt": "2026-12-27T15:25:24.000Z"
+  },
+  {
+    "id": "63b46aa47831092e",
+    "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
+    "summary": "Authorities investigate the deaths a week after crowd disturbances cut short the rapper’s show in Ivory Coast.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
+    "publishedAt": "2026-12-27T15:21:37.000Z"
+  },
+  {
     "id": "eef8fcc4be880d4c",
     "title": "Vodafone says ‘limited information about some customers’ affected by cyber-attack",
     "summary": "Telecoms firm is latest UK company to be hit and it says breach on 22 December involved fewer than 25,000 customers.",
@@ -1303,50 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/26/rupert-murdoch-vance-trump",
     "publishedAt": "2026-12-26T12:00:21.000Z"
-  },
-  {
-    "id": "b25644cea310d395",
-    "title": "Pass the brine Pickle juice drinks prove popular this Christmas",
-    "summary": "Drinks incorporating ‘complex flavours’ take off as people opt for alcohol-free alternatives to sweet soft drinks.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
-    "publishedAt": "2026-12-26T12:00:20.000Z"
-  },
-  {
-    "id": "77fa5896b2cab7fa",
-    "title": "PSL’s overseas spending spree driven by market reality, says Sultans owner",
-    "summary": "There is heated rivalry between the Pakistan Super League and the Indian Premier League for top international players.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss",
-    "publishedAt": "2026-12-26T11:50:13.000Z"
-  },
-  {
-    "id": "39c34cfe90e8d4e8",
-    "title": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
-    "summary": "Home Builders Federation says 90% of members experienced problems with water connections over past three years.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
-    "publishedAt": "2026-12-26T11:41:53.000Z"
-  },
-  {
-    "id": "f463dab114910d6d",
-    "title": "Ebola death toll surpasses 7,000 in DR Congo",
-    "summary": "Fatality ratio tops 50 percent as WHO warns ongoing fighting in the east is hampering Ebola containment efforts.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
-    "publishedAt": "2026-12-26T11:35:49.000Z"
-  },
-  {
-    "id": "09670392f8ef4c11",
-    "title": "Boko Haram attack kills dozens of Chadian soldiers",
-    "summary": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-    "publishedAt": "2026-12-26T11:32:03.000Z"
   }
 ]
