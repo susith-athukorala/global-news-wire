@@ -1,5 +1,86 @@
 [
   {
+    "id": "456cd418fbe6cb3b",
+    "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+    "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo",
+    "publishedAt": "2026-12-27T00:03:03.000Z"
+  },
+  {
+    "id": "75a90d75bf02a5ba",
+    "title": "It could be another bumpy year for the health service as 2027 approaches",
+    "summary": "As Northern Ireland prepares to head to the polls, what are the biggest challenges and changes facing the health service in 2027?",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ckj05llp957ro",
+    "publishedAt": "2026-12-27T00:00:09.000Z"
+  },
+  {
+    "id": "aab88379ffbb8205",
+    "title": "Dominican Republic seizes Cuba-bound fuel shipment",
+    "summary": "Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
+    "publishedAt": "2026-12-27T00:00:02.000Z"
+  },
+  {
+    "id": "d8efb1a48ad7f5fa",
+    "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+    "summary": "Iraq deploys security forces as Kataib Hezbollah warns residents to avoid the US Embassy and banks linked to the PM.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
+    "publishedAt": "2026-12-26T23:53:03.000Z"
+  },
+  {
+    "id": "84320a422a521193",
+    "title": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
+    "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
+    "publishedAt": "2026-12-26T23:50:12.000Z"
+  },
+  {
+    "id": "d6c4677ab9b9e1d0",
+    "title": "Millions of Americans celebrate beginning of 60th anniversary of Kwanzaa",
+    "summary": "Although it is often a private celebration, more Americans are publicly honoring the Pan African festive holiday.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/26/kwanzaa-60th-anniversary-celebration",
+    "publishedAt": "2026-12-26T23:44:34.000Z"
+  },
+  {
+    "id": "9aa8572da2301637",
+    "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+    "summary": "According to police, five officers hurt and three 'rioters' arrested after protesters clashed with security forces.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+    "publishedAt": "2026-12-26T23:26:07.000Z"
+  },
+  {
+    "id": "e890756a5e2edacd",
+    "title": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
+    "summary": "Manchester City close on Arsenal with 2-1 win against Newcastle, while Brighton beat Fulham, but Liverpool held by Hull.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
+    "publishedAt": "2026-12-26T23:25:44.000Z"
+  },
+  {
+    "id": "e351fd0bf641fcf5",
+    "title": "Electrolux online payments restored on Australian websites after ‘malicious script’ discovered in cyber-attack",
+    "summary": "Swedish manufacturer markets appliances in Australia under Westinghouse, AEG, Vintec, BeefEater and Chef brands.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+    "publishedAt": "2026-12-26T23:24:00.000Z"
+  },
+  {
     "id": "c56138b5513bfc19",
     "title": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
     "summary": "Authorities in the Dominican Republic have confiscated 70,000 gallons of diese from a ship headed to Cuba, as the Trump administration steps up a pressure campaign against the island’s communist government.",
@@ -7,6 +88,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/dominican-republic-seizes-70000-gallons-diesel-ship-headed-139190524",
     "publishedAt": "2026-12-26T23:05:54.000Z"
+  },
+  {
+    "id": "cc772d5667201e54",
+    "title": "Korean food is having a global moment - but is struggling at home",
+    "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ck987736p3v4o",
+    "publishedAt": "2026-12-26T23:05:52.000Z"
   },
   {
     "id": "9bdf04de58def50a",
@@ -1258,95 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
     "publishedAt": "2026-12-25T15:10:36.000Z"
-  },
-  {
-    "id": "ed31524a70ae3d9e",
-    "title": "Finland says it likely shot down an armed Russian cruise missile",
-    "summary": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
-    "publishedAt": "2026-12-25T15:10:00.000Z"
-  },
-  {
-    "id": "2d0ba32999aaea56",
-    "title": "Supply chain ‘chaos’: China warns US against signing export bill",
-    "summary": "Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
-    "publishedAt": "2026-12-25T15:02:20.000Z"
-  },
-  {
-    "id": "28a2da073a8393ba",
-    "title": "Potent US storm knocks out power for hundreds of thousands",
-    "summary": "Fights delayed or cancelled as forecasters warn of falling temperatures after intense rain in central and eastern US.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas",
-    "publishedAt": "2026-12-25T15:00:48.000Z"
-  },
-  {
-    "id": "654caadd14ec1516",
-    "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
-    "summary": "Pontiff decries civilian suffering in Sudan and Gaza and ‘grave violations of international humanitarian law’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
-    "publishedAt": "2026-12-25T14:57:53.000Z"
-  },
-  {
-    "id": "50d3954eb49b7d54",
-    "title": "Why are tensions high between the US and Cuba right now?",
-    "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
-    "publishedAt": "2026-12-25T14:55:53.000Z"
-  },
-  {
-    "id": "6ef23ac791b3a614",
-    "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-    "summary": "The pope also decries the threat of AI and people's 'thirst for profit and success' instead of building together.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
-    "publishedAt": "2026-12-25T14:29:32.000Z"
-  },
-  {
-    "id": "5222a687eb1bc088",
-    "title": "Italian town votes on granting rights to bees as sentient beings in European first",
-    "summary": "Campaign launched in Peru to change ‘way humanity understands relationship’ with the insects goes global.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
-    "publishedAt": "2026-12-25T14:00:56.000Z"
-  },
-  {
-    "id": "0a5aa0f3968beb4e",
-    "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
-    "summary": "Datacentres, smartglasses and teens dodging the social media ban have kept the government on its digital toes this year.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
-    "publishedAt": "2026-12-25T14:00:54.000Z"
-  },
-  {
-    "id": "99a62b64b2bddaa0",
-    "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-    "summary": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
-    "publishedAt": "2026-12-25T13:26:26.000Z"
-  },
-  {
-    "id": "eb95bf02432ba078",
-    "title": "Russia says ceasefire holding as both sides report thousands of violations",
-    "summary": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
-    "publishedAt": "2026-12-25T13:23:27.000Z"
   }
 ]
