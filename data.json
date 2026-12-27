@@ -1,5 +1,95 @@
 [
   {
+    "id": "f5cbd5e0b31c840d",
+    "title": "Helicopter crash on a Nepal mountain kills all 4 aboard",
+    "summary": "A helicopter has crashed on a mountain in Nepal, killing all four people on board.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/helicopter-crash-nepal-mountain-kills-4-aboard-139193193",
+    "publishedAt": "2026-12-27T10:06:03.000Z"
+  },
+  {
+    "id": "071bae0ac8ccd74b",
+    "title": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
+    "summary": "The Polish defense minister say a drone that crashed in southeastern Poland was likely a Russian device sent off course by the Ukrainian military.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/drone-crashed-southeastern-poland-russian-polish-minister-139193389",
+    "publishedAt": "2026-12-27T10:04:44.000Z"
+  },
+  {
+    "id": "56e6bbd69a49effb",
+    "title": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
+    "summary": "Over the course of a week, we'll send you the essentials of gaining muscle and strength, based on the latest research and interviews with some of the leading experts in the world. Sign up here.",
+    "category": "Health",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
+    "publishedAt": "2026-12-27T10:01:00.000Z"
+  },
+  {
+    "id": "cd71396825390553",
+    "title": "Outrageously good, ludicrously cheap: De’Longhi Stilosa EC230 coffee machine review",
+    "summary": "An affordable, compact and capable model that’s the perfect first step towards manual espresso obsession.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/thefilter/2026/dec/27/delonghi-stilosa-ec230-coffee-espresso-machine-review",
+    "publishedAt": "2026-12-27T10:00:49.000Z"
+  },
+  {
+    "id": "800037130abb1815",
+    "title": "Sex, drugs and million-dollar deals: is this LGBTQ+ cinema’s biggest year yet?",
+    "summary": "With La Bola Negra, Elsinore and Club Kid becoming commercial and critical sensations, we are likely on the brink of the queerest Oscars to date.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/film/2026/dec/27/lgbtq-queer-cinema-film",
+    "publishedAt": "2026-12-27T10:00:48.000Z"
+  },
+  {
+    "id": "b5ee8c3a6d10e03d",
+    "title": "Charles Dickens’ Bleak House decoded in new exhibition to mark 175th anniversary",
+    "summary": "Display of one of author’s greatest novels examines how it was written against a backdrop of personal tragedy.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/artanddesign/2026/dec/27/charles-dickens-bleak-house-exhibition-175th-anniversary",
+    "publishedAt": "2026-12-27T10:00:47.000Z"
+  },
+  {
+    "id": "e7cabaa52ae48342",
+    "title": "The president is now in charge of picking the head of the Copyright Office",
+    "summary": "Some copyright insiders worry that the change might politicize the usually even-handed office, during a time when there are a number of legal questions and cases involving copyright and AI.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
+    "publishedAt": "2026-12-27T10:00:00.000Z"
+  },
+  {
+    "id": "4fe1915883a5213e",
+    "title": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
+    "summary": "Yemeni forces, backed by the Saudi coalition, claim a series of attacks on Houthi targets.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
+    "publishedAt": "2026-12-27T09:41:08.000Z"
+  },
+  {
+    "id": "f910537ce3d30fd9",
+    "title": "The sky's the limit - what can you do with a school that cost £1?",
+    "summary": "The community bought a primary in Kirkcudbright - now it hosts a planetarium, pottery and distillery.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqy7rremp6lmo",
+    "publishedAt": "2026-12-27T09:22:35.000Z"
+  },
+  {
+    "id": "f1c14383f3462348",
+    "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+    "summary": "The killing of Bilal Abu Issa comes amid the group's widespread protests against the Lebanese government.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+    "publishedAt": "2026-12-27T09:15:20.000Z"
+  },
+  {
     "id": "7d5afc2c031fd3d7",
     "title": "City boss Maresca concedes error-prone keeper Donnarumma may need ‘rest’",
     "summary": "The Italian goalkeeper's mistake against Newcastle was his sixth error that led directly to a goal this season.",
@@ -1258,95 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
     "publishedAt": "2026-12-26T05:10:34.000Z"
-  },
-  {
-    "id": "895bc756ad2dcced",
-    "title": "Japan's defence minister admits communication failures in soldier's death",
-    "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo",
-    "publishedAt": "2026-12-26T05:10:00.000Z"
-  },
-  {
-    "id": "e90c227fd4409a11",
-    "title": "Labour MPs fear ministers running out of time to ban trail hunting",
-    "summary": "Backbenchers voice concerns Andy Burnham does not see issue as priority and will not pass laws on it before election.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting",
-    "publishedAt": "2026-12-26T05:00:13.000Z"
-  },
-  {
-    "id": "bf10a6de565abf63",
-    "title": "Eisenkot to restore regular briefings for opposition head Netanyahu",
-    "summary": "The Israeli PM says he will revive a practice that lapsed under Netanyahu, who calls for more anti-government protests.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss",
-    "publishedAt": "2026-12-26T04:53:51.000Z"
-  },
-  {
-    "id": "abf61cdc7697312c",
-    "title": "Object shot down likely a Russian cruise missile, Finland says",
-    "summary": "Shot down in Finland's airspace two days ago, it is the first such reported intercept in the Nordic and Baltic region during the war in Ukraine.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-26/finland-says-object-shot-down-likely-russian-cruise-missile/107537940",
-    "publishedAt": "2026-12-26T04:35:16.000Z"
-  },
-  {
-    "id": "d9a66e5772d0fe6b",
-    "title": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
-    "summary": "More than 600 people forced to evacuate on Christmas Day, while almost 100 firefighters deployed to contain blaze.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss",
-    "publishedAt": "2026-12-26T04:19:01.000Z"
-  },
-  {
-    "id": "7c3245f7ba1bc5c1",
-    "title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
-    "summary": "Forecast comes as Sydney breaks record for coldest Christmas Day in more than 60 years and NSW SES attends 1,700 emergency callouts.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
-    "publishedAt": "2026-12-26T04:12:09.000Z"
-  },
-  {
-    "id": "32eb052fabb7e15d",
-    "title": "MahamaCares: After US aid cuts, Ghana looks within",
-    "summary": "President Mahama is urging African countries to take greater responsibility for healthcare funding.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss",
-    "publishedAt": "2026-12-26T03:54:11.000Z"
-  },
-  {
-    "id": "29f125940e3f9fa2",
-    "title": "17 dead in Ecuador after El Nino-linked floods and landslides",
-    "summary": "Ecuadorian minister says the deaths occurred in two cantons in Esmeraldas province.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
-    "publishedAt": "2026-12-26T03:31:11.000Z"
-  },
-  {
-    "id": "68f276d9986db053",
-    "title": "Cockroaches, memes and cricket: What got India talking in 2026",
-    "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do",
-    "publishedAt": "2026-12-26T02:46:24.000Z"
-  },
-  {
-    "id": "9d028854a7c04ca3",
-    "title": "US warship spotted off Cuban coast as fears of strike grow",
-    "summary": "Tensions between Washington and Havana have been mounting for months, and President Trump has not ruled out an attack.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
-    "publishedAt": "2026-12-26T02:38:16.000Z"
   }
 ]
