@@ -1,5 +1,50 @@
 [
   {
+    "id": "7e54c5f253701a9b",
+    "title": "Political earthquake: Serbia elects student-backed professor as president",
+    "summary": "Anticorruption candidate Radomir Saicic elected Serbia's president, ending Aleksandar Vucic’s long grip on power.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
+    "publishedAt": "2026-12-28T07:51:47.000Z"
+  },
+  {
+    "id": "a60a064d8df0cd39",
+    "title": "US launches ‘precision strike’ against Cuba, Trump says",
+    "summary": "Washington previously imposed an oil blockade and sanctions, devastating Cuba’s health systems and public services.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+    "publishedAt": "2026-12-28T07:45:11.000Z"
+  },
+  {
+    "id": "e11a4e9866e5055f",
+    "title": "Calls for more work on long-term island wellbeing",
+    "summary": "Kate Wright plans to hear from different communities as part of her work with Island of Longevity.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6j4r4v8gxzzo",
+    "publishedAt": "2026-12-28T07:30:00.000Z"
+  },
+  {
+    "id": "c668deaba0e06063",
+    "title": "Trump says US launched strike against Cuba",
+    "summary": "US president says attack destroyed a military facility and a naval shipyard in Cuba's capital, Havana.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+    "publishedAt": "2026-12-28T07:14:26.000Z"
+  },
+  {
+    "id": "740ddc616f2e9887",
+    "title": "Glimmer of hope for Manchester United amid fan protests",
+    "summary": "Protest groups have called for Manchester United fans worldwide to boycott sponsors of the English Premier League club.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/28/glimmer-of-hope-for-manchester-united-amid-fan-protests?traffic_source=rss",
+    "publishedAt": "2026-12-28T07:10:07.000Z"
+  },
+  {
     "id": "fa5be08e58d7a76d",
     "title": "Popularity of Japanese anime and manga surges among British teenagers",
     "summary": "The genres have gone from niche subculture to mainstream entertainment in recent years, experts say.",
@@ -106,6 +151,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
     "publishedAt": "2026-12-28T05:00:10.000Z"
+  },
+  {
+    "id": "892c94afba622c56",
+    "title": "Cuban president vows 'no surrender' as potential US invasion looms",
+    "summary": "Politicians from both major parties in the United States speak out about the possibility President Donald Trump will take military action against Cuba, amid tensions heightened by the presence of a US warship off the island's coast.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-28/us-cuba-manoeuvres-prompt-politicians-speak-out-against-invasion/107540014",
+    "publishedAt": "2026-12-28T04:46:53.000Z"
   },
   {
     "id": "ba2a2124df203590",
@@ -873,6 +927,15 @@
     "publishedAt": "2026-12-27T13:03:18.000Z"
   },
   {
+    "id": "6f3fa5ceab410d5a",
+    "title": "Lebanon condemns Israel's 'dangerous escalation' of attacks",
+    "summary": "Israeli strikes continue to rain down on Lebanon in a fresh wave of attacks against Hezbollah despite a ceasefire.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456",
+    "publishedAt": "2026-12-27T13:01:09.000Z"
+  },
+  {
     "id": "0395c325ff39e86a",
     "title": "Snowfall brings life to a halt in Indian-controlled Kashmir",
     "summary": "The fiercest snowfall in a decade has brought life to a standstill in Indian-controlled Kashmir.",
@@ -1170,6 +1233,15 @@
     "publishedAt": "2026-12-27T08:54:58.000Z"
   },
   {
+    "id": "f540fec10f9acd8a",
+    "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+    "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
+    "publishedAt": "2026-12-27T08:33:11.000Z"
+  },
+  {
     "id": "7599b10f2e152dd8",
     "title": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
     "summary": "UN migration agency says 5,000 people flee the town in a single day.",
@@ -1276,77 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
     "publishedAt": "2026-12-27T07:00:46.000Z"
-  },
-  {
-    "id": "0be1a47d04f41849",
-    "title": "UK air traffic control boss: ‘99.9% of the time it doesn’t go wrong’",
-    "summary": "Martin Rolfe rules out quitting ahead of the CAA’s new year review into September’s flight chaos.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/27/uk-air-traffic-control-nats-bosscalls-to-quit-martin-rolfe-caa",
-    "publishedAt": "2026-12-27T07:00:44.000Z"
-  },
-  {
-    "id": "1b6c578c9739d5e5",
-    "title": "The ‘problem-solving court’ that looks for ways to keep women out of prison",
-    "summary": "Bristol court’s aim is to find kinder, more effective sentences and help stop people from reoffending.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/law/2026/dec/27/bristol-womens-court-prison-sentences-justice",
-    "publishedAt": "2026-12-27T07:00:44.000Z"
-  },
-  {
-    "id": "1b282d15fd83ff67",
-    "title": "Can putting away digital screens make for a happier life?",
-    "summary": "Many UK adults spend more than four hours online a day - should we do something else with that time?",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo",
-    "publishedAt": "2026-12-27T06:38:24.000Z"
-  },
-  {
-    "id": "b51e8cfa70d290cc",
-    "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
-    "summary": "Voting is underway in Serbia's presidential election, with a student movement expected to win.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/serbia-votes-presidential-election-wake-deadly-factory-blasts-139192629",
-    "publishedAt": "2026-12-27T06:27:00.000Z"
-  },
-  {
-    "id": "d0ea87160bece811",
-    "title": "Fire in a town in Japan's Hokkaido leaves at least two dead",
-    "summary": "Authorities say a fire broke out in a town on Japan’s northern main island of Hokkaido, leaving two people dead and three missing.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/fire-town-japans-hokkaido-leaves-dead-missing-139192447",
-    "publishedAt": "2026-12-27T06:26:33.000Z"
-  },
-  {
-    "id": "1fefefc8fd97cd11",
-    "title": "Deadlock, denial and disowning war: how international law was undermined in 2026",
-    "summary": "Armed conflicts rose around the world, a new nuclear arms race geared up, and the US joined Israel’s war on Iran.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026",
-    "publishedAt": "2026-12-27T06:00:43.000Z"
-  },
-  {
-    "id": "776b7d770d2c61cd",
-    "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
-    "summary": "Abu Issa killed in first such strike on a senior Hezbollah figure under Israel’s new leadership.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
-    "publishedAt": "2026-12-27T05:40:00.000Z"
-  },
-  {
-    "id": "d6b5fce3dafe74b2",
-    "title": "Up to $88 a swim: Victorian council latest to consider closing or scaling back public pools over cost",
-    "summary": "Estimated $13.4bn needed to repair or replace 500 Australian public pools reaching end of lifespan, Royal Life Saving Australia says.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/27/up-to-88-per-swim-victorian-council-latest-to-consider-closing-or-scaling-back-public-pools-over-cost",
-    "publishedAt": "2026-12-27T05:12:28.000Z"
   }
 ]
