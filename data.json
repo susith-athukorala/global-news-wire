@@ -1,5 +1,41 @@
 [
   {
+    "id": "e0be2d9bab63243a",
+    "title": "‘Finally the Americans came – and I slept through it’: limited attack baffles and angers Cubans",
+    "summary": "After days of reports of a large US military buildup, many in Havana did not notice their country had been bombed.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/28/us-limited-attack-baffles-cubans",
+    "publishedAt": "2026-12-28T15:38:45.000Z"
+  },
+  {
+    "id": "1e4d092a1cb1aee5",
+    "title": "From Roosevelt to Trump, what’s behind the US’ anti-Cuba policy?",
+    "summary": "The US has long maintained an anti-Cuba policy and also sought control over the island.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/28/from-roosevelt-to-trump-whats-behind-the-us-anti-cuba-policy?traffic_source=rss",
+    "publishedAt": "2026-12-28T15:34:24.000Z"
+  },
+  {
+    "id": "26256b0084f26510",
+    "title": "US launches strike on Cuba: What we know",
+    "summary": "Cuban officials denounce US strike as unjustified, assert military readiness to repel aggression and defend sovereignty.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know?traffic_source=rss",
+    "publishedAt": "2026-12-28T15:22:57.000Z"
+  },
+  {
+    "id": "29aa499d80c0c620",
+    "title": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
+    "summary": "There is little to suggest Havana poses an imminent danger to the US, the argument behind pre-emptive attack.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
+    "publishedAt": "2026-12-28T15:06:29.000Z"
+  },
+  {
     "id": "14f474f5c3e88498",
     "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
     "summary": "From US ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
@@ -493,6 +529,15 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/28/nx-s1-6085695/poll-americans-support-for-u-s-involvement-in-china-taiwan-conflict-has-dropped",
     "publishedAt": "2026-12-28T09:49:18.000Z"
+  },
+  {
+    "id": "47689b7ee23f5f96",
+    "title": "Sudan accuses Ethiopia of civil war involvement, threatening regional stability",
+    "summary": "Sudan accuses neighboring Ethiopia of involvement in its devastating civil war, raising fears of a dangerous new regional conflict in the Horn of Africa.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6093261/sudan-accuses-ethiopia-of-civil-war-involvement-threatening-regional-stability",
+    "publishedAt": "2026-12-28T09:46:18.000Z"
   },
   {
     "id": "513b567470d3c0c8",
@@ -1125,6 +1170,15 @@
     "publishedAt": "2026-12-27T22:12:03.000Z"
   },
   {
+    "id": "7cdaceba2a26d0b8",
+    "title": "US northeast braces for another powerful winter storm",
+    "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo",
+    "publishedAt": "2026-12-27T22:04:40.000Z"
+  },
+  {
     "id": "44cccc89f13109b1",
     "title": "Indian nun who accused a bishop of rape launches a clothing brand",
     "summary": "An Indian nun who accused a bishop of rape launches a clothing brand called \"Stand By Me.\"",
@@ -1294,59 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
     "publishedAt": "2026-12-27T18:18:58.000Z"
-  },
-  {
-    "id": "a067c715208b68ae",
-    "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
-    "summary": "King – starring Shah Rukh Khan – has fight sequence removed that showed women dressed as goddess Durga.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
-    "publishedAt": "2026-12-27T18:09:21.000Z"
-  },
-  {
-    "id": "ef7d4d90df5baa4d",
-    "title": "A third stampede in Nigeria in 2 days kills 12 people",
-    "summary": "A third stampede in Nigeria during the Christmas holidays has killed at least 12 people, authorities said Sunday.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/stampede-nigeria-2-days-kills-12-people-139197059",
-    "publishedAt": "2026-12-27T18:09:21.000Z"
-  },
-  {
-    "id": "06e7932c5a51bf95",
-    "title": "Ebola cases soar to 14,000 in DR Congo",
-    "summary": "A sharp surge from the previous day's numbers and the latest in the country's fastest-growing Ebola outbreak.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
-    "publishedAt": "2026-12-27T18:01:45.000Z"
-  },
-  {
-    "id": "93c4d5ec1fb5e015",
-    "title": "Helicopter crash in Nepal kills all four on board",
-    "summary": "The aircraft was carrying workers and construction supplies to a hydroelectric power project.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
-    "publishedAt": "2026-12-27T17:59:10.000Z"
-  },
-  {
-    "id": "213c9ae9c087a2aa",
-    "title": "Wartime budget leaves Iranian workers facing runaway inflation",
-    "summary": "Salaries are getting big increases, but still fail to keep up with one of the highest inflation rates in the world.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
-    "publishedAt": "2026-12-27T17:54:48.000Z"
-  },
-  {
-    "id": "e0673e17422fc860",
-    "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-    "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
-    "publishedAt": "2026-12-27T17:51:10.000Z"
   }
 ]
