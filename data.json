@@ -1,5 +1,86 @@
 [
   {
+    "id": "6e018c628c1fb1b7",
+    "title": "Israeli court upholds detention of Palestinian peace activist without trial",
+    "summary": "Civil society groups have criticised arrest of Mahdi Tounsi, who will remain in jail in harsh conditions.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
+    "publishedAt": "2026-12-28T13:02:52.000Z"
+  },
+  {
+    "id": "30359e614c7f46d3",
+    "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
+    "summary": "Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book argues.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
+    "publishedAt": "2026-12-28T13:00:20.000Z"
+  },
+  {
+    "id": "c426b3d3d1b887d5",
+    "title": "Parliament’s rules on lobbying and second jobs still fail ‘sniff test’, says top Labour MP",
+    "summary": "Phil Brickell, chair of all-party anti-corruption group, urges faster action on Labour’s 2024 manifesto commitments.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/28/parliaments-rules-on-lobbying-and-second-jobs-still-fail-sniff-test-says-top-labour-mp",
+    "publishedAt": "2026-12-28T13:00:20.000Z"
+  },
+  {
+    "id": "f5dbea635e049010",
+    "title": "Gunmen kill at least 8 in Christmas Day attack on Mozambique market, police say",
+    "summary": "Gunmen have killed at least eight people, including four security force members, at a market in Mozambique's Cabo Delgado province.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/gunmen-kill-8-christmas-day-attack-mozambique-market-139208728",
+    "publishedAt": "2026-12-28T12:59:54.000Z"
+  },
+  {
+    "id": "0ff12610642e118b",
+    "title": "Steel industry calls on UK government for £2.5bn promised investment",
+    "summary": "Money was set aside when Labour came to power to help sector decarbonise and compete on global market.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/28/steel-industry-government-promised-investment",
+    "publishedAt": "2026-12-28T12:57:48.000Z"
+  },
+  {
+    "id": "0cd1abba629a2c5d",
+    "title": "Grant for charity's pen pal befriending service",
+    "summary": "Omega, which is based in Shrewsbury, has been awarded £3,000.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq744mgx0v0do",
+    "publishedAt": "2026-12-28T12:45:17.000Z"
+  },
+  {
+    "id": "4ec33a6e7dfeea68",
+    "title": "Japan’s education minister resigns over fundraising scandal",
+    "summary": "Japan’s education minister resigned after months of scrutiny over a political fundraising scandal, becoming the second minister to leave Prime Minister Sanae Takaichi’s Cabinet and dealing a blow to her government.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/japans-education-minister-resigns-fundraising-scandal-blow-takaichi-139207294",
+    "publishedAt": "2026-12-28T12:36:13.000Z"
+  },
+  {
+    "id": "c2ec393aea9e3847",
+    "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+    "summary": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
+    "publishedAt": "2026-12-28T12:24:34.000Z"
+  },
+  {
+    "id": "26cf87c73fa284cd",
+    "title": "Iran dismisses US proposal of direct talks as propaganda to ‘prepare ground for another attack’",
+    "summary": "Tehran says US attack on Cuba another example of Trump’s disregard for international law over use of force.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+    "publishedAt": "2026-12-28T12:06:48.000Z"
+  },
+  {
     "id": "716fb665e9b6e0f1",
     "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
     "summary": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth.",
@@ -25,6 +106,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
     "publishedAt": "2026-12-28T12:00:19.000Z"
+  },
+  {
+    "id": "c9a771a1d374e92a",
+    "title": "Israeli attacks on Gaza kill one person as hospital generators fail",
+    "summary": "Lack of fuel shuts off generators at two of enclave's main hospitals, putting patients at risk.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss",
+    "publishedAt": "2026-12-28T11:53:44.000Z"
   },
   {
     "id": "c283edf02a1d11d1",
@@ -628,6 +718,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
     "publishedAt": "2026-12-28T01:29:16.000Z"
+  },
+  {
+    "id": "a9719367827c110d",
+    "title": "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+    "summary": "A stampede in Yaound&eacute;, Cameroon, ahead of a concert by French rapper Tiakola has left at least 21 people dead.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/killed-stampede-ahead-french-rapper-tiakolas-concert-cameroon-139193605",
+    "publishedAt": "2026-12-28T01:22:19.000Z"
   },
   {
     "id": "77fba4dcf4d7dde4",
@@ -1249,104 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/politics/2026/dec/27/reform-uk-reported-to-watchdog-amid-claims-of-data-harvesting-from-petitions",
     "publishedAt": "2026-12-27T14:00:54.000Z"
-  },
-  {
-    "id": "f2bf01a0093677ad",
-    "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
-    "summary": "We’ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
-    "publishedAt": "2026-12-27T14:00:53.000Z"
-  },
-  {
-    "id": "ce1e784516842875",
-    "title": "Rail passengers urged not to travel as 'extremely busy' services expected",
-    "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo",
-    "publishedAt": "2026-12-27T14:00:47.000Z"
-  },
-  {
-    "id": "ce042d7334763478",
-    "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-    "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko",
-    "publishedAt": "2026-12-27T13:34:38.000Z"
-  },
-  {
-    "id": "be1ae3ed7f75b9e0",
-    "title": "Boxing Day shopper numbers down almost 10% in UK compared with 2025",
-    "summary": "Squeezed budgets and poor weather deterred people at all retail destinations, with high streets down 13%.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather",
-    "publishedAt": "2026-12-27T13:21:26.000Z"
-  },
-  {
-    "id": "30e08324d10df08b",
-    "title": "Israeli forces bombard several areas of southern Syria",
-    "summary": "Israeli shelling puts a pumping station that supplies 15,000 people with water out of service.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
-    "publishedAt": "2026-12-27T13:09:16.000Z"
-  },
-  {
-    "id": "334695eaefcba41f",
-    "title": "Cold end to 2026 expected in UK with snow possible in some areas",
-    "summary": "Temperatures continue to fall after one of mildest Christmas Days on record with yet ‘colder air’ from Wednesday.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/27/cold-end-2026-expected-uk-weather-snow-possible",
-    "publishedAt": "2026-12-27T13:09:15.000Z"
-  },
-  {
-    "id": "c02386f180e7535a",
-    "title": "Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff",
-    "summary": "Arrests and Kataib Hezbollah threats leave Iraq's PM walking a tightrope between disarmament and conflict.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss",
-    "publishedAt": "2026-12-27T13:07:15.000Z"
-  },
-  {
-    "id": "e6e93b2529317045",
-    "title": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
-    "summary": "Protests and Israeli attacks have left Lebanon in a place of uncertainty about what happens next.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss",
-    "publishedAt": "2026-12-27T13:03:18.000Z"
-  },
-  {
-    "id": "6f3fa5ceab410d5a",
-    "title": "Lebanon condemns Israel's 'dangerous escalation' of attacks",
-    "summary": "Israeli strikes continue to rain down on Lebanon in a fresh wave of attacks against Hezbollah despite a ceasefire.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456",
-    "publishedAt": "2026-12-27T13:01:09.000Z"
-  },
-  {
-    "id": "0395c325ff39e86a",
-    "title": "Snowfall brings life to a halt in Indian-controlled Kashmir",
-    "summary": "The fiercest snowfall in a decade has brought life to a standstill in Indian-controlled Kashmir.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/snowfall-brings-life-halt-indian-controlled-kashmir-139193720",
-    "publishedAt": "2026-12-27T12:48:06.000Z"
-  },
-  {
-    "id": "8abadba118ac87ed",
-    "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-    "summary": "PM says release of £223bn in sovereign funds ‘could be gamechanging for Ukraine’s war effort’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
-    "publishedAt": "2026-12-27T12:44:01.000Z"
   }
 ]
