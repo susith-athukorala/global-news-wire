@@ -1,5 +1,32 @@
 [
   {
+    "id": "1785f038f44fc3a8",
+    "title": "Land of fire and drought: how extreme weather affected UK wildlife in 2026",
+    "summary": "Report lays bare devastation of heat and storms in England, Wales and Northern Ireland, but it is not all bad news.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/28/extreme-weather-uk-wildlife-2026-national-trust",
+    "publishedAt": "2026-12-28T06:00:13.000Z"
+  },
+  {
+    "id": "704f1133c6706fdb",
+    "title": "The 10 most anticipated video games of 2027",
+    "summary": "This year, players will embark upon a decades-long life in crime, relive Lara Croft’s first adventure and play fantastic games with Richard Ayoade and Matt King before diving into new Pokémon.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/games/2026/dec/28/the-10-most-anticipated-video-games-of-2027",
+    "publishedAt": "2026-12-28T06:00:12.000Z"
+  },
+  {
+    "id": "c901cfd99ab205d8",
+    "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+    "summary": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o",
+    "publishedAt": "2026-12-28T05:25:21.000Z"
+  },
+  {
     "id": "894805bcfe209d4d",
     "title": "Suicide prevention training could be mandatory for England’s social workers after parent-carer’s death",
     "summary": "Exclusive: Matilda Davis’s family campaign for change after she told professionals she was struggling before killing herself.",
@@ -999,6 +1026,15 @@
     "publishedAt": "2026-12-27T09:41:08.000Z"
   },
   {
+    "id": "75a90d75bf02a5ba",
+    "title": "Why 2027 could be a bumpy year for NI's health service",
+    "summary": "As Northern Ireland prepares to head to the polls next year, what are the big challenges facing the health service?",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ckj05llp957ro",
+    "publishedAt": "2026-12-27T09:28:35.000Z"
+  },
+  {
     "id": "f910537ce3d30fd9",
     "title": "The sky's the limit - what can you do with a school that cost £1?",
     "summary": "The community bought a primary in Kirkcudbright - now it hosts a planetarium, pottery and distillery.",
@@ -1312,41 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
     "publishedAt": "2026-12-27T01:53:44.000Z"
-  },
-  {
-    "id": "09781ebd3ef45923",
-    "title": "Large protest against new government in Israel erupts into ‘severe violence’",
-    "summary": "Gadi Eisenkot warns against ‘dangerous incitement’ and says several people arrested for threatening elected officials and ‘plotting murder’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
-    "publishedAt": "2026-12-27T01:52:53.000Z"
-  },
-  {
-    "id": "10b07c6eda018ba4",
-    "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
-    "summary": "Wild, windy and wet weather in south-east of the country eases as fire risks form in South Australia’s east and Victoria’s west.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
-    "publishedAt": "2026-12-27T01:28:23.000Z"
-  },
-  {
-    "id": "ad3835fe4a2c541f",
-    "title": "Israel strikes Lebanon while protesters clash with police in Tel Aviv",
-    "summary": "The first such strikes on Lebanon under Gadi Eisenkot's leadership targeted Hezbollah's chief of staff, according to Israel's military.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874",
-    "publishedAt": "2026-12-27T00:38:00.000Z"
-  },
-  {
-    "id": "7d4533553d1d4f0c",
-    "title": "US military repositions key aircraft near Cuba",
-    "summary": "The movements came as speculation grew that the US could launch an operation to oust the communist Cuban government.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-27/us-military-aircraft-cuba-florida/107538838",
-    "publishedAt": "2026-12-27T00:07:02.000Z"
   }
 ]
