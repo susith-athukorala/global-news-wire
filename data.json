@@ -1,5 +1,95 @@
 [
   {
+    "id": "90acc3eea838d386",
+    "title": "A history of US-Cuba tensions from revolution to Trump's energy blockade",
+    "summary": "U.S.-Cuba relations have been complex since the 1950s.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/history-us-cuba-tensions-revolution-trumps-energy-blockade-139205216",
+    "publishedAt": "2026-12-28T09:00:32.000Z"
+  },
+  {
+    "id": "a54e990cd57ed68c",
+    "title": "Trump says US has launched strikes on Cuba in a major escalation",
+    "summary": "President Donald Trump says that the U.S. launched precision strikes on Cuba.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917",
+    "publishedAt": "2026-12-28T08:58:25.000Z"
+  },
+  {
+    "id": "a93d1648efd90ac2",
+    "title": "Ousted Bangladesh Prime Minister Sheikh Hasina says she was turned back from border crossing",
+    "summary": "Former Prime Minister Sheikh Hasina says she was turned back while trying to enter Bangladesh from India, where she has lived in exile for over two years.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/ousted-bangladesh-prime-minister-sheikh-hasina-turned-back-139204143",
+    "publishedAt": "2026-12-28T08:58:16.000Z"
+  },
+  {
+    "id": "9aec9796a8e0e01d",
+    "title": "Why has the US struck Cuba and what do we know so far?",
+    "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+    "publishedAt": "2026-12-28T08:56:46.000Z"
+  },
+  {
+    "id": "20f033aef3d3f17e",
+    "title": "Marzipan pigs are a New Year's tradition in Germany, bringing good luck for 2027",
+    "summary": "Across Germany as New Year’s Eve approaches, marzipan pigs will be exchanged between friends and family to bring luck in 2027.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/marzipan-pigs-new-years-tradition-germany-bringing-good-139204460",
+    "publishedAt": "2026-12-28T08:44:20.000Z"
+  },
+  {
+    "id": "b51e8cfa70d290cc",
+    "title": "Serbia's student movement says its candidate Radomir Saicic won the presidential election",
+    "summary": "The student movement in Serbia has declared victory for its candidate Radomir Saicic in the country's presidential election.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/serbia-votes-presidential-election-wake-deadly-factory-blasts-139192629",
+    "publishedAt": "2026-12-28T08:26:14.000Z"
+  },
+  {
+    "id": "95e76b9436865cf4",
+    "title": "Sikh temple shooting in northern California injures at least six",
+    "summary": "Police say one suspect arrested after shooting at busy temple in French Camp on Sunday.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
+    "publishedAt": "2026-12-28T08:24:49.000Z"
+  },
+  {
+    "id": "d2ed8e25ba7ef060",
+    "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+    "summary": "Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in Bangladesh.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+    "publishedAt": "2026-12-28T08:24:07.000Z"
+  },
+  {
+    "id": "61a4b96793c8c7f4",
+    "title": "Trump says U.S. launched 'precision strike' against Cuba",
+    "summary": "Trump said the U.S. struck the military facility and naval shipyard in the Port of Havana. He said the strike on Cuba \"was completely successful\" and that \"all offensive weapons\" were destroyed.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+    "publishedAt": "2026-12-28T08:20:42.000Z"
+  },
+  {
+    "id": "688817cf44fb4207",
+    "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+    "summary": "Thousands of Israelis have gathered for the latest anti-government protests, with some clashing with police and blocking Tel Aviv's main highway.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/israeli-protest-new-government-turns-violent-eisenkot-warns-139188953",
+    "publishedAt": "2026-12-28T08:17:18.000Z"
+  },
+  {
     "id": "7e54c5f253701a9b",
     "title": "Political earthquake: Serbia elects student-backed professor as president",
     "summary": "Anticorruption candidate Radomir Saicic elected Serbia's president, ending Aleksandar Vucic’s long grip on power.",
@@ -25,6 +115,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c6j4r4v8gxzzo",
     "publishedAt": "2026-12-28T07:30:00.000Z"
+  },
+  {
+    "id": "113b0455c4e8e24e",
+    "title": "Japan executes man who stabbed 19 people in a care home",
+    "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go",
+    "publishedAt": "2026-12-28T07:15:27.000Z"
   },
   {
     "id": "c668deaba0e06063",
@@ -1249,104 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
     "publishedAt": "2026-12-27T08:23:42.000Z"
-  },
-  {
-    "id": "eb6f57a7c273f253",
-    "title": "Record rush to court before no-fault evictions ended",
-    "summary": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo",
-    "publishedAt": "2026-12-27T08:03:38.000Z"
-  },
-  {
-    "id": "d97cc7d1787e4afe",
-    "title": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
-    "summary": "After almost two decades of growth, records could overtake CDs as biggest-selling physical music format next year.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
-    "publishedAt": "2026-12-27T08:00:45.000Z"
-  },
-  {
-    "id": "78ed97a0bcf2f3f0",
-    "title": "Fast track: Eurostar gears up for new future with rival Virgin",
-    "summary": "After decades of monopoly, rail firm has been forced to share London depot and is plotting new routes to take on competitors.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/27/eurostar-virgin-share-london-depot",
-    "publishedAt": "2026-12-27T08:00:45.000Z"
-  },
-  {
-    "id": "e4a57a47cb0cd1f8",
-    "title": "The woman who went from bankruptcy to helping others with money woes",
-    "summary": "Joy Edwards, from Huddersfield, says she wants to \"pay it forward\" after her own cash struggles.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o",
-    "publishedAt": "2026-12-27T07:22:19.000Z"
-  },
-  {
-    "id": "dfc63e3faa15685b",
-    "title": "The parkour coach helping children find their courage",
-    "summary": "A Hereford holiday scheme gives children the chance to try parkour and breakdancing.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqgllkrpj407o",
-    "publishedAt": "2026-12-27T07:20:53.000Z"
-  },
-  {
-    "id": "059113a1915d4fc7",
-    "title": "New Manx scheme could pay landowners to help nature",
-    "summary": "Proposed rules would allow restoration projects to generate carbon credits that could be sold to businesses.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko",
-    "publishedAt": "2026-12-27T07:17:44.000Z"
-  },
-  {
-    "id": "748405ef02b21f13",
-    "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
-    "summary": "More than two years after her government was toppled, ex-PM plans return from India as Dhaka warns of immediate arrest.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
-    "publishedAt": "2026-12-27T07:17:03.000Z"
-  },
-  {
-    "id": "123bb48366d639dd",
-    "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
-    "summary": "Hasina will attempt to enter Bangladesh on Monday, her Awami League party says, after living in exile in India since fleeing mass uprising in 2024.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
-    "publishedAt": "2026-12-27T07:15:17.000Z"
-  },
-  {
-    "id": "ef26e30e680fb7d3",
-    "title": "Beavers and their baby create new wetland habitat",
-    "summary": "It is hoped the family of beavers will protect the area, in Lincolnshire, from floods and drought.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo",
-    "publishedAt": "2026-12-27T07:14:48.000Z"
-  },
-  {
-    "id": "3cfe5c226f433029",
-    "title": "Rise in rare bird sightings part of climate change",
-    "summary": "Egrets, waxwings and spoonbills have been seen in the North East this year.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo",
-    "publishedAt": "2026-12-27T07:08:19.000Z"
-  },
-  {
-    "id": "a1eeda6c5ad496fd",
-    "title": "Pig farrowing crates to be phased out in EU after outcry over animals in cages",
-    "summary": "Draft legislation for ‘a transition to pen systems’ will be tabled next year along with proposals to ban hen cages and killing of male chicks.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
-    "publishedAt": "2026-12-27T07:00:46.000Z"
   }
 ]
