@@ -1,5 +1,32 @@
 [
   {
+    "id": "7ca1a42eb681430b",
+    "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
+    "summary": "The Election Commission accused 77 people of colluding to buy and rig votes in the 2024 Senate election.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
+    "publishedAt": "2026-12-28T18:41:07.000Z"
+  },
+  {
+    "id": "dc7605f59d26b9fa",
+    "title": "Putin confirms Russian missile crossed into Finland, calls it 'unintentional'",
+    "summary": "The missile crossed into Finland due to a \"technical malfunction\" Putin says.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/putin-confirms-russian-missile-crossed-finland-week-unintentional-139215568",
+    "publishedAt": "2026-12-28T18:26:21.000Z"
+  },
+  {
+    "id": "9fa89a5e5e0f03b7",
+    "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+    "summary": "Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in 'unintentional' incident.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
+    "publishedAt": "2026-12-28T18:15:48.000Z"
+  },
+  {
     "id": "a7a80a83b1125ac9",
     "title": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
     "summary": "Lula’s general secretariat minister calls US strikes ‘imperialist aggression against the entire continent’",
@@ -1305,6 +1332,15 @@
     "publishedAt": "2026-12-27T22:37:54.000Z"
   },
   {
+    "id": "f9ecd9a2764d5d2b",
+    "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+    "summary": "Chemistry professor wins almost 85% of vote with nearly all polling stations counted in race boycotted by main ⁠opposition.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+    "publishedAt": "2026-12-27T22:33:48.000Z"
+  },
+  {
     "id": "93e9c341a7611600",
     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
     "summary": "In a Truth Social post, Donald Trump said the bill - passed unanimously by Congress - will damage the US relationship with China and is \"not necessary\".",
@@ -1312,41 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
     "publishedAt": "2026-12-27T22:12:03.000Z"
-  },
-  {
-    "id": "7cdaceba2a26d0b8",
-    "title": "US northeast braces for another powerful winter storm",
-    "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo",
-    "publishedAt": "2026-12-27T22:04:40.000Z"
-  },
-  {
-    "id": "44cccc89f13109b1",
-    "title": "Indian nun who accused a bishop of rape launches a clothing brand",
-    "summary": "An Indian nun who accused a bishop of rape launches a clothing brand called \"Stand By Me.\"",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/27/nx-s1-6057850/indian-nun-who-accused-a-bishop-of-rape-launches-a-clothing-brand",
-    "publishedAt": "2026-12-27T22:01:16.000Z"
-  },
-  {
-    "id": "9066d4f9c913f1fc",
-    "title": "Parents urged to swap screens for balls and bats or risk skills crisis",
-    "summary": "Children are missing out on movement skills that could affect their long-term health, experts say.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqrmm2492pgeo",
-    "publishedAt": "2026-12-27T21:37:11.000Z"
-  },
-  {
-    "id": "f3660c7f3d11e30d",
-    "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-    "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
-    "publishedAt": "2026-12-27T21:12:10.000Z"
   }
 ]
