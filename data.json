@@ -1,5 +1,77 @@
 [
   {
+    "id": "92c96cacd00b5485",
+    "title": "Man who sofa surfed for two years calls for housing action",
+    "summary": "Barry Gelling sought help from charity Housing Matters before securing a home in Ramsey.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko",
+    "publishedAt": "2026-12-29T07:10:17.000Z"
+  },
+  {
+    "id": "fc9b4eda4bf8de59",
+    "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
+    "summary": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
+    "publishedAt": "2026-12-29T06:57:28.000Z"
+  },
+  {
+    "id": "35a15b7fc7810d6b",
+    "title": "Tuesday briefing: What happened in Cuba, and what comes next?",
+    "summary": "In today’s newsletter: After US air strikes on Cuba’s capital, international leaders are calling for restraint, while President Trump side steps questions about the lawfulness of the attack.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next",
+    "publishedAt": "2026-12-29T06:40:41.000Z"
+  },
+  {
+    "id": "703d2d83c961ae79",
+    "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+    "summary": "Nakilat reports no crew injuries after the Bu Samra gas carrier is hit in the Strait of Hormuz.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
+    "publishedAt": "2026-12-29T06:37:58.000Z"
+  },
+  {
+    "id": "b5d7bd5da952287a",
+    "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
+    "summary": "Foreign minister's yearend speech on US-China relations includes criticism of 'arbitrary' US attack on Cuba.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
+    "publishedAt": "2026-12-29T06:31:25.000Z"
+  },
+  {
+    "id": "5fdac20e6ec18fe6",
+    "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+    "summary": "Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the usually defiant Russian leader.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
+    "publishedAt": "2026-12-29T06:29:50.000Z"
+  },
+  {
+    "id": "657d590ef0a84415",
+    "title": "Cost of living increases raise debt concerns",
+    "summary": "One charity says it is expecting \"record numbers of clients coming to register for help\".",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo",
+    "publishedAt": "2026-12-29T06:28:44.000Z"
+  },
+  {
+    "id": "8deae5b76d3589e1",
+    "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
+    "summary": "Heatwaves, fires and floods hit six continents, with El Nino only part of the story, according to a new climate report.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss",
+    "publishedAt": "2026-12-29T06:25:22.000Z"
+  },
+  {
     "id": "bae43cbc4ba512a8",
     "title": "Ukraine on track to connect most renewable energy in almost five years",
     "summary": "Country expected to add enough new wind and solar projects to power the equivalent of nearly 2m homes.",
@@ -43,6 +115,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/society/2026/dec/29/andy-burnham-10-year-plan-free-community-space",
     "publishedAt": "2026-12-29T05:00:42.000Z"
+  },
+  {
+    "id": "61ac8c44a5a4eca1",
+    "title": "How our throwaway society is creating a ‘mounting wave’ of toxic battery waste",
+    "summary": "UN report says the world is struggling to cope with the consequences of an ‘unprecedented boom’ in batteries.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/29/throwaway-society-mounting-wave-toxic-battery-waste",
+    "publishedAt": "2026-12-29T05:00:41.000Z"
   },
   {
     "id": "00657e23a5cd9049",
@@ -205,6 +286,15 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/28/nx-s1-6087803/how-berlin-is-trying-to-get-ahead-of-new-years-eve-fireworks-accidents",
     "publishedAt": "2026-12-29T00:44:56.000Z"
+  },
+  {
+    "id": "95e76b9436865cf4",
+    "title": "One person killed and others injured in California Sikh temple shooting",
+    "summary": "Police say one suspect arrested after shooting at busy temple in French Camp on Sunday.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
+    "publishedAt": "2026-12-29T00:34:30.000Z"
   },
   {
     "id": "d0bb4917e4c25623",
@@ -702,6 +792,15 @@
     "publishedAt": "2026-12-28T15:00:23.000Z"
   },
   {
+    "id": "2fd31ff810c48a1a",
+    "title": "Gianni Infantino pledges to detail costs of scrapped Fifa Forward Enterprise plans",
+    "summary": "Gianni Infantino has pledged to provide a detailed rundown of the costs incurred by his Fifa Forward Enterprise plans and the legal expenses of related court cases in the US at the next Fifa council meeting.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/football/2026/dec/28/gianni-infantino-pledges-detail-costs-scrapped-fifa-forward-enterprise-plans",
+    "publishedAt": "2026-12-28T15:00:22.000Z"
+  },
+  {
     "id": "ad5902f54b1610eb",
     "title": "Yemeni government forces advance in Taiz, Lahij: What’s the latest?",
     "summary": "Yemen's government says it has bombed Houthi positions in Taiz, Lahij and Marib amid intense fighting.",
@@ -889,6 +988,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/sports/2026/12/28/tribeca-loyal-wins-line-honours-in-the-sydney-hobart-yacht-race-in-australia?traffic_source=rss",
     "publishedAt": "2026-12-28T13:12:47.000Z"
+  },
+  {
+    "id": "d2ed8e25ba7ef060",
+    "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+    "summary": "Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in Bangladesh.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+    "publishedAt": "2026-12-28T13:06:30.000Z"
   },
   {
     "id": "92c2d6b3dd159bf2",
@@ -1240,113 +1348,5 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/28/nx-s1-6093256/protests-continue-against-israels-new-prime-minister",
     "publishedAt": "2026-12-28T09:43:11.000Z"
-  },
-  {
-    "id": "f6706ba4b1466f41",
-    "title": "Historian on how protests and the economy have changed Iran",
-    "summary": "NPR's Leila Fadel speaks with historian Arash Azizi about how life has changed in Iran, one year after widespread protests about economic conditions.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6093284/historian-on-how-protests-and-the-economy-have-changed-iran",
-    "publishedAt": "2026-12-28T09:43:00.000Z"
-  },
-  {
-    "id": "53772bf4d5bf068c",
-    "title": "Extreme snowfall kills at least nine in Kashmir region",
-    "summary": "Up to 2 metres of snow triggers avalanches and rockfall, while heavy snow in northern Japan causes widespread disruption.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
-    "publishedAt": "2026-12-28T09:36:50.000Z"
-  },
-  {
-    "id": "8a2522d33846b03d",
-    "title": "Arrest made as man and girl die after being hit by jetski at Melbourne beach, police say",
-    "summary": "A man has been arrested after two swimmers died at Altona after an incident involving a jetski, police say.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
-    "publishedAt": "2026-12-28T09:32:08.000Z"
-  },
-  {
-    "id": "e1f069aaf0676639",
-    "title": "Japan executes 2 death row inmates including 2016 care home killer",
-    "summary": "Japan has executed two death row inmates, including Satoshi Uematsu, who killed 19 disabled people in 2016.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/japan-executes-2-death-row-inmates-including-2016-139201601",
-    "publishedAt": "2026-12-28T09:30:16.000Z"
-  },
-  {
-    "id": "572b72a983efa055",
-    "title": "'I'm not a size 10' - Your rights to return Christmas presents",
-    "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro",
-    "publishedAt": "2026-12-28T09:25:52.000Z"
-  },
-  {
-    "id": "c901cfd99ab205d8",
-    "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
-    "summary": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o",
-    "publishedAt": "2026-12-28T09:09:15.000Z"
-  },
-  {
-    "id": "574d1101d31c6b49",
-    "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
-    "summary": "Foreign Ministry insists Taiwan's identity is separate to China, emphasising 'made in Taiwan means made in Taiwan.'",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
-    "publishedAt": "2026-12-28T09:06:26.000Z"
-  },
-  {
-    "id": "ad5c9fbc2b6eae14",
-    "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-    "summary": "Megaspeed International faces charges in Singapore over alleged illegal transfers of Nvidia AI chips.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/singapore-charges-megaspeed-alleged-illegal-transfers-nvidia-ai-139204791",
-    "publishedAt": "2026-12-28T09:06:19.000Z"
-  },
-  {
-    "id": "90acc3eea838d386",
-    "title": "A history of US-Cuba tensions from revolution to Trump's energy blockade",
-    "summary": "U.S.-Cuba relations have been complex since the 1950s.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/history-us-cuba-tensions-revolution-trumps-energy-blockade-139205216",
-    "publishedAt": "2026-12-28T09:00:32.000Z"
-  },
-  {
-    "id": "a54e990cd57ed68c",
-    "title": "Trump says US has launched strikes on Cuba in a major escalation",
-    "summary": "President Donald Trump says that the U.S. launched precision strikes on Cuba.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917",
-    "publishedAt": "2026-12-28T08:58:25.000Z"
-  },
-  {
-    "id": "a93d1648efd90ac2",
-    "title": "Ousted Bangladesh Prime Minister Sheikh Hasina says she was turned back from border crossing",
-    "summary": "Former Prime Minister Sheikh Hasina says she was turned back while trying to enter Bangladesh from India, where she has lived in exile for over two years.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/ousted-bangladesh-prime-minister-sheikh-hasina-turned-back-139204143",
-    "publishedAt": "2026-12-28T08:58:16.000Z"
-  },
-  {
-    "id": "9aec9796a8e0e01d",
-    "title": "Why has the US struck Cuba and what do we know so far?",
-    "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
-    "publishedAt": "2026-12-28T08:56:46.000Z"
   }
 ]
