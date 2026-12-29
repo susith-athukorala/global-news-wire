@@ -1,5 +1,50 @@
 [
   {
+    "id": "f44cc89df92f5554",
+    "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+    "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo",
+    "publishedAt": "2026-12-29T09:13:04.000Z"
+  },
+  {
+    "id": "f7240dfc5e2e60c4",
+    "title": "UK ‘can’t support’ US strikes against Cuba, Ed Miliband says",
+    "summary": "Foreign secretary says he has not seen evidence to ‘justify this military action in international law’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+    "publishedAt": "2026-12-29T09:05:45.000Z"
+  },
+  {
+    "id": "1695f8a54cabaa6a",
+    "title": "Are banking hubs doing enough to fill the gap left by shuttered bank branches?",
+    "summary": "Marie Strickland worked at Lloyds in Ripley for 28 years. Now she helps customers of multiple lenders do their banking from a Cash Access UK hub.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/29/banking-hubs-bank-branch-closures-uk-high-street",
+    "publishedAt": "2026-12-29T09:00:45.000Z"
+  },
+  {
+    "id": "ad5c9fbc2b6eae14",
+    "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+    "summary": "Megaspeed International faces charges in Singapore over alleged illegal transfers of Nvidia AI chips.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/singapore-charges-megaspeed-alleged-illegal-transfers-nvidia-ai-139204791",
+    "publishedAt": "2026-12-29T08:50:19.000Z"
+  },
+  {
+    "id": "d900bc029b7733e1",
+    "title": "Pro-Cuba rallies held across Australia to denounce US military strikes",
+    "summary": "Hundreds gather in Sydney on Tuesday night chanting ‘no war on Cuba’, as Anthony Albanese criticises US action.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/29/pro-cuba-rallies-held-across-australia-to-denounce-us-military-strikes",
+    "publishedAt": "2026-12-29T08:19:45.000Z"
+  },
+  {
     "id": "7d8723411f1600fa",
     "title": "Wildlife shelter to honour farmer",
     "summary": "The project at Bere Marsh Farm, near Shillingstone, was in memory of livestock farmer John Hawtin.",
@@ -1303,50 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/russian-strikes-ukraine-kill-4-bring-new-blackouts-139205793",
     "publishedAt": "2026-12-28T11:06:16.000Z"
-  },
-  {
-    "id": "a671312055e4294c",
-    "title": "Weight-loss drugs could slow ageing process, say scientists",
-    "summary": "Studies in animals show GLP-1s have effect on life expectancy independent of their ability to cut body mass.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
-    "publishedAt": "2026-12-28T11:00:18.000Z"
-  },
-  {
-    "id": "20ec5552146b70d8",
-    "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-    "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo",
-    "publishedAt": "2026-12-28T10:58:53.000Z"
-  },
-  {
-    "id": "2f1dec5093b572b1",
-    "title": "From the Bay of Pigs to Havana air strikes: A timeline of US-Cuba tensions",
-    "summary": "US-Cuba ties were snapped after Fidel Castro led Cuba's 1959 Communist revolution that toppled US-backed dictator.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions?traffic_source=rss",
-    "publishedAt": "2026-12-28T10:44:34.000Z"
-  },
-  {
-    "id": "237317d881d9b434",
-    "title": "Patrick Mahomes inspires Kansas City Chiefs’ win over San Francisco 49ers",
-    "summary": "For the first time in NFL history, the league has games on five consecutive days over the Christmas period.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/28/patrick-mahomes-inspires-kansas-city-chiefs-win-over-san-francisco-49ers?traffic_source=rss",
-    "publishedAt": "2026-12-28T10:29:51.000Z"
-  },
-  {
-    "id": "025c25e50b6ae5cb",
-    "title": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
-    "summary": "Yemen's purchasing power collapses as war and economic challenges push basic goods and services out of reach for many.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
-    "publishedAt": "2026-12-28T10:15:52.000Z"
   }
 ]
