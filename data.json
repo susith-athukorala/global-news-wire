@@ -1,5 +1,68 @@
 [
   {
+    "id": "39471f8701846c1e",
+    "title": "Whodunnit? Who cares: study finds crime fiction fans read for the people, not the puzzle",
+    "summary": "In-depth interviews suggest genre’s popularity stems from its ability to shine light on life’s complexities.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/books/2026/dec/29/crime-fiction-fans-read-for-the-people-not-the-puzzle",
+    "publishedAt": "2026-12-29T12:04:52.000Z"
+  },
+  {
+    "id": "7c9089d4ac7bf733",
+    "title": "Discounter retailer Poundstretcher on brink of administration",
+    "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo",
+    "publishedAt": "2026-12-29T11:59:19.000Z"
+  },
+  {
+    "id": "5baa042eb042d74b",
+    "title": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
+    "summary": "Sudan says it has evidence RSF paramilitary has amassed fighters and weapons on its border with Ethiopia.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss",
+    "publishedAt": "2026-12-29T11:55:12.000Z"
+  },
+  {
+    "id": "e6f4fb8312e04769",
+    "title": "In Miami, US strikes on Cuba draw mixed emotions",
+    "summary": "Air attacks on Havana port site stir different reactions among Florida’s Cuban American community.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions?traffic_source=rss",
+    "publishedAt": "2026-12-29T11:36:38.000Z"
+  },
+  {
+    "id": "49bcca1c54864390",
+    "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
+    "summary": "Directors of retailer, owned by US private equity firm Fortress, file notice of intention after failing to find buyer.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
+    "publishedAt": "2026-12-29T11:27:12.000Z"
+  },
+  {
+    "id": "604172a0e09d13f6",
+    "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+    "summary": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+    "publishedAt": "2026-12-29T11:20:54.000Z"
+  },
+  {
+    "id": "d2d435ecc0db4fdd",
+    "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+    "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o",
+    "publishedAt": "2026-12-29T11:19:52.000Z"
+  },
+  {
     "id": "97260821e748f393",
     "title": "Habemus canem: Vatican confirms chow chow puppy is part of Pope Leo’s household",
     "summary": "There is a new four-legged member of Pope Leo XIV’s household.",
@@ -25,6 +88,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths",
     "publishedAt": "2026-12-29T11:00:51.000Z"
+  },
+  {
+    "id": "c57244ab944d0416",
+    "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
+    "summary": "Economic data from 2026 shows why the US economy has felt unstable for many during a rollercoaster year.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
+    "publishedAt": "2026-12-29T11:00:50.000Z"
   },
   {
     "id": "aab53d1e6ba6fbca",
@@ -160,6 +232,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/russia-ukraine-set-swap-700-pows-kyiv-braces-139229104",
     "publishedAt": "2026-12-29T09:57:09.000Z"
+  },
+  {
+    "id": "6c465c57b2a58d90",
+    "title": "Morning news brief",
+    "summary": "President Trump's strike on Cuba raises questions about what comes next, Cuba's president condemns U.S. attack on Havana, Cuban Americans react to U.S. strikes on their home country.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/29/nx-s1-6090515/morning-news-brief",
+    "publishedAt": "2026-12-29T09:44:54.000Z"
   },
   {
     "id": "477cfe4e2d4968b7",
@@ -864,6 +945,15 @@
     "publishedAt": "2026-12-28T20:02:11.000Z"
   },
   {
+    "id": "06299d0f7d17906e",
+    "title": "London has had biggest exodus of residents among global capitals, says OECD",
+    "summary": "Economists call for Andy Burnham to back city’s revival after net loss of 1.8 million people to other parts of UK.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+    "publishedAt": "2026-12-28T19:39:02.000Z"
+  },
+  {
     "id": "26575ccf6ac0f9c0",
     "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
     "summary": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level.",
@@ -1098,6 +1188,15 @@
     "publishedAt": "2026-12-28T16:05:30.000Z"
   },
   {
+    "id": "f5dbea635e049010",
+    "title": "Gunmen kill at least 8 in Christmas Day attack on Mozambique market, police say",
+    "summary": "Gunmen have killed at least eight people, including four security force members, at a market in Mozambique's Cabo Delgado province.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/gunmen-kill-8-christmas-day-attack-mozambique-market-139208728",
+    "publishedAt": "2026-12-28T15:54:21.000Z"
+  },
+  {
     "id": "e0be2d9bab63243a",
     "title": "‘Finally the Americans came – and I slept through it’: limited attack baffles and angers Cubans",
     "summary": "After days of reports of a large US military buildup, many in Havana did not notice their country had been bombed.",
@@ -1179,6 +1278,15 @@
     "publishedAt": "2026-12-28T15:00:22.000Z"
   },
   {
+    "id": "4ec33a6e7dfeea68",
+    "title": "Japan’s education minister resigns over fundraising scandal",
+    "summary": "Japan’s education minister has resigned after months of scrutiny over a political fundraising scandal.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/japans-education-minister-resigns-fundraising-scandal-blow-takaichi-139207294",
+    "publishedAt": "2026-12-28T14:50:30.000Z"
+  },
+  {
     "id": "ad5902f54b1610eb",
     "title": "Yemeni government forces advance in Taiz, Lahij: What’s the latest?",
     "summary": "Yemen's government says it has bombed Houthi positions in Taiz, Lahij and Marib amid intense fighting.",
@@ -1240,113 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
     "publishedAt": "2026-12-28T14:22:56.000Z"
-  },
-  {
-    "id": "679b33495c6abb4a",
-    "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
-    "summary": "Cuban exile community in Miami takes to the streets with Trump banners and chants to celebrate the US attack.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
-    "publishedAt": "2026-12-28T14:22:05.000Z"
-  },
-  {
-    "id": "4f670e624c5c44b2",
-    "title": "'Fireball' meteor shower to end the year and start 2027",
-    "summary": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo",
-    "publishedAt": "2026-12-28T14:16:14.000Z"
-  },
-  {
-    "id": "8c9c35a8fcc065a6",
-    "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
-    "summary": "Conditions were ostensibly great for the cryptocurrency, and yet it lost almost half of its value in dollar terms.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
-    "publishedAt": "2026-12-28T14:15:21.000Z"
-  },
-  {
-    "id": "44d79dd1c81c25c5",
-    "title": "Sheikh Hasina denied Bangladesh entry in first attempt since 2024 exile",
-    "summary": "Ousted leader facing a death sentence says she will 'try again next month' after she was refused entry to Bangladesh.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile?traffic_source=rss",
-    "publishedAt": "2026-12-28T14:06:41.000Z"
-  },
-  {
-    "id": "f4b4e94d44b62293",
-    "title": "Democratic and Republican lawmakers condemn ‘unprovoked’ US airstrikes on Cuba",
-    "summary": "US lawmakers respond with bipartisan dismay after the attack was launched without congressional authorization.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction",
-    "publishedAt": "2026-12-28T14:04:17.000Z"
-  },
-  {
-    "id": "9f8eedb2a9ca2f5b",
-    "title": "First Thing: Trump says US has attacked Cuba",
-    "summary": "President claimed strike to eliminate ‘offensive drone and missile program’ was ‘completely successful’. Plus: powerful storm poised to hit US east coast.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/28/first-thing-trump-says-us-has-attacked-cuba",
-    "publishedAt": "2026-12-28T14:01:21.000Z"
-  },
-  {
-    "id": "3511cb772121cd1f",
-    "title": "Queensland union boss calls for fresh Labor team, adding to pressure on Steven Miles",
-    "summary": "Exclusive : Queensland Council of Unions general secretary, Jacqueline King, says state Labor needs ‘renewal’ ahead of 2028 election.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/29/queensland-union-pressures-labor-leadership-team-steven-miles",
-    "publishedAt": "2026-12-28T14:00:21.000Z"
-  },
-  {
-    "id": "351fff8460b7a3fc",
-    "title": "Cuba’s president accuses US of ‘unjustified’ attack as world leaders condemn strike",
-    "summary": "Miguel Díaz-Canel said his country would ‘do everything in its power to prevent a military escalation’ as he sought to defuse tensions.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
-    "publishedAt": "2026-12-28T13:51:09.000Z"
-  },
-  {
-    "id": "d8de3617d50e1ea4",
-    "title": "Early official tally confirms Students List candidate Saicic won Serbia presidency",
-    "summary": "Early official results have confirmed a sweeping victory for chemistry academic Radomir Saicic in an early presidential election in Serbia.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/early-official-tally-confirms-student-candidate-saicic-won-139205685",
-    "publishedAt": "2026-12-28T13:46:21.000Z"
-  },
-  {
-    "id": "a9719367827c110d",
-    "title": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
-    "summary": "A stampede in Yaound&eacute;, Cameroon, ahead of a concert by French rapper Tiakola has left at least 21 people dead.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/killed-stampede-ahead-french-rapper-tiakolas-concert-cameroon-139193605",
-    "publishedAt": "2026-12-28T13:44:45.000Z"
-  },
-  {
-    "id": "b6d3259fa7a300ff",
-    "title": "Labour’s Darren Jones creates ‘apocalypse app’ to help people stockpile",
-    "summary": "Ex-minister says government’s Be Ready campaign was motivation for app but he also wants to show potential of AI.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready",
-    "publishedAt": "2026-12-28T13:41:11.000Z"
-  },
-  {
-    "id": "54b71255bdfb4d85",
-    "title": "CAF President Motsepe to lead AFCON inspection amid readiness concerns",
-    "summary": "The ​24-team Africa Cup of Nations is scheduled ⁠⁠to kick off in June, with fixtures in Kenya, Tanzania and Uganda.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/28/caf-president-motsepe-to-lead-afcon-inspection-amid-readiness-concerns?traffic_source=rss",
-    "publishedAt": "2026-12-28T13:33:10.000Z"
   }
 ]
