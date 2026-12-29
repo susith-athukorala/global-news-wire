@@ -1,5 +1,77 @@
 [
   {
+    "id": "762137993d868c7e",
+    "title": "US isolated as UN security council members condemn attack on Cuba",
+    "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+    "publishedAt": "2026-12-29T19:06:27.000Z"
+  },
+  {
+    "id": "2719ee251dae7fe7",
+    "title": "Three killed as nor’easter hits US east coast while powerful storms target west",
+    "summary": "Fallen trees cause deaths in storm-hit Virginia and New York, and people in multiple states without power.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
+    "publishedAt": "2026-12-29T18:57:36.000Z"
+  },
+  {
+    "id": "6fb007e68411fe8f",
+    "title": "Top conservative personalities criticize ‘lack of clarity’ in Trump’s Cuba strikes",
+    "summary": "Ben Shapiro and Steve Bannon question US military action, though Fox News conservatives remain supportive.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/29/us-cuba-strikes-conservative-media-response",
+    "publishedAt": "2026-12-29T18:55:49.000Z"
+  },
+  {
+    "id": "5cda09e84c0bc316",
+    "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
+    "summary": "Protests erupt across Bangladesh as Sheikh Hasina pledges another attempt to return despite facing a death sentence.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss",
+    "publishedAt": "2026-12-29T18:51:11.000Z"
+  },
+  {
+    "id": "7305832f22b89e21",
+    "title": "US expands Tesla door handle probe to almost all vehicles in the country",
+    "summary": "US agency investigates Tesla models with electronic door handles, affecting nearly 3.7 million Teslas.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss",
+    "publishedAt": "2026-12-29T18:48:27.000Z"
+  },
+  {
+    "id": "8bdaec899408609c",
+    "title": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
+    "summary": "Sudan Doctors Network warns of further deaths as disease spreads at an overcrowded jail in Sudan’s Darfur region.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss",
+    "publishedAt": "2026-12-29T18:43:30.000Z"
+  },
+  {
+    "id": "210fffd7edba9f2d",
+    "title": "Man arrested on suspicion of murder of London tennis club chair",
+    "summary": "Melanie Carew, who was found dead in Dulwich Village on Monday, understood to have known suspect.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/29/man-arrested-on-suspicion-of-of-london-tennis-club-chair",
+    "publishedAt": "2026-12-29T18:35:34.000Z"
+  },
+  {
+    "id": "26b295a4abdcf81d",
+    "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+    "summary": "Hearing comes as Democrats prepare to regulate artificial intelligence amid mounting concerns over its risks.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+    "publishedAt": "2026-12-29T18:11:47.000Z"
+  },
+  {
     "id": "69edb6f158637fda",
     "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
     "summary": "The statement, signed by each country's top diplomat, signals deepening ties amid growing global uncertainty.",
@@ -738,6 +810,15 @@
     "publishedAt": "2026-12-29T09:44:45.000Z"
   },
   {
+    "id": "8e7437cb9d649ae8",
+    "title": "Study examines the effect of ICE raids on healthcare providers",
+    "summary": "ICE raids on immigrant communities have disrupted healthcare. A new study shows the secondary impact on their doctors, who feel distressed when they think they can't keep patients safe and healthy.",
+    "category": "Health",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/29/nx-s1-6084166/study-examines-the-effect-of-ice-raids-on-health-care-providers",
+    "publishedAt": "2026-12-29T09:44:39.000Z"
+  },
+  {
     "id": "642a2208daf53217",
     "title": "Health economist discusses the annual influx in gym memberships in the new year",
     "summary": "NPR's A Martinez speaks with Heather Royer, a health economist at UC Santa Barbara, about the financial boom for gyms in the new year.",
@@ -889,6 +970,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/romanias-dancing-bears-pound-streets-ancient-ritual-returns-139228599",
     "publishedAt": "2026-12-29T07:28:45.000Z"
+  },
+  {
+    "id": "d47cfe1da99960b4",
+    "title": "I travelled six hours a day by bus to watch my husband die",
+    "summary": "Lack of end-of-life rural hospital care cost Eileen Jones time with her husband, she says.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cvze72gk09n2o",
+    "publishedAt": "2026-12-29T07:10:25.000Z"
   },
   {
     "id": "92c96cacd00b5485",
@@ -1071,6 +1161,15 @@
     "publishedAt": "2026-12-29T04:38:17.000Z"
   },
   {
+    "id": "d32573c9fd8a330b",
+    "title": "Experts say US photos of Cuba weapons looked like a 'garage experiment'",
+    "summary": "Defence experts say the Cuban drones, shown in images shared by the White House, appear rudimentary and short-range.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-29/did-cubas-weapons-pose-threat-to-us-drone-missile-capabilities/107542212",
+    "publishedAt": "2026-12-29T04:13:27.000Z"
+  },
+  {
     "id": "040a6fa835fd8163",
     "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
     "summary": "The Financial Conduct Authority also warned tech firms they could face action if AI agents provide financial services.",
@@ -1249,104 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko",
     "publishedAt": "2026-12-29T00:02:30.000Z"
-  },
-  {
-    "id": "913fc8b879a1abd4",
-    "title": "Why has the US attacked Cuba now?",
-    "summary": "The United States has attacked Cuba using military F-35 fighter jets to launch \"precision strikes\" on a shipyard in the Cuban capital of Havana.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-29/why-has-trump-attacked-cuba-with-us-military-fighter-jets/107542258",
-    "publishedAt": "2026-12-28T23:59:39.000Z"
-  },
-  {
-    "id": "41703000ef04f89b",
-    "title": "British couple imprisoned in Iran plead for international help",
-    "summary": "Craig and Lindsay Foreman, on hunger strike in Evin Prison, urge governments and global bodies to help free them.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss",
-    "publishedAt": "2026-12-28T23:34:13.000Z"
-  },
-  {
-    "id": "d0cc51a5ca6512e2",
-    "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
-    "summary": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
-    "publishedAt": "2026-12-28T23:12:47.000Z"
-  },
-  {
-    "id": "4dfa1fc05b6c8378",
-    "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
-    "summary": "A wave of recent attacks in Nigeria's Zamfara State has killed dozens of people.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
-    "publishedAt": "2026-12-28T23:01:08.000Z"
-  },
-  {
-    "id": "892e04a12f57e232",
-    "title": "Trump signs law to boost retirement benefits for combat-injured veterans",
-    "summary": "Changes allow medically retired veterans to receive retirement pay and disability pay simultaneously.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/28/trump-veterans-law",
-    "publishedAt": "2026-12-28T22:58:25.000Z"
-  },
-  {
-    "id": "ac927c8468527bbe",
-    "title": "The new legal efforts to address health problems due to menstruation and menopause",
-    "summary": "Anti-discrimination laws protect pregnant workers, but now a few states have added workplace protections for menopause-related health issues. Philadelphia's new law also covers menstruation.",
-    "category": "Health",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6085697/the-new-legal-efforts-to-address-health-problems-due-to-menstruation-and-menopause",
-    "publishedAt": "2026-12-28T22:54:50.000Z"
-  },
-  {
-    "id": "206b8fc0d6e0e469",
-    "title": "Catastrophic fire danger in Victoria and South Australia as Melbourne forecast to hit 41C",
-    "summary": "Total fire ban in place as BoM says hot and windy weather, dry air and high fuel loads contributing to extreme to catastrophic conditions in the two states.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
-    "publishedAt": "2026-12-28T22:54:30.000Z"
-  },
-  {
-    "id": "4eb7c70d9487cbc0",
-    "title": "Why did Trump strike Cuba now?",
-    "summary": "The Trump administration's latest move builds on an ongoing US campaign against Havana.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
-    "publishedAt": "2026-12-28T22:34:25.000Z"
-  },
-  {
-    "id": "f43f9cb470956012",
-    "title": "Search for missing man after boat capsizes on Murray River on NSW-Victoria border",
-    "summary": "Search to resume for man in his 30s after three others rescued at Torrumbarry near Echuca on Monday evening.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
-    "publishedAt": "2026-12-28T22:29:52.000Z"
-  },
-  {
-    "id": "221a1d99d0ed8448",
-    "title": "‘We do not want to see another war’: Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba",
-    "summary": "PM refuses to ‘condemn’ US military attack on Havana shipyard but says ‘we don’t want to see the consequences of war that have an impact right around the world’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
-    "publishedAt": "2026-12-28T22:24:45.000Z"
-  },
-  {
-    "id": "b8840b6eecaa96b4",
-    "title": "New blood test can detect changes associated with Alzheimer's disease",
-    "summary": "Brain changes associated with Alzheimer's disease can be detected by a new type of blood test -- and a growing number of patients are asking their doctors about it.",
-    "category": "Health",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6019546-e1/new-blood-test-can-detect-changes-associated-with-alzheimers-disease",
-    "publishedAt": "2026-12-28T22:04:32.000Z"
   }
 ]
