@@ -1,5 +1,23 @@
 [
   {
+    "id": "40fb218e5fa9aaf0",
+    "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+    "summary": "American Anil Menon and Canadian Joshua Kutryk spent six and a half hours finishing repair work to restore cooling.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+    "publishedAt": "2026-12-29T21:03:34.000Z"
+  },
+  {
+    "id": "39b0d779d6c433d1",
+    "title": "How Marco Rubio's ambition to change Cuba led to this moment",
+    "summary": "NPR's Elissa Nadworny talks with Matthew Kroenig, who served as a foreign policy advisor on Marco Rubio's 2016 presidential campaign about how Rubio has long seen Cuba as a priority.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/29/nx-s1-6094518/how-marco-rubios-ambition-to-change-cuba-led-to-this-moment",
+    "publishedAt": "2026-12-29T20:58:59.000Z"
+  },
+  {
     "id": "1f41cef60bbc23b9",
     "title": "Spacewalk to replace faulty pump on ISS successful",
     "summary": "Astronauts Joshua Kutryk and Anil Menon have completed a spacewalk — their third in the last week — to repair a cooling system that failed last week on the International Space Station.",
@@ -1330,23 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917",
     "publishedAt": "2026-12-29T02:50:14.000Z"
-  },
-  {
-    "id": "bfb957330555be4b",
-    "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
-    "summary": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o",
-    "publishedAt": "2026-12-29T02:49:28.000Z"
-  },
-  {
-    "id": "71c09a7bdde39c8b",
-    "title": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
-    "summary": "Stocks rise in Japan, South Korea, Taiwan and Hong Kong as investors brush off fallout from the attacks.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
-    "publishedAt": "2026-12-29T02:30:44.000Z"
   }
 ]
