@@ -1,5 +1,23 @@
 [
   {
+    "id": "d0dcd0600b4312e8",
+    "title": "Driver dies after car erupts in flames on Sydney Habour Bridge",
+    "summary": "NSW police investigating after sole occupant found ‘deceased inside’ vehicle on Wednesday morning with traffic being diverted.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/30/driver-dead-car-fire-flames-sydney-habour-bridge-closed-police",
+    "publishedAt": "2026-12-29T23:05:41.000Z"
+  },
+  {
+    "id": "0641fb793c3ed792",
+    "title": "UN Condemns U.S. Strikes while Miami cheers",
+    "summary": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+    "publishedAt": "2026-12-29T22:11:00.000Z"
+  },
+  {
     "id": "a11ff9fa88ede49e",
     "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
     "summary": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns.",
@@ -601,6 +619,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
     "publishedAt": "2026-12-29T13:28:39.000Z"
+  },
+  {
+    "id": "9765ece5c3202e2c",
+    "title": "For first time in decades, South Korea’s foreign adoptions are at zero",
+    "summary": "South Korea is set to end 2026 without sending a single child abroad for adoption, a first in seven decades.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/time-decades-south-koreas-foreign-adoptions-zero-139228043",
+    "publishedAt": "2026-12-29T13:14:22.000Z"
   },
   {
     "id": "1e0611ec0ac5ae18",
@@ -1321,32 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/environment/2026/dec/29/throwaway-society-mounting-wave-toxic-battery-waste",
     "publishedAt": "2026-12-29T05:00:41.000Z"
-  },
-  {
-    "id": "00657e23a5cd9049",
-    "title": "Millions of UK televisions may stop working in 2038 owing to Y2K-style bug",
-    "summary": "Issue will affect devices that rely on DTT services such as Freeview, still popular in areas with slow broadband.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug",
-    "publishedAt": "2026-12-29T05:00:40.000Z"
-  },
-  {
-    "id": "e1292da008480d41",
-    "title": "‘Extremely dangerous’ drug cocktail known as Happy Water seized for first time in Australia",
-    "summary": "Happy Water has led to hospitalisations and deaths overseas, while batch found by federal police had high dose of MDMA.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/29/extremely-dangerous-drug-cocktail-happy-water-seized-for-first-time-australia-ntwnfb",
-    "publishedAt": "2026-12-29T04:57:00.000Z"
-  },
-  {
-    "id": "857f752a6d2cee4e",
-    "title": "Plane crashes in Nigeria, killing 4",
-    "summary": "Officials in Nigeria say that a plane has crashed while on approach to an airport in the southeastern city of Owerri, killing four people and leaving one injured.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/plane-crashes-nigeria-killing-4-139227146",
-    "publishedAt": "2026-12-29T04:56:03.000Z"
   }
 ]
