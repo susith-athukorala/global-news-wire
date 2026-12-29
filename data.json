@@ -1,5 +1,95 @@
 [
   {
+    "id": "88ae79baa672c7d8",
+    "title": "UK electric car charger rollout slows for second year in a row",
+    "summary": "Firms focus on most profitable locations amid uncertainty over government’s plans for EV sales targets.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/29/uk-electric-car-charger-rollout-ev-sales-targets",
+    "publishedAt": "2026-12-29T14:00:53.000Z"
+  },
+  {
+    "id": "74f99dea35af18e1",
+    "title": "Ivory Coast starts sending 750 troops to fight gangs in Haiti",
+    "summary": "Ivory Coast has started sending 750 troops to Haiti to help the police fight gangs, according to state-run media.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/ivory-coast-starts-sending-750-troops-fight-gangs-139233313",
+    "publishedAt": "2026-12-29T13:57:43.000Z"
+  },
+  {
+    "id": "84b852a930d35f99",
+    "title": "Coroner urges action on ‘harmful algorithms’ after death of girl, 14, by suicide",
+    "summary": "Government and Ofcom asked to respond to safety concerns after Adriana Retyte took own life after viewing TikTok content about suicide.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/29/coroner-urges-action-on-harmful-algorithms-after-death-of-girl-14",
+    "publishedAt": "2026-12-29T13:55:27.000Z"
+  },
+  {
+    "id": "bac021b2e7ad71f0",
+    "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
+    "summary": "China has warned of retaliation and Taiwan has hit back, as new US chip rules are set to take effect on January 1 .",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss",
+    "publishedAt": "2026-12-29T13:49:17.000Z"
+  },
+  {
+    "id": "4ad82bb4e8d09f45",
+    "title": "Aston Villa vs Liverpool: Premier League – Predictions, teams and form",
+    "summary": "Villa host stuttering Liverpool in the Premier League's final gameweek of 2026. Only two points separate the teams.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/29/aston-villa-liverpool-premier-league-predictions-teams-form?traffic_source=rss",
+    "publishedAt": "2026-12-29T13:49:13.000Z"
+  },
+  {
+    "id": "b177a2cd74b4f3a7",
+    "title": "Militant attacks surged in Pakistan in 2026 as drone use rose sharply, report says",
+    "summary": "Militant attacks in Pakistan surged 54% in 2026, reaching 1,643 incidents, according to an Islamabad-based security think tank.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/militant-attacks-surged-pakistan-2026-drone-rose-sharply-139232659",
+    "publishedAt": "2026-12-29T13:38:51.000Z"
+  },
+  {
+    "id": "d46aa09ed2d04c49",
+    "title": "US allies’ response to Cuba attack is divided, and wary of causing diplomatic offence",
+    "summary": "Countries unwilling to condemn strikes as a breach of international law, while making general statements over need to uphold it.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
+    "publishedAt": "2026-12-29T13:28:39.000Z"
+  },
+  {
+    "id": "1e0611ec0ac5ae18",
+    "title": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
+    "summary": "Kyiv and Moscow plan to exchange 700 prisoners each as Ukraine warns of another major attack before New Year's truce.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss",
+    "publishedAt": "2026-12-29T13:11:16.000Z"
+  },
+  {
+    "id": "c20203384b275084",
+    "title": "‘It’s easy to take clean air for granted here’: how three Nordic capitals became the envy of Europe",
+    "summary": "With air pollution killing about 300,000 EU residents every year, Copenhagen, Stockholm and Helsinki are leading the way in ‘freshening up’",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/29/nordic-capitals-clean-air-copenhagen-stockholm-helsinki",
+    "publishedAt": "2026-12-29T13:06:39.000Z"
+  },
+  {
+    "id": "27fa0b29cfdfa6aa",
+    "title": "Israeli former PM Bennett submits bill to designate Qatar as ‘enemy state’",
+    "summary": "Naftali Bennet claims Qatar is running a worldwide propaganda campaign against Israel, but offers no evidence.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/29/israeli-former-pm-bennett-submits-bill-to-designate-qatar-as-enemy-state?traffic_source=rss",
+    "publishedAt": "2026-12-29T13:03:00.000Z"
+  },
+  {
     "id": "ec0d56395b5e4201",
     "title": "Pensioners projected to outnumber children in UK next year for first time",
     "summary": "PwC predicts there will be more people aged 65 and over than under 18, adding to concerns about falling ratio of workers to pensioners.",
@@ -7,6 +97,24 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
     "publishedAt": "2026-12-29T13:01:56.000Z"
+  },
+  {
+    "id": "b8e522e5589e1391",
+    "title": "Avalanche kills four soldiers in Indian-administered Kashmir",
+    "summary": "India's army says the soldiers were killed while on operational duty in Kupwara district on Monday.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/29/avalanche-kills-four-soldiers-in-indian-administered-kashmir?traffic_source=rss",
+    "publishedAt": "2026-12-29T13:01:13.000Z"
+  },
+  {
+    "id": "3ea21567f75e1807",
+    "title": "Sanjeev Gupta was once seen as steel’s saviour. Now his empire is collapsing",
+    "summary": "The once-ebullient businessman is struggling to keep control of his global metals operation as litigation and debts pile up.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/29/sanjeev-gupta-steel-saviour-empire-collapsing",
+    "publishedAt": "2026-12-29T13:00:54.000Z"
   },
   {
     "id": "87da095bcf194b14",
@@ -34,6 +142,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/uk-news/2026/dec/29/suspension-of-refugee-family-reunions-cost-my-girl-her-life-father",
     "publishedAt": "2026-12-29T13:00:54.000Z"
+  },
+  {
+    "id": "57cd0aae01d1bb29",
+    "title": "I thought GTA VI would make me a criminal mastermind, not a birdwatcher | Harriet Mogie",
+    "summary": "I thought I would free my inner bad girl with robberies and general antisocial shenanigans. Yet I seem to have spent 70 hours identifying birds and wildlife instead.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/games/2026/dec/29/grand-theft-auto-gta-vi-birds-wildlife",
+    "publishedAt": "2026-12-29T13:00:52.000Z"
   },
   {
     "id": "cda57d3cb79db0a9",
@@ -675,6 +792,15 @@
     "publishedAt": "2026-12-29T03:57:13.000Z"
   },
   {
+    "id": "001932d87db1651a",
+    "title": "At least three killed as powerful storm batters US east coast",
+    "summary": "Three people died when trees fell amid the storm, which also disrupted travel and knocked out power to hundreds of thousands of homes and businesses.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
+    "publishedAt": "2026-12-29T03:38:53.000Z"
+  },
+  {
     "id": "a3ea9fbccebc7f18",
     "title": "Be vigilant for end-of-year heart attack spike, NHS warns",
     "summary": "NHS warns festive period seems to increase risk - and sets out the signs to look out for.",
@@ -1222,131 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/28/nancy-guthrie-disappearance-family-speaks",
     "publishedAt": "2026-12-28T16:51:46.000Z"
-  },
-  {
-    "id": "d9c71dd3d392786c",
-    "title": "US Congress reacts to Trump’s military attack on Cuba",
-    "summary": "Democratic lawmakers accuse president of bypassing Congress, escalating tensions and dragging US into another conflict.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba?traffic_source=rss",
-    "publishedAt": "2026-12-28T16:39:37.000Z"
-  },
-  {
-    "id": "a4784f784c14e6c0",
-    "title": "US markets dip amid geopolitical tensions and Cuba military strike",
-    "summary": "Defence stocks outperform as broader market drops; Lockheed Martin, Northrop Grumman, and RTX see slight gains.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss",
-    "publishedAt": "2026-12-28T16:35:06.000Z"
-  },
-  {
-    "id": "d434cc6f288ff7bb",
-    "title": "Thailand’s Supreme Court suspends 25 senators over alleged vote-rigging in 2024 Senate election",
-    "summary": "Thailand’s Supreme Court has suspended 25 sitting senators over alleged rigging in the 2024 Senate election.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/thailands-supreme-court-suspends-25-senators-alleged-vote-139214072",
-    "publishedAt": "2026-12-28T16:26:24.000Z"
-  },
-  {
-    "id": "feb1bd93b3ff7628",
-    "title": "What to know about how new US chip export curbs would impact China and the world",
-    "summary": "The U.S. is poised to introduce sweeping controls on exports of computer chips, drawing protests from Beijing and raising concerns across Europe and Asia.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/new-us-chip-export-curbs-impact-china-world-139205989",
-    "publishedAt": "2026-12-28T16:18:27.000Z"
-  },
-  {
-    "id": "77b3c7a3b620bc9d",
-    "title": "Did Cuba’s missiles, drones really pose a threat to the US?",
-    "summary": "Experts note no evidence has been presented to back up US claims that Havana possesses offensive drone capabilities.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us?traffic_source=rss",
-    "publishedAt": "2026-12-28T16:06:56.000Z"
-  },
-  {
-    "id": "9e3c77f137ca4c47",
-    "title": "Help under-16s adapt to social media ban with family activities, says children’s commissioner",
-    "summary": "Rachel de Souza urges parents to listen to what children are worried about as platforms become off-limits.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/28/help-under-16s-social-media-ban-with-family-activities",
-    "publishedAt": "2026-12-28T16:05:30.000Z"
-  },
-  {
-    "id": "f5dbea635e049010",
-    "title": "Gunmen kill at least 8 in Christmas Day attack on Mozambique market, police say",
-    "summary": "Gunmen have killed at least eight people, including four security force members, at a market in Mozambique's Cabo Delgado province.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/gunmen-kill-8-christmas-day-attack-mozambique-market-139208728",
-    "publishedAt": "2026-12-28T15:54:21.000Z"
-  },
-  {
-    "id": "e0be2d9bab63243a",
-    "title": "‘Finally the Americans came – and I slept through it’: limited attack baffles and angers Cubans",
-    "summary": "After days of reports of a large US military buildup, many in Havana did not notice their country had been bombed.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/28/us-limited-attack-baffles-cubans",
-    "publishedAt": "2026-12-28T15:38:45.000Z"
-  },
-  {
-    "id": "1e4d092a1cb1aee5",
-    "title": "From Roosevelt to Trump, what’s behind the US’ anti-Cuba policy?",
-    "summary": "The US has long maintained an anti-Cuba policy and also sought control over the island.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/28/from-roosevelt-to-trump-whats-behind-the-us-anti-cuba-policy?traffic_source=rss",
-    "publishedAt": "2026-12-28T15:34:24.000Z"
-  },
-  {
-    "id": "e6d2cf2014bebb86",
-    "title": "Trump says Cuba faces 'overwhelming attack' if it retaliates against strike",
-    "summary": "The US president accuses Cuba of posing a direct threat to the US and claims \"something would have happened\" if he had not authorised a strike on its capital, Havana.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-29/donald-trump-warns-more-cuba-strikes-could-come/107541960",
-    "publishedAt": "2026-12-28T15:30:34.000Z"
-  },
-  {
-    "id": "26256b0084f26510",
-    "title": "US launches strike on Cuba: What we know",
-    "summary": "Cuban officials denounce US strike as unjustified, assert military readiness to repel aggression and defend sovereignty.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know?traffic_source=rss",
-    "publishedAt": "2026-12-28T15:22:57.000Z"
-  },
-  {
-    "id": "29aa499d80c0c620",
-    "title": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
-    "summary": "There is little to suggest Havana poses an imminent danger to the US, the argument behind pre-emptive attack.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
-    "publishedAt": "2026-12-28T15:06:29.000Z"
-  },
-  {
-    "id": "14f474f5c3e88498",
-    "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
-    "summary": "From US ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
-    "publishedAt": "2026-12-28T15:00:24.000Z"
-  },
-  {
-    "id": "90969c44dc2da27d",
-    "title": "‘Just give him a chance’: Andy Burnham’s constituents on his first months in office",
-    "summary": "People in Ashton-in-Makerfield, Greater Manchester, reflect on being represented by the new prime minister.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-constituents-ashton-in-makerfield-greater-manchester",
-    "publishedAt": "2026-12-28T15:00:23.000Z"
   }
 ]
