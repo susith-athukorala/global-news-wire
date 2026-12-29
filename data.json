@@ -1,5 +1,77 @@
 [
   {
+    "id": "a11ff9fa88ede49e",
+    "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+    "summary": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+    "publishedAt": "2026-12-29T22:09:49.000Z"
+  },
+  {
+    "id": "f02bbaf44f97b1b4",
+    "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
+    "summary": "According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions.",
+    "category": "Health",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
+    "publishedAt": "2026-12-29T22:08:49.000Z"
+  },
+  {
+    "id": "426470f511607699",
+    "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
+    "summary": "President rebuked over service giving firms access to market-moving information sooner than general public.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+    "publishedAt": "2026-12-29T21:59:52.000Z"
+  },
+  {
+    "id": "4b2aa1a984219545",
+    "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+    "summary": "Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+    "publishedAt": "2026-12-29T21:57:03.000Z"
+  },
+  {
+    "id": "7b9bc3e3f49552ec",
+    "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+    "summary": "After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+    "publishedAt": "2026-12-29T21:44:57.000Z"
+  },
+  {
+    "id": "43f274b4474af8f6",
+    "title": "Life goes on in Havana the day after",
+    "summary": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
+    "publishedAt": "2026-12-29T21:41:24.000Z"
+  },
+  {
+    "id": "43df3a50d2a6be5a",
+    "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+    "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo",
+    "publishedAt": "2026-12-29T21:34:32.000Z"
+  },
+  {
+    "id": "aaf9484016cc37fe",
+    "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
+    "summary": "The Atlantic crossing has long stood as one of the world’s most lethal migration corridors.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+    "publishedAt": "2026-12-29T21:06:31.000Z"
+  },
+  {
     "id": "40fb218e5fa9aaf0",
     "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
     "summary": "American Anil Menon and Canadian Joshua Kutryk spent six and a half hours finishing repair work to restore cooling.",
@@ -1276,77 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/plane-crashes-nigeria-killing-4-139227146",
     "publishedAt": "2026-12-29T04:56:03.000Z"
-  },
-  {
-    "id": "9765ece5c3202e2c",
-    "title": "For first time in decades, South Korea’s foreign adoptions are at zero",
-    "summary": "South Korea is set to end 2026 without sending a single child abroad for adoption, a first in seven decades, government officials said Tuesday.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/time-decades-south-koreas-foreign-adoptions-zero-139228043",
-    "publishedAt": "2026-12-29T04:54:56.000Z"
-  },
-  {
-    "id": "607519341bab3931",
-    "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
-    "summary": "A storm knocked down trees and power lines, with falling trees killing two people in Virginia and one in New York.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
-    "publishedAt": "2026-12-29T04:38:17.000Z"
-  },
-  {
-    "id": "d32573c9fd8a330b",
-    "title": "Experts say US photos of Cuba weapons looked like a 'garage experiment'",
-    "summary": "Defence experts say the Cuban drones, shown in images shared by the White House, appear rudimentary and short-range.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-29/did-cubas-weapons-pose-threat-to-us-drone-missile-capabilities/107542212",
-    "publishedAt": "2026-12-29T04:13:27.000Z"
-  },
-  {
-    "id": "040a6fa835fd8163",
-    "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
-    "summary": "The Financial Conduct Authority also warned tech firms they could face action if AI agents provide financial services.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
-    "publishedAt": "2026-12-29T03:57:13.000Z"
-  },
-  {
-    "id": "001932d87db1651a",
-    "title": "At least three killed as powerful storm batters US east coast",
-    "summary": "Three people died when trees fell amid the storm, which also disrupted travel and knocked out power to hundreds of thousands of homes and businesses.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
-    "publishedAt": "2026-12-29T03:38:53.000Z"
-  },
-  {
-    "id": "a3ea9fbccebc7f18",
-    "title": "Be vigilant for end-of-year heart attack spike, NHS warns",
-    "summary": "NHS warns festive period seems to increase risk - and sets out the signs to look out for.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo",
-    "publishedAt": "2026-12-29T03:21:17.000Z"
-  },
-  {
-    "id": "249392dfe4d1b816",
-    "title": "At least two dead, several missing in western Germany building collapse",
-    "summary": "Leverkusen fire department believes 16 people were in the building when it collapsed early on Monday.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
-    "publishedAt": "2026-12-29T03:20:50.000Z"
-  },
-  {
-    "id": "a54e990cd57ed68c",
-    "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
-    "summary": "The United States has launched airstrikes on Cuba, leading to the most dramatic rupture in relations between the two countries in decades.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917",
-    "publishedAt": "2026-12-29T02:50:14.000Z"
   }
 ]
