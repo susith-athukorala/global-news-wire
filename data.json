@@ -1,5 +1,77 @@
 [
   {
+    "id": "97260821e748f393",
+    "title": "Habemus canem: Vatican confirms chow chow puppy is part of Pope Leo’s household",
+    "summary": "There is a new four-legged member of Pope Leo XIV’s household.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/habemus-canem-vatican-confirms-chow-chow-puppy-part-139229695",
+    "publishedAt": "2026-12-29T11:12:49.000Z"
+  },
+  {
+    "id": "0d390dbc32f05dca",
+    "title": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
+    "summary": "UN security council to hold emergency talks today. Plus, Putin apologizes to Finland for ‘unintentional’ missile incident.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks",
+    "publishedAt": "2026-12-29T11:09:31.000Z"
+  },
+  {
+    "id": "ef89f8b605bf7889",
+    "title": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
+    "summary": "Former government officials used modelling tools to calculate the human toll of a methane air pollution rollback.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths",
+    "publishedAt": "2026-12-29T11:00:51.000Z"
+  },
+  {
+    "id": "aab53d1e6ba6fbca",
+    "title": "Gaza tents flooded as officials warn storm poses ‘extreme danger’",
+    "summary": "Gaza's Winter Emergency Committee warns that 230,000 families are at risk of flooding as storm brings more rain.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss",
+    "publishedAt": "2026-12-29T10:59:24.000Z"
+  },
+  {
+    "id": "fe1d756f51e5d37e",
+    "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+    "summary": "Russian leader blamed malfunction for missile entering Finnish airspace but there are other possible explanations.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+    "publishedAt": "2026-12-29T10:51:44.000Z"
+  },
+  {
+    "id": "55af63c8fa960c06",
+    "title": "UK must break reliance on fossil fuels, energy minister says ahead of Rosebank decision",
+    "summary": "Michael Shanks says government is ‘facing a line in the sand’ as decision on Rosebank oilfield approaches.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/29/uk-must-break-rosebank-oilfield-reliance-on-fossil-fuels-says-energy-minister",
+    "publishedAt": "2026-12-29T10:45:23.000Z"
+  },
+  {
+    "id": "59e17193ab1cb298",
+    "title": "Fight, submit or rise up? What are Cuba’s options after US attack?",
+    "summary": "Havana cuts ties with Washington, but analysts say a deal is still possible if its sovereignty is respected.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack?traffic_source=rss",
+    "publishedAt": "2026-12-29T10:41:31.000Z"
+  },
+  {
+    "id": "467805c2ae773d9b",
+    "title": "Great Britain’s grid operator to spend almost £5bn to keep lights on in 2026",
+    "summary": "Households face record annual bill to cover firing up gas plants and turning off windfarms to rebalance network.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/29/great-britain-energy-operator-neso-spend-5bn-rebalance-grid",
+    "publishedAt": "2026-12-29T10:36:47.000Z"
+  },
+  {
     "id": "24ef65fa53ee87f4",
     "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
     "summary": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years.",
@@ -837,6 +909,15 @@
     "publishedAt": "2026-12-28T18:41:07.000Z"
   },
   {
+    "id": "9d68462305da0161",
+    "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire",
+    "summary": "Officials say Russia's bombing of Ukraine has killed four people and cut power in Kyiv.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/russian-strikes-ukraine-kill-4-bring-new-blackouts-139205793",
+    "publishedAt": "2026-12-28T18:33:36.000Z"
+  },
+  {
     "id": "dc7605f59d26b9fa",
     "title": "Putin confirms Russian missile crossed into Finland, calls it 'unintentional'",
     "summary": "The missile crossed into Finland due to a \"technical malfunction\" Putin says.",
@@ -889,6 +970,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
     "publishedAt": "2026-12-28T17:46:51.000Z"
+  },
+  {
+    "id": "26cf87c73fa284cd",
+    "title": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
+    "summary": "Tehran says US attack on Cuba another example of Trump’s disregard for international law over use of force.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+    "publishedAt": "2026-12-28T17:16:46.000Z"
   },
   {
     "id": "c6a0162ff3b81013",
@@ -979,6 +1069,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/thailands-supreme-court-suspends-25-senators-alleged-vote-139214072",
     "publishedAt": "2026-12-28T16:26:24.000Z"
+  },
+  {
+    "id": "feb1bd93b3ff7628",
+    "title": "What to know about how new US chip export curbs would impact China and the world",
+    "summary": "The U.S. is poised to introduce sweeping controls on exports of computer chips, drawing protests from Beijing and raising concerns across Europe and Asia.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/new-us-chip-export-curbs-impact-china-world-139205989",
+    "publishedAt": "2026-12-28T16:18:27.000Z"
   },
   {
     "id": "77b3c7a3b620bc9d",
@@ -1249,104 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/sports/2026/12/28/caf-president-motsepe-to-lead-afcon-inspection-amid-readiness-concerns?traffic_source=rss",
     "publishedAt": "2026-12-28T13:33:10.000Z"
-  },
-  {
-    "id": "06299d0f7d17906e",
-    "title": "London has had biggest exodus of residents among big global capitals, says OECD",
-    "summary": "Economist calls for Andy Burnham to back city’s revival after net loss of 1.8 million people to other parts of UK.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
-    "publishedAt": "2026-12-28T13:14:12.000Z"
-  },
-  {
-    "id": "de1fcff62f937bea",
-    "title": "Tribeca Loyal wins line honours in the Sydney-Hobart yacht race in Australia",
-    "summary": "Olympic champion Tom Slingsby helps Tribeca Loyal take line honours in one of the world's toughest ocean races.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/28/tribeca-loyal-wins-line-honours-in-the-sydney-hobart-yacht-race-in-australia?traffic_source=rss",
-    "publishedAt": "2026-12-28T13:12:47.000Z"
-  },
-  {
-    "id": "d2ed8e25ba7ef060",
-    "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-    "summary": "Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in Bangladesh.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-    "publishedAt": "2026-12-28T13:06:30.000Z"
-  },
-  {
-    "id": "92c2d6b3dd159bf2",
-    "title": "Cuba warns it will respond forcefully to any further US attacks",
-    "summary": "Cuba's President Miguel Diaz-Canel says 'completely unjustified' US attack on Havana injured one person.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks?traffic_source=rss",
-    "publishedAt": "2026-12-28T13:03:58.000Z"
-  },
-  {
-    "id": "6e018c628c1fb1b7",
-    "title": "Israeli court upholds detention of Palestinian peace activist without trial",
-    "summary": "Civil society groups have criticised arrest of Mahdi Tounsi, who will remain in jail in harsh conditions.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
-    "publishedAt": "2026-12-28T13:02:52.000Z"
-  },
-  {
-    "id": "30359e614c7f46d3",
-    "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
-    "summary": "Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book argues.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
-    "publishedAt": "2026-12-28T13:00:20.000Z"
-  },
-  {
-    "id": "c426b3d3d1b887d5",
-    "title": "Parliament’s rules on lobbying and second jobs still fail ‘sniff test’, says top Labour MP",
-    "summary": "Phil Brickell, chair of all-party anti-corruption group, urges faster action on Labour’s 2024 manifesto commitments.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/28/parliaments-rules-on-lobbying-and-second-jobs-still-fail-sniff-test-says-top-labour-mp",
-    "publishedAt": "2026-12-28T13:00:20.000Z"
-  },
-  {
-    "id": "f5dbea635e049010",
-    "title": "Gunmen kill at least 8 in Christmas Day attack on Mozambique market, police say",
-    "summary": "Gunmen have killed at least eight people, including four security force members, at a market in Mozambique's Cabo Delgado province.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/gunmen-kill-8-christmas-day-attack-mozambique-market-139208728",
-    "publishedAt": "2026-12-28T12:59:54.000Z"
-  },
-  {
-    "id": "0ff12610642e118b",
-    "title": "Steel industry calls on UK government for £2.5bn promised investment",
-    "summary": "Money was set aside when Labour came to power to help sector decarbonise and compete on global market.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/28/steel-industry-government-promised-investment",
-    "publishedAt": "2026-12-28T12:57:48.000Z"
-  },
-  {
-    "id": "0cd1abba629a2c5d",
-    "title": "Grant for charity's pen pal befriending service",
-    "summary": "Omega, which is based in Shrewsbury, has been awarded £3,000.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cq744mgx0v0do",
-    "publishedAt": "2026-12-28T12:45:17.000Z"
-  },
-  {
-    "id": "4ec33a6e7dfeea68",
-    "title": "Japan’s education minister resigns over fundraising scandal",
-    "summary": "Japan’s education minister resigned after months of scrutiny over a political fundraising scandal, becoming the second minister to leave Prime Minister Sanae Takaichi’s Cabinet and dealing a blow to her government.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/japans-education-minister-resigns-fundraising-scandal-blow-takaichi-139207294",
-    "publishedAt": "2026-12-28T12:36:13.000Z"
   }
 ]
