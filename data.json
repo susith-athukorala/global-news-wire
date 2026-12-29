@@ -1,5 +1,149 @@
 [
   {
+    "id": "24ef65fa53ee87f4",
+    "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+    "summary": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+    "publishedAt": "2026-12-29T10:09:46.000Z"
+  },
+  {
+    "id": "9ca0e1cf1b445647",
+    "title": "Google pranksters trick tourists into visiting ‘puddle’ in Manchester",
+    "summary": "Sightseers left disappointed after travelling for hours to see Levenshulme Waterfall following rapturous online reviews.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/29/google-pranksters-trick-tourists-levenshulme-waterfall-puddle-manchester",
+    "publishedAt": "2026-12-29T10:04:04.000Z"
+  },
+  {
+    "id": "872d0b9ece1c7b2e",
+    "title": "Trump’s proposed remittance ban threatens lifeline for Somali families facing hunger",
+    "summary": "Somali families already struggling with widespread hunger and cuts to international aid face the prospect of losing a financial lifeline after U.S. President Donald Trump announced plans to ban money transfers from the United States to Somalia.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/trumps-proposed-remittance-ban-threatens-lifeline-somali-families-139228898",
+    "publishedAt": "2026-12-29T10:01:46.000Z"
+  },
+  {
+    "id": "4d7b51bbcb80782a",
+    "title": "Cuba shows war is lame duck Trump’s hallmark – despite what US voters want",
+    "summary": "The president has unleashed three military campaigns this year despite popular rejection of ‘forever wars’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/29/cuba-trump-war",
+    "publishedAt": "2026-12-29T10:00:48.000Z"
+  },
+  {
+    "id": "ed7980a9f7b2b0e9",
+    "title": "Odd man out? Vance keeps low profile over Trump’s Cuba attack",
+    "summary": "Intrigue deepens as Hegseth and Rubio appear by president’s side – while VP stays uncharacteristically silent.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/29/jd-vance-trump-cuba-attack",
+    "publishedAt": "2026-12-29T10:00:48.000Z"
+  },
+  {
+    "id": "5b2cf7fd1eccd005",
+    "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
+    "summary": "A long-time former Chinese envoy to the U.S. tells NPR that Beijing may push back against U.S. tech export controls, while preserving stability in relationship.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response",
+    "publishedAt": "2026-12-29T10:00:00.000Z"
+  },
+  {
+    "id": "cee4b7b1aebeaa59",
+    "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+    "summary": "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
+    "publishedAt": "2026-12-29T10:00:00.000Z"
+  },
+  {
+    "id": "bf8951b24d83ff18",
+    "title": "Taiwan pushes back against Trump’s repeated suggestions the island is part of China",
+    "summary": "Taiwan has pushed back against U.S. President Donald Trump’s repeated suggestions that the self-ruled island is part of China.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/taiwan-pushes-back-trumps-repeated-suggestions-island-part-139228994",
+    "publishedAt": "2026-12-29T09:59:56.000Z"
+  },
+  {
+    "id": "01c45201494b13c7",
+    "title": "Special educational needs overhaul in England is postcode lottery, minister says",
+    "summary": "Georgia Gould says there is ‘a lot of work to do’ as councils warn of shortages of key professionals.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/education/2026/dec/29/special-educational-needs-send-postcode-lottery-england-minister",
+    "publishedAt": "2026-12-29T09:57:43.000Z"
+  },
+  {
+    "id": "b7a8c9a2f116e297",
+    "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
+    "summary": "A Ukrainian official says that Russia and Ukraine are set to swap 700 prisoners of war this week.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/russia-ukraine-set-swap-700-pows-kyiv-braces-139229104",
+    "publishedAt": "2026-12-29T09:57:09.000Z"
+  },
+  {
+    "id": "477cfe4e2d4968b7",
+    "title": "U.S. strike on Cuba draws global criticism",
+    "summary": "The U.S. attack on Cuba is drawing widespread international criticism and calls for restraint.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism",
+    "publishedAt": "2026-12-29T09:44:45.000Z"
+  },
+  {
+    "id": "642a2208daf53217",
+    "title": "Health economist discusses the annual influx in gym memberships in the new year",
+    "summary": "NPR's A Martinez speaks with Heather Royer, a health economist at UC Santa Barbara, about the financial boom for gyms in the new year.",
+    "category": "Health",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/29/nx-s1-6085436/health-economist-discusses-the-annual-influx-in-gym-memberships-in-the-new-year",
+    "publishedAt": "2026-12-29T09:44:29.000Z"
+  },
+  {
+    "id": "1bf8de2a69a51482",
+    "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
+    "summary": "Top officials accuse Washington of flouting international law and declare solidarity with Cuba after Havana strikes.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
+    "publishedAt": "2026-12-29T09:43:25.000Z"
+  },
+  {
+    "id": "adc8289cb8b4bb28",
+    "title": "Black Sun, Crusader cross: How far-right symbols spread across borders",
+    "summary": "The far right has a shared set of symbols, drawn from Italian fascist slogans, Nazi imagery and Norse mythology.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/features/longform/2026/12/29/black-sun-crusader-cross-how-far-right-symbols-spread-across-borders?traffic_source=rss",
+    "publishedAt": "2026-12-29T09:38:12.000Z"
+  },
+  {
+    "id": "467f62e3540c478a",
+    "title": "A road crash in northern Nigeria leaves at least 41 people dead and 71 injured",
+    "summary": "Authorities say that at least 41 people have been killed and 71 injured in a road accident in northern Nigeria.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/road-crash-northern-nigeria-leaves-41-people-dead-139229002",
+    "publishedAt": "2026-12-29T09:25:42.000Z"
+  },
+  {
+    "id": "5747bf14baa21dcb",
+    "title": "Seven killed as ethnic violence flares in India’s Manipur",
+    "summary": "Former Manipur chief minister demands action after deadly ambush amid ongoing ethnic strife in the state.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss",
+    "publishedAt": "2026-12-29T09:17:09.000Z"
+  },
+  {
     "id": "f44cc89df92f5554",
     "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
     "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
@@ -7,6 +151,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo",
     "publishedAt": "2026-12-29T09:13:04.000Z"
+  },
+  {
+    "id": "cc90059e6706d387",
+    "title": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
+    "summary": "Sporting icon Ronaldo says the world needs peace so people, especially younger generations, can live without anxiety.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/29/cristiano-ronaldo-plea-world-peace-stop-the-wars-united-states-cuba-trump?traffic_source=rss",
+    "publishedAt": "2026-12-29T09:08:44.000Z"
   },
   {
     "id": "f7240dfc5e2e60c4",
@@ -1195,158 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/japans-education-minister-resigns-fundraising-scandal-blow-takaichi-139207294",
     "publishedAt": "2026-12-28T12:36:13.000Z"
-  },
-  {
-    "id": "c2ec393aea9e3847",
-    "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
-    "summary": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
-    "publishedAt": "2026-12-28T12:24:34.000Z"
-  },
-  {
-    "id": "26cf87c73fa284cd",
-    "title": "Iran dismisses US proposal of direct talks as propaganda to ‘prepare ground for another attack’",
-    "summary": "Tehran says US attack on Cuba another example of Trump’s disregard for international law over use of force.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
-    "publishedAt": "2026-12-28T12:06:48.000Z"
-  },
-  {
-    "id": "86f1d44f14b635d6",
-    "title": "US launches 'precision strikes' on Cuba in 32-bomb operation",
-    "summary": "Under the cover of night, US military jets launch \"precision strikes\" on a Havana shipyard Donald Trump says had housed the island's \"offensive drone and missile program\".",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-28/us-launches-precision-strikes-on-cuba-in-32-bomb-operation/107541536",
-    "publishedAt": "2026-12-28T12:03:56.000Z"
-  },
-  {
-    "id": "716fb665e9b6e0f1",
-    "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
-    "summary": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
-    "publishedAt": "2026-12-28T12:02:10.000Z"
-  },
-  {
-    "id": "35654073ee8cb26f",
-    "title": "‘Young people bring ideas’: how a UK climate and nature service could help solve Neets crisis",
-    "summary": "Ministers urged to back scheme which would tackle climate crisis and provide jobs that can’t be filled by AI.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/28/campaign-uk-climate-and-nature-service-neets-youth-jobs",
-    "publishedAt": "2026-12-28T12:00:20.000Z"
-  },
-  {
-    "id": "fa502ca499fe5e08",
-    "title": "Bakers bemoan impossible cake designs inspired by AI",
-    "summary": "With more customers using AI for inspiration, cake-makers are finding it increasingly hard to meet clients’ expectations.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
-    "publishedAt": "2026-12-28T12:00:19.000Z"
-  },
-  {
-    "id": "c9a771a1d374e92a",
-    "title": "Israeli attacks on Gaza kill one person as hospital generators fail",
-    "summary": "Lack of fuel shuts off generators at two of enclave's main hospitals, putting patients at risk.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss",
-    "publishedAt": "2026-12-28T11:53:44.000Z"
-  },
-  {
-    "id": "a93d1648efd90ac2",
-    "title": "Bangladesh bars former Prime Minister Sheikh Hasina’s return as deadly violence erupts",
-    "summary": "Sheikh Hasina, the ousted former prime minister of Bangladesh, has attempted to return from exile in India but was blocked at the border.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/ousted-bangladesh-prime-minister-sheikh-hasina-turned-back-139204143",
-    "publishedAt": "2026-12-28T11:46:15.000Z"
-  },
-  {
-    "id": "c283edf02a1d11d1",
-    "title": "MPs urge Andy Burnham to condemn US strike on Cuba",
-    "summary": "Labour figures including Emily Thornberry and Lib Dem leader Ed Davey call on PM to speak out against Donald Trump’s attack.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
-    "publishedAt": "2026-12-28T11:45:15.000Z"
-  },
-  {
-    "id": "d9174d62160d549b",
-    "title": "World reacts to US military attack on Cuba",
-    "summary": "US strikes condemned as a violation of international law and an attack on Cuba's sovereignty.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba?traffic_source=rss",
-    "publishedAt": "2026-12-28T11:43:04.000Z"
-  },
-  {
-    "id": "b19761b6476640e8",
-    "title": "Why has the US attacked Cuba, and what might happen next?",
-    "summary": "News of a US military strike on a military facility in Havana follows year-long pressure campaign by Trump administration.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
-    "publishedAt": "2026-12-28T11:42:22.000Z"
-  },
-  {
-    "id": "7bcc4ba380646d88",
-    "title": "Who is Radomir Saicic, Serbia’s new president?",
-    "summary": "Chemistry professor's decisive first-round victory caps change of power in Serbia.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president?traffic_source=rss",
-    "publishedAt": "2026-12-28T11:40:55.000Z"
-  },
-  {
-    "id": "d0c8d4d6c50b2142",
-    "title": "Bing Crosby has US No 1 album for first time in 69 years, breaking chart record",
-    "summary": "Crosby’s compilation Ultimate Christmas, packaging up 28 of his festive classics, takes him to the top.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
-    "publishedAt": "2026-12-28T11:15:24.000Z"
-  },
-  {
-    "id": "923da9d9b320de91",
-    "title": "Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond",
-    "summary": "Havana has signalled it will defy the US as Trump’s language lays the groundwork for a broader intervention.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond",
-    "publishedAt": "2026-12-28T11:09:04.000Z"
-  },
-  {
-    "id": "feb1bd93b3ff7628",
-    "title": "What to know about how new US chip export curbs would impact China and the world",
-    "summary": "The U.S. is poised to introduce sweeping controls on exports of computer chips, drawing protests from Beijing and raising concerns across Europe and Asia.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/new-us-chip-export-curbs-impact-china-world-139205989",
-    "publishedAt": "2026-12-28T11:06:28.000Z"
-  },
-  {
-    "id": "2dc94555339d85f5",
-    "title": "Putin hosts Slovakian prime minister Fico, a rare visit to Moscow by an EU leader",
-    "summary": "Russia’s President Vladimir Putin has hosted Slovak Prime Minister Robert Fico in the Kremlin, a rare visit by an EU leader as the conflict in Ukraine nears its five-year mark.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/putin-hosts-slovakian-prime-minister-fico-rare-visit-139205887",
-    "publishedAt": "2026-12-28T11:06:24.000Z"
-  },
-  {
-    "id": "9d68462305da0161",
-    "title": "Russian strikes on Ukraine kill 4 and bring new blackouts in the capital, Kyiv",
-    "summary": "Officials say Russia's bombing of Ukraine has killed four people and cut power in Kyiv.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/russian-strikes-ukraine-kill-4-bring-new-blackouts-139205793",
-    "publishedAt": "2026-12-28T11:06:16.000Z"
   }
 ]
