@@ -1,5 +1,23 @@
 [
   {
+    "id": "1f41cef60bbc23b9",
+    "title": "Spacewalk to replace faulty pump on ISS successful",
+    "summary": "Astronauts Joshua Kutryk and Anil Menon have completed a spacewalk — their third in the last week — to repair a cooling system that failed last week on the International Space Station.",
+    "category": "Science",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
+    "publishedAt": "2026-12-29T20:40:14.000Z"
+  },
+  {
+    "id": "f0d232b94cc92e52",
+    "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
+    "summary": "‘Resolute’ Democrats have several options at their disposal once they take control of both chambers of Congress.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
+    "publishedAt": "2026-12-29T20:16:21.000Z"
+  },
+  {
     "id": "07891adcca9a8dc0",
     "title": "Argentina raises price of ‘golden passport’ offering investors citizenship",
     "summary": "Programme increases price from $350,000 to $500,000 and adds new requirements around residency in the country.",
@@ -981,6 +999,15 @@
     "publishedAt": "2026-12-29T09:00:45.000Z"
   },
   {
+    "id": "94bfa5627358067f",
+    "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
+    "summary": "Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by a jetski at Altona beach on Monday.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
+    "publishedAt": "2026-12-29T08:56:50.000Z"
+  },
+  {
     "id": "ad5c9fbc2b6eae14",
     "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
     "summary": "Megaspeed International faces charges in Singapore over alleged illegal transfers of Nvidia AI chips.",
@@ -1321,32 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
     "publishedAt": "2026-12-29T02:30:44.000Z"
-  },
-  {
-    "id": "e59c5846d146cf46",
-    "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
-    "summary": "UN chief warns of 'devastating consequences' if Sudan, Ethiopia and regional powers fail to end hostilities.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
-    "publishedAt": "2026-12-29T02:11:39.000Z"
-  },
-  {
-    "id": "78671eb362913248",
-    "title": "Trump's actions show rules-based order replaced by law of the jungle",
-    "summary": "If anyone needed evidence that the rules-based order is over and that Australia's major ally now lives by the law of the jungle, Donald Trump has provided it.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-29/donald-trumps-cuba-strikes-give-autocrats-a-playbook/107542446",
-    "publishedAt": "2026-12-29T01:55:04.000Z"
-  },
-  {
-    "id": "a1b2aafd2644eb9d",
-    "title": "What does the US stand to gain from attacking Cuba?",
-    "summary": "Experts question Trump’s security rationale, pointing instead to US political and economic interests in Cuba.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss",
-    "publishedAt": "2026-12-29T01:54:56.000Z"
   }
 ]
