@@ -1,5 +1,104 @@
 [
   {
+    "id": "2d763a32362f4686",
+    "title": "‘Those jobs and services are never coming back’: fury in Nottingham over city bankruptcy that never happened",
+    "summary": "Three years after council’s claim led to widespread cuts, revelation that financial projections were wrong has left residents horrified.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/29/nottingham-council-city-bankruptcy-cuts",
+    "publishedAt": "2026-12-29T16:00:02.000Z"
+  },
+  {
+    "id": "38c57118604c4db2",
+    "title": "More than 18,000 cases of children attacking parents recorded by police in England last year",
+    "summary": "Exclusive: Expert says sense of entitlement among young people is adding to surge in violent incidents.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/dec/29/child-on-parent-violence-police-figures-england",
+    "publishedAt": "2026-12-29T16:00:01.000Z"
+  },
+  {
+    "id": "9cc1a6013c4fcaca",
+    "title": "Finland boosts air defences after shooting down Russian missile",
+    "summary": "NATO member Finland buys $85m advanced drone detection radar after intercepting Russian missile.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
+    "publishedAt": "2026-12-29T15:53:32.000Z"
+  },
+  {
+    "id": "a09040972c3494ac",
+    "title": "Chile orders Anglo American to clear spill residue at Los Bronces mine",
+    "summary": "Chile's environment regulator has also reaffirmed a work stoppage of operations at the site until January 15.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/29/chile-orders-anglo-american-to-clear-spill-residue-at-los-bronces-mine?traffic_source=rss",
+    "publishedAt": "2026-12-29T15:52:50.000Z"
+  },
+  {
+    "id": "5ad502369b57c2c1",
+    "title": "Cameroon says 12 soldiers killed in ambush by Islamist militants in Lake Chad region",
+    "summary": "Cameroon's defense ministry says 12 soldiers were killed in a weekend ambush by Islamist militants in the Lake Chad region.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/cameroon-12-soldiers-killed-ambush-islamist-militants-lake-139235862",
+    "publishedAt": "2026-12-29T15:46:11.000Z"
+  },
+  {
+    "id": "6fc58a37792f4e38",
+    "title": "Spain’s king nominates Feijóo for prime minister after wrapping up political consultations",
+    "summary": "Spain’s King Felipe VI has nominated conservative Popular Party leader Alberto N&uacute;&ntilde;ez Feij&oacute;o as a candidate for prime minister after completing consultations with political parties following the Nov. 29 election.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/spains-king-nominates-feijo-prime-minister-after-wrapping-139235952",
+    "publishedAt": "2026-12-29T15:46:10.000Z"
+  },
+  {
+    "id": "a5f703ec15d068d1",
+    "title": "Brush fire on Hawaii’s Big Island threatens homes and forces evacuations",
+    "summary": "Fire grew to more than 400 acres overnight and flames reached several hundred feet of residences.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/29/brush-fire-hawaii-big-island-evacuation",
+    "publishedAt": "2026-12-29T15:40:13.000Z"
+  },
+  {
+    "id": "3ce54f376712ac0c",
+    "title": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
+    "summary": "Tensions have risen as Iraq attempts to disarm powerful Iran-backed armed groups, including Kataib Hezbollah.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control?traffic_source=rss",
+    "publishedAt": "2026-12-29T15:32:13.000Z"
+  },
+  {
+    "id": "a7a72a43f57240a6",
+    "title": "Google says hackers stole code linked to Gemini AI models over Christmas",
+    "summary": "Gemini models 4 Hydrogen and 4 Carbon suffered cyber-attack involving ‘employee credential’, Alphabet-owned company says.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+    "publishedAt": "2026-12-29T15:15:20.000Z"
+  },
+  {
+    "id": "f72a43ab266437cc",
+    "title": "How the rivalry between the US and Cuba began",
+    "summary": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o",
+    "publishedAt": "2026-12-29T15:02:48.000Z"
+  },
+  {
+    "id": "125f12d2f2e418ba",
+    "title": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right | George Magnus",
+    "summary": "Unfair Chinese import competition is undermining European businesses and jobs – and creating malaise in communities.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
+    "publishedAt": "2026-12-29T15:00:02.000Z"
+  },
+  {
     "id": "9e969a13ed990b27",
     "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
     "summary": "US Secretary of State's anti-communist stance, shaped by his Cuban roots, fuels his hardline strategy towards Havana.",
@@ -106,6 +205,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/militant-attacks-surged-pakistan-2026-drone-rose-sharply-139232659",
     "publishedAt": "2026-12-29T13:38:51.000Z"
+  },
+  {
+    "id": "3073d8649018595b",
+    "title": "US strike on Havana in maps and images",
+    "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o",
+    "publishedAt": "2026-12-29T13:34:52.000Z"
   },
   {
     "id": "d46aa09ed2d04c49",
@@ -1240,113 +1348,5 @@
     "source": "ABC Australia",
     "link": "https://www.abc.net.au/news/2026-12-29/cuba-us-tense-relations-go-back-a-century/107530540",
     "publishedAt": "2026-12-28T19:05:31.000Z"
-  },
-  {
-    "id": "3c60f3cf2236c4ba",
-    "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-    "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo",
-    "publishedAt": "2026-12-28T19:00:14.000Z"
-  },
-  {
-    "id": "7ca1a42eb681430b",
-    "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
-    "summary": "The Election Commission accused 77 people of colluding to buy and rig votes in the 2024 Senate election.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
-    "publishedAt": "2026-12-28T18:41:07.000Z"
-  },
-  {
-    "id": "d8de3617d50e1ea4",
-    "title": "Early official tally confirms Students List candidate Saicic won Serbia presidency",
-    "summary": "Early official results have confirmed a sweeping victory for chemistry academic Radomir Saicic in an early presidential election in Serbia.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/early-official-tally-confirms-student-candidate-saicic-won-139205685",
-    "publishedAt": "2026-12-28T18:33:49.000Z"
-  },
-  {
-    "id": "9d68462305da0161",
-    "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire",
-    "summary": "Officials say Russia's bombing of Ukraine has killed four people and cut power in Kyiv.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/russian-strikes-ukraine-kill-4-bring-new-blackouts-139205793",
-    "publishedAt": "2026-12-28T18:33:36.000Z"
-  },
-  {
-    "id": "dc7605f59d26b9fa",
-    "title": "Putin confirms Russian missile crossed into Finland, calls it 'unintentional'",
-    "summary": "The missile crossed into Finland due to a \"technical malfunction\" Putin says.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/putin-confirms-russian-missile-crossed-finland-week-unintentional-139215568",
-    "publishedAt": "2026-12-28T18:26:21.000Z"
-  },
-  {
-    "id": "90acc3eea838d386",
-    "title": "A history of US-Cuba tensions from revolution to Trump's energy blockade",
-    "summary": "U.S.-Cuba relations have been complex since the 1950s.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/history-us-cuba-tensions-revolution-trumps-energy-blockade-139205216",
-    "publishedAt": "2026-12-28T18:17:48.000Z"
-  },
-  {
-    "id": "9fa89a5e5e0f03b7",
-    "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
-    "summary": "Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in 'unintentional' incident.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
-    "publishedAt": "2026-12-28T18:15:48.000Z"
-  },
-  {
-    "id": "a7a80a83b1125ac9",
-    "title": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
-    "summary": "Lula’s general secretariat minister calls US strikes ‘imperialist aggression against the entire continent’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
-    "publishedAt": "2026-12-28T18:00:26.000Z"
-  },
-  {
-    "id": "cf3502f9446a2c6c",
-    "title": "Virginia zoo welcomes birth of baby pygmy hippo",
-    "summary": "Male calf that has yet to be named was born on 21 December at the Metro Richmond zoo and weighed in at 13lb.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/28/virginia-zoo-welcomes-birth-of-baby-pygmy-hippo",
-    "publishedAt": "2026-12-28T17:52:45.000Z"
-  },
-  {
-    "id": "437753e7acf5719b",
-    "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
-    "summary": "Notice to kick off process expected as early as Tuesday after efforts to find viable offer for budget retailer fail, report says.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
-    "publishedAt": "2026-12-28T17:46:51.000Z"
-  },
-  {
-    "id": "26cf87c73fa284cd",
-    "title": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
-    "summary": "Tehran says US attack on Cuba another example of Trump’s disregard for international law over use of force.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
-    "publishedAt": "2026-12-28T17:16:46.000Z"
-  },
-  {
-    "id": "c6a0162ff3b81013",
-    "title": "Major airlines halt flights to Cuba after US air strikes",
-    "summary": "FAA extends airspace restrictions after US attack; airlines reroute flights to avoid Cuban airspace.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
-    "publishedAt": "2026-12-28T17:12:17.000Z"
   }
 ]
