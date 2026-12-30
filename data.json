@@ -1,5 +1,23 @@
 [
   {
+    "id": "478d159f6d7dd435",
+    "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+    "summary": "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+    "publishedAt": "2026-12-30T02:30:36.000Z"
+  },
+  {
+    "id": "4d0dfe98346cb48b",
+    "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
+    "summary": "Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria's election.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
+    "publishedAt": "2026-12-30T02:19:40.000Z"
+  },
+  {
     "id": "7beae0942e7d7d67",
     "title": "Prosecutor casts doubts on Elizabeth Holmes's fraud appeal",
     "summary": "Holmes was convicted in 2022 of defrauding investors with false claims of what her blood-testing startup could achieve and is serving a 10-year sentence in Texas.",
@@ -7,6 +25,15 @@
     "source": "ABC Australia",
     "link": "https://www.abc.net.au/news/2026-12-30/elizabeth-holmes-appeal-court/107545100",
     "publishedAt": "2026-12-30T01:51:16.000Z"
+  },
+  {
+    "id": "29519e78334bfd8c",
+    "title": "India's biggest corporate feuds that went public in 2026",
+    "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o",
+    "publishedAt": "2026-12-30T01:40:10.000Z"
   },
   {
     "id": "5766f4c12a78ce72",
@@ -1089,6 +1116,15 @@
     "publishedAt": "2026-12-29T10:45:23.000Z"
   },
   {
+    "id": "70adcbbe60ab7eef",
+    "title": "Mongolia appoints 11yo boy as new spiritual leader",
+    "summary": "In a ceremony at the Gandantegchenling Monastery, the child is recognised as the 10th reincarnation of a figure known as the Jebtsundamba Khutuktu, or Bogd Gegeen.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-29/mongolia-appoints-11yo-boy-as-new-spiritual-leader/107544070",
+    "publishedAt": "2026-12-29T10:44:55.000Z"
+  },
+  {
     "id": "59e17193ab1cb298",
     "title": "Fight, submit or rise up? What are Cuba’s options after US attack?",
     "summary": "Havana cuts ties with Washington, but analysts say a deal is still possible if its sovereignty is respected.",
@@ -1312,41 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/business/2026/dec/29/banking-hubs-bank-branch-closures-uk-high-street",
     "publishedAt": "2026-12-29T09:00:45.000Z"
-  },
-  {
-    "id": "94bfa5627358067f",
-    "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
-    "summary": "Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by a jetski at Altona beach on Monday.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
-    "publishedAt": "2026-12-29T08:56:50.000Z"
-  },
-  {
-    "id": "ad5c9fbc2b6eae14",
-    "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-    "summary": "Megaspeed International faces charges in Singapore over alleged illegal transfers of Nvidia AI chips.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/singapore-charges-megaspeed-alleged-illegal-transfers-nvidia-ai-139204791",
-    "publishedAt": "2026-12-29T08:50:19.000Z"
-  },
-  {
-    "id": "71d90e1f2a331099",
-    "title": "Facial recognition paused in ACT Woolworths stores after cyber attacks",
-    "summary": "Woolworths has paused its trial of facial recognition technology in two of its supermarkets in the national capital following the recent cyber attacks.",
-    "category": "Economy",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-29/woolworths-pauses-facial-recognition-technology-in-canberra/107543470",
-    "publishedAt": "2026-12-29T08:46:24.000Z"
-  },
-  {
-    "id": "d900bc029b7733e1",
-    "title": "Pro-Cuba rallies held across Australia to denounce US military strikes",
-    "summary": "Hundreds gather in Sydney on Tuesday night chanting ‘no war on Cuba’, as Anthony Albanese criticises US action.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/29/pro-cuba-rallies-held-across-australia-to-denounce-us-military-strikes",
-    "publishedAt": "2026-12-29T08:19:45.000Z"
   }
 ]
