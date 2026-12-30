@@ -1,5 +1,14 @@
 [
   {
+    "id": "50c0cc303e2fd4e1",
+    "title": "How to safely pop your bubbly this New Year's",
+    "summary": "Opening a bottle of champagne poses a serious risk of eye injuries. An ophthalmologist has some tips.",
+    "category": "Health",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/30/nx-s1-6081173/how-to-safely-pop-your-bubbly-this-new-years",
+    "publishedAt": "2026-12-30T21:48:17.000Z"
+  },
+  {
     "id": "3d7a537499796dae",
     "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
     "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
@@ -1179,6 +1188,15 @@
     "publishedAt": "2026-12-30T07:24:08.000Z"
   },
   {
+    "id": "e9c029719f129f59",
+    "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+    "summary": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo",
+    "publishedAt": "2026-12-30T07:09:20.000Z"
+  },
+  {
     "id": "72cd96f77cba871d",
     "title": "Oxford museum to revamp exhibits to end racist portrayal of cultures",
     "summary": "Pitt Rivers Museum will revise displays to reject colonial framing of specific groups as either ‘savage’ or ‘civilised’",
@@ -1330,23 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
     "publishedAt": "2026-12-30T06:03:52.000Z"
-  },
-  {
-    "id": "73af506b02ccb441",
-    "title": "How an AI ‘nowcast’ could make our flights less turbulent",
-    "summary": "A breakthrough with the Navier-Stokes problem is a big advance in our understanding of airflow.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/news/2026/dec/30/how-ai-could-make-our-flights-less-turbulent-navier-stokes",
-    "publishedAt": "2026-12-30T06:00:13.000Z"
-  },
-  {
-    "id": "780939bc43b5f654",
-    "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
-    "summary": "Britain has been more resilient than expected despite the Iran war, but growth is forecast to slow.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
-    "publishedAt": "2026-12-30T06:00:13.000Z"
   }
 ]
