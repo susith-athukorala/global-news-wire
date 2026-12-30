@@ -1,5 +1,23 @@
 [
   {
+    "id": "386320aef888e082",
+    "title": "Lebanon’s video game developers on a quest to remake their country",
+    "summary": "A new generation hopes to kickstart a Lebanese indie games industry – and help the world discover more about their beleaguered nation.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim",
+    "publishedAt": "2026-12-30T05:00:11.000Z"
+  },
+  {
+    "id": "f9dcf87838179074",
+    "title": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
+    "summary": "The record haul includes October’s Binance heist, as South Korea's spy agency warns of AI-driven attacks next year.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
+    "publishedAt": "2026-12-30T04:59:25.000Z"
+  },
+  {
     "id": "887d7ff1f0f0f57e",
     "title": "Two F-16 fighter jets collide on tarmac at US airport in Arizona",
     "summary": "US Air Force says both pilots escaped with no apparent injuries after one F-16 rear-ended another on the ground.",
@@ -412,6 +430,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
     "publishedAt": "2026-12-29T19:06:27.000Z"
+  },
+  {
+    "id": "f7240dfc5e2e60c4",
+    "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
+    "summary": "PM stops short of condemning US attack, a move one former ambassador said could trigger ‘vindictive’ response.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+    "publishedAt": "2026-12-29T18:57:39.000Z"
   },
   {
     "id": "2719ee251dae7fe7",
@@ -1321,32 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/road-crash-northern-nigeria-leaves-41-people-dead-139229002",
     "publishedAt": "2026-12-29T09:25:42.000Z"
-  },
-  {
-    "id": "206b8fc0d6e0e469",
-    "title": "Widespread power outages in Victorian tourism hotspots as bushfire danger makes way for wild winds",
-    "summary": "Damaging winds usher in cool change as Victorian SES registers nearly 1,000 calls for assistance in just six hours.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
-    "publishedAt": "2026-12-29T09:24:16.000Z"
-  },
-  {
-    "id": "5747bf14baa21dcb",
-    "title": "Seven killed as ethnic violence flares in India’s Manipur",
-    "summary": "Former Manipur chief minister demands action after deadly ambush amid ongoing ethnic strife in the state.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss",
-    "publishedAt": "2026-12-29T09:17:09.000Z"
-  },
-  {
-    "id": "f44cc89df92f5554",
-    "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-    "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo",
-    "publishedAt": "2026-12-29T09:13:04.000Z"
   }
 ]
