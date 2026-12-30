@@ -1,5 +1,104 @@
 [
   {
+    "id": "29ab55ff0eeccb2e",
+    "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
+    "summary": "President Trump pointed to Cuba's evolving drone capabilities as justification for strikes but experts cast doubt.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
+    "publishedAt": "2026-12-30T12:02:58.000Z"
+  },
+  {
+    "id": "782e88b45adc2b97",
+    "title": "Gigs, AI and the hellish job hunt in today’s San Francisco",
+    "summary": "The AI boom has completely changed life in San Francisco, especially for job seekers.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
+    "publishedAt": "2026-12-30T12:00:20.000Z"
+  },
+  {
+    "id": "a5f19431adc4e47e",
+    "title": "In 2026, filmmaking turned to the artifice of storytelling",
+    "summary": "As reality and fiction blended with the proliferation of AI, storytellers went meta: Reality TV stars broke the fourth wall. Nathan Fielder went behind the scenes.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/30/nx-s1-6095111/2026-in-review-you-can-see-everything-reality-tv-movies-digger",
+    "publishedAt": "2026-12-30T12:00:00.000Z"
+  },
+  {
+    "id": "4b11ea14a046ac84",
+    "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
+    "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko",
+    "publishedAt": "2026-12-30T11:56:25.000Z"
+  },
+  {
+    "id": "2d48d6267d19b3c2",
+    "title": "Corsican crime figure shot dead in French Riviera",
+    "summary": "Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c64ggenxepklo",
+    "publishedAt": "2026-12-30T11:50:23.000Z"
+  },
+  {
+    "id": "900ef66c7daa1c52",
+    "title": "Nigeria police launch manhunt for Afrobeats star after 3 die in concert unrest",
+    "summary": "Nigerian police have opened an investigation into the deaths of three people during unrest at a concert after Afrobeats star Seyi Vibez failed to appear.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/nigeria-police-launch-manhunt-afrobeats-star-after-3-139257029",
+    "publishedAt": "2026-12-30T11:50:23.000Z"
+  },
+  {
+    "id": "de528204f1c24b83",
+    "title": "German police seek man over explosion at building collapse that killed 8",
+    "summary": "Authorities in western Germany have been unable to question a suspect who is in critical condition following an explosion that may have caused a deadly apartment building collapse.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/german-police-seek-question-hospitalized-man-explosion-building-139256419",
+    "publishedAt": "2026-12-30T11:49:47.000Z"
+  },
+  {
+    "id": "63a22b3cf46b1066",
+    "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
+    "summary": "Microsoft AI CEO Mustafa Suleyman predicts a major ‘loss of control’ incident as advanced agents start operating from laptops by July.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
+    "publishedAt": "2026-12-30T11:46:55.000Z"
+  },
+  {
+    "id": "248bb00196c24046",
+    "title": "Resident investigated after eight killed in German building collapse",
+    "summary": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o",
+    "publishedAt": "2026-12-30T11:30:30.000Z"
+  },
+  {
+    "id": "bea7d6216f2b83cd",
+    "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+    "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo",
+    "publishedAt": "2026-12-30T11:29:11.000Z"
+  },
+  {
+    "id": "2c9df32c03f1a417",
+    "title": "Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group",
+    "summary": "Kataib Hezbollah reports 'positive outcomes' but has not agreed to disarm, as Baghdad targets June 30 deadline.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/30/iraq-says-progress-made-in-al-zaidis-talks-with-iran-aligned-armed-group?traffic_source=rss",
+    "publishedAt": "2026-12-30T11:28:25.000Z"
+  },
+  {
     "id": "954ea34c542fc8c3",
     "title": "‘They treat us like animals’: ICE detainees accuse ‘Speedway Slammer’ prison of abuse",
     "summary": "Calls for intervention amid allegations of medical neglect and understaffing at facility in which two people have died.",
@@ -1249,104 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/cameroon-12-soldiers-killed-ambush-islamist-militants-lake-139235862",
     "publishedAt": "2026-12-29T15:46:11.000Z"
-  },
-  {
-    "id": "6fc58a37792f4e38",
-    "title": "Spain’s king nominates Feijóo for prime minister after wrapping up political consultations",
-    "summary": "Spain’s King Felipe VI has nominated conservative Popular Party leader Alberto N&uacute;&ntilde;ez Feij&oacute;o as a candidate for prime minister after completing consultations with political parties following the Nov. 29 election.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/spains-king-nominates-feijo-prime-minister-after-wrapping-139235952",
-    "publishedAt": "2026-12-29T15:46:10.000Z"
-  },
-  {
-    "id": "a5f703ec15d068d1",
-    "title": "Brush fire on Hawaii’s Big Island threatens homes and forces evacuations",
-    "summary": "Fire grew to more than 400 acres overnight and flames reached several hundred feet of residences.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/29/brush-fire-hawaii-big-island-evacuation",
-    "publishedAt": "2026-12-29T15:40:13.000Z"
-  },
-  {
-    "id": "3ce54f376712ac0c",
-    "title": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
-    "summary": "Tensions have risen as Iraq attempts to disarm powerful Iran-backed armed groups, including Kataib Hezbollah.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control?traffic_source=rss",
-    "publishedAt": "2026-12-29T15:32:13.000Z"
-  },
-  {
-    "id": "06299d0f7d17906e",
-    "title": "London has had biggest exodus of residents among global capitals, says OECD",
-    "summary": "Economists call for Andy Burnham to back city’s revival after net loss of 1.8 million people to other parts of UK.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
-    "publishedAt": "2026-12-29T15:24:45.000Z"
-  },
-  {
-    "id": "a7a72a43f57240a6",
-    "title": "Google says hackers stole code linked to Gemini AI models over Christmas",
-    "summary": "Gemini models 4 Hydrogen and 4 Carbon suffered cyber-attack involving ‘employee credential’, Alphabet-owned company says.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
-    "publishedAt": "2026-12-29T15:15:20.000Z"
-  },
-  {
-    "id": "f72a43ab266437cc",
-    "title": "How the rivalry between the US and Cuba began",
-    "summary": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o",
-    "publishedAt": "2026-12-29T15:02:48.000Z"
-  },
-  {
-    "id": "125f12d2f2e418ba",
-    "title": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right | George Magnus",
-    "summary": "Unfair Chinese import competition is undermining European businesses and jobs – and creating malaise in communities.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
-    "publishedAt": "2026-12-29T15:00:02.000Z"
-  },
-  {
-    "id": "49bcca1c54864390",
-    "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
-    "summary": "Directors of retailer, owned by US private equity firm Fortress, file notice of intention after failing to find buyer.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
-    "publishedAt": "2026-12-29T14:57:05.000Z"
-  },
-  {
-    "id": "9e969a13ed990b27",
-    "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
-    "summary": "US Secretary of State's anti-communist stance, shaped by his Cuban roots, fuels his hardline strategy towards Havana.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba?traffic_source=rss",
-    "publishedAt": "2026-12-29T14:41:51.000Z"
-  },
-  {
-    "id": "075d5709e37b6a5c",
-    "title": "South Africa beat England by 191 runs in second Test to level the series",
-    "summary": "South Africa's fast-bowling duo of Anrich Nortje and Kagiso Rabada led South Africa to victory in Centurion.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/29/south-africa-beat-england-by-191-runs-in-second-test-to-level-the-series?traffic_source=rss",
-    "publishedAt": "2026-12-29T14:39:27.000Z"
-  },
-  {
-    "id": "1d735847d18494fc",
-    "title": "Three petrochemical companies produce ‘staggering concentration of toxic pollution’",
-    "summary": "Ineos, Dow and BASF accounted for over 80% of toxic chemical pollution from sector’s 10 biggest companies between 2019 and 2023, analysis finds.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/29/petrochemical-companies-toxic-pollution-ineos-dow-basf-analysis",
-    "publishedAt": "2026-12-29T14:37:50.000Z"
   }
 ]
