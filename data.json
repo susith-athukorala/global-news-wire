@@ -1,5 +1,32 @@
 [
   {
+    "id": "3135d8fe8a55b45c",
+    "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+    "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+    "publishedAt": "2026-12-30T18:09:22.000Z"
+  },
+  {
+    "id": "d6c1112b24b63154",
+    "title": "Hundreds of manatees take refuge from cold snap in waters of Florida state park",
+    "summary": "More than 500 of the marine mammals throng Blue Spring state park as temperatures in St Johns River plummet.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/30/manatees-florida-cold-snap-state-park",
+    "publishedAt": "2026-12-30T17:59:14.000Z"
+  },
+  {
+    "id": "42ab27308befdc1b",
+    "title": "Spain’s king nominates right-wing leader to face parliamentary PM vote",
+    "summary": "The leader of the far-right Vox party has pledged its full support for the right-wing People’s Party's candidate.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss",
+    "publishedAt": "2026-12-30T17:42:11.000Z"
+  },
+  {
     "id": "7c584def3250970c",
     "title": "Man charged with murder after his mother found dead at south London home",
     "summary": "Joseph Carew is accused of killing Melanie Carew at her home in Dulwich Village.",
@@ -1321,32 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
     "publishedAt": "2026-12-30T00:00:10.000Z"
-  },
-  {
-    "id": "f50c250485240fe7",
-    "title": "Manchester City draw at Everton to stumble in Premier League title race",
-    "summary": "Gianluigi Donnarumma benched, but City fail to find a way past struggling Everton; Arsenal have chance to go six clear.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
-    "publishedAt": "2026-12-29T23:52:07.000Z"
-  },
-  {
-    "id": "b0b69dd3e89a7ea3",
-    "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
-    "summary": "Both officials play distinct but significant roles in shaping the strategy, diplomacy and consequences of an attack.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
-    "publishedAt": "2026-12-29T23:44:52.000Z"
-  },
-  {
-    "id": "9ee8781cc9e244f4",
-    "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-    "summary": "South Korea's parliament voted to extend its naval unit's mandate to waters south of Oman to aid ship transits.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
-    "publishedAt": "2026-12-29T23:42:03.000Z"
   }
 ]
