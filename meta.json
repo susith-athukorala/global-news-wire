@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-30T18:17:56.579Z",
+  "lastRun": "2026-12-30T19:17:57.078Z",
   "feedsOk": 17,
   "feedsTotal": 17,
   "articleCount": 150,
@@ -32,16 +32,16 @@
     "source": "U.S. EIA via FRED",
     "unit": "USD per barrel",
     "brent": {
-      "price": 93.05,
-      "date": "2026-12-22",
-      "previous": 92.01,
-      "previousDate": "2026-12-21"
+      "price": 88.09,
+      "date": "2026-12-29",
+      "previous": 90.11,
+      "previousDate": "2026-12-24"
     },
     "wti": {
-      "price": 86.64,
-      "date": "2026-12-22",
-      "previous": 84.47,
-      "previousDate": "2026-12-21"
+      "price": 80.9,
+      "date": "2026-12-29",
+      "previous": 82.42,
+      "previousDate": "2026-12-28"
     }
   }
 }
