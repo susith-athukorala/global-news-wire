@@ -1,5 +1,86 @@
 [
   {
+    "id": "d2bfded697e97b5f",
+    "title": "Through something utterly traumatic, I found a true passion",
+    "summary": "After being diagnosed with a rare disease, one woman says she feels oddly lucky.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cxr5gpmpjm83o",
+    "publishedAt": "2026-12-30T06:14:20.000Z"
+  },
+  {
+    "id": "d217b36311477943",
+    "title": "'The space mission that's kept me awake at night'",
+    "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo",
+    "publishedAt": "2026-12-30T06:05:25.000Z"
+  },
+  {
+    "id": "780939bc43b5f654",
+    "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
+    "summary": "Britain has been more resilient than expected despite the Iran war, but growth is forecast to slow.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
+    "publishedAt": "2026-12-30T06:00:13.000Z"
+  },
+  {
+    "id": "a90c8a3fc0bc5a5a",
+    "title": "Sudan’s year of war in numbers: Drones, displacement and hunger",
+    "summary": "Drones cause the most confirmed civilian deaths in 2026 as food costs nearly quadruple and 33.7 million people need aid.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss",
+    "publishedAt": "2026-12-30T05:46:39.000Z"
+  },
+  {
+    "id": "34ad576b12cd8d20",
+    "title": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
+    "summary": "Early screenings cancelled after a costume designer cited the Tibetan spiritual leader as inspiration for a robe worn by Timothée Chalamet.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks",
+    "publishedAt": "2026-12-30T05:40:44.000Z"
+  },
+  {
+    "id": "3ca9187e2eb9d37f",
+    "title": "Anthony Davis heading to Warriors in blockbuster Wizards trade – reports",
+    "summary": "Wizards star Davis, 33, is a five-time All-NBA selection and one of the most ⁠dominant big men in the game.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/30/anthony-davis-golden-state-warriors-trade-washington-wizards-nba?traffic_source=rss",
+    "publishedAt": "2026-12-30T05:31:31.000Z"
+  },
+  {
+    "id": "e0bc15e6b9658c2e",
+    "title": "Country diary: Our midwinter trees are inching into the light once more | Paul Evans",
+    "summary": "The Marches, Shropshire: Some groups of trees are not as accidental as they look, planted by those who knew they would not live to see them mature.",
+    "category": "Science",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/environment/2026/dec/30/country-diary-our-midwinter-trees-are-inching-into-the-light-once-more",
+    "publishedAt": "2026-12-30T05:30:11.000Z"
+  },
+  {
+    "id": "e9c029719f129f59",
+    "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+    "summary": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo",
+    "publishedAt": "2026-12-30T05:09:28.000Z"
+  },
+  {
+    "id": "a0ffbe62a8ef3a09",
+    "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
+    "summary": "A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo",
+    "publishedAt": "2026-12-30T05:02:01.000Z"
+  },
+  {
     "id": "386320aef888e082",
     "title": "Lebanon’s video game developers on a quest to remake their country",
     "summary": "A new generation hopes to kickstart a Lebanese indie games industry – and help the world discover more about their beleaguered nation.",
@@ -819,6 +900,15 @@
     "publishedAt": "2026-12-29T13:55:27.000Z"
   },
   {
+    "id": "f44cc89df92f5554",
+    "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+    "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo",
+    "publishedAt": "2026-12-29T13:52:30.000Z"
+  },
+  {
     "id": "bac021b2e7ad71f0",
     "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
     "summary": "China has warned of retaliation and Taiwan has hit back, as new US chip rules are set to take effect on January 1 .",
@@ -1258,95 +1348,5 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
     "publishedAt": "2026-12-29T10:00:00.000Z"
-  },
-  {
-    "id": "bf8951b24d83ff18",
-    "title": "Taiwan pushes back against Trump’s repeated suggestions the island is part of China",
-    "summary": "Taiwan has pushed back against U.S. President Donald Trump’s repeated suggestions that the self-ruled island is part of China.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/taiwan-pushes-back-trumps-repeated-suggestions-island-part-139228994",
-    "publishedAt": "2026-12-29T09:59:56.000Z"
-  },
-  {
-    "id": "01c45201494b13c7",
-    "title": "Special educational needs overhaul in England is postcode lottery, minister says",
-    "summary": "Georgia Gould says there is ‘a lot of work to do’ as councils warn of shortages of key professionals.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/education/2026/dec/29/special-educational-needs-send-postcode-lottery-england-minister",
-    "publishedAt": "2026-12-29T09:57:43.000Z"
-  },
-  {
-    "id": "b7a8c9a2f116e297",
-    "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
-    "summary": "A Ukrainian official says that Russia and Ukraine are set to swap 700 prisoners of war this week.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/russia-ukraine-set-swap-700-pows-kyiv-braces-139229104",
-    "publishedAt": "2026-12-29T09:57:09.000Z"
-  },
-  {
-    "id": "6c465c57b2a58d90",
-    "title": "Morning news brief",
-    "summary": "President Trump's strike on Cuba raises questions about what comes next, Cuba's president condemns U.S. attack on Havana, Cuban Americans react to U.S. strikes on their home country.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/29/nx-s1-6090515/morning-news-brief",
-    "publishedAt": "2026-12-29T09:44:54.000Z"
-  },
-  {
-    "id": "477cfe4e2d4968b7",
-    "title": "U.S. strike on Cuba draws global criticism",
-    "summary": "The U.S. attack on Cuba is drawing widespread international criticism and calls for restraint.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism",
-    "publishedAt": "2026-12-29T09:44:45.000Z"
-  },
-  {
-    "id": "8e7437cb9d649ae8",
-    "title": "Study examines the effect of ICE raids on healthcare providers",
-    "summary": "ICE raids on immigrant communities have disrupted healthcare. A new study shows the secondary impact on their doctors, who feel distressed when they think they can't keep patients safe and healthy.",
-    "category": "Health",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/29/nx-s1-6084166/study-examines-the-effect-of-ice-raids-on-health-care-providers",
-    "publishedAt": "2026-12-29T09:44:39.000Z"
-  },
-  {
-    "id": "642a2208daf53217",
-    "title": "Health economist discusses the annual influx in gym memberships in the new year",
-    "summary": "NPR's A Martinez speaks with Heather Royer, a health economist at UC Santa Barbara, about the financial boom for gyms in the new year.",
-    "category": "Health",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/29/nx-s1-6085436/health-economist-discusses-the-annual-influx-in-gym-memberships-in-the-new-year",
-    "publishedAt": "2026-12-29T09:44:29.000Z"
-  },
-  {
-    "id": "1bf8de2a69a51482",
-    "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
-    "summary": "Top officials accuse Washington of flouting international law and declare solidarity with Cuba after Havana strikes.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
-    "publishedAt": "2026-12-29T09:43:25.000Z"
-  },
-  {
-    "id": "adc8289cb8b4bb28",
-    "title": "Black Sun, Crusader cross: How far-right symbols spread across borders",
-    "summary": "The far right has a shared set of symbols, drawn from Italian fascist slogans, Nazi imagery and Norse mythology.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/features/longform/2026/12/29/black-sun-crusader-cross-how-far-right-symbols-spread-across-borders?traffic_source=rss",
-    "publishedAt": "2026-12-29T09:38:12.000Z"
-  },
-  {
-    "id": "467f62e3540c478a",
-    "title": "A road crash in northern Nigeria leaves at least 41 people dead and 71 injured",
-    "summary": "Authorities say that at least 41 people have been killed and 71 injured in a road accident in northern Nigeria.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/road-crash-northern-nigeria-leaves-41-people-dead-139229002",
-    "publishedAt": "2026-12-29T09:25:42.000Z"
   }
 ]
