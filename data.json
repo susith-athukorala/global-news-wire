@@ -1,5 +1,41 @@
 [
   {
+    "id": "7c584def3250970c",
+    "title": "Man charged with murder after his mother found dead at south London home",
+    "summary": "Joseph Carew is accused of killing Melanie Carew at her home in Dulwich Village.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/30/man-charged-murder-of-mother-body-found-south-london-home",
+    "publishedAt": "2026-12-30T17:39:51.000Z"
+  },
+  {
+    "id": "48e2738938498dbd",
+    "title": "Massive storm slams California, flooding towns and prompting Yosemite to close",
+    "summary": "Santa Cruz and Monterey counties saw nearly 6in of rain as Yosemite is forecast to receive up to 12in over next two days.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/30/california-flooding-storms-yosemite",
+    "publishedAt": "2026-12-30T17:38:22.000Z"
+  },
+  {
+    "id": "2d415d5c40a69307",
+    "title": "Greetings from Iraq's central marshes, where water is returning after drought",
+    "summary": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
+    "publishedAt": "2026-12-30T17:31:40.000Z"
+  },
+  {
+    "id": "0e044ab2c3f22a0a",
+    "title": "Prosecutors request jury sequestration and ban on courtroom video for Lindsay Clancy’s retrial",
+    "summary": "Massachusetts mom, accused of killing her three children, to be retried in March after mistrial earlier this year.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/30/lindsay-clancy-retrial-jury-sequestration-court",
+    "publishedAt": "2026-12-30T17:15:06.000Z"
+  },
+  {
     "id": "dd701e58f1a0b865",
     "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
     "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
@@ -1312,41 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
     "publishedAt": "2026-12-29T23:42:03.000Z"
-  },
-  {
-    "id": "2719ee251dae7fe7",
-    "title": "Three killed as nor’easter hits US east coast while powerful storms threaten west",
-    "summary": "Fallen trees cause deaths in storm-hit Virginia and New York, as California braces for ‘significant’ flooding.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
-    "publishedAt": "2026-12-29T23:41:23.000Z"
-  },
-  {
-    "id": "bf9daa73e89e8fce",
-    "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
-    "summary": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
-    "publishedAt": "2026-12-29T23:24:49.000Z"
-  },
-  {
-    "id": "d0dcd0600b4312e8",
-    "title": "Driver dies after car erupts in flames on Sydney Habour Bridge",
-    "summary": "NSW police investigating after sole occupant found ‘deceased inside’ vehicle on Wednesday morning with traffic being diverted.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/30/driver-dead-car-fire-flames-sydney-habour-bridge-closed-police",
-    "publishedAt": "2026-12-29T23:05:41.000Z"
-  },
-  {
-    "id": "0641fb793c3ed792",
-    "title": "UN Condemns U.S. Strikes while Miami cheers",
-    "summary": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
-    "publishedAt": "2026-12-29T22:11:00.000Z"
   }
 ]
