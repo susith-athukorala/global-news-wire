@@ -1,5 +1,32 @@
 [
   {
+    "id": "7beae0942e7d7d67",
+    "title": "Prosecutor casts doubts on Elizabeth Holmes's fraud appeal",
+    "summary": "Holmes was convicted in 2022 of defrauding investors with false claims of what her blood-testing startup could achieve and is serving a 10-year sentence in Texas.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-30/elizabeth-holmes-appeal-court/107545100",
+    "publishedAt": "2026-12-30T01:51:16.000Z"
+  },
+  {
+    "id": "5766f4c12a78ce72",
+    "title": "Google says cutting-edge AI code stolen in Christmas hack",
+    "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+    "publishedAt": "2026-12-30T01:21:01.000Z"
+  },
+  {
+    "id": "fba7125b2db31886",
+    "title": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+    "summary": "The US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro's tenure.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+    "publishedAt": "2026-12-30T01:13:25.000Z"
+  },
+  {
     "id": "348a169fcccf3517",
     "title": "North Korean leader condemns US over Cuba, says nuclear weapons protects his country",
     "summary": "North Korean leader Kim Jong Un has vowed to further expand his nuclear forces and cement the country as a nuclear weapons state, citing what he described as an international order destabilized by the “rogue state” United States, state media says.",
@@ -349,6 +376,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2026/dec/29/us-cuba-strikes-conservative-media-response",
     "publishedAt": "2026-12-29T18:55:49.000Z"
+  },
+  {
+    "id": "06f2d23762594862",
+    "title": "Minutes after Trump gave the order, US planes descended on Cuba",
+    "summary": "The US's military action against Cuba, its most significant in decades, began in January, with an attack on an entirely different country.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-30/how-a-campaign-was-built-for-us-action-in-cuba/107542806",
+    "publishedAt": "2026-12-29T18:51:54.000Z"
   },
   {
     "id": "5cda09e84c0bc316",
@@ -1278,6 +1314,15 @@
     "publishedAt": "2026-12-29T08:50:19.000Z"
   },
   {
+    "id": "71d90e1f2a331099",
+    "title": "Facial recognition paused in ACT Woolworths stores after cyber attacks",
+    "summary": "Woolworths has paused its trial of facial recognition technology in two of its supermarkets in the national capital following the recent cyber attacks.",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-29/woolworths-pauses-facial-recognition-technology-in-canberra/107543470",
+    "publishedAt": "2026-12-29T08:46:24.000Z"
+  },
+  {
     "id": "d900bc029b7733e1",
     "title": "Pro-Cuba rallies held across Australia to denounce US military strikes",
     "summary": "Hundreds gather in Sydney on Tuesday night chanting ‘no war on Cuba’, as Anthony Albanese criticises US action.",
@@ -1303,50 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role?traffic_source=rss",
     "publishedAt": "2026-12-29T07:52:57.000Z"
-  },
-  {
-    "id": "ef69765186162ea3",
-    "title": "Mongolia enthrones an 11-year-old boy as its new spiritual leader",
-    "summary": "Mongolia has welcomed an 11-year old-boy as the country’s spiritual leader.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/mongolia-enthrones-11-year-boy-new-spiritual-leader-139228708",
-    "publishedAt": "2026-12-29T07:47:51.000Z"
-  },
-  {
-    "id": "82237cc9e08bc390",
-    "title": "Children in Yemen’s Sanaa live in fear of going to school",
-    "summary": "Parents in Sanaa prioritise safety over education as escalating air strikes heighten fears for their children's lives.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school?traffic_source=rss",
-    "publishedAt": "2026-12-29T07:42:50.000Z"
-  },
-  {
-    "id": "b4b311f9df46ef0d",
-    "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
-    "summary": "On the ground in the West Bank and Gaza, reality is already diverging from the new Israeli government’s rhetoric.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss",
-    "publishedAt": "2026-12-29T07:39:20.000Z"
-  },
-  {
-    "id": "7ff853ca80ba7460",
-    "title": "Romania’s dancing bears pound the streets as ancient ritual returns for New Year",
-    "summary": "In northeast Romania, people clad in bearskins march and dance through the streets for the annual Dancing Bears Festival.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/romanias-dancing-bears-pound-streets-ancient-ritual-returns-139228599",
-    "publishedAt": "2026-12-29T07:28:45.000Z"
-  },
-  {
-    "id": "d47cfe1da99960b4",
-    "title": "I travelled six hours a day by bus to watch my husband die",
-    "summary": "Lack of end-of-life rural hospital care cost Eileen Jones time with her husband, she says.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cvze72gk09n2o",
-    "publishedAt": "2026-12-29T07:10:25.000Z"
   }
 ]
