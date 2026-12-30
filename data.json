@@ -1,5 +1,41 @@
 [
   {
+    "id": "aaf19e0011664896",
+    "title": "AI agents could be tasked with running disinformation drives, experts warn",
+    "summary": "Bots already used in influence operations and researcher says automated disinformation is becoming feasible.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
+    "publishedAt": "2026-12-30T08:00:16.000Z"
+  },
+  {
+    "id": "b87201cd101e3c2e",
+    "title": "Trump’s ‘fever dream’ plans in Cuba will fail, US former Latin America expert says",
+    "summary": "John Feeney says president fails to understand Cuban regime in pursuit of turning island into second Venezuela.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert",
+    "publishedAt": "2026-12-30T08:00:13.000Z"
+  },
+  {
+    "id": "9b2ab932b290f432",
+    "title": "As a crypto millionaire eyes its coast, Nevis debates its future",
+    "summary": "Plans for a tax-free luxury enclave with its own civil code have prompted fierce opposition from some islanders.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/features/longform/2026/12/30/as-a-crypto-millionaire-eyes-its-coast-nevis-debates-its-future?traffic_source=rss",
+    "publishedAt": "2026-12-30T07:29:05.000Z"
+  },
+  {
+    "id": "5423ff9ecde05464",
+    "title": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
+    "summary": "Gaza correspondent Maram Humaid writes on trying to return to normal in Gaza, even when the reality is anything but that.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss",
+    "publishedAt": "2026-12-30T07:24:08.000Z"
+  },
+  {
     "id": "72cd96f77cba871d",
     "title": "Oxford museum to revamp exhibits to end racist portrayal of cultures",
     "summary": "Pitt Rivers Museum will revise displays to reject colonial framing of specific groups as either ‘savage’ or ‘civilised’",
@@ -25,6 +61,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/law/2026/dec/30/chinese-mi6-informant-wang-yam-jailed-uk-murder-could-be-freed",
     "publishedAt": "2026-12-30T07:00:13.000Z"
+  },
+  {
+    "id": "9ea8d5bed53d9d36",
+    "title": "New Zealand denied historic Test series win over Australia by rain",
+    "summary": "The Kiwis, leading the four-Test clash 1-0 after a win in Adelaide, have not won a series in Australia since 1985-86.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/30/new-zealand-australia-third-test-drawn-rain-melbourne-cricket?traffic_source=rss",
+    "publishedAt": "2026-12-30T06:56:51.000Z"
   },
   {
     "id": "937408cdee92466b",
@@ -522,6 +567,15 @@
     "publishedAt": "2026-12-29T20:58:59.000Z"
   },
   {
+    "id": "f59547148d29b983",
+    "title": "Google says Gemini AI code stolen by hackers in potential world first",
+    "summary": "Experts say the hack marks the first publicly known occurrence of code theft from a leading AI company.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416",
+    "publishedAt": "2026-12-29T20:47:01.000Z"
+  },
+  {
     "id": "1f41cef60bbc23b9",
     "title": "Spacewalk to replace faulty pump on ISS successful",
     "summary": "Astronauts Joshua Kutryk and Anil Menon have completed a spacewalk — their third in the last week — to repair a cooling system that failed last week on the International Space Station.",
@@ -1008,6 +1062,15 @@
     "publishedAt": "2026-12-29T14:19:13.000Z"
   },
   {
+    "id": "97260821e748f393",
+    "title": "Habemus canem: Vatican confirms chow chow puppy is part of Pope Leo’s household",
+    "summary": "There is a new four-legged member of Pope Leo XIV’s household.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/habemus-canem-vatican-confirms-chow-chow-puppy-part-139229695",
+    "publishedAt": "2026-12-29T14:02:21.000Z"
+  },
+  {
     "id": "7c5df56296447df0",
     "title": "‘Attacked from all sides’: inside the pricing tactics that betray American consumers",
     "summary": "A Guardian investigation over the past year shows that millions of Americans are being squeezed by tricks, traps and overcharges.",
@@ -1078,6 +1141,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/militant-attacks-surged-pakistan-2026-drone-rose-sharply-139232659",
     "publishedAt": "2026-12-29T13:38:51.000Z"
+  },
+  {
+    "id": "872d0b9ece1c7b2e",
+    "title": "Trump’s proposed remittance ban threatens lifeline for Somali families facing hunger",
+    "summary": "Somali families already struggling with widespread hunger and cuts to international aid face the prospect of losing a financial lifeline after U.S. President Donald Trump announced plans to ban money transfers from the United States to Somalia.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/trumps-proposed-remittance-ban-threatens-lifeline-somali-families-139228898",
+    "publishedAt": "2026-12-29T13:38:22.000Z"
   },
   {
     "id": "857f752a6d2cee4e",
@@ -1260,6 +1332,15 @@
     "publishedAt": "2026-12-29T12:28:58.000Z"
   },
   {
+    "id": "fe1d756f51e5d37e",
+    "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+    "summary": "Russian leader blamed malfunction for missile entering Finnish airspace but there are other possible explanations.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+    "publishedAt": "2026-12-29T12:08:45.000Z"
+  },
+  {
     "id": "9f4744ed84892a8a",
     "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
     "summary": "Questions being raised on whether her aborted homecoming was calculated gamble, and if it has deepened Delhi-Dhaka rift.",
@@ -1267,86 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss",
     "publishedAt": "2026-12-29T12:07:57.000Z"
-  },
-  {
-    "id": "39471f8701846c1e",
-    "title": "Whodunnit? Who cares: study finds crime fiction fans read for the people, not the puzzle",
-    "summary": "In-depth interviews suggest genre’s popularity stems from its ability to shine light on life’s complexities.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/books/2026/dec/29/crime-fiction-fans-read-for-the-people-not-the-puzzle",
-    "publishedAt": "2026-12-29T12:04:52.000Z"
-  },
-  {
-    "id": "b7a8c9a2f116e297",
-    "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
-    "summary": "A Ukrainian official says that Russia and Ukraine are set to swap 700 prisoners of war this week.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/russia-ukraine-set-swap-700-pows-kyiv-braces-139229104",
-    "publishedAt": "2026-12-29T12:02:25.000Z"
-  },
-  {
-    "id": "7adc4d02864ed6ae",
-    "title": "‘Ozempic cigarettes’: women are picking up skinny cigs - for the look",
-    "summary": "In a thin-worshipping era, women are romanticizing smoking as a symbol of girly transgressiveness.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/lifeandstyle/2026/dec/29/skinny-cigarettes-women",
-    "publishedAt": "2026-12-29T12:00:50.000Z"
-  },
-  {
-    "id": "7c9089d4ac7bf733",
-    "title": "Discounter retailer Poundstretcher on brink of administration",
-    "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo",
-    "publishedAt": "2026-12-29T11:59:19.000Z"
-  },
-  {
-    "id": "5baa042eb042d74b",
-    "title": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
-    "summary": "Sudan says it has evidence RSF paramilitary has amassed fighters and weapons on its border with Ethiopia.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss",
-    "publishedAt": "2026-12-29T11:55:12.000Z"
-  },
-  {
-    "id": "e6f4fb8312e04769",
-    "title": "In Miami, US strikes on Cuba draw mixed emotions",
-    "summary": "Air attacks on Havana port site stir different reactions among Florida’s Cuban American community.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions?traffic_source=rss",
-    "publishedAt": "2026-12-29T11:36:38.000Z"
-  },
-  {
-    "id": "49bcca1c54864390",
-    "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
-    "summary": "Directors of retailer, owned by US private equity firm Fortress, file notice of intention after failing to find buyer.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
-    "publishedAt": "2026-12-29T11:27:12.000Z"
-  },
-  {
-    "id": "79473af171678920",
-    "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-    "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro",
-    "publishedAt": "2026-12-29T11:22:35.000Z"
-  },
-  {
-    "id": "604172a0e09d13f6",
-    "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
-    "summary": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
-    "publishedAt": "2026-12-29T11:20:54.000Z"
   }
 ]
