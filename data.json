@@ -1,5 +1,32 @@
 [
   {
+    "id": "4fdcf4788ea943d7",
+    "title": "Why has the US banned Chinese cars?",
+    "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
+    "publishedAt": "2026-12-31T15:16:36.000Z"
+  },
+  {
+    "id": "deb1e2e2b6780c17",
+    "title": "Energy bills jump: how to switch providers and is it worth it?",
+    "summary": "It is possible to move to a better tariff and save money despite the 26% price rise in January.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/money/2026/nov/18/energy-price-cap-rise-how-to-beat-the-january-hike",
+    "publishedAt": "2026-12-31T15:08:33.000Z"
+  },
+  {
+    "id": "74399899060a6ca3",
+    "title": "Millions of UK households face ‘intolerable’ rise in energy bills",
+    "summary": "Price cap hike will wipe out government’s £100 energy support payments as typical gas and electricity bills climb by £440 a year.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
+    "publishedAt": "2026-12-31T15:06:16.000Z"
+  },
+  {
     "id": "d3f19b8789ec0f7e",
     "title": "Mother allegedly killed by son helped women ‘flee the violence of men’, say family",
     "summary": "The body of prominent former family lawyer Melanie Carew was found at her home in south London on Monday.",
@@ -882,6 +909,15 @@
     "publishedAt": "2026-12-31T05:00:40.000Z"
   },
   {
+    "id": "c48be65b5e37df2a",
+    "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
+    "summary": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+    "publishedAt": "2026-12-31T04:49:39.000Z"
+  },
+  {
     "id": "ac0bc466c3b7f2ec",
     "title": "Trump signs legislation to ban Chinese cars from US market",
     "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
@@ -1312,41 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/uganda-begin-pumping-crude-oil-exports-january-president-139268629",
     "publishedAt": "2026-12-30T20:57:16.000Z"
-  },
-  {
-    "id": "213457b2a5c3d489",
-    "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
-    "summary": "Democratic representatives say that Israel must release US citizen detained without charge while visiting family.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
-    "publishedAt": "2026-12-30T20:55:39.000Z"
-  },
-  {
-    "id": "0a6749b8cfa52640",
-    "title": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
-    "summary": "President Abelardo de la Espriella has blamed Cuba for supporting groups allegedly behind a series of attacks.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss",
-    "publishedAt": "2026-12-30T20:41:40.000Z"
-  },
-  {
-    "id": "482d4e76cea95565",
-    "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
-    "summary": "The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
-    "publishedAt": "2026-12-30T20:40:36.000Z"
-  },
-  {
-    "id": "87d9c6503ffdadf9",
-    "title": "Greece to enforce social media ban for under-15s from January 1",
-    "summary": "Countries including Australia, the UK, Italy, France and Norway have already adopted or announced bans on social media.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
-    "publishedAt": "2026-12-30T20:35:04.000Z"
   }
 ]
