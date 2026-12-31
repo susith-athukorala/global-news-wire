@@ -1,5 +1,23 @@
 [
   {
+    "id": "7b4dfad403fa59c1",
+    "title": "Building strength without weights",
+    "summary": "Lifting weights isn't the only way to build strength and muscle. Research shows bodyweight exercises can go a long way.",
+    "category": "Health",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/31/nx-s1-6095420/building-strength-without-weights",
+    "publishedAt": "2026-12-31T21:45:58.000Z"
+  },
+  {
+    "id": "0481d45d231fbeaf",
+    "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
+    "summary": "Killer, who was given new identity, guilty of manslaughter of Martin Brown, four, and Brian Howe, three, in Newcastle.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
+    "publishedAt": "2026-12-31T21:27:09.000Z"
+  },
+  {
     "id": "ff6bba2d199df43e",
     "title": "Macron says in farewell NYE address that 'history will judge' his 10 years in power",
     "summary": "French President Emmanuel Macron says that “history will judge” his 10 years in office and that it was “the greatest honor” of his life to serve France.",
@@ -7,6 +25,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/macron-farewell-new-years-eve-address-history-judge-139287021",
     "publishedAt": "2026-12-31T21:09:20.000Z"
+  },
+  {
+    "id": "1906333cda67673f",
+    "title": "Lula excludes former environment minister from new cabinet",
+    "summary": "The Brazilian president said environmentalist Marina Silva was 'tired', an assessment she disputes.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
+    "publishedAt": "2026-12-31T20:56:00.000Z"
   },
   {
     "id": "10912b6190cfe944",
@@ -1321,32 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
     "publishedAt": "2026-12-31T03:03:33.000Z"
-  },
-  {
-    "id": "686b23e7f8dc84c0",
-    "title": "Indonesia’s Papua ‘trapped in a spiral of violence’, decades after Dutch rule",
-    "summary": "Papuan leaders call for peace talks after riots kill at least 62 in a conflict that dates to the end of colonial rule.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
-    "publishedAt": "2026-12-31T02:33:12.000Z"
-  },
-  {
-    "id": "422bd13d4dbb87cf",
-    "title": "Trump reportedly mulling new attacks on Iran",
-    "summary": "Trump administration said to be frustrated by 10-month conflict and may act before Democrats seize control of Congress next week.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
-    "publishedAt": "2026-12-31T02:29:02.000Z"
-  },
-  {
-    "id": "1497b9879a6f124e",
-    "title": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
-    "summary": "Justice Alexandre de Moraes denies request to reduce the sentence from 27 years to 22 under a new law.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
-    "publishedAt": "2026-12-31T02:27:02.000Z"
   }
 ]
