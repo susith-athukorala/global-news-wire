@@ -1,5 +1,86 @@
 [
   {
+    "id": "8bd85bdd88e39bbf",
+    "title": "Household energy bills forecast to fall in spring - but by just 1%",
+    "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo",
+    "publishedAt": "2026-12-31T08:11:11.000Z"
+  },
+  {
+    "id": "d0fc68a37c662b00",
+    "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+    "summary": "Russia and Ukraine have entered a New Year ceasefire and are prepared to finalize a massive prisoner exchange.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131",
+    "publishedAt": "2026-12-31T08:05:44.000Z"
+  },
+  {
+    "id": "d16f68aadb2df2ff",
+    "title": "Scientists taking ingenious steps in search for aliens",
+    "summary": "Search for extraterrestrial life has largely relied on scanning for radio signals but experts now look for unusual events.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/science/2026/dec/31/scientists-taking-ingenious-steps-in-search-for-aliens",
+    "publishedAt": "2026-12-31T08:00:45.000Z"
+  },
+  {
+    "id": "1d54f63a0fcc6e42",
+    "title": "Heaviest snowfall in decades kills at least 25 people in Kashmir",
+    "summary": "Avalanches kill at ‌least 21 ​people, including 4 Indian army personnel, while 4 more killed after boulder hit a car.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
+    "publishedAt": "2026-12-31T07:46:48.000Z"
+  },
+  {
+    "id": "f73b92c414f4e8e3",
+    "title": "Bus crash on highway in Turkey kills 23 people, injures 26, state media reports",
+    "summary": "A bus crash in Turkey has killed 23 people and injured 26.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/bus-crash-highway-eastern-turkey-kills-23-people-139277022",
+    "publishedAt": "2026-12-31T07:46:25.000Z"
+  },
+  {
+    "id": "0b2a584268398b73",
+    "title": "Gambia was a safe haven for vultures. Now they are turning up dead without their heads",
+    "summary": "Hooded vultures, native to sub-Saharan Africa, feed on dead animals and scraps discarded at slaughterhouses.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/gambia-safe-haven-vultures-now-turning-dead-heads-139275620",
+    "publishedAt": "2026-12-31T07:33:35.000Z"
+  },
+  {
+    "id": "82a69608fc22fad0",
+    "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
+    "summary": "Bus plunged off a highway in the Tortum district of Erzurum province and overturned.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss",
+    "publishedAt": "2026-12-31T07:17:31.000Z"
+  },
+  {
+    "id": "9a70c5bfbe673982",
+    "title": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
+    "summary": "Sudanese families want to return home, reopen businesses and get their children back to school.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss",
+    "publishedAt": "2026-12-31T07:14:10.000Z"
+  },
+  {
+    "id": "3d27d261fa2c3e1f",
+    "title": "Man United end year on a high as confidence returns with back-to-back wins",
+    "summary": "Wins over Sunderland and Nottingham Forest have helped Manchester United climb to 15th after struggling at the bottom.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/31/manchester-united-sunderland-rashford-fernandes-pochettino-new-year-confidence?traffic_source=rss",
+    "publishedAt": "2026-12-31T07:10:20.000Z"
+  },
+  {
     "id": "f67c61625a5cee77",
     "title": "Wildcats breed in English countryside for first time in more than a century",
     "summary": "Kittens spotted in woods in Forest of Selwood in Somerset after landowners released 36 native animals into the wild.",
@@ -25,6 +106,24 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed",
     "publishedAt": "2026-12-31T06:57:46.000Z"
+  },
+  {
+    "id": "f13af7b9f2a00f6f",
+    "title": "Cape Verde, Antonelli, Valkyries and more: Top six sports moments of 2026",
+    "summary": "From football and basketball to athletics and Formula 1, Al Jazeera selects its highlights from the last 12 months.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/31/antonelli-cape-verde-valkyries-sawe-olympics-top-moments-2026?traffic_source=rss",
+    "publishedAt": "2026-12-31T06:56:22.000Z"
+  },
+  {
+    "id": "68c4022f83fb71f6",
+    "title": "Trump signs order banning money transfers to Somalia from or through US",
+    "summary": "Trump bans money transfers to Somalia, where remittances account for nearly a quarter of the country’s GDP.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss",
+    "publishedAt": "2026-12-31T06:53:03.000Z"
   },
   {
     "id": "a4596e44aa19eb89",
@@ -333,6 +432,15 @@
     "publishedAt": "2026-12-31T01:52:39.000Z"
   },
   {
+    "id": "06953b0a250d67bf",
+    "title": "Woolworths reveals $1 billion cost of cyber attack",
+    "summary": "In a statement to the ASX, Woolworths puts the cost of the early December cyber attack on the retailer at $1 billion.",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270",
+    "publishedAt": "2026-12-31T01:39:03.000Z"
+  },
+  {
     "id": "4f75d71856f2853d",
     "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
     "summary": "Brodie Trembath, 24, did not apply for bail during brief court appearance after crash in Greta on Wednesday night.",
@@ -477,6 +585,15 @@
     "publishedAt": "2026-12-30T23:24:36.000Z"
   },
   {
+    "id": "56fee2a72263027f",
+    "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+    "summary": "Russian attacks came as Trump said call with Putin had left him with ‘strong feeling’ that Moscow wanted to end war.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+    "publishedAt": "2026-12-30T23:18:16.000Z"
+  },
+  {
     "id": "a28f48856440442d",
     "title": "The 'quiet' Indian films that made a mark in 2026",
     "summary": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
@@ -538,6 +655,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
     "publishedAt": "2026-12-30T22:30:00.000Z"
+  },
+  {
+    "id": "4a8b0ecc7452ae2a",
+    "title": "Consumers urged to check credit scores after Equifax breach",
+    "summary": "Consumers are advised to be vigilant to fraud attempts after Equifax confirmed an unauthorised third party had accessed some credit files.",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-31/equifax-customers-fraudulent-loan-pepper-money/107546766",
+    "publishedAt": "2026-12-30T22:12:35.000Z"
   },
   {
     "id": "e50ccd7b9ce18ea3",
@@ -1116,6 +1242,15 @@
     "publishedAt": "2026-12-30T14:53:00.000Z"
   },
   {
+    "id": "d65128c22ce1730f",
+    "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
+    "summary": "Joint List calls for investigation into events at match against Bnei Sakhnin and Israeli FA’s failure to act against anti-Arab incitement.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
+    "publishedAt": "2026-12-30T14:36:14.000Z"
+  },
+  {
     "id": "badec3de3b520114",
     "title": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
     "summary": "After nearly two years of tariffs, none of the stated goals of more manufacturing, jobs and tax revenue have come true.",
@@ -1213,140 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/pentagon-china-advanced-military-capabilities-concerns-grow-taiwan-139255929",
     "publishedAt": "2026-12-30T13:30:30.000Z"
-  },
-  {
-    "id": "31cb13985b1539cf",
-    "title": "Pope urges urgent talks between US and Cuba and affirms respect of Cuban sovereignty",
-    "summary": "Pope Leo XIV calls for urgent talks between the United States and Cuba following U.S. military strikes on the island.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/pope-urges-urgent-talks-us-cuba-affirms-respect-139255588",
-    "publishedAt": "2026-12-30T13:30:29.000Z"
-  },
-  {
-    "id": "666ba2f85231748b",
-    "title": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire",
-    "summary": "Russia and Ukraine have begun the final stage of their largest prisoner of war swap, according to Russian state news agencies.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/russia-hits-ukrainian-military-energy-sites-ahead-pow-139255185",
-    "publishedAt": "2026-12-30T13:30:27.000Z"
-  },
-  {
-    "id": "92639ef865f6a12e",
-    "title": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
-    "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
-    "publishedAt": "2026-12-30T13:27:36.000Z"
-  },
-  {
-    "id": "900ef66c7daa1c52",
-    "title": "Nigeria police launch manhunt for Afrobeats star after 3 die in concert unrest",
-    "summary": "Nigerian police have opened an investigation into the deaths of three people during unrest at a concert after Afrobeats star Seyi Vibez failed to appear.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/nigeria-police-launch-manhunt-afrobeats-star-after-3-139257029",
-    "publishedAt": "2026-12-30T13:06:29.000Z"
-  },
-  {
-    "id": "c8ecf6b763434891",
-    "title": "Pope raises concern over welfare of Cuban people after US attack",
-    "summary": "Leo urges Washington and Havana to peacefully resolve confrontation in first public response to strike on naval shipyard.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/30/pope-concern-welfare-cuba-us-attack",
-    "publishedAt": "2026-12-30T13:02:45.000Z"
-  },
-  {
-    "id": "4183bcab76f7f831",
-    "title": "Burnham ‘downgrading aspirations’ on housebuilding, says former Starmer policy chief",
-    "summary": "Stuart Ingham, who led policy unit under last PM, urges Downing Street to do more to meet 1.5m homes pledge.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/society/2026/dec/30/andy-burnham-housebuilding-pledge-stuart-ingham",
-    "publishedAt": "2026-12-30T13:00:22.000Z"
-  },
-  {
-    "id": "522bb42574d3ad37",
-    "title": "UK cinema is set to top £1bn at the box office – but has it really bounced back?",
-    "summary": "Industry lauds boom in revenue but is worried by fall in admissions as habits change and cost of living crisis bites.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/film/2026/dec/30/uk-cinema-box-office-boom-revenue",
-    "publishedAt": "2026-12-30T13:00:22.000Z"
-  },
-  {
-    "id": "fd86ad8301a2c024",
-    "title": "How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report",
-    "summary": "Rising costs, inflation and the advance of AI mark 2027 as a challenging year for UK households and workers.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report?traffic_source=rss",
-    "publishedAt": "2026-12-30T12:53:38.000Z"
-  },
-  {
-    "id": "d17a077e69516ae6",
-    "title": "Aldi’s takings in run-up to Christmas flatline despite record 65m transactions",
-    "summary": "Retailer sold 6.2m bottles of sparkling wine, 30m mince pies, 47m pigs in blankets and 500,000 fresh turkey items.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
-    "publishedAt": "2026-12-30T12:53:11.000Z"
-  },
-  {
-    "id": "d3eb8bf621479b38",
-    "title": "New Dune film to be released in China despite cancellation of premiere",
-    "summary": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cvzeede52dldo",
-    "publishedAt": "2026-12-30T12:51:21.000Z"
-  },
-  {
-    "id": "ce9200d939d6a945",
-    "title": "German police suspect Leverkusen explosion that killed eight was deliberate",
-    "summary": "A 56-year-old suspect was seriously injured during the incident and remains in a critical condition.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate?traffic_source=rss",
-    "publishedAt": "2026-12-30T12:49:36.000Z"
-  },
-  {
-    "id": "d85ea1cce0c1f18c",
-    "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
-    "summary": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
-    "publishedAt": "2026-12-30T12:46:19.000Z"
-  },
-  {
-    "id": "0ffa67861da81e1d",
-    "title": "Glasgow police investigate assault on woman at protest over US attack on Cuba",
-    "summary": "Scuffles broke out in Glasgow between pro-Cuba demonstrators and masked counter-protesters after US strikes on Havana.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/30/glasgow-police-investigate-assault-woman-protest-us-attack-on-cuba",
-    "publishedAt": "2026-12-30T12:45:42.000Z"
-  },
-  {
-    "id": "6221eface517739a",
-    "title": "Santos goalkeeper Diogenes missing after speedboat accident in Brazil",
-    "summary": "Diogenes, 25, is unaccounted for, while authorities confirmed three deaths from the speedboat accident on Tuesday.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss",
-    "publishedAt": "2026-12-30T12:42:22.000Z"
-  },
-  {
-    "id": "af7437a912bdb0ce",
-    "title": "First Thing: UN security council members denounce US attack on Cuba",
-    "summary": "The US was diplomatically isolated as world powers united in calling the attack on Cuba a breach of international law. Plus, the recruits who say they were tricked into enlisting in the Russian military.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/30/first-thing-un-security-council-members-denounce-us-attack-on-cuba",
-    "publishedAt": "2026-12-30T12:31:01.000Z"
   }
 ]
