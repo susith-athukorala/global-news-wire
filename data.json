@@ -1,5 +1,59 @@
 [
   {
+    "id": "7dcc7f92c1b31e84",
+    "title": "Tens of thousands of NHS patients needing urgent care taken to hospital by taxi",
+    "summary": "Exclusive: Widespread use of taxis across England and Scotland has sparked fears patients could deteriorate en route.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2026/dec/31/nhs-patients-urgent-care-hospital-taxi",
+    "publishedAt": "2026-12-31T13:00:51.000Z"
+  },
+  {
+    "id": "31d5823e014c1b5f",
+    "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
+    "summary": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo",
+    "publishedAt": "2026-12-31T12:34:04.000Z"
+  },
+  {
+    "id": "9619b3356de8115f",
+    "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+    "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
+    "publishedAt": "2026-12-31T12:33:17.000Z"
+  },
+  {
+    "id": "1448d8ae42c38b76",
+    "title": "Turkish football fans set to unite at New Year’s march for Gaza in Istanbul",
+    "summary": "Pro-Palestinian flags and banners have become a regular sight in Turkish stadiums amid Israel's genocidal war on Gaza.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul?traffic_source=rss",
+    "publishedAt": "2026-12-31T12:29:02.000Z"
+  },
+  {
+    "id": "54ef77b7b814b0aa",
+    "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+    "summary": "A powerful storm is upending New Year's plans across California. And, Morning Edition hosts revisit the conversations that stayed with them in 2026.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+    "publishedAt": "2026-12-31T12:23:21.000Z"
+  },
+  {
+    "id": "026ab7ddcd9e4c36",
+    "title": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
+    "summary": "Assassinations mark the continuation of Israel’s covert operations, alongside open conflict.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss",
+    "publishedAt": "2026-12-31T12:12:55.000Z"
+  },
+  {
     "id": "4d35ff6bdd56ff49",
     "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
     "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
@@ -133,6 +187,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/death-toll-serbias-factory-blasts-climbs-21-139277507",
     "publishedAt": "2026-12-31T11:02:03.000Z"
+  },
+  {
+    "id": "56d0ec3aec7e534f",
+    "title": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
+    "summary": "Cuban American congressman Mario Díaz-Balart says country has no Delcy Rodríguez equivalent but predicts government will fall before Trump leaves office.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
+    "publishedAt": "2026-12-31T11:00:49.000Z"
   },
   {
     "id": "74aa5d77c12e228f",
@@ -1278,75 +1341,12 @@
     "publishedAt": "2026-12-30T18:09:22.000Z"
   },
   {
-    "id": "e0bd02f144ea21bc",
-    "title": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?",
-    "summary": "Leaked video of Luca de Meo calling luxury brand’s top clients ‘crazies’ triggered sell-off of shares in parent company Kering.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/30/how-bad-business-will-gucci-boss-comments-be",
-    "publishedAt": "2026-12-30T18:02:05.000Z"
-  },
-  {
-    "id": "5793da109cb2c143",
-    "title": "Older people sharper than their parents with 'ageing postponed by a decade'",
-    "summary": "A recent study suggests people entering old age now have better memory than their parents. We asked experts about how to prepare your mind and body for retirement.",
-    "category": "Economy",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/health/2026-12-31/aging-retirement-memory-brain-better-than-previous-generations/107501056",
-    "publishedAt": "2026-12-30T18:00:00.000Z"
-  },
-  {
-    "id": "d6c1112b24b63154",
-    "title": "Hundreds of manatees take refuge from cold snap in waters of Florida state park",
-    "summary": "More than 500 of the marine mammals throng Blue Spring state park as temperatures in St Johns River plummet.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/30/manatees-florida-cold-snap-state-park",
-    "publishedAt": "2026-12-30T17:59:14.000Z"
-  },
-  {
-    "id": "b169dba35971ea08",
-    "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-    "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+    "id": "dd701e58f1a0b865",
+    "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+    "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
     "category": "World",
     "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o",
-    "publishedAt": "2026-12-30T17:50:01.000Z"
-  },
-  {
-    "id": "3fd5acabf240b323",
-    "title": "Why does the NHS use private ambulances and how much does it pay for them?",
-    "summary": "Six of England’s 11 ambulance services used independent providers in 2025-26.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/society/2026/dec/30/explainer-nhs-use-private-ambulances-health",
-    "publishedAt": "2026-12-30T17:43:03.000Z"
-  },
-  {
-    "id": "42ab27308befdc1b",
-    "title": "Spain’s king nominates right-wing leader to face parliamentary PM vote",
-    "summary": "The leader of the far-right Vox party has pledged its full support for the right-wing People’s Party's candidate.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss",
-    "publishedAt": "2026-12-30T17:42:11.000Z"
-  },
-  {
-    "id": "7c584def3250970c",
-    "title": "Man charged with murder after his mother found dead at south London home",
-    "summary": "Joseph Carew is accused of killing Melanie Carew at her home in Dulwich Village.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/30/man-charged-murder-of-mother-body-found-south-london-home",
-    "publishedAt": "2026-12-30T17:39:51.000Z"
-  },
-  {
-    "id": "48e2738938498dbd",
-    "title": "Massive storm slams California, flooding towns and prompting Yosemite to close",
-    "summary": "Santa Cruz and Monterey counties saw nearly 6in of rain as Yosemite is forecast to receive up to 12in over next two days.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/30/california-flooding-storms-yosemite",
-    "publishedAt": "2026-12-30T17:38:22.000Z"
+    "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo",
+    "publishedAt": "2026-12-30T18:02:06.000Z"
   }
 ]
