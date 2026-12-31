@@ -1,5 +1,32 @@
 [
   {
+    "id": "e0cc1ddcd5f8f04e",
+    "title": "MBE for campaigner who got menopause on curriculum",
+    "summary": "Diane Danzebrink pushes for change since experiencing the \"woeful\" lack of information on menopause.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cr899y9vvx8zo",
+    "publishedAt": "2026-12-31T06:31:45.000Z"
+  },
+  {
+    "id": "b8817282a650df80",
+    "title": "End of half-price fares drives 18,000 Victorians to purchase annual myki",
+    "summary": "Victoria's discounted public transport fares end on January 2, but thousands of commuters are seeking to lock in savings with annual passes.",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-31/vic-half-price-public-transport-pass-purchases/107547318",
+    "publishedAt": "2026-12-31T06:30:30.000Z"
+  },
+  {
+    "id": "bb9e67362f9b5225",
+    "title": "Turning Point USA cuts ties with Australian offshoot, saying it has ‘zero interest’ in the country",
+    "summary": "Australian leader Joel Jammal denies claims it was never an official chapter of US organisation founded by the late Charlie Kirk, as accusations fly over Israel.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/31/turning-point-usa-australia-offshoot-ntwnfb",
+    "publishedAt": "2026-12-31T06:18:30.000Z"
+  },
+  {
     "id": "57fe0ed7d23c246c",
     "title": "Astronaut wants to inspire more girls into space",
     "summary": "Dr Rosemary Coogan, who was raised in Brighton, is set for a space mission by 2030.",
@@ -27,6 +54,15 @@
     "publishedAt": "2026-12-31T06:10:39.000Z"
   },
   {
+    "id": "7d679721b22e1ff3",
+    "title": "Lando Norris, Olympic champions recognised in UK’s New Year Honours list",
+    "summary": "Norris, who won his first F1 title with McLaren in ‌2025, was ​awarded an MBE for services to motorsport and charity.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/31/lando-norris-mclaren-f1-uk-king-charles-new-year-honours-list?traffic_source=rss",
+    "publishedAt": "2026-12-31T06:01:34.000Z"
+  },
+  {
     "id": "20ed6ef775f00e4e",
     "title": "After 30 years, is the ANC’s domination of South African politics fading?",
     "summary": "Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent elections.",
@@ -52,6 +88,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/uk-news/2026/dec/31/belfast-racist-attacks-june-2026-victims-aftermath",
     "publishedAt": "2026-12-31T06:00:42.000Z"
+  },
+  {
+    "id": "60681a4a72ba6520",
+    "title": "AI in 2027: What experts and investment banks predict",
+    "summary": "AI spending is set to keep surging in 2027, with more AI agents at work and bigger security threats.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict?traffic_source=rss",
+    "publishedAt": "2026-12-31T05:52:50.000Z"
   },
   {
     "id": "dfae56851528bb13",
@@ -1152,6 +1197,15 @@
     "publishedAt": "2026-12-30T13:27:36.000Z"
   },
   {
+    "id": "900ef66c7daa1c52",
+    "title": "Nigeria police launch manhunt for Afrobeats star after 3 die in concert unrest",
+    "summary": "Nigerian police have opened an investigation into the deaths of three people during unrest at a concert after Afrobeats star Seyi Vibez failed to appear.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/nigeria-police-launch-manhunt-afrobeats-star-after-3-139257029",
+    "publishedAt": "2026-12-30T13:06:29.000Z"
+  },
+  {
     "id": "c8ecf6b763434891",
     "title": "Pope raises concern over welfare of Cuban people after US attack",
     "summary": "Leo urges Washington and Havana to peacefully resolve confrontation in first public response to strike on naval shipyard.",
@@ -1294,59 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
     "publishedAt": "2026-12-30T12:12:35.000Z"
-  },
-  {
-    "id": "29ab55ff0eeccb2e",
-    "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
-    "summary": "President Trump pointed to Cuba's evolving drone capabilities as justification for strikes but experts cast doubt.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
-    "publishedAt": "2026-12-30T12:02:58.000Z"
-  },
-  {
-    "id": "cc49136c7c5dc7a2",
-    "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
-    "summary": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
-    "publishedAt": "2026-12-30T12:01:59.000Z"
-  },
-  {
-    "id": "0e070734b7587e29",
-    "title": "New York on the Potomac: Big Apple politicians will have outsize role in DC",
-    "summary": "In 2027, the top federal offices will be held by New Yorkers: Donald Trump, Chuck Schumer and Hakeem Jeffries.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/30/new-york-schumer-jeffries-trump-washington",
-    "publishedAt": "2026-12-30T12:00:20.000Z"
-  },
-  {
-    "id": "782e88b45adc2b97",
-    "title": "Gigs, AI and the hellish job hunt in today’s San Francisco",
-    "summary": "The AI boom has completely changed life in San Francisco, especially for job seekers.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
-    "publishedAt": "2026-12-30T12:00:20.000Z"
-  },
-  {
-    "id": "a5f19431adc4e47e",
-    "title": "In 2026, filmmaking turned to the artifice of storytelling",
-    "summary": "As reality and fiction blended with the proliferation of AI, storytellers went meta: Reality TV stars broke the fourth wall. Nathan Fielder went behind the scenes.",
-    "category": "Technology",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/30/nx-s1-6095111/2026-in-review-you-can-see-everything-reality-tv-movies-digger",
-    "publishedAt": "2026-12-30T12:00:00.000Z"
-  },
-  {
-    "id": "4b11ea14a046ac84",
-    "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
-    "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko",
-    "publishedAt": "2026-12-30T11:56:25.000Z"
   }
 ]
