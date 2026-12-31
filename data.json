@@ -1,5 +1,50 @@
 [
   {
+    "id": "5f9eb477f60146ed",
+    "title": "Australian supermarket chain expects to resume online services",
+    "summary": "Australia’s largest supermarket chain Woolworths Group says it expects to resume online shopping and delivery services in January following cyberattacks.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/australian-supermarket-chain-expects-resume-online-services-january-139275254",
+    "publishedAt": "2026-12-31T04:05:55.000Z"
+  },
+  {
+    "id": "622f5f3c7a5090ff",
+    "title": "Panama’s ex-President Martinelli sentenced to 10 years in prison in Odebrecht bribery scandal",
+    "summary": "A Panamanian court has convicted former President Ricardo Martinelli of money laundering and sentenced him to 10 years in prison.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/panamas-president-martinelli-sentenced-10-years-prison-odebrecht-139273589",
+    "publishedAt": "2026-12-31T04:04:12.000Z"
+  },
+  {
+    "id": "511f6a982e8f7ce6",
+    "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+    "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o",
+    "publishedAt": "2026-12-31T04:03:45.000Z"
+  },
+  {
+    "id": "483c4680b96e04d2",
+    "title": "Ice cream maker apologises as supply problems prompt customer 'angst'",
+    "summary": "In-store shortages of Golden North ice cream products have left freezers empty and customers frosty, prompting an apology from the company which says it is working \"to restore supply as quickly as possible\".",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2026-12-31/golden-north-acknowledges-ice-cream-supply-issue/107547004",
+    "publishedAt": "2026-12-31T03:28:58.000Z"
+  },
+  {
+    "id": "e414d5883d1d82b1",
+    "title": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
+    "summary": "Despite the end of its mandate, UNIFIL will complete its withdrawal from Lebanon by the end of 2027.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
+    "publishedAt": "2026-12-31T03:03:33.000Z"
+  },
+  {
     "id": "686b23e7f8dc84c0",
     "title": "Indonesia’s Papua ‘trapped in a spiral of violence’, decades after Dutch rule",
     "summary": "Papuan leaders call for peace talks after riots kill at least 62 in a conflict that dates to the end of colonial rule.",
@@ -945,6 +990,15 @@
     "publishedAt": "2026-12-30T13:36:34.000Z"
   },
   {
+    "id": "666ba2f85231748b",
+    "title": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire",
+    "summary": "Russia and Ukraine have begun the final stage of their largest prisoner of war swap, according to Russian state news agencies.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/russia-hits-ukrainian-military-energy-sites-ahead-pow-139255185",
+    "publishedAt": "2026-12-30T13:30:27.000Z"
+  },
+  {
     "id": "92639ef865f6a12e",
     "title": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
     "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
@@ -1294,59 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
     "publishedAt": "2026-12-30T10:47:35.000Z"
-  },
-  {
-    "id": "b5b52b40622d2676",
-    "title": "Five moments that defined the U.S.-Cuba relationship",
-    "summary": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says.",
-    "category": "World",
-    "source": "NPR",
-    "link": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
-    "publishedAt": "2026-12-30T10:45:00.000Z"
-  },
-  {
-    "id": "88faa732657f77dd",
-    "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
-    "summary": "All five crew members are now dead - investigators are trying to determine the cause of the crash.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmgee132pp40o",
-    "publishedAt": "2026-12-30T10:28:38.000Z"
-  },
-  {
-    "id": "37b43eef8ed773f2",
-    "title": "Pentagon says China has advanced its military capabilities as Taiwan concerns grow",
-    "summary": "An annual Pentagon assessment says China’s military increased its pace of operations around Taiwan and enhanced its combat ability in 2025.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/pentagon-china-advanced-military-capabilities-concerns-grow-taiwan-139255929",
-    "publishedAt": "2026-12-30T10:27:42.000Z"
-  },
-  {
-    "id": "31cb13985b1539cf",
-    "title": "Pope urges urgent talks between US and Cuba and affirms respect of Cuban sovereignty",
-    "summary": "Pope Leo XIV calls for urgent talks between the United States and Cuba following U.S. military strikes on the island.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/pope-urges-urgent-talks-us-cuba-affirms-respect-139255588",
-    "publishedAt": "2026-12-30T10:26:04.000Z"
-  },
-  {
-    "id": "4131c4d733277621",
-    "title": "New woodland on course for half a million trees",
-    "summary": "The project aims to increase tree coverage in Lincolnshire, which is among the lowest in the UK.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c68j4d3g3z30o",
-    "publishedAt": "2026-12-30T10:19:59.000Z"
-  },
-  {
-    "id": "e318ea30f6724a44",
-    "title": "Russ Winstanley, pioneering northern soul DJ, dies aged 74",
-    "summary": "‘Mr Wigan Casino’ turned nightclub into venue that drew more than 4m visitors before becoming star in his own right.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/music/2026/dec/30/russ-winstanley-pioneering-northern-soul-dj-wigan-casino-dies",
-    "publishedAt": "2026-12-30T10:04:54.000Z"
   }
 ]
