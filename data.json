@@ -1,5 +1,23 @@
 [
   {
+    "id": "647a591401b88a26",
+    "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+    "summary": "Republican ally to replace Mike Waltz, who is leaving UN envoy role to become White House press secretary.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
+    "publishedAt": "2026-12-31T22:48:10.000Z"
+  },
+  {
+    "id": "b1ff2501edfc2a10",
+    "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+    "summary": "The appointment comes as Mike Waltz prepares to leave his UN post for a new role in the White House.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
+    "publishedAt": "2026-12-31T22:27:48.000Z"
+  },
+  {
     "id": "7b4dfad403fa59c1",
     "title": "Building strength without weights",
     "summary": "Lifting weights isn't the only way to build strength and muscle. Research shows bodyweight exercises can go a long way.",
@@ -1330,23 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/panamas-president-martinelli-sentenced-10-years-prison-odebrecht-139273589",
     "publishedAt": "2026-12-31T04:04:12.000Z"
-  },
-  {
-    "id": "511f6a982e8f7ce6",
-    "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-    "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o",
-    "publishedAt": "2026-12-31T04:03:45.000Z"
-  },
-  {
-    "id": "483c4680b96e04d2",
-    "title": "Ice cream maker apologises as supply problems prompt customer 'angst'",
-    "summary": "In-store shortages of Golden North ice cream products have left freezers empty and customers frosty, prompting an apology from the company which says it is working \"to restore supply as quickly as possible\".",
-    "category": "Economy",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-31/golden-north-acknowledges-ice-cream-supply-issue/107547004",
-    "publishedAt": "2026-12-31T03:28:58.000Z"
   }
 ]
