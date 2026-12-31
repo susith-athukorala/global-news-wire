@@ -1,5 +1,23 @@
 [
   {
+    "id": "143c0eda83aee6e1",
+    "title": "England's record-breaking coastal path facing rerouting in battle with sea",
+    "summary": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o",
+    "publishedAt": "2026-12-31T00:10:50.000Z"
+  },
+  {
+    "id": "187c476da27a7bc8",
+    "title": "Millions of workers to gain stronger unfair dismissal rights from Friday",
+    "summary": "Continued implementation of Employment Rights Act grants protection to qualifying employees after six months.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday",
+    "publishedAt": "2026-12-31T00:01:34.000Z"
+  },
+  {
     "id": "8b31d36d2646bb17",
     "title": "Black and Asian women significantly less likely to have successful IVF, study finds",
     "summary": "Exclusive: UK researchers find disparities in live birth rates persist even after accounting for age, BMI and socioeconomic status.",
@@ -124,6 +142,15 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/30/nx-s1-6081173/how-to-safely-pop-your-bubbly-this-new-years",
     "publishedAt": "2026-12-30T21:48:17.000Z"
+  },
+  {
+    "id": "5a7d83ea3b9c99d8",
+    "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+    "summary": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+    "publishedAt": "2026-12-30T21:20:02.000Z"
   },
   {
     "id": "3d7a537499796dae",
@@ -1321,32 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/features/longform/2026/12/30/as-a-crypto-millionaire-eyes-its-coast-nevis-debates-its-future?traffic_source=rss",
     "publishedAt": "2026-12-30T07:29:05.000Z"
-  },
-  {
-    "id": "5423ff9ecde05464",
-    "title": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
-    "summary": "Gaza correspondent Maram Humaid writes on trying to return to normal in Gaza, even when the reality is anything but that.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss",
-    "publishedAt": "2026-12-30T07:24:08.000Z"
-  },
-  {
-    "id": "e9c029719f129f59",
-    "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
-    "summary": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo",
-    "publishedAt": "2026-12-30T07:09:20.000Z"
-  },
-  {
-    "id": "72cd96f77cba871d",
-    "title": "Oxford museum to revamp exhibits to end racist portrayal of cultures",
-    "summary": "Pitt Rivers Museum will revise displays to reject colonial framing of specific groups as either ‘savage’ or ‘civilised’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/education/2026/dec/30/oxford-pitt-rivers-museum-exhibits-colonialism-cultures",
-    "publishedAt": "2026-12-30T07:00:15.000Z"
   }
 ]
