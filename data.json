@@ -1,5 +1,32 @@
 [
   {
+    "id": "03d054c8497b2ae5",
+    "title": "Cuba opposition leader released after 57-hour detention, NGO says",
+    "summary": "Cuban authorities have moved dissident Cuesta Morua from detention to indefinite house arrest, according to NGO.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss",
+    "publishedAt": "2026-12-31T19:42:42.000Z"
+  },
+  {
+    "id": "91393f87ac70a696",
+    "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
+    "summary": "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
+    "publishedAt": "2026-12-31T19:25:01.000Z"
+  },
+  {
+    "id": "34c030b3d1b9d5fa",
+    "title": "In rare move, Trump administration continues TPS legal status for Ukraine",
+    "summary": "The US has ended Temporary Protected Status for 15 countries in a controversial immigration enforcement initiative.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss",
+    "publishedAt": "2026-12-31T19:18:22.000Z"
+  },
+  {
     "id": "a5df34e24a2fae54",
     "title": "Hungarian police to probe possible racist motive in fatal shooting of Roma girl",
     "summary": "Prime Minister P&eacute;ter Magyar says police will investigate potential racist motives behind the fatal shooting of a nine-year-old Roma girl in Hungary.",
@@ -412,6 +439,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/man-fatally-shoots-9-year-roma-girl-hungary-139270268",
     "publishedAt": "2026-12-31T13:06:14.000Z"
+  },
+  {
+    "id": "1d26b73c5c79576f",
+    "title": "Australian military was authorised to shoot down hijacked planes at 2006 Commonwealth Games, cabinet papers reveal",
+    "summary": "Despite assessing likelihood of an airborne terrorist attack on Melbourne as low, government warned its consequences could be catastrophic.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2027/jan/01/australian-military-were-authorised-to-shoot-down-hijacked-planes-at-2006-commonwealth-games-cabinet-papers-reveal",
+    "publishedAt": "2026-12-31T13:05:52.000Z"
   },
   {
     "id": "6bf75247522c8fbe",
@@ -1312,41 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
     "publishedAt": "2026-12-31T01:52:39.000Z"
-  },
-  {
-    "id": "06953b0a250d67bf",
-    "title": "Woolworths reveals $1 billion cost of cyber attack",
-    "summary": "In a statement to the ASX, Woolworths puts the cost of the early December cyber attack on the retailer at $1 billion.",
-    "category": "Economy",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270",
-    "publishedAt": "2026-12-31T01:39:03.000Z"
-  },
-  {
-    "id": "4f75d71856f2853d",
-    "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
-    "summary": "Brodie Trembath, 24, did not apply for bail during brief court appearance after crash in Greta on Wednesday night.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb",
-    "publishedAt": "2026-12-31T01:31:06.000Z"
-  },
-  {
-    "id": "b8fff77c40aa3dac",
-    "title": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
-    "summary": "Following the US strikes, rights groups report a surge in dissident arrests and surveillance under the Cuban government.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
-    "publishedAt": "2026-12-31T01:25:51.000Z"
-  },
-  {
-    "id": "c8f2451e28edfad6",
-    "title": "Can the food we eat boost our mood?",
-    "summary": "There is a deep connection between our mind and our gut - so could the right foods boost our mental health?",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cwddd7l337pqo",
-    "publishedAt": "2026-12-31T01:18:06.000Z"
   }
 ]
