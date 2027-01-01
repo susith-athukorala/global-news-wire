@@ -1,5 +1,14 @@
 [
   {
+    "id": "34ac66b1802a1665",
+    "title": "Kiefer Sutherland charged with three misdemeanors after alleged assault of Uber driver",
+    "summary": "Actor known for role in TV show 24 charged with assault, battery and criminal threats against Rafael Manvelyan, previously claiming he acted in self-defense.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/culture/2027/jan/01/kiefer-sutherland-charged-alleged-assault-uber-driver",
+    "publishedAt": "2027-01-01T03:16:35.000Z"
+  },
+  {
     "id": "616f10f1997986f9",
     "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
     "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
@@ -7,6 +16,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
     "publishedAt": "2027-01-01T02:52:11.000Z"
+  },
+  {
+    "id": "8dfcec0aec29f300",
+    "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+    "summary": "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+    "publishedAt": "2027-01-01T02:47:11.000Z"
   },
   {
     "id": "51592bf72dd0aafd",
@@ -1330,23 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
     "publishedAt": "2026-12-31T07:20:23.000Z"
-  },
-  {
-    "id": "82a69608fc22fad0",
-    "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
-    "summary": "Bus plunged off a highway in the Tortum district of Erzurum province and overturned.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss",
-    "publishedAt": "2026-12-31T07:17:31.000Z"
-  },
-  {
-    "id": "9a70c5bfbe673982",
-    "title": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
-    "summary": "Sudanese families want to return home, reopen businesses and get their children back to school.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss",
-    "publishedAt": "2026-12-31T07:14:10.000Z"
   }
 ]
