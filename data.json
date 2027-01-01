@@ -1,5 +1,59 @@
 [
   {
+    "id": "5bb84ed341b54e9e",
+    "title": "Explosions reported in Iranian cities after Trump meets with security aides",
+    "summary": "Extent of explosions in Tehran and Mashhad not immediately clear.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+    "publishedAt": "2027-01-01T22:58:36.000Z"
+  },
+  {
+    "id": "c52b6548a7290428",
+    "title": "How 'Dry January' caught on",
+    "summary": "\"Dry January\" is the practice of not drinking for the first month of the new year. The phrase is trademarked, and began in 2011 with one person.",
+    "category": "Health",
+    "source": "NPR",
+    "link": "https://www.npr.org/2027/01/01/nx-s1-5662527-e1/how-dry-january-caught-on",
+    "publishedAt": "2027-01-01T22:57:32.000Z"
+  },
+  {
+    "id": "1901c2b0aa43b24e",
+    "title": "UK migrant crossings fall to lowest level in six years in 2026",
+    "summary": "About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
+    "publishedAt": "2027-01-01T22:52:42.000Z"
+  },
+  {
+    "id": "76f3236b6853c426",
+    "title": "For decades, this sculptor has carved the faces of famous Georgians in huge boulders",
+    "summary": "Near the Republic of Georgia's border with Russia, a sculptor has been spent 40 years carving monumental statues of his eminent countrymen in stone.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2027/01/01/nx-s1-6085668/for-decades-this-sculptor-has-carved-the-faces-of-famous-georgians-in-huge-boulders",
+    "publishedAt": "2027-01-01T22:42:49.000Z"
+  },
+  {
+    "id": "debe8cc48d5856d8",
+    "title": "Did Iran supply Cuba with drones? What we know about US claims",
+    "summary": "The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+    "publishedAt": "2027-01-01T22:32:50.000Z"
+  },
+  {
+    "id": "19c9dcd23f1fcea3",
+    "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+    "summary": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o",
+    "publishedAt": "2027-01-01T22:23:24.000Z"
+  },
+  {
     "id": "95fee147e0344bf2",
     "title": "Man in custody after woman dies and another hospitalised after alleged attack in WA",
     "summary": "Public helps track down Tristan Lemuel Archer, 37, after Friday morning incident.",
@@ -684,6 +738,15 @@
     "publishedAt": "2027-01-01T10:43:59.000Z"
   },
   {
+    "id": "9b5a1a8e0d44138b",
+    "title": "Energy bills rise for millions as price cap jumps by 26%",
+    "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
+    "publishedAt": "2027-01-01T10:43:50.000Z"
+  },
+  {
     "id": "be1b4c366e17630e",
     "title": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
     "summary": "Cuba has stressed that the US should respect Havana's sovereignty and international law.",
@@ -1143,6 +1206,15 @@
     "publishedAt": "2027-01-01T04:47:57.000Z"
   },
   {
+    "id": "24809cbc963cae25",
+    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+    "publishedAt": "2027-01-01T04:10:27.000Z"
+  },
+  {
     "id": "823e2d0cca0dc335",
     "title": "Data stolen as cyber breaches impact mycar, Peter Alexander and Smiggle",
     "summary": "mycar says partial credit card information for customers who booked services online may have been accessed, while Peter Alexander and Smiggle say the breach of their systems was limited to names, email addresses and some telephone numbers.",
@@ -1276,77 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo",
     "publishedAt": "2027-01-01T01:08:55.000Z"
-  },
-  {
-    "id": "63975b2fbf239524",
-    "title": "European leaders address war, economic challenges in New Year messages",
-    "summary": "From Ukraine to Italy, leaders call for greater security and reflect on the financial pressures facing households.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
-    "publishedAt": "2027-01-01T01:05:39.000Z"
-  },
-  {
-    "id": "75bea70008d1f0bb",
-    "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
-    "summary": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
-    "publishedAt": "2027-01-01T01:02:27.000Z"
-  },
-  {
-    "id": "32b2aa975a82a95b",
-    "title": "Betting on the Cuba strike: What we know",
-    "summary": "US enacts new law banning bets on wars as Polymarket traders again reap profits minutes after Cuba attack.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
-    "publishedAt": "2027-01-01T00:58:06.000Z"
-  },
-  {
-    "id": "ae70b97cb62fb754",
-    "title": "South Africans turn to drones to help tackle sky-high crime rate",
-    "summary": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo",
-    "publishedAt": "2027-01-01T00:38:44.000Z"
-  },
-  {
-    "id": "4670c852774a32fc",
-    "title": "Kenya aid cuts deepen refugee hunger",
-    "summary": "More than 625,000 refugees risk losing food assistance as funding runs short.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
-    "publishedAt": "2027-01-01T00:32:37.000Z"
-  },
-  {
-    "id": "d6c575f0f591b79c",
-    "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
-    "summary": "Trump says Canada has been 'ripping us off for years' as he escalates tensions with the US's neighbour.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
-    "publishedAt": "2027-01-01T00:17:15.000Z"
-  },
-  {
-    "id": "3ba7fa6b4caebdab",
-    "title": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
-    "summary": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
-    "publishedAt": "2027-01-01T00:16:17.000Z"
-  },
-  {
-    "id": "6beaa681c1774ac3",
-    "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
-    "summary": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cq62p151y2exo",
-    "publishedAt": "2027-01-01T00:15:13.000Z"
   }
 ]
