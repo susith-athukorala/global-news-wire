@@ -1,5 +1,14 @@
 [
   {
+    "id": "6e393017d0b10fee",
+    "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
+    "summary": "Maria Corina Machado is seeking to pressure the country's interim government to commit to a presidential vote.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
+    "publishedAt": "2027-01-01T19:15:02.000Z"
+  },
+  {
     "id": "916ac3fdaf0e7bcc",
     "title": "Truck explosion in New York City injures eight people",
     "summary": "The blast happened in the East Village neighbourhood at midday and could be heard blocks away.",
@@ -7,6 +16,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o",
     "publishedAt": "2027-01-01T19:12:43.000Z"
+  },
+  {
+    "id": "17a65475ef9c5e2a",
+    "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+    "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
+    "publishedAt": "2027-01-01T19:10:11.000Z"
   },
   {
     "id": "88b3a8ee7786f5d3",
@@ -1330,23 +1348,5 @@
     "source": "NPR",
     "link": "https://www.npr.org/2026/12/31/nx-s1-6095420/building-strength-without-weights",
     "publishedAt": "2026-12-31T21:45:58.000Z"
-  },
-  {
-    "id": "0481d45d231fbeaf",
-    "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
-    "summary": "Killer, who was given new identity, guilty of manslaughter of Martin Brown, four, and Brian Howe, three, in Newcastle.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
-    "publishedAt": "2026-12-31T21:27:09.000Z"
-  },
-  {
-    "id": "c6437b9e2df513b4",
-    "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-    "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
-    "publishedAt": "2026-12-31T21:12:28.000Z"
   }
 ]
