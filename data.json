@@ -1,5 +1,86 @@
 [
   {
+    "id": "6beaa681c1774ac3",
+    "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
+    "summary": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cq62p151y2exo",
+    "publishedAt": "2027-01-01T00:15:13.000Z"
+  },
+  {
+    "id": "9b5a1a8e0d44138b",
+    "title": "Energy bills rise for millions as new price cap kicks in",
+    "summary": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
+    "publishedAt": "2027-01-01T00:03:35.000Z"
+  },
+  {
+    "id": "f4db245343f5e015",
+    "title": "Lifelong smoking ban for under-18s starts in UK",
+    "summary": "Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo",
+    "publishedAt": "2027-01-01T00:03:29.000Z"
+  },
+  {
+    "id": "633d09bfccd6d267",
+    "title": "New Traitors contestants include professional poker player and wrestler",
+    "summary": "Cast of BBC show’s fifth series, which starts on New Year’s Day, also includes a farmer and a metal fabricator who is deaf.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/tv-and-radio/2027/jan/01/new-traitors-contestants-include-professional-poker-player-and-wrestler",
+    "publishedAt": "2027-01-01T00:01:04.000Z"
+  },
+  {
+    "id": "24809cbc963cae25",
+    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+    "publishedAt": "2026-12-31T23:49:15.000Z"
+  },
+  {
+    "id": "87a8158abe55e502",
+    "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
+    "summary": "Xi’s call comes days after Trump suggested Taiwan was part of China, raising concerns in Taipei over US policy.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
+    "publishedAt": "2026-12-31T23:47:25.000Z"
+  },
+  {
+    "id": "986330f993f6c014",
+    "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+    "summary": "Cessation of hostilities could allow much-needed humanitarian access to areas devastated by the Ebola virus.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
+    "publishedAt": "2026-12-31T23:45:46.000Z"
+  },
+  {
+    "id": "9e69d61f50024248",
+    "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
+    "summary": "PM says in new year message that now is the time to get UK ‘back on the right track’ – but makes no mention of energy price cap rise.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
+    "publishedAt": "2026-12-31T23:30:03.000Z"
+  },
+  {
+    "id": "8020f86b46e27ef9",
+    "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+    "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+    "publishedAt": "2026-12-31T23:20:27.000Z"
+  },
+  {
     "id": "647a591401b88a26",
     "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
     "summary": "Republican ally to replace Mike Waltz, who is leaving UN envoy role to become White House press secretary.",
@@ -810,6 +891,15 @@
     "publishedAt": "2026-12-31T11:00:48.000Z"
   },
   {
+    "id": "511f6a982e8f7ce6",
+    "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+    "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o",
+    "publishedAt": "2026-12-31T10:52:37.000Z"
+  },
+  {
     "id": "02bc017524b7ca09",
     "title": "New year flu surge possible after Christmas meet-ups, despite fall in cases",
     "summary": "Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts.",
@@ -1258,95 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
     "publishedAt": "2026-12-31T05:15:51.000Z"
-  },
-  {
-    "id": "36342a12f1a753d3",
-    "title": "Inside the US exit from UNESCO and the $757m left unpaid",
-    "summary": "Washington's departure comes just three years after rejoining the UN agency in part to counter China's influence.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid?traffic_source=rss",
-    "publishedAt": "2026-12-31T05:07:34.000Z"
-  },
-  {
-    "id": "07f34b85bdd79e34",
-    "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
-    "summary": "Garfield plays OpenAI head Sam Altman in Artificial, Simon Rich’s extraordinary story of the tech titan’s rise to power. They talk about vampirism, recipes and the ‘glacial’ speed of awareness about the AI apocalypse.",
-    "category": "Technology",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
-    "publishedAt": "2026-12-31T05:00:44.000Z"
-  },
-  {
-    "id": "3261b27178f81151",
-    "title": "Chinese engines are powering new wave of Russian drones, experts say",
-    "summary": "Many of latest jet-powered drones wreaking havoc in Ukraine appear to include Chinese dual-use technologies.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
-    "publishedAt": "2026-12-31T05:00:43.000Z"
-  },
-  {
-    "id": "7205cbc5c81fd5f4",
-    "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
-    "summary": "Ruling junta’s ‘unlawful’ order could leave Mahamid nomads stateless, say rights groups.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
-    "publishedAt": "2026-12-31T05:00:42.000Z"
-  },
-  {
-    "id": "be472458df72201f",
-    "title": "‘51 years’ of US-Iran tension: why Trump’s timeline has shifted",
-    "summary": "President believes hostility stretches back before Islamic revolution – and oil appears to have much to do with it.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/31/trump-iran-us-president-timeline",
-    "publishedAt": "2026-12-31T05:00:40.000Z"
-  },
-  {
-    "id": "c48be65b5e37df2a",
-    "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
-    "summary": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
-    "publishedAt": "2026-12-31T04:49:39.000Z"
-  },
-  {
-    "id": "ac0bc466c3b7f2ec",
-    "title": "Trump signs legislation to ban Chinese cars from US market",
-    "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
-    "publishedAt": "2026-12-31T04:30:42.000Z"
-  },
-  {
-    "id": "d6e45ab42898ef02",
-    "title": "Starting from nothing: How displaced Yemenis are rebuilding their lives",
-    "summary": "Displacement crisis worsens as host communities lack resources to support families fleeing Yemen's escalating conflict.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives?traffic_source=rss",
-    "publishedAt": "2026-12-31T04:28:35.000Z"
-  },
-  {
-    "id": "5f9eb477f60146ed",
-    "title": "Australian supermarket chain expects to resume online services",
-    "summary": "Australia’s largest supermarket chain Woolworths Group says it expects to resume online shopping and delivery services in January following cyberattacks.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/australian-supermarket-chain-expects-resume-online-services-january-139275254",
-    "publishedAt": "2026-12-31T04:05:55.000Z"
-  },
-  {
-    "id": "622f5f3c7a5090ff",
-    "title": "Panama’s ex-President Martinelli sentenced to 10 years in prison in Odebrecht bribery scandal",
-    "summary": "A Panamanian court has convicted former President Ricardo Martinelli of money laundering and sentenced him to 10 years in prison.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/panamas-president-martinelli-sentenced-10-years-prison-odebrecht-139273589",
-    "publishedAt": "2026-12-31T04:04:12.000Z"
   }
 ]
