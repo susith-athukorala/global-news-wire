@@ -1,5 +1,50 @@
 [
   {
+    "id": "a687d0b178fa96af",
+    "title": "Here's where things stand as US-Iran tensions rise again",
+    "summary": "Concerns about a return to all-out war between the U.S. and Iran are rising again, with both sides making threats and negotiations stalled.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/things-stand-us-iran-tensions-rise-139301163",
+    "publishedAt": "2027-01-01T20:51:20.000Z"
+  },
+  {
+    "id": "6d4482eb5be56a72",
+    "title": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene",
+    "summary": "Four warehouses were destroyed in Havana in U.S. strikes earlier this week.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/havanas-bombed-shipyard-collapsed-roofs-crushed-appliances-scattered-139301428",
+    "publishedAt": "2027-01-01T20:50:55.000Z"
+  },
+  {
+    "id": "79730323f917c2d1",
+    "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
+    "summary": "Britain withdraws diplomatic staff and Israeli military on high alert as Tehran holds talks with neighbours.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+    "publishedAt": "2027-01-01T20:35:00.000Z"
+  },
+  {
+    "id": "bff73eec801992e2",
+    "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+    "summary": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+    "publishedAt": "2027-01-01T20:18:34.000Z"
+  },
+  {
+    "id": "83ff28f5888903f1",
+    "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+    "summary": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+    "publishedAt": "2027-01-01T19:59:05.000Z"
+  },
+  {
     "id": "7f0d2f06287d7a4e",
     "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
     "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
@@ -43,6 +88,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
     "publishedAt": "2027-01-01T18:40:05.000Z"
+  },
+  {
+    "id": "3e535e28811e987e",
+    "title": "How Australian Milo became a household name in South-East Asia",
+    "summary": "It is a source of national pride in Australia, but Milo is ubiquitous in parts South-East Asia.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2027-01-02/australian-milo-popularity-in-south-east-asia/107453832",
+    "publishedAt": "2027-01-01T18:30:00.000Z"
   },
   {
     "id": "155d0ce4b682fb35",
@@ -1294,59 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
     "publishedAt": "2026-12-31T23:45:46.000Z"
-  },
-  {
-    "id": "9e69d61f50024248",
-    "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
-    "summary": "PM says in new year message that now is the time to get UK ‘back on the right track’ – but makes no mention of energy price cap rise.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
-    "publishedAt": "2026-12-31T23:30:03.000Z"
-  },
-  {
-    "id": "8020f86b46e27ef9",
-    "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-    "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-    "publishedAt": "2026-12-31T23:20:27.000Z"
-  },
-  {
-    "id": "647a591401b88a26",
-    "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
-    "summary": "Republican ally to replace Mike Waltz, who is leaving UN envoy role to become White House press secretary.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
-    "publishedAt": "2026-12-31T22:48:10.000Z"
-  },
-  {
-    "id": "8253e7c0a9ec932c",
-    "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-    "summary": "With conflict nearing fifth anniversary there is little evidence that the end is in sight despite Trump’s claims.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
-    "publishedAt": "2026-12-31T22:45:18.000Z"
-  },
-  {
-    "id": "31518b5145a50184",
-    "title": "Ukraine says three people killed during new year truce with Russia",
-    "summary": "Russia and Ukraine accuse each other of breaking their new year truce as another prisoner-of-war swap sees 700 people returned to their homelands.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294",
-    "publishedAt": "2026-12-31T22:40:07.000Z"
-  },
-  {
-    "id": "b1ff2501edfc2a10",
-    "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
-    "summary": "The appointment comes as Mike Waltz prepares to leave his UN post for a new role in the White House.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
-    "publishedAt": "2026-12-31T22:27:48.000Z"
   }
 ]
