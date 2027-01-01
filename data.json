@@ -1,5 +1,68 @@
 [
   {
+    "id": "f712e67b9f040c5b",
+    "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+    "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+    "publishedAt": "2027-01-01T11:03:29.000Z"
+  },
+  {
+    "id": "628333184d4ed554",
+    "title": "Pimlico Plumbers used workaround to avoid classing engineers as workers, supreme court rules",
+    "summary": "Judge says in newly emerged ruling that firm contrived workaround of 2018 decision which would have entitled engineers to sick pay and holiday.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/law/2027/jan/01/pimlico-plumbers-mischief-avoid-classing-engineers-as-workers-supreme-court-rules",
+    "publishedAt": "2027-01-01T11:00:17.000Z"
+  },
+  {
+    "id": "04cdca0372d53a9f",
+    "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+    "summary": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+    "publishedAt": "2027-01-01T10:45:20.000Z"
+  },
+  {
+    "id": "67a6283cef32f99f",
+    "title": "Pope in New Year's message urges peace for world dominated by 'worship of power'",
+    "summary": "Pope Leo XIV ushered in the new year on Friday by calling for peace and salvation for a world dominated by the “worship of power.”",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/pope-new-years-message-urges-peace-salvation-world-139296418",
+    "publishedAt": "2027-01-01T10:44:07.000Z"
+  },
+  {
+    "id": "a2f575b757619fd7",
+    "title": "Ukraine reports six civilians killed during new year truce with Russia",
+    "summary": "Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+    "publishedAt": "2027-01-01T10:43:59.000Z"
+  },
+  {
+    "id": "be1b4c366e17630e",
+    "title": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
+    "summary": "Cuba has stressed that the US should respect Havana's sovereignty and international law.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
+    "publishedAt": "2027-01-01T10:37:01.000Z"
+  },
+  {
+    "id": "85a7ce2bee4800a0",
+    "title": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
+    "summary": "The Communist Control Act has rarely been used. Critics fear Trump might use it to target opponents on the left.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss",
+    "publishedAt": "2027-01-01T10:31:00.000Z"
+  },
+  {
     "id": "e62388aba1db4699",
     "title": "Storm Eric brings snow and strong wind warnings for parts of UK",
     "summary": "Drivers are being urged to consider whether their journeys are necessary before setting off.",
@@ -88,6 +151,15 @@
     "source": "NPR",
     "link": "https://www.npr.org/2027/01/01/nx-s1-6097361/trumps-iran-plans",
     "publishedAt": "2027-01-01T09:04:59.000Z"
+  },
+  {
+    "id": "31d5823e014c1b5f",
+    "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
+    "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo",
+    "publishedAt": "2027-01-01T09:03:55.000Z"
   },
   {
     "id": "eb8377abf9e28cf9",
@@ -1276,77 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/60-trapped-after-avalanche-sweeps-himalayan-village-kashmir-139277140",
     "publishedAt": "2026-12-31T13:22:16.000Z"
-  },
-  {
-    "id": "28858f802e791426",
-    "title": "‘I just want it to end’: Cubans reflect on the US strikes in Havana",
-    "summary": "Residents in Havana's Casablanca neighbourhood say they were terrified by Monday's US bombing campaign at a nearby site.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss",
-    "publishedAt": "2026-12-31T13:19:06.000Z"
-  },
-  {
-    "id": "8253e7c0a9ec932c",
-    "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-    "summary": "As conflict nears fifth anniversary there is little evidence that the end is in sight despite Trump’s claims.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
-    "publishedAt": "2026-12-31T13:13:28.000Z"
-  },
-  {
-    "id": "d0fc68a37c662b00",
-    "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-    "summary": "Russia and Ukraine have begun a 48-hour ceasefire to mark the New Year and swapped 700 prisoners of war.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131",
-    "publishedAt": "2026-12-31T13:06:15.000Z"
-  },
-  {
-    "id": "2a553b7814ad3ac0",
-    "title": "Man fatally shoots 9-year-old Roma girl in Hungary after alleged racist threats",
-    "summary": "A 56-year-old man has shot and killed a 9-year-old Roma girl in southwestern Hungary.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/man-fatally-shoots-9-year-roma-girl-hungary-139270268",
-    "publishedAt": "2026-12-31T13:06:14.000Z"
-  },
-  {
-    "id": "1d26b73c5c79576f",
-    "title": "Australian military was authorised to shoot down hijacked planes at 2006 Commonwealth Games, cabinet papers reveal",
-    "summary": "Despite assessing likelihood of an airborne terrorist attack on Melbourne as low, government warned its consequences could be catastrophic.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2027/jan/01/australian-military-were-authorised-to-shoot-down-hijacked-planes-at-2006-commonwealth-games-cabinet-papers-reveal",
-    "publishedAt": "2026-12-31T13:05:52.000Z"
-  },
-  {
-    "id": "6bf75247522c8fbe",
-    "title": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
-    "summary": "Cabinet papers reveal Howard government lobbied the UN for Australia to lead military and policing operations during political crisis, despite opposition from Timor-Leste leaders.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission",
-    "publishedAt": "2026-12-31T13:05:51.000Z"
-  },
-  {
-    "id": "f7ccd8e15f38fa2a",
-    "title": "Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash",
-    "summary": "Former Liberal minister says he is not a conspiracy theorist, but promotes false claim no wreckage was found and says suggestion it was an inside job is an ‘interesting question’",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2027/jan/01/nick-minchin-911-attacks-pentagon-crash-comments-ntwnfb",
-    "publishedAt": "2026-12-31T13:05:51.000Z"
-  },
-  {
-    "id": "714003aa1d72ccd1",
-    "title": "Revelation of John Howard-Peter Costello leadership ‘deal’ sparked huge cabinet row in 2006, former minister says",
-    "summary": "Speaking at the release of the cabinet papers, Nick Minchin says he was furious with the PM and treasurer for not discussing the leaks.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2027/jan/01/revelation-of-john-howard-peter-costello-leadership-deal-sparked-huge-cabinet-row-in-2006-former-minister-says",
-    "publishedAt": "2026-12-31T13:05:50.000Z"
   }
 ]
