@@ -1,5 +1,77 @@
 [
   {
+    "id": "c425ecf7cb62b701",
+    "title": "US school group that educates children using AI prepares to open London branch",
+    "summary": "Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff ‘guides’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+    "publishedAt": "2027-01-01T12:00:19.000Z"
+  },
+  {
+    "id": "17ac9a28e113c827",
+    "title": "Darts player’s amputated toe, pickled in vodka for 27 years, sells for £5,000",
+    "summary": "Former champion Bobby George had kept toe in jar behind his home bar since it was removed because of genetic deformity.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2027/jan/01/darts-players-amputated-toe-pickled-in-vodka-for-27-years-sells-for-5000",
+    "publishedAt": "2027-01-01T11:58:39.000Z"
+  },
+  {
+    "id": "ec0b6eaa61ea466b",
+    "title": "Deep snow hampers rescue efforts at avalanche-hit Kashmir village",
+    "summary": "At least 65 people have been ⁠killed by avalanche that ​buried Gund Gul Sheikh in Indian-administered Kashmir.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+    "publishedAt": "2027-01-01T11:52:54.000Z"
+  },
+  {
+    "id": "1d093f2f9f9a18fe",
+    "title": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
+    "summary": "Search and rescue teams continue looking for 13 missing residents, official says.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
+    "publishedAt": "2027-01-01T11:50:58.000Z"
+  },
+  {
+    "id": "c69a1d531aee4962",
+    "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+    "summary": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+    "publishedAt": "2027-01-01T11:50:49.000Z"
+  },
+  {
+    "id": "bd4e120ba6def0b3",
+    "title": "Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language",
+    "summary": "Latest such step by Beijing ends the Uighur language's equal status with Mandarin in Xinjiang.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2027/1/1/mandarin-first-in-xinjiang-what-chinas-new-rules-mean-for-uighur-language?traffic_source=rss",
+    "publishedAt": "2027-01-01T11:49:00.000Z"
+  },
+  {
+    "id": "49eca27a9fc2034e",
+    "title": "Storm Éric slams France, snarling new year travel with wind, rain and snow",
+    "summary": "Storm &Eacute;ric is disrupting New Year’s Day travel in France as forecasters warn of strong winds, heavy rain and snow.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/storm-ric-slams-france-snarling-new-year-travel-139296783",
+    "publishedAt": "2027-01-01T11:33:49.000Z"
+  },
+  {
+    "id": "0a23f37048cf7a49",
+    "title": "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war",
+    "summary": "War-displaced owners face fraud and extortion while trying to recover stolen vehicles in Sudan.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss",
+    "publishedAt": "2027-01-01T11:15:34.000Z"
+  },
+  {
     "id": "f712e67b9f040c5b",
     "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
     "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
@@ -7,6 +79,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
     "publishedAt": "2027-01-01T11:03:29.000Z"
+  },
+  {
+    "id": "812341a1e9bc2e59",
+    "title": "Secondhand electronics marketplaces boomed in 2026 as device prices soared",
+    "summary": "Pressured by rising prices, consumers are driving double-digit growth for marketplaces that sell used smartphones.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics",
+    "publishedAt": "2027-01-01T11:00:17.000Z"
   },
   {
     "id": "628333184d4ed554",
@@ -1267,86 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/uk-news/2026/dec/31/boy-teenager-dies-after-crashing-renault-clio-car-bus-dudley",
     "publishedAt": "2026-12-31T14:36:56.000Z"
-  },
-  {
-    "id": "9f8ff6932a7ad6d5",
-    "title": "Pakistan says over 4,800 militants killed in past year, including 22 in most recent fighting",
-    "summary": "Pakistan's military says security forces have killed 22 terrorists in a series of raids in the country’s northwest.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/pakistan-4800-militants-killed-past-year-including-22-139280607",
-    "publishedAt": "2026-12-31T14:15:15.000Z"
-  },
-  {
-    "id": "d977900e99fe8fae",
-    "title": "‘I don’t feel any different’: Beau Greaves on becoming a female darts trailblazer",
-    "summary": "Greaves became the best women’s player ever after reaching the last 16 of the PDC World Darts Championship.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/sport/2026/dec/31/beau-greaves-on-becoming-female-darts-trailblazer",
-    "publishedAt": "2026-12-31T14:09:59.000Z"
-  },
-  {
-    "id": "82a799901f51b1d5",
-    "title": "Letters reveal feud between Stanley Kubrick and Full Metal Jacket writer",
-    "summary": "Exclusive: Private notes reveal how Gustav Hasford, a Vietnam veteran whose novel inspired the film, clashed with Kubrick over his screenwriting credit.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/film/2026/dec/31/stanley-kubrick-feud-full-metal-jacket-writer-gustav-hasford-letters",
-    "publishedAt": "2026-12-31T14:00:54.000Z"
-  },
-  {
-    "id": "9355f5b98a1c8679",
-    "title": "New report on Epstein abuses at his Zorro Ranch: Key takeaways",
-    "summary": "Revelations include that Epstein exploited sex offender registry loopholes.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss",
-    "publishedAt": "2026-12-31T13:55:28.000Z"
-  },
-  {
-    "id": "10944b545a86e663",
-    "title": "Reform UK challenged over BBC paywall plans",
-    "summary": "Zia Yusuf questioned over claim broadcaster is suffering from a lack of public trust.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/31/reform-uk-challenged-over-bbc-paywall-plans-zia-yusuf",
-    "publishedAt": "2026-12-31T13:49:49.000Z"
-  },
-  {
-    "id": "a794d30b137dbfa1",
-    "title": "Why was JD Vance missing when Trump announced the Cuba strikes?",
-    "summary": "Trump, Rubio and Hegseth have all defended Monday's attack, but the vice president has stayed out of public view.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss",
-    "publishedAt": "2026-12-31T13:42:20.000Z"
-  },
-  {
-    "id": "6ad1c26528a40efe",
-    "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
-    "summary": "Prime minister Péter Magyar returns from holiday after attack by suspect believed to have made racist threats.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
-    "publishedAt": "2026-12-31T13:41:41.000Z"
-  },
-  {
-    "id": "aecf05f941d05c7f",
-    "title": "Challenging states, datacentres and fossil fuel offenders: a year of climate court wins",
-    "summary": "With Cop31 stalled, legal action is proving more effective in holding polluters to account.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/31/challenging-states-datacentres-fossil-fuel-offenders-climate-court-wins-2026",
-    "publishedAt": "2026-12-31T13:30:45.000Z"
-  },
-  {
-    "id": "2456a2c657736fde",
-    "title": "Reports highlight Chinese clampdown on unofficial Christian groups in 2026",
-    "summary": "Guardian review of data from church and rights organisations reveals string of raids and arrests across country over past year.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests",
-    "publishedAt": "2026-12-31T13:26:34.000Z"
   }
 ]
