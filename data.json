@@ -1,5 +1,14 @@
 [
   {
+    "id": "616f10f1997986f9",
+    "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+    "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
+    "publishedAt": "2027-01-01T02:52:11.000Z"
+  },
+  {
     "id": "51592bf72dd0aafd",
     "title": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
     "summary": "Victoria police’s marine investigation unit will lead the inquiry examining the death of AFL player Jarman Impey in a boating incident on the Murray River after Christmas.",
@@ -376,6 +385,15 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/home-security-footage-captures-us-strike-cuba-139284825",
     "publishedAt": "2026-12-31T18:46:23.000Z"
+  },
+  {
+    "id": "889265a0e8227c45",
+    "title": "Why some countries are not waking up to 2027",
+    "summary": "Humans are no strangers to tinkering with time. So what do alternative calendars tell us about power, religion and the future?",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2027-01-01/new-year-alternative-calendars-thailand-2570-ethiopia-2019/107548276",
+    "publishedAt": "2026-12-31T18:44:03.000Z"
   },
   {
     "id": "62572db98bfa5d04",
@@ -1330,23 +1348,5 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss",
     "publishedAt": "2026-12-31T07:14:10.000Z"
-  },
-  {
-    "id": "3d27d261fa2c3e1f",
-    "title": "Man United end year on a high as confidence returns with back-to-back wins",
-    "summary": "Wins over Sunderland and Nottingham Forest have helped Manchester United climb to 15th after struggling at the bottom.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2026/12/31/manchester-united-sunderland-rashford-fernandes-pochettino-new-year-confidence?traffic_source=rss",
-    "publishedAt": "2026-12-31T07:10:20.000Z"
-  },
-  {
-    "id": "f67c61625a5cee77",
-    "title": "Wildcats breed in English countryside for first time in more than a century",
-    "summary": "Kittens spotted in woods in Forest of Selwood in Somerset after landowners released 36 native animals into the wild.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century",
-    "publishedAt": "2026-12-31T07:00:45.000Z"
   }
 ]
