@@ -1,5 +1,68 @@
 [
   {
+    "id": "f694dd97d7497ca2",
+    "title": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008",
+    "summary": "Health leaders and politicians hail landmark law designed to create country’s first smoke-free generation.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
+    "publishedAt": "2027-01-01T05:00:10.000Z"
+  },
+  {
+    "id": "04bb3262a012a693",
+    "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+    "summary": "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+    "publishedAt": "2027-01-01T05:00:10.000Z"
+  },
+  {
+    "id": "474e49f92a18db55",
+    "title": "The year ahead: What the world can expect in 2027",
+    "summary": "2026 began with a dramatic U.S. military operation in Venezuela, ending Nicolás Maduro's presidency. It closed with another U.S. military intervention in Latin America, this time targeting Cuba.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+    "publishedAt": "2027-01-01T05:00:00.000Z"
+  },
+  {
+    "id": "cd0241f9fcbd6043",
+    "title": "NSW woman accused of siphoning $1.1m from elderly friend’s bank accounts",
+    "summary": "Karen Maree Richardson, 56, who was allegedly entrusted to pay old friend’s bills, charged with 18 counts of fraud and denied bail.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2027/jan/01/nsw-woman-accused-of-siphoning-11m-from-elderly-friends-bank-accounts",
+    "publishedAt": "2027-01-01T04:55:18.000Z"
+  },
+  {
+    "id": "5d9a8ddab743d260",
+    "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
+    "summary": "Hackers accessed 4,300 Australian and New Zealand customers’ details, as sleepwear brand Peter Alexander also notifies customers of website breach.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
+    "publishedAt": "2027-01-01T04:54:27.000Z"
+  },
+  {
+    "id": "a127aa2c7eab2959",
+    "title": "One Nation’s NSW leader is opposing datacentres. That could put him at odds with Gina Rinehart",
+    "summary": "Mike Newman says party would prevent datacentres being built near homes or on prime farmland if it won government at March state election.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2027/jan/01/one-nation-leader-nsw-opposing-datacentres-at-odds-gina-rinehart-ntwnfb",
+    "publishedAt": "2027-01-01T04:49:47.000Z"
+  },
+  {
+    "id": "5c06a71ac53e1ec1",
+    "title": "California Supreme Court blocks Newsom’s bid to commute all death sentences",
+    "summary": "Outgoing governor sought to commute the sentences of all 548 prisoners.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss",
+    "publishedAt": "2027-01-01T04:47:57.000Z"
+  },
+  {
     "id": "34ac66b1802a1665",
     "title": "Kiefer Sutherland charged with three misdemeanors after alleged assault of Uber driver",
     "summary": "Actor known for role in TV show 24 charged with assault, battery and criminal threats against Rafael Manvelyan, previously claiming he acted in self-defense.",
@@ -394,6 +457,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss",
     "publishedAt": "2026-12-31T19:05:20.000Z"
+  },
+  {
+    "id": "f05ac6ec1d844a5d",
+    "title": "UK's 'generational' smoking ban amid a raft of new rules to ring in 2027",
+    "summary": "Countries around the world are introducing a range of new laws from today, from restrictions on social media to a ban on hidden car doorhandles.",
+    "category": "World",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2027-01-01/new-year-new-ai-social-media-wage-laws-in-force/107371486",
+    "publishedAt": "2026-12-31T18:59:40.000Z"
   },
   {
     "id": "063c4b334f5a8565",
@@ -1276,77 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo",
     "publishedAt": "2026-12-31T08:11:11.000Z"
-  },
-  {
-    "id": "5973b503032d06ef",
-    "title": "Bet365 boss gets £276m payout but profits fall",
-    "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo",
-    "publishedAt": "2026-12-31T08:11:04.000Z"
-  },
-  {
-    "id": "d0fc68a37c662b00",
-    "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-    "summary": "Russia and Ukraine have entered a New Year ceasefire and are prepared to finalize a massive prisoner exchange.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131",
-    "publishedAt": "2026-12-31T08:05:44.000Z"
-  },
-  {
-    "id": "d16f68aadb2df2ff",
-    "title": "Scientists taking ingenious steps in search for aliens",
-    "summary": "Search for extraterrestrial life has largely relied on scanning for radio signals but experts now look for unusual events.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/science/2026/dec/31/scientists-taking-ingenious-steps-in-search-for-aliens",
-    "publishedAt": "2026-12-31T08:00:45.000Z"
-  },
-  {
-    "id": "813f5664078fceea",
-    "title": "Upheaval in literary world as online sleuths hunt for AI-generated works",
-    "summary": "AI-detection tools are flagging numerous short stories and poems, prompting divisions within literary circles.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss",
-    "publishedAt": "2026-12-31T07:55:36.000Z"
-  },
-  {
-    "id": "1d54f63a0fcc6e42",
-    "title": "Heaviest snowfall in decades kills at least 25 people in Kashmir",
-    "summary": "Avalanches kill at ‌least 21 ​people, including 4 Indian army personnel, while 4 more killed after boulder hit a car.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
-    "publishedAt": "2026-12-31T07:46:48.000Z"
-  },
-  {
-    "id": "f73b92c414f4e8e3",
-    "title": "Bus crash on highway in Turkey kills 23 people, injures 26, state media reports",
-    "summary": "A bus crash in Turkey has killed 23 people and injured 26.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/bus-crash-highway-eastern-turkey-kills-23-people-139277022",
-    "publishedAt": "2026-12-31T07:46:25.000Z"
-  },
-  {
-    "id": "0b2a584268398b73",
-    "title": "Gambia was a safe haven for vultures. Now they are turning up dead without their heads",
-    "summary": "Hooded vultures, native to sub-Saharan Africa, feed on dead animals and scraps discarded at slaughterhouses.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/gambia-safe-haven-vultures-now-turning-dead-heads-139275620",
-    "publishedAt": "2026-12-31T07:33:35.000Z"
-  },
-  {
-    "id": "ac0bc466c3b7f2ec",
-    "title": "Trump signs legislation to ban Chinese cars from US market",
-    "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
-    "publishedAt": "2026-12-31T07:20:23.000Z"
   }
 ]
