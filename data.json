@@ -1,5 +1,50 @@
 [
   {
+    "id": "95fee147e0344bf2",
+    "title": "Man in custody after woman dies and another hospitalised after alleged attack in WA",
+    "summary": "Public helps track down Tristan Lemuel Archer, 37, after Friday morning incident.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
+    "publishedAt": "2027-01-01T21:59:00.000Z"
+  },
+  {
+    "id": "48f6f1464294c485",
+    "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
+    "summary": "Dassey, 37, who was featured in Netflix true crime series, will now leave prison in 2036.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
+    "publishedAt": "2027-01-01T21:54:17.000Z"
+  },
+  {
+    "id": "482561c6bc97bbd2",
+    "title": "My best friend tried to be my surrogate three times after cancer left me infertile",
+    "summary": "Jordan went through three rounds of IVF to try and make her best friend's dream of having a child come true.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cqe9kepynk38o",
+    "publishedAt": "2027-01-01T21:49:30.000Z"
+  },
+  {
+    "id": "568db78520d24360",
+    "title": "Machine Gods: The biggest tech story of 2026",
+    "summary": "Machine Gods ' hosts Kevin Roose and Casey Newton unpack their choice for the most iconic tech moment of 2026 – the saga of Nvidia CEO Jensen Huang – and its long-term impact on the AI race.",
+    "category": "Technology",
+    "source": "NPR",
+    "link": "https://www.npr.org/2027/01/01/nx-s1-6087784/machine-gods-the-biggest-tech-story-of-2026",
+    "publishedAt": "2027-01-01T21:33:47.000Z"
+  },
+  {
+    "id": "d8783deaea09b194",
+    "title": "California supreme court blocks Newsom’s mass commutations for death row inmates",
+    "summary": "Governor responds by resubmitting request to commute death sentences of all 548 people on state’s death row.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row",
+    "publishedAt": "2027-01-01T21:32:45.000Z"
+  },
+  {
     "id": "a687d0b178fa96af",
     "title": "Here's where things stand as US-Iran tensions rise again",
     "summary": "Concerns about a return to all-out war between the U.S. and Iran are rising again, with both sides making threats and negotiations stalled.",
@@ -1098,6 +1143,15 @@
     "publishedAt": "2027-01-01T04:47:57.000Z"
   },
   {
+    "id": "823e2d0cca0dc335",
+    "title": "Data stolen as cyber breaches impact mycar, Peter Alexander and Smiggle",
+    "summary": "mycar says partial credit card information for customers who booked services online may have been accessed, while Peter Alexander and Smiggle say the breach of their systems was limited to names, email addresses and some telephone numbers.",
+    "category": "Economy",
+    "source": "ABC Australia",
+    "link": "https://www.abc.net.au/news/2027-01-01/smiggle-peter-alexander-hacks-customer-data-taken/107549748",
+    "publishedAt": "2027-01-01T04:01:08.000Z"
+  },
+  {
     "id": "34ac66b1802a1665",
     "title": "Kiefer Sutherland charged with three misdemeanors after alleged assault of Uber driver",
     "summary": "Actor known for role in TV show 24 charged with assault, battery and criminal threats against Rafael Manvelyan, previously claiming he acted in self-defense.",
@@ -1294,59 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cq62p151y2exo",
     "publishedAt": "2027-01-01T00:15:13.000Z"
-  },
-  {
-    "id": "9b5a1a8e0d44138b",
-    "title": "Energy bills rise for millions as new price cap kicks in",
-    "summary": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
-    "publishedAt": "2027-01-01T00:03:35.000Z"
-  },
-  {
-    "id": "f4db245343f5e015",
-    "title": "Lifelong smoking ban for under-18s starts in UK",
-    "summary": "Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.",
-    "category": "Health",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo",
-    "publishedAt": "2027-01-01T00:03:29.000Z"
-  },
-  {
-    "id": "633d09bfccd6d267",
-    "title": "New Traitors contestants include professional poker player and wrestler",
-    "summary": "Cast of BBC show’s fifth series, which starts on New Year’s Day, also includes a farmer and a metal fabricator who is deaf.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/tv-and-radio/2027/jan/01/new-traitors-contestants-include-professional-poker-player-and-wrestler",
-    "publishedAt": "2027-01-01T00:01:04.000Z"
-  },
-  {
-    "id": "24809cbc963cae25",
-    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-    "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
-    "publishedAt": "2026-12-31T23:49:15.000Z"
-  },
-  {
-    "id": "87a8158abe55e502",
-    "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
-    "summary": "Xi’s call comes days after Trump suggested Taiwan was part of China, raising concerns in Taipei over US policy.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
-    "publishedAt": "2026-12-31T23:47:25.000Z"
-  },
-  {
-    "id": "986330f993f6c014",
-    "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
-    "summary": "Cessation of hostilities could allow much-needed humanitarian access to areas devastated by the Ebola virus.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
-    "publishedAt": "2026-12-31T23:45:46.000Z"
   }
 ]
