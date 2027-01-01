@@ -1,5 +1,41 @@
 [
   {
+    "id": "916ac3fdaf0e7bcc",
+    "title": "Truck explosion in New York City injures eight people",
+    "summary": "The blast happened in the East Village neighbourhood at midday and could be heard blocks away.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o",
+    "publishedAt": "2027-01-01T19:12:43.000Z"
+  },
+  {
+    "id": "88b3a8ee7786f5d3",
+    "title": "Three people injured as truck explodes on Manhattan street",
+    "summary": "Vehicle extensively damaged in East Village but authorities say there does not appear to be any criminality.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
+    "publishedAt": "2027-01-01T18:40:05.000Z"
+  },
+  {
+    "id": "155d0ce4b682fb35",
+    "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+    "summary": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+    "publishedAt": "2027-01-01T18:19:04.000Z"
+  },
+  {
+    "id": "3e31e14a9a7557b8",
+    "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+    "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo",
+    "publishedAt": "2027-01-01T18:18:02.000Z"
+  },
+  {
     "id": "a97fed93f81705c3",
     "title": "Cuba relying on China to develop drones, US intel assessment claims",
     "summary": "The new report reveals Havana's growing military ties with Beijing amid growing questions over the US attack.",
@@ -1312,41 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
     "publishedAt": "2026-12-31T21:12:28.000Z"
-  },
-  {
-    "id": "ff6bba2d199df43e",
-    "title": "Macron says in farewell NYE address that 'history will judge' his 10 years in power",
-    "summary": "French President Emmanuel Macron says that “history will judge” his 10 years in office and that it was “the greatest honor” of his life to serve France.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/macron-farewell-new-years-eve-address-history-judge-139287021",
-    "publishedAt": "2026-12-31T21:09:20.000Z"
-  },
-  {
-    "id": "1906333cda67673f",
-    "title": "Lula excludes former environment minister from new cabinet",
-    "summary": "The Brazilian president said environmentalist Marina Silva was 'tired', an assessment she disputes.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
-    "publishedAt": "2026-12-31T20:56:00.000Z"
-  },
-  {
-    "id": "10912b6190cfe944",
-    "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
-    "summary": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
-    "publishedAt": "2026-12-31T20:46:16.000Z"
-  },
-  {
-    "id": "b87586cefccdabb6",
-    "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
-    "summary": "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
-    "publishedAt": "2026-12-31T20:34:16.000Z"
   }
 ]
