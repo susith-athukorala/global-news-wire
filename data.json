@@ -1,5 +1,59 @@
 [
   {
+    "id": "938bc3343cac03c5",
+    "title": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
+    "summary": "Gabriel, tipped a future superstar, is expected to join Real Madrid's reserve team, which plays in the third division.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
+    "publishedAt": "2027-01-01T06:02:08.000Z"
+  },
+  {
+    "id": "6b5927eb010c613f",
+    "title": "EVs cause electricity use in Great Britain to climb for third year in a row",
+    "summary": "Growing appetite for AI and air conditioning also behind rising power consumption, says Carbon Brief.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning",
+    "publishedAt": "2027-01-01T06:00:13.000Z"
+  },
+  {
+    "id": "8c7d81125f5fdda0",
+    "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
+    "summary": "Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
+    "publishedAt": "2027-01-01T06:00:11.000Z"
+  },
+  {
+    "id": "d27c601bcfbac0fa",
+    "title": "UN peacekeepers' nearly 50-year mandate in Lebanon is ending, and other Mideast news",
+    "summary": "The nearly 50-year mandate of the U.N. peacekeeping force in southern Lebanon is ending with the last day of the year.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/peacekeepers-50-year-mandate-lebanon-ending-mideast-news-139278281",
+    "publishedAt": "2027-01-01T05:50:33.000Z"
+  },
+  {
+    "id": "17dae0af1f0b5edc",
+    "title": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
+    "summary": "Latoya Fulupualasi Tonuia, 16, and Hajj Walid Akoumi, 66, died after jetski collision at Altona Beach in Victoria.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
+    "publishedAt": "2027-01-01T05:27:42.000Z"
+  },
+  {
+    "id": "e88f52da2ad4d0a2",
+    "title": "Biggest sporting events of 2027: AFCON, Cricket World Cup and more",
+    "summary": "From the FIFA Women's World Cup to the World Athletics Championships, Al Jazeera picks the key tournaments to watch.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss",
+    "publishedAt": "2027-01-01T05:00:35.000Z"
+  },
+  {
     "id": "f694dd97d7497ca2",
     "title": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008",
     "summary": "Health leaders and politicians hail landmark law designed to create country’s first smoke-free generation.",
@@ -873,6 +927,15 @@
     "publishedAt": "2026-12-31T13:13:28.000Z"
   },
   {
+    "id": "d0fc68a37c662b00",
+    "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+    "summary": "Russia and Ukraine have begun a 48-hour ceasefire to mark the New Year and swapped 700 prisoners of war.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131",
+    "publishedAt": "2026-12-31T13:06:15.000Z"
+  },
+  {
     "id": "2a553b7814ad3ac0",
     "title": "Man fatally shoots 9-year-old Roma girl in Hungary after alleged racist threats",
     "summary": "A 56-year-old man has shot and killed a 9-year-old Roma girl in southwestern Hungary.",
@@ -943,6 +1006,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
     "publishedAt": "2026-12-31T12:59:41.000Z"
+  },
+  {
+    "id": "f73b92c414f4e8e3",
+    "title": "Bus crash on highway in Turkey kills 23 people, injures 26, state media reports",
+    "summary": "A bus crash in Turkey has killed 23 people and injured 26.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/bus-crash-highway-eastern-turkey-kills-23-people-139277022",
+    "publishedAt": "2026-12-31T12:58:21.000Z"
   },
   {
     "id": "31d5823e014c1b5f",
@@ -1276,77 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
     "publishedAt": "2026-12-31T09:06:05.000Z"
-  },
-  {
-    "id": "87b7955f920b5a3a",
-    "title": "Crack open a tinnie Canned cocktail and premixed drink sales leap 28%",
-    "summary": "The market for spirits may be shrinking, but brands such Buzzballz, Au Vodka and Moth are flying off the shelves.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/31/canned-cocktail-tins-premixed-drinks-sales-leap-2026",
-    "publishedAt": "2026-12-31T09:00:47.000Z"
-  },
-  {
-    "id": "9768d9f23619afee",
-    "title": "‘There are just no buyers out there’: the homeowners trapped by the stagnant UK housing market",
-    "summary": "Higher interest rates triggered by the Iran war have had a huge impact on the finances and dreams of sellers.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/31/buyers-uk-housing-market-interest-rates",
-    "publishedAt": "2026-12-31T09:00:46.000Z"
-  },
-  {
-    "id": "c950076526d0dc53",
-    "title": "Oil prices spike after reports Trump considering new strikes on Iran",
-    "summary": "Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
-    "publishedAt": "2026-12-31T08:39:21.000Z"
-  },
-  {
-    "id": "d703e32334df0c54",
-    "title": "Hezbollah protesters block roads near Lebanon’s central bank",
-    "summary": "The Central Bank of Lebanon has been at the heart of the ongoing dispute between Hezbollah and government.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
-    "publishedAt": "2026-12-31T08:36:54.000Z"
-  },
-  {
-    "id": "c6437b9e2df513b4",
-    "title": "Exhausted Cubans want lives to improve but question whether US strikes will help",
-    "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
-    "publishedAt": "2026-12-31T08:35:33.000Z"
-  },
-  {
-    "id": "4b11ea14a046ac84",
-    "title": "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage",
-    "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko",
-    "publishedAt": "2026-12-31T08:27:19.000Z"
-  },
-  {
-    "id": "2d30f3aa64508add",
-    "title": "Cold health alert for all England as Storm Eric to bring snow and high winds to UK",
-    "summary": "Met Office issues yellow weather warnings for snow across large parts of England, Wales and Scotland.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office",
-    "publishedAt": "2026-12-31T08:11:47.000Z"
-  },
-  {
-    "id": "8bd85bdd88e39bbf",
-    "title": "Household energy bills forecast to fall in spring - but by just 1%",
-    "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo",
-    "publishedAt": "2026-12-31T08:11:11.000Z"
   }
 ]
