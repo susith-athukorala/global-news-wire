@@ -1,5 +1,68 @@
 [
   {
+    "id": "614c0a7df7350fd1",
+    "title": "Israeli strikes in Gaza kill at least 14",
+    "summary": "At least seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+    "publishedAt": "2027-01-01T15:01:43.000Z"
+  },
+  {
+    "id": "c5716a6c10f0d1b9",
+    "title": "John Roberts warns of dangers of threats to judges in end-of-year message",
+    "summary": "Chief justice of US supreme court also warns of ‘inappropriate political influence’ in his year-end report.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2027/jan/01/john-roberts-us-supreme-court-threats",
+    "publishedAt": "2027-01-01T15:01:16.000Z"
+  },
+  {
+    "id": "f382961dbfc6601e",
+    "title": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
+    "summary": "Dubai bookings plummet and prices cut for Turkey, Egypt and the Middle East – but almost a quarter of people plan no holiday this year, study finds.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices",
+    "publishedAt": "2027-01-01T15:00:22.000Z"
+  },
+  {
+    "id": "97ea3580afa75698",
+    "title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
+    "summary": "Lebanese army says two people were arrested in connection with Thursday's Hezbollah protests in Beirut.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
+    "publishedAt": "2027-01-01T14:47:35.000Z"
+  },
+  {
+    "id": "1ed5dbef9a93e5ec",
+    "title": "Hundreds of people in Birmingham attend fake NYE fireworks – for third year",
+    "summary": "Despite explicit warnings from the council that no display was planned, crowds gathered in Centenary Square.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/uk-news/2027/jan/01/hundreds-of-people-in-birmingham-attend-fake-nye-fireworks-for-third-year",
+    "publishedAt": "2027-01-01T14:33:03.000Z"
+  },
+  {
+    "id": "f9a914f6df5bcf6b",
+    "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+    "summary": "Parts once shielded by a trade deal will now be taxed, adding to the strain on Canada's struggling car plants.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
+    "publishedAt": "2027-01-01T14:16:47.000Z"
+  },
+  {
+    "id": "47de9aa4f1d56a45",
+    "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+    "summary": "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+    "publishedAt": "2027-01-01T14:11:33.000Z"
+  },
+  {
     "id": "e5001ce3a918a262",
     "title": "Ballet without barriers: how smart fashion is evolving for dancers in wheelchairs",
     "summary": "Tutus used to get caught in the wheels of Suzie Birchwood’s chair. Now costumes fitted with electrodes are freeing her to dance without fear.",
@@ -1098,6 +1161,15 @@
     "publishedAt": "2026-12-31T20:26:05.000Z"
   },
   {
+    "id": "3d7a537499796dae",
+    "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+    "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+    "publishedAt": "2026-12-31T20:15:31.000Z"
+  },
+  {
     "id": "03d054c8497b2ae5",
     "title": "Cuba opposition leader released after 57-hour detention, NGO says",
     "summary": "Cuban authorities have moved dissident Cuesta Morua from detention to indefinite house arrest, according to NGO.",
@@ -1276,77 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go",
     "publishedAt": "2026-12-31T17:09:13.000Z"
-  },
-  {
-    "id": "c2b0ad074917bc69",
-    "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-    "summary": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-    "publishedAt": "2026-12-31T17:04:11.000Z"
-  },
-  {
-    "id": "981ae9970109ceff",
-    "title": "Mahmood ‘putting officers’ lives at risk’ by lending credibility to two-tier policing claims",
-    "summary": "Exclusive: Former senior Met officer Neil Basu also says home secretary is undermining efforts to protect Black and Asian communities.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/31/mahmood-putting-officers-lives-at-risk-by-lending-credibility-to-two-tier-policing-claims",
-    "publishedAt": "2026-12-31T17:00:01.000Z"
-  },
-  {
-    "id": "4f88a98238ab9500",
-    "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
-    "summary": "Former leader sentenced for taking bribes from Brazilian construction giant Odebrecht during tenure from 2009 to 2014.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
-    "publishedAt": "2026-12-31T16:58:52.000Z"
-  },
-  {
-    "id": "5955bfb85151e753",
-    "title": "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach",
-    "summary": "Experts say critics of Nicaragua's repressive government have come under attack while seeking safety abroad.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/features/longform/2026/12/31/across-the-border-in-costa-rica-exiled-dissidents-fear-nicaraguas-reach?traffic_source=rss",
-    "publishedAt": "2026-12-31T16:33:09.000Z"
-  },
-  {
-    "id": "9ea9f280dbfb7785",
-    "title": "Wildcats breed in England for first time in a century",
-    "summary": "The critically endangered species has been spotted after being released in Somerset in 2025.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmx22y85enewo",
-    "publishedAt": "2026-12-31T16:30:59.000Z"
-  },
-  {
-    "id": "cebed967e5ec286e",
-    "title": "‘Big corporations suck the joy out of reading’: why book lovers are leaving Goodreads",
-    "summary": "Keen readers are quitting the Amazon-owned app and signing up to competitors such as StoryGraph and Fable to track their reading goal progress.",
-    "category": "Economy",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/books/2026/dec/31/why-book-lovers-leaving-goodreads-storygraph-fable",
-    "publishedAt": "2026-12-31T16:15:00.000Z"
-  },
-  {
-    "id": "fd6efd7998f27157",
-    "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
-    "summary": "Russia reports a reduction in fighting along the front line, but efforts to end the war remain stalled.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
-    "publishedAt": "2026-12-31T16:05:31.000Z"
-  },
-  {
-    "id": "0785d8557a1e4c2a",
-    "title": "Burnham wants ‘growth in every postcode’. So spend less in London, say researchers",
-    "summary": "Thinktank warns PM’s goal will fail as London receives four times more investment per person than West Midlands.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report",
-    "publishedAt": "2026-12-31T15:51:05.000Z"
   }
 ]
