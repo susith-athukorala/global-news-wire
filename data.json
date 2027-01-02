@@ -1,5 +1,41 @@
 [
   {
+    "id": "c9c2198a8855faa6",
+    "title": "Trump’s fresh attempt to wipe our Iran’s leadership appears to be a second stab at the same goal",
+    "summary": "US president has not articulated a specific objective for the strikes, but repeated the litany of complaints recited after Operation Epic Fury last year.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2027/jan/02/trumps-fresh-attempt-to-wipe-our-irans-leadership-appears-to-be-a-second-stab-at-the-same-goal",
+    "publishedAt": "2027-01-02T06:02:31.000Z"
+  },
+  {
+    "id": "c33b9f84840868c7",
+    "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+    "summary": "Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+    "publishedAt": "2027-01-02T06:01:19.000Z"
+  },
+  {
+    "id": "c33e5952675b3c17",
+    "title": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
+    "summary": "Sales made his last appearance for Sundowns in their 2-0 defeat by PSG last month at the Intercontinental Cup in Qatar.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
+    "publishedAt": "2027-01-02T05:59:33.000Z"
+  },
+  {
+    "id": "05cdfc4381c465a5",
+    "title": "Lamine Yamal available for Barcelona derby after month out with injury",
+    "summary": "Teenage prodigy Lamine Yamal has 15 goals and 16 assists in 19 games in all competitions for Barcelona this season.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2027/1/2/lamine-yamal-barcelona-espanyol-injury-available-la-liga-spain?traffic_source=rss",
+    "publishedAt": "2027-01-02T05:37:43.000Z"
+  },
+  {
     "id": "802fda94a895dc66",
     "title": "US and Israel attack Iran again: What we know so far",
     "summary": "Israel reportedly tried to kill Iran's supreme leader as Tehran fires missiles and Gulf states brace for attacks.",
@@ -792,6 +828,15 @@
     "publishedAt": "2027-01-01T12:23:19.000Z"
   },
   {
+    "id": "dbca0d2dbeb0e050",
+    "title": "‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026",
+    "summary": "Dozens of lawsuits – from individuals, state attorneys general and more – over the last year have alleged chatbots cause real-world harm to people.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit",
+    "publishedAt": "2027-01-01T12:00:19.000Z"
+  },
+  {
     "id": "0322ee421f0e0062",
     "title": "A role in stone: British teenagers carve out futures in medieval building skills",
     "summary": "Historic St Mary’s church in Beverley, in need of repairs, has turned to local students to fill a skills shortage.",
@@ -1303,50 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
     "publishedAt": "2027-01-01T06:58:16.000Z"
-  },
-  {
-    "id": "053b0877ad491dc8",
-    "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-    "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o",
-    "publishedAt": "2027-01-01T06:13:43.000Z"
-  },
-  {
-    "id": "938bc3343cac03c5",
-    "title": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
-    "summary": "Gabriel, tipped a future superstar, is expected to join Real Madrid's reserve team, which plays in the third division.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
-    "publishedAt": "2027-01-01T06:02:08.000Z"
-  },
-  {
-    "id": "6b5927eb010c613f",
-    "title": "EVs cause electricity use in Great Britain to climb for third year in a row",
-    "summary": "Growing appetite for AI and air conditioning also behind rising power consumption, says Carbon Brief.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning",
-    "publishedAt": "2027-01-01T06:00:13.000Z"
-  },
-  {
-    "id": "8c7d81125f5fdda0",
-    "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
-    "summary": "Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
-    "publishedAt": "2027-01-01T06:00:11.000Z"
-  },
-  {
-    "id": "d27c601bcfbac0fa",
-    "title": "UN peacekeepers' nearly 50-year mandate in Lebanon is ending, and other Mideast news",
-    "summary": "The nearly 50-year mandate of the U.N. peacekeeping force in southern Lebanon is ending with the last day of the year.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/peacekeepers-50-year-mandate-lebanon-ending-mideast-news-139278281",
-    "publishedAt": "2027-01-01T05:50:33.000Z"
   }
 ]
