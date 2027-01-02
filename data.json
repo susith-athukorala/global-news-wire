@@ -1,5 +1,23 @@
 [
   {
+    "id": "da6b8817292eb6ce",
+    "title": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
+    "summary": "UN framework aims to generate billions of dollars a year for poor and vulnerable communities hit by the climate crisis.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says",
+    "publishedAt": "2027-01-02T08:00:45.000Z"
+  },
+  {
+    "id": "f96cba1b85d02c0e",
+    "title": "US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian",
+    "summary": "President Masoud Pezeshkian condemns renewed US-Israeli attacks across Iran as he vows a 'crushing' response.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss",
+    "publishedAt": "2027-01-02T07:40:24.000Z"
+  },
+  {
     "id": "3f3938625191695c",
     "title": "Charity gives advice on loneliness over new year",
     "summary": "Islanders are urged to look out for lonely people and respect their boundaries.",
@@ -34,6 +52,15 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/money/2027/jan/02/protect-your-money-cyber-attacks-higher-energy-bills-interest-rate-rises",
     "publishedAt": "2027-01-02T07:00:41.000Z"
+  },
+  {
+    "id": "4a78d1d770fbc859",
+    "title": "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?",
+    "summary": "Mojtaba Khamenei succeeded his father, Ayatollah Ali Khamenei, who was assassinated in joint US-Israeli attacks.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss",
+    "publishedAt": "2027-01-02T07:00:26.000Z"
   },
   {
     "id": "b8bd73f62f7ce3b5",
@@ -1044,6 +1071,15 @@
     "publishedAt": "2027-01-01T11:00:17.000Z"
   },
   {
+    "id": "260ea11897f32778",
+    "title": "Manhunt under way in WA after woman dies and another hospitalised following alleged attack",
+    "summary": "Western Australian police are searching for Tristan Lemuel Archer, 37, in the Wagin and Dumbleyung area south of Perth.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb",
+    "publishedAt": "2027-01-01T10:56:01.000Z"
+  },
+  {
     "id": "04cdca0372d53a9f",
     "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
     "summary": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola.",
@@ -1312,41 +1348,5 @@
     "source": "ABC News (US)",
     "link": "https://abcnews.com/International/wireStory/mourners-gather-swiss-alpine-ski-resort-mark-anniversary-139295723",
     "publishedAt": "2027-01-01T08:29:07.000Z"
-  },
-  {
-    "id": "618ca78e530cf373",
-    "title": "Taiwan's Lai calls for peace with China as Xi urges reunification",
-    "summary": "Taiwan's President Lai Ching-te calls for peace with China and preservation of the status quo in his New Year's address.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/taiwans-lai-calls-peace-china-xi-urges-reunification-139294734",
-    "publishedAt": "2027-01-01T08:27:36.000Z"
-  },
-  {
-    "id": "a94b808c57dfbebf",
-    "title": "Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65",
-    "summary": "Rescuers are searching through snow in Indian-controlled Kashmir for survivors and bodies after a massive avalanche buried a remote Himalayan village.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/rescuers-search-survivors-after-avalanche-buries-village-kashmir-139295534",
-    "publishedAt": "2027-01-01T08:27:30.000Z"
-  },
-  {
-    "id": "6ecaa420b2d31b50",
-    "title": "Iran to host foreign ministers of five nations for regional security talks",
-    "summary": "The move comes as tensions between Washington and Tehran mount amid fears of renewed US military action against Iran.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
-    "publishedAt": "2027-01-01T08:07:19.000Z"
-  },
-  {
-    "id": "42a64ccb2d398299",
-    "title": "‘I’ve completely stopped using the oven’: how British households cope with ever-higher energy bills",
-    "summary": "Even before the 26% Ofgem price cap rise some people were finding normal activities such as cooking and putting on the heating out of reach.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/money/2027/jan/01/how-readers-cope-with-ever-higher-energy-bills",
-    "publishedAt": "2027-01-01T08:00:14.000Z"
   }
 ]
