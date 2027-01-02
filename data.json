@@ -1,5 +1,32 @@
 [
   {
+    "id": "3f3938625191695c",
+    "title": "Charity gives advice on loneliness over new year",
+    "summary": "Islanders are urged to look out for lonely people and respect their boundaries.",
+    "category": "Health",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cxp88v2vv229o",
+    "publishedAt": "2027-01-02T07:27:09.000Z"
+  },
+  {
+    "id": "3b02d47192a6917d",
+    "title": "Four new year wildlife walks in Lincolnshire",
+    "summary": "From coastal marshes to woodland trails, there are plenty of opportunities to spot winter wildlife.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cm36grrpd6l1o",
+    "publishedAt": "2027-01-02T07:25:34.000Z"
+  },
+  {
+    "id": "37d5735d75adb194",
+    "title": "Wembanyama shines as Spurs win eight straight, LeBron makes NBA history",
+    "summary": "Wembanyama scores 24 points as Spurs thrash Wizards; LeBron breaks his own league record in 76ers' win over Bucks.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss",
+    "publishedAt": "2027-01-02T07:13:47.000Z"
+  },
+  {
     "id": "688c188942cf99c0",
     "title": "Get financially resilient: eight ways to protect your money in 2027",
     "summary": "Cyber-attacks, higher energy bills and interest rate rises could be on the way – here’s how to future-proof your cash.",
@@ -1321,32 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/money/2027/jan/01/how-readers-cope-with-ever-higher-energy-bills",
     "publishedAt": "2027-01-01T08:00:14.000Z"
-  },
-  {
-    "id": "fbce25e4fa91cad6",
-    "title": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
-    "summary": "Green levies will initially cover aluminium, cement, fertiliser, hydrogen, iron and steel.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
-    "publishedAt": "2027-01-01T08:00:13.000Z"
-  },
-  {
-    "id": "260ea11897f32778",
-    "title": "‘Significant’ operation under way in WA as police hunt for allegedly armed man after person dies",
-    "summary": "Western Australian police are searching for Tristan Lemuel Archer, 37, in Wagin and Dumbleyung south of Perth.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb",
-    "publishedAt": "2027-01-01T07:48:50.000Z"
-  },
-  {
-    "id": "fc67bfcf5c13de50",
-    "title": "India's heaviest snowfall in decades claims 65 lives in Kashmir",
-    "summary": "At least 65 people have been killed by a massive avalanche in a remote village in Indian-administered Kashmir, after \"too much snow\" fell.",
-    "category": "World",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2027-01-01/indian-avalanche-worst-snowfall-kashmir-65-killed/107550254",
-    "publishedAt": "2027-01-01T07:47:51.000Z"
   }
 ]
