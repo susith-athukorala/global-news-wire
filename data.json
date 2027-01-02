@@ -1,5 +1,14 @@
 [
   {
+    "id": "c39129f1735c6ad9",
+    "title": "Perth in line for hottest day of summer as extreme heatwave grips WA and northern Australia",
+    "summary": "Weather bureau warns of possible flash flooding as tropical lows develop off Queensland coast.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
+    "publishedAt": "2027-01-02T01:52:09.000Z"
+  },
+  {
     "id": "e3bb41139dbba4ec",
     "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
     "summary": "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.",
@@ -169,6 +178,15 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cqe9kepynk38o",
     "publishedAt": "2027-01-01T21:49:30.000Z"
+  },
+  {
+    "id": "616f10f1997986f9",
+    "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+    "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
+    "publishedAt": "2027-01-01T21:48:47.000Z"
   },
   {
     "id": "568db78520d24360",
@@ -1330,23 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
     "publishedAt": "2027-01-01T04:10:27.000Z"
-  },
-  {
-    "id": "823e2d0cca0dc335",
-    "title": "Data stolen as cyber breaches impact mycar, Peter Alexander and Smiggle",
-    "summary": "mycar says partial credit card information for customers who booked services online may have been accessed, while Peter Alexander and Smiggle say the breach of their systems was limited to names, email addresses and some telephone numbers.",
-    "category": "Economy",
-    "source": "ABC Australia",
-    "link": "https://www.abc.net.au/news/2027-01-01/smiggle-peter-alexander-hacks-customer-data-taken/107549748",
-    "publishedAt": "2027-01-01T04:01:08.000Z"
-  },
-  {
-    "id": "34ac66b1802a1665",
-    "title": "Kiefer Sutherland charged with three misdemeanors after alleged assault of Uber driver",
-    "summary": "Actor known for role in TV show 24 charged with assault, battery and criminal threats against Rafael Manvelyan, previously claiming he acted in self-defense.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/culture/2027/jan/01/kiefer-sutherland-charged-alleged-assault-uber-driver",
-    "publishedAt": "2027-01-01T03:16:35.000Z"
   }
 ]
