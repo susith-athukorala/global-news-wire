@@ -1,5 +1,59 @@
 [
   {
+    "id": "b6f56f833d476b16",
+    "title": "Republicans controlled Congress – but Trump’s leadership vacuum led to chaos",
+    "summary": "‘We did some good things, made the tax cuts permanent, but in the end, I give us a D,’ congressman Don Bacon says.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2027/jan/02/trump-republicans-leadership",
+    "publishedAt": "2027-01-02T11:00:47.000Z"
+  },
+  {
+    "id": "e71eaf2efb06883d",
+    "title": "Doctors aim to build ‘living heart’ to help babies born with cardiac defects",
+    "summary": "US-funded project plans to create tissue to repair or replace parts of organ and end need for repeated operations.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/science/2027/jan/02/project-living-heart-laboratory-cardiac-defects-children",
+    "publishedAt": "2027-01-02T11:00:46.000Z"
+  },
+  {
+    "id": "ff7d7b22f2d2959e",
+    "title": "Venezuelans torn between hope and frustration a year after Maduro’s capture",
+    "summary": "A year after a U.S. military operation ousted Nicol&aacute;s Maduro, many Venezuelans are still waiting for the changes they hoped for.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/venezuelans-torn-hope-frustration-year-after-maduros-capture-139310406",
+    "publishedAt": "2027-01-02T10:54:39.000Z"
+  },
+  {
+    "id": "12a4e98161965aab",
+    "title": "Middle East conflict could tip world closer to recession, economist warns",
+    "summary": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o",
+    "publishedAt": "2027-01-02T10:51:56.000Z"
+  },
+  {
+    "id": "e933cc84edc5325e",
+    "title": "New wave of US-Iran strikes disrupts air travel across Middle East",
+    "summary": "Gulf and global airlines have delayed and cancelled flights to, from and within the region.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
+    "publishedAt": "2027-01-02T10:43:57.000Z"
+  },
+  {
+    "id": "1ad0cb8e71c7a20b",
+    "title": "Kashmir avalanches death toll rises to 72, several still missing",
+    "summary": "Police, army personnel and Indian Air Force teams are searching for survivors after avalanches killed at least 72 people in several villages in Indian-controlled Kashmir.",
+    "category": "World",
+    "source": "ABC News (US)",
+    "link": "https://abcnews.com/International/wireStory/kashmir-avalanches-death-toll-rises-72-missing-139310236",
+    "publishedAt": "2027-01-02T10:36:42.000Z"
+  },
+  {
     "id": "bff70f44e0b7bc51",
     "title": "Dukes of Hazard: aristocratic drivers more likely to have UK penalty points",
     "summary": "Lords and ladies rack up motoring offences at twice the rate of commoners, DVLA figures show.",
@@ -162,6 +216,15 @@
     "publishedAt": "2027-01-02T08:00:45.000Z"
   },
   {
+    "id": "2c09629aedf13507",
+    "title": "‘There’s no going back’: how Paris transformed itself into a walking wonderland",
+    "summary": "Where once fumes filled the air, most journeys in French capital are now on foot. What’s the secret of its success?",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2027/jan/02/how-paris-transformed-into-top-walking-city",
+    "publishedAt": "2027-01-02T08:00:43.000Z"
+  },
+  {
     "id": "f96cba1b85d02c0e",
     "title": "US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian",
     "summary": "President Masoud Pezeshkian condemns renewed US-Israeli attacks across Iran as he vows a 'crushing' response.",
@@ -277,6 +340,15 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
     "publishedAt": "2027-01-02T06:01:19.000Z"
+  },
+  {
+    "id": "466406a506aee196",
+    "title": "AI mob bosses and the first kill by a robot: 2027’s most troubling tech predictions",
+    "summary": "From credit card outages to life losing meaning, experts are forecasting a turbulent year – but it could also bring breakthroughs in medicine and ethical AI.",
+    "category": "Technology",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027",
+    "publishedAt": "2027-01-02T06:00:43.000Z"
   },
   {
     "id": "c33e5952675b3c17",
@@ -828,6 +900,15 @@
     "publishedAt": "2027-01-01T16:36:22.000Z"
   },
   {
+    "id": "f9dee9997bb5416b",
+    "title": "Baby boomers had it all, but they didn’t keep it all | Letters",
+    "summary": "Readers respond to an article by Polly Toynbee in which she argues that her generation never gave a thought to those coming after them.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/society/2027/jan/01/baby-boomers-had-it-all-but-they-didnt-keep-it-all",
+    "publishedAt": "2027-01-01T16:15:17.000Z"
+  },
+  {
     "id": "eb7bb0a546ac8d28",
     "title": "‘A hidden gem’: Quadrantid meteor shower set to peak on Sunday night",
     "summary": "UK stargazers could be treated to spectacular display in the early hours, with little interference from moonlight.",
@@ -862,6 +943,15 @@
     "source": "ABC Australia",
     "link": "https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894",
     "publishedAt": "2027-01-01T15:48:22.000Z"
+  },
+  {
+    "id": "31d5823e014c1b5f",
+    "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
+    "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo",
+    "publishedAt": "2027-01-01T15:42:07.000Z"
   },
   {
     "id": "297b78062d696965",
@@ -1233,6 +1323,15 @@
     "publishedAt": "2027-01-01T11:03:29.000Z"
   },
   {
+    "id": "8718ef0619d2e09d",
+    "title": "Venezuela one year on: hopes of a swift return to democracy after Maduro’s downfall remain unfulfilled",
+    "summary": "Belief in Trump has turned to frustration as US appears more interested in oil deals than ensuring the return of elections.",
+    "category": "Economy",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2027/jan/01/venezuela-one-year-on-democracy-nicolas-maduro",
+    "publishedAt": "2027-01-01T11:00:18.000Z"
+  },
+  {
     "id": "812341a1e9bc2e59",
     "title": "Secondhand electronics marketplaces boomed in 2026 as device prices soared",
     "summary": "Pressured by rising prices, consumers are driving double-digit growth for marketplaces that sell used smartphones.",
@@ -1249,104 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/law/2027/jan/01/pimlico-plumbers-mischief-avoid-classing-engineers-as-workers-supreme-court-rules",
     "publishedAt": "2027-01-01T11:00:17.000Z"
-  },
-  {
-    "id": "260ea11897f32778",
-    "title": "Manhunt under way in WA after woman dies and another hospitalised following alleged attack",
-    "summary": "Western Australian police are searching for Tristan Lemuel Archer, 37, in the Wagin and Dumbleyung area south of Perth.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb",
-    "publishedAt": "2027-01-01T10:56:01.000Z"
-  },
-  {
-    "id": "04cdca0372d53a9f",
-    "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
-    "summary": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
-    "publishedAt": "2027-01-01T10:45:20.000Z"
-  },
-  {
-    "id": "67a6283cef32f99f",
-    "title": "Pope in New Year's message urges peace for world dominated by 'worship of power'",
-    "summary": "Pope Leo XIV ushered in the new year on Friday by calling for peace and salvation for a world dominated by the “worship of power.”",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/pope-new-years-message-urges-peace-salvation-world-139296418",
-    "publishedAt": "2027-01-01T10:44:07.000Z"
-  },
-  {
-    "id": "a2f575b757619fd7",
-    "title": "Ukraine reports six civilians killed during new year truce with Russia",
-    "summary": "Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
-    "publishedAt": "2027-01-01T10:43:59.000Z"
-  },
-  {
-    "id": "9b5a1a8e0d44138b",
-    "title": "Energy bills rise for millions as price cap jumps by 26%",
-    "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
-    "category": "Economy",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
-    "publishedAt": "2027-01-01T10:43:50.000Z"
-  },
-  {
-    "id": "be1b4c366e17630e",
-    "title": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
-    "summary": "Cuba has stressed that the US should respect Havana's sovereignty and international law.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
-    "publishedAt": "2027-01-01T10:37:01.000Z"
-  },
-  {
-    "id": "85a7ce2bee4800a0",
-    "title": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
-    "summary": "The Communist Control Act has rarely been used. Critics fear Trump might use it to target opponents on the left.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss",
-    "publishedAt": "2027-01-01T10:31:00.000Z"
-  },
-  {
-    "id": "e62388aba1db4699",
-    "title": "Storm Eric brings snow and strong wind warnings for parts of UK",
-    "summary": "Drivers are being urged to consider whether their journeys are necessary before setting off.",
-    "category": "Science",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo",
-    "publishedAt": "2027-01-01T10:15:18.000Z"
-  },
-  {
-    "id": "51e7d945427aa2d8",
-    "title": "US working to get stranded Americans out of Cuba, Trump says",
-    "summary": "Meanwhile, former president Raúl Castro has said Cuba can overcome all obstacles, in his first statement since the US strikes.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
-    "publishedAt": "2027-01-01T10:08:20.000Z"
-  },
-  {
-    "id": "03d67ffb71ddf753",
-    "title": "Nature boys and girls – here’s your chance to get published in the Guardian",
-    "summary": "Our wildlife series Young Country Diary is looking for articles about nature in winter – and the age range now includes 15- and 16-years-olds.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/environment/2021/aug/27/nature-lovers-guardian-young-country-diary-writers",
-    "publishedAt": "2027-01-01T10:00:45.000Z"
-  },
-  {
-    "id": "473c2522dbb5ecf1",
-    "title": "‘It’s been brilliant for Wells’: How Hot Fuzz reinvented England’s smallest city",
-    "summary": "As the comedy celebrates its 20th anniversary, film tourism is booming, and new generations of fanatics are visiting.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/uk-news/2027/jan/01/how-hot-fuzz-reinvented-englands-smallest-city-wells",
-    "publishedAt": "2027-01-01T10:00:17.000Z"
   }
 ]
