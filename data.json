@@ -1,5 +1,32 @@
 [
   {
+    "id": "056aea1532aa772b",
+    "title": "Uganda’s Mount Elgon families fight to keep their land",
+    "summary": "Residents facing eviction over landslide risks say government payouts are too little to start anew.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+    "publishedAt": "2027-01-02T00:55:24.000Z"
+  },
+  {
+    "id": "d7f364073d77d32e",
+    "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
+    "summary": "Former Trump ally Marjorie Taylor Greene joins criticism: ‘Americans voted to end war’",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
+    "publishedAt": "2027-01-02T00:30:16.000Z"
+  },
+  {
+    "id": "945256e179368839",
+    "title": "JetBlue plane slides partially off Florida runway after nose gear failure",
+    "summary": "Passengers used slides to get off plane at Fort Lauderdale-Hollywood international airport.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure",
+    "publishedAt": "2027-01-02T00:17:54.000Z"
+  },
+  {
     "id": "dfb72b176e0daf4d",
     "title": "President Trump says US and Israel have launched joint campaign against Iran",
     "summary": "President Donald Trump says the U.S. and Israel have launched new joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old conflict.",
@@ -250,6 +277,15 @@
     "source": "ABC Australia",
     "link": "https://www.abc.net.au/news/2027-01-02/australian-milo-popularity-in-south-east-asia/107453832",
     "publishedAt": "2027-01-01T18:30:00.000Z"
+  },
+  {
+    "id": "a7749593784f4e0f",
+    "title": "Kashmir avalanches kill at least 72 people",
+    "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
+    "category": "Science",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cw0778394981o",
+    "publishedAt": "2027-01-01T18:29:39.000Z"
   },
   {
     "id": "155d0ce4b682fb35",
@@ -891,6 +927,15 @@
     "publishedAt": "2027-01-01T09:41:06.000Z"
   },
   {
+    "id": "6ee0a647046083b6",
+    "title": "Energy bills are soaring - here are four things you can do",
+    "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o",
+    "publishedAt": "2027-01-01T09:15:44.000Z"
+  },
+  {
     "id": "1ad82fc1e443dd1f",
     "title": "Analyst discusses the way forward on Iran",
     "summary": "NPR's A Martinez speaks with Ali Vaez, director of the Iran Project at the International Crisis Group, about the potential implications if President Trump decides to resume airstrikes on Iran.",
@@ -1303,50 +1348,5 @@
     "source": "BBC News",
     "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
     "publishedAt": "2027-01-01T02:52:11.000Z"
-  },
-  {
-    "id": "8dfcec0aec29f300",
-    "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
-    "summary": "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
-    "publishedAt": "2027-01-01T02:47:11.000Z"
-  },
-  {
-    "id": "3135d8fe8a55b45c",
-    "title": "California's Rose Parade postponed for first time ever over relentless storm",
-    "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-    "category": "World",
-    "source": "BBC News",
-    "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
-    "publishedAt": "2027-01-01T02:43:08.000Z"
-  },
-  {
-    "id": "51592bf72dd0aafd",
-    "title": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
-    "summary": "Victoria police’s marine investigation unit will lead the inquiry examining the death of AFL player Jarman Impey in a boating incident on the Murray River after Christmas.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/sport/2027/jan/01/jarman-impey-speedboat-death-examined-victoria-police-marine-investigation-unit-ntwnfb",
-    "publishedAt": "2027-01-01T02:26:31.000Z"
-  },
-  {
-    "id": "7719453b97bd9182",
-    "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
-    "summary": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
-    "publishedAt": "2027-01-01T02:18:25.000Z"
-  },
-  {
-    "id": "104e8d8014085885",
-    "title": "‘Completely and totally inappropriate’: Taipans NBL coach facing ban after foul-mouthed rant at official",
-    "summary": "Cairns head coach Adam Forde has been stood down by the club and is facing a lengthy NBL ban after being charged over his expletive-laden tirade against a referee.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/sport/2027/jan/01/completely-and-totally-inappropriate-taipans-nbl-coach-facing-ban-after-foul-mouthed-rant-at-official",
-    "publishedAt": "2027-01-01T02:11:14.000Z"
   }
 ]
