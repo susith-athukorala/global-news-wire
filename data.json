@@ -1,5 +1,68 @@
 [
   {
+    "id": "946bdd226407499b",
+    "title": "Photos; See the aftermath of U.S.-Israel strikes",
+    "summary": "The Israeli military says it targeted Iranian Supreme Leader Mojtaba Khamenei in a strike in his home city of Mashhad.",
+    "category": "World",
+    "source": "NPR",
+    "link": "https://www.npr.org/sections/the-picture-show/2027/01/02/nx-s1-6099738/photos-see-the-aftermath-of-u-s-israel-strikes",
+    "publishedAt": "2027-01-02T15:07:59.000Z"
+  },
+  {
+    "id": "573e048cca8dc594",
+    "title": "Tehran retaliates: more than eight countries hit after US-Israel attacks on Iran",
+    "summary": "US embassies and military bases among targets in countries including Saudi Arabia, Oman and Bahrain.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2027/jan/02/eight-countries-hit-after-us-israel-strikes-on-iran",
+    "publishedAt": "2027-01-02T14:56:23.000Z"
+  },
+  {
+    "id": "aa9e3f0c9d0fceb7",
+    "title": "The curious case of India’s lost property detective",
+    "summary": "For Rakesh Sharma, retirement has done little to curb an obsession that has seen him return 2,000 forgotten belongings.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/features/longform/2027/1/2/the-curious-case-of-indias-lost-property-detective?traffic_source=rss",
+    "publishedAt": "2027-01-02T14:49:25.000Z"
+  },
+  {
+    "id": "9fde12bd5e5ad6b6",
+    "title": "Trump says military strikes on Iran will continue until ‘total victory’",
+    "summary": "Trump said the renewed strikes \"dwarfed\" the strikes on Iran that began the conflict in February.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference?traffic_source=rss",
+    "publishedAt": "2027-01-02T14:43:40.000Z"
+  },
+  {
+    "id": "0d00014f89714a00",
+    "title": "Surge in heating oil prices after strikes on Iran",
+    "summary": "Some suppliers have been quoting around £330 for 300 litres, which had an average price of £275 on New Year's Eve.",
+    "category": "Economy",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmqll2xvedgno",
+    "publishedAt": "2027-01-02T14:39:18.000Z"
+  },
+  {
+    "id": "540d7bb1796c0ccd",
+    "title": "Scores of Middle East flights cancelled after renewal of attacks on Iran by US and Israel",
+    "summary": "Travel to and within region hit by resumption of hostilities with airports facing significant levels of disruption.",
+    "category": "World",
+    "source": "The Guardian",
+    "link": "https://www.theguardian.com/world/2027/jan/02/middle-east-flights-cancelled-attacks-iran-us-israel",
+    "publishedAt": "2027-01-02T14:38:38.000Z"
+  },
+  {
+    "id": "cc3949190c915828",
+    "title": "Turkiye tells Iran ready to help restart diplomacy after US-Israeli strikes",
+    "summary": "Turkish foreign minister expresses concern about attacks by all sides, pushes for dialogue to prevent escalation.",
+    "category": "World",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes?traffic_source=rss",
+    "publishedAt": "2027-01-02T14:25:03.000Z"
+  },
+  {
     "id": "86d597e823c73927",
     "title": "US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks",
     "summary": "No deaths or injuries reported at any of the US embassy buildings as Tehran retaliates against US-Israeli strikes.",
@@ -1008,6 +1071,15 @@
     "publishedAt": "2027-01-01T17:41:06.000Z"
   },
   {
+    "id": "f203de9d8dd80aef",
+    "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+    "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+    "category": "World",
+    "source": "BBC News",
+    "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
+    "publishedAt": "2027-01-01T17:37:50.000Z"
+  },
+  {
     "id": "6fcca62ff033e137",
     "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
     "summary": "Many people remain missing after avalanches left Gund Gul Sheikh and Abdulahan villages cut off.",
@@ -1276,77 +1348,5 @@
     "source": "The Guardian",
     "link": "https://www.theguardian.com/uk-news/2027/jan/01/hundreds-of-people-in-birmingham-attend-fake-nye-fireworks-for-third-year",
     "publishedAt": "2027-01-01T14:33:03.000Z"
-  },
-  {
-    "id": "f9a914f6df5bcf6b",
-    "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
-    "summary": "Parts once shielded by a trade deal will now be taxed, adding to the strain on Canada's struggling car plants.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
-    "publishedAt": "2027-01-01T14:16:47.000Z"
-  },
-  {
-    "id": "47de9aa4f1d56a45",
-    "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
-    "summary": "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
-    "publishedAt": "2027-01-01T14:11:33.000Z"
-  },
-  {
-    "id": "3751139e2633c22e",
-    "title": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire",
-    "summary": "Families, friends and authorities are marking the anniversary of a deadly nightclub fire in a Swiss Alpine resort.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/mourners-gather-swiss-alpine-ski-resort-mark-anniversary-139295723",
-    "publishedAt": "2027-01-01T14:10:26.000Z"
-  },
-  {
-    "id": "a94b808c57dfbebf",
-    "title": "Rescuers search for survivors after avalanche in Himalayan Kashmir goes undetected for 4 days",
-    "summary": "Rescuers are searching through snow in Indian-controlled Kashmir for survivors and bodies after a massive avalanche buried a remote Himalayan village.",
-    "category": "World",
-    "source": "ABC News (US)",
-    "link": "https://abcnews.com/International/wireStory/rescuers-search-survivors-after-avalanche-buries-village-kashmir-139295534",
-    "publishedAt": "2027-01-01T14:10:20.000Z"
-  },
-  {
-    "id": "e5001ce3a918a262",
-    "title": "Ballet without barriers: how smart fashion is evolving for dancers in wheelchairs",
-    "summary": "Tutus used to get caught in the wheels of Suzie Birchwood’s chair. Now costumes fitted with electrodes are freeing her to dance without fear.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/stage/2027/jan/01/ballet-without-barriers-smart-fashion-evolving-wheelchair-dancers",
-    "publishedAt": "2027-01-01T14:00:20.000Z"
-  },
-  {
-    "id": "0fc7728cb1c90b10",
-    "title": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
-    "summary": "Survivors, relatives and emergency workers attend ceremony marking a year since blaze that killed 41 people.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
-    "publishedAt": "2027-01-01T13:49:01.000Z"
-  },
-  {
-    "id": "979883e1a506823c",
-    "title": "UK labour law reforms go ahead, but hated ‘zero-hours’ contracts remain",
-    "summary": "UK’s Labour government continues to implement sweeping employment law reforms, but stalls on flagship zero-hours reform.",
-    "category": "World",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2027/1/1/uk-labour-law-reforms-go-ahead-but-hated-zero-hours-contracts-remain?traffic_source=rss",
-    "publishedAt": "2027-01-01T13:46:44.000Z"
-  },
-  {
-    "id": "73b1531c017f495d",
-    "title": "California starts new year drenched by powerful winter storm",
-    "summary": "Rain expected to last through much of Friday after brief respite following three days of thunderstorms.",
-    "category": "World",
-    "source": "The Guardian",
-    "link": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
-    "publishedAt": "2027-01-01T13:40:16.000Z"
   }
 ]
